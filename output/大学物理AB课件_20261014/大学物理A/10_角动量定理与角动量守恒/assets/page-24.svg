@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>收臂例题的系统与轴</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<ellipse cx="800" cy="740" rx="245" ry="85" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<line x1="800" y1="470" x2="800" y2="855" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 12"/>
+<circle cx="800" cy="508" r="33.60" fill="none" stroke="#f7fbff" stroke-width="6"/>
+<line x1="800" y1="546.40" x2="800" y2="643.60" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="800" y1="643.60" x2="752" y2="736" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="800" y1="643.60" x2="848" y2="736" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="800" y1="577.60" x2="650" y2="580" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="800" y1="577.60" x2="950" y2="580" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<circle cx="650" cy="580" r="22" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="950" cy="580" r="22" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<path d="M 566.1731409782016 605 A 270 270 0 0 1 1044.7031024998955 625.893069330011" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1023.84" y1="589.02" x2="1044.70" y2="625.89" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1044.70,625.89 L1026.96,613.57 L1043.28,604.34 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="920" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle" transform="translate(-350 5) translate(0 -585)"><tspan x="800" dy="0">系统：人、台、两物体</tspan></text>
+<text x="800" y="985" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle" transform="translate(280 -25) translate(20 -690)"><tspan x="800" dy="0">对竖直轴取矩</tspan></text>
+<ellipse cx="800" cy="675" rx="520" ry="315" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="15 12"/>
+<line x1="800" y1="190" x2="800" y2="970" stroke="#f4c95d" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 12"/>
+<text x="930" y="325" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="930" dy="0">竖直转轴</tspan></text>
+<text x="1260" y="655" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle" transform="translate(190 0)"><tspan x="1260" dy="0">外力矩 ≈ 0</tspan></text>
+<text x="350" y="270" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="350" dy="0">两侧内力可改变 r</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">相互作用物体必须全部包含在系统内</tspan></text></svg>

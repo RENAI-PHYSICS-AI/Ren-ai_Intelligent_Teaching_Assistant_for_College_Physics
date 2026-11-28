@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_精调\\_candidates\\大学物理1\\13_安培定律与毕奥—萨伐尔定律\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_精调\\_candidates\\大学物理1\\13_安培定律与毕奥—萨伐尔定律\\candidate-entityfix.pptx",
+  "inputSha256": "f66af5e1add2041c67efdfb7d3c50cb0df3a17c4c0b07781bcef55f6b603fac9",
+  "outputSha256": "f66af5e1add2041c67efdfb7d3c50cb0df3a17c4c0b07781bcef55f6b603fac9",
+  "sourceUnchanged": true
+}

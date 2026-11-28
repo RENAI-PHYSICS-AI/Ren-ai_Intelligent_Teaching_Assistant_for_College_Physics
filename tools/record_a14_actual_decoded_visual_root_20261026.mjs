@@ -1,0 +1,60 @@
+// Root's already-performed observations, not an automatic visual reviewer.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {sha,same,PRODUCTION_ID,PUBLIC_ROOT} from './full_physics_production_plan.mjs';
+import {LAYOUT_ROOT,OLD_ROOT,EVIDENCE_ROOT,REVISION_ID,loadLayoutRevision,verifyLayoutLessonBaseline,readExactFile} from './prepare_physics_layout_revision.mjs';
+import {originalMainAsset,assertKnownUpstreamVisualHoldNames,validateLayoutVisualResolution} from './full_physics_layout_publication_gate.mjs';
+const work=path.join(LAYOUT_ROOT,'dawua','lesson14');
+const VIDEO='a7ed03110b83d5c04cbbe948999150c95580ccb7e9b5672c5bf46704f99c1e68';
+const REPORT='82dc9ac1d1a0fb8e9d5acdea43ff9ff3d7f8dc0e8e8b44a55889b768d5f68b4a';
+const COMMIT='132487fb20805e94af957642fd052d6a64eb661663f1e3e5ec5a29714e211bde';
+const MEDIA_INDEX='e848126c433dadbac05d2ab850abe3d0c00e3f7645c78d3e68334b9cc4a3b12a';
+const STATIC='94f2a56462f9057f484d3213e6e35d7b434cf518f90c02589a73d20e20884d38';
+const need=(v,m)=>{if(!v)throw Error('A14 actual observation record: '+m);};
+const jb=o=>Buffer.from(JSON.stringify(o,null,2)+'\n'),ref=(p,h)=>({path:p,sha256:h});
+need(same(process.argv.slice(2),['--record-already-viewed-root-observations']),'explicit fixed recording mode required');
+const revision=await loadLayoutRevision();
+const lesson=revision.newContext.plan.lessons.find(l=>l.courseId==='dawua'&&l.lessonNo===14);
+const baseline=await verifyLayoutLessonBaseline(revision,lesson,{requireCommitted:true}),row=baseline.row;
+need(baseline.ready===true&&baseline.receiptSha256===COMMIT&&same(row.targetPages,[14]),'exact actual source commit required');
+const inputs=[];
+async function read(root,p,h){const b=await readExactFile(root,p,h);inputs.push({root,path:p,sha256:sha(b)});return b;}
+const reportPath=path.join(work,'full_video_report.json'),videoPath=path.join(work,'lesson-full.mp4');
+const report=JSON.parse(await read(LAYOUT_ROOT,reportPath,REPORT));await read(LAYOUT_ROOT,videoPath,VIDEO);
+need(report.passed===true&&report.outputSha256===VIDEO&&same(report.scopePages,Array.from({length:31},(_,i)=>i+1))&&Object.keys(report.checks).length===11&&Object.values(report.checks).every(v=>v===true),'exact new31 MP4/all11 report');
+const contacts=JSON.parse(await read(LAYOUT_ROOT,path.join(work,'review_sheets_full/index.json')));
+need(contacts.files.length===4&&same(contacts.files.flatMap(c=>c.pages),lesson.scopePages),'actually viewed four contacts/all31');
+for(const c of contacts.files)await read(LAYOUT_ROOT,c.file);
+const samples=[];
+for(const page of lesson.scopePages){const d=report.decodeVerification.find(d=>d.page===page);need(d&&path.basename(d.file)===`page-${String(page).padStart(3,'0')}-1.png`,'first decoded sample identity');samples.push({page,path:path.relative(work,d.file),sha256:sha(await read(LAYOUT_ROOT,d.file))});}
+const staticProof=JSON.parse(await read(EVIDENCE_ROOT,path.join(EVIDENCE_ROOT,'audits/A14_ROOT_STATIC_TARGET_ACTUALLY_VIEWED_20261026_001.json'),STATIC));
+need(staticProof.courseId==='dawua'&&staticProof.lessonNo===14&&staticProof.page===14&&staticProof.imagesActuallyViewed===3&&staticProof.wholeLessonReviewed===false,'exact earlier static target observation');
+const markdown=(await read(PUBLIC_ROOT,lesson.sourceHashes['lesson.md'].path,lesson.sourceHashes['lesson.md'].sha256)).toString('utf8');
+const backup=JSON.parse(await read(EVIDENCE_ROOT,row.backup.receipt.path,row.backup.receipt.sha256));
+const originalFiles=backup.lessons.find(l=>l.courseId==='dawua'&&l.lessonNo===14).files;
+const assetPath=originalMainAsset(markdown,14,lesson.sourceDirectory);
+const old=originalFiles.find(f=>path.normalize(f.relative)===path.relative(lesson.sourceDirectory,assetPath));need(old,'original asset missing from independent backup ledger');
+await read(PUBLIC_ROOT,assetPath,old.sha256);
+const slide=report.sourceSlides.find(s=>s.page===14),preparedSourceSlide=ref(slide.file,slide.sha256);await read(LAYOUT_ROOT,slide.file,slide.sha256);
+const candidate=row.proof.pages.find(p=>p.page===14).candidatePng,view=staticProof.images;
+need(path.resolve(candidate.path)===path.resolve(view.candidatePage.path)&&candidate.sha256===view.candidatePage.sha256,'exact already-viewed candidate binding');
+await read(EVIDENCE_ROOT,candidate.path,candidate.sha256);await read(EVIDENCE_ROOT,view.sourcePage.path,view.sourcePage.sha256);
+const completeView=view.completeOriginalAssetView;await read(OLD_ROOT,completeView.path,completeView.sha256);
+const originalAsset=ref(assetPath,old.sha256),d=report.decodeVerification.find(d=>d.page===14);
+const assets=[{page:14,originalAsset,preparedSourceSlide}];
+const targetPages=[{page:14,originalAsset,preparedSourceSlide,candidatePage:candidate,decodedFrame:ref(d.file,samples.find(s=>s.page===14).sha256),completeOriginalAssetView:ref(completeView.path,completeView.sha256),completeOriginalAssetViewSourceSha256:old.sha256,actualNewDecodedFrameViewed:true,completeOriginalAssetViewed:true,completeOriginalAssetViewUncropped:true,candidatePageViewed:true,clippingRestored:true,noNewOverlapOrOutOfBounds:true,observation:'新MP4第14页放大实际查看：内球A/+q、外壳B的内外全圆及下圆弧、gap箭头完整，四周有留边。左题和右侧三条参考答案独立，未压原页脚或80px字幕底栏；与本人实际看过的候选全页、完整原资产一致。',unresolvedErrors:[]}];
+assertKnownUpstreamVisualHoldNames(await fs.readdir(row.oldWorkDirectory));need(row.initialUpstreamVisualHolds.length===0,'unexpected initial hold');
+try{await fs.lstat(path.join(row.oldWorkDirectory,'visual_review_hold.json'));throw Error('late upstream visual hold requires explicit review');}catch(e){if(e.code!=='ENOENT')throw e;}
+const holds=[],media=JSON.parse(await read(LAYOUT_ROOT,path.join(work,'media_manifest.json'))).media;
+const mediaIndex=JSON.parse(await read(LAYOUT_ROOT,path.join(work,'review_sheets_full/media_frames_index.json'),MEDIA_INDEX));
+need(media.length===1&&media[0].page===30&&mediaIndex.samples.length===3&&mediaIndex.samples.every(s=>s.page===30),'exact three actually-viewed p30 phases');
+for(const m of media)await read(PUBLIC_ROOT,m.file,m.sourceSha256);for(const s of mediaIndex.samples)await read(LAYOUT_ROOT,s.file,s.sha256);
+const reviewedAt=new Date().toISOString(),reviewer='Root: actual decoded contacts, full-size frames and complete original viewed';
+const note='本人实际查看新MP4四张真实解码接触表覆盖31页；放大p4/7/12/14/16/17/18/20/21/22/25/26/31，并对照本turn已看过的p14候选全页/完整原资产。p14外壳全圆与gap完整，参考答案/公式、图及图下注独立；E₀下标在原MD也明确保留。p30三真实相位1039.7167/1041.8767/1044.5967秒，外电荷位置和外场箭头改变，b/a=2.496→1.742→1.998，Q感应/q=-.401→-.574→-.501，而球面V=0及内部E=0保持，非海报。字幕位于独立80px底栏，不压原页脚/题答/公式。所见31页无新增历史人物肖像页。非连续逐帧或原生PowerPoint验证，无新听审/ASR，不认证全部发音或字幕逐词语义。';
+const visual={passed:true,reviewer,reviewedAt,note,videoSha256:VIDEO,automatedReportSha256:REPORT,samples,method:'Actual decoded31-page contacts, thirteen full-size frames, complete original asset and candidate page, three actual dynamic phases',pronunciationVerified:false,captionSemanticAlignmentVerified:false,unresolvedErrors:[]};
+const visualRaw=jb(visual),visualPath=path.join(work,'visual_review_full.json');
+const resolution={schemaVersion:1,kind:'actual-new-layout-mp4-inherited-visual-issue-resolution',productionId:PRODUCTION_ID,revisionId:REVISION_ID,newProductionPlanSha256:revision.newContext.planSha256,manifestSha256:revision.manifestSha256,courseId:lesson.courseId,course:lesson.course,lessonNo:14,scopePages:lesson.scopePages,reviewer,reviewedAt,video:ref(videoPath,VIDEO),automatedReport:ref(reportPath,REPORT),visualReview:ref(visualPath,sha(visualRaw)),sourceCommitReceipt:ref(row.sourceCommitReceiptFile,COMMIT),sourcePdf:lesson.sourceHashes['lesson.pdf'],pendingHoldSeed:row.upstreamHoldSeed,scopeIssue:revision.manifest.scope,actualWholeNewMp4Reviewed:true,allTargetPagesActuallyComparedWithCompleteOriginalAssets:true,allMediaActualPhasesViewed:true,noNewListening:true,pronunciationVerified:false,captionSemanticAlignmentVerified:false,captionBar:{heightPixels:80,actuallyChecked:true,sourceFooterNotCovered:true,bodyOrPicturesNotOverlapped:true},targetPages,upstreamHolds:[],media:media.map(m=>({page:m.page,sourceMedia:ref(m.file,m.sourceSha256),actualDifferentPhasesViewed:true,observation:'三实际解码相位：外电荷位置与场箭头变化，b/a 2.496/1.742/1.998，感应电荷比-.401/-.574/-.501；球内E=0和球面V=0不变。模型参数、页脚及80px字幕底栏互不压盖。',samples:mediaIndex.samples.map(s=>({path:s.file,sha256:s.sha256,time:s.time})),unresolvedErrors:[]})),unresolvedErrors:[],limitations:note};
+validateLayoutVisualResolution(resolution,{revision,lesson,row,report,visual,holds,assets,media,mediaIndex,videoRef:resolution.video,reportRef:resolution.automatedReport,visualRef:resolution.visualReview,commitRef:resolution.sourceCommitReceipt});
+for(const i of inputs)await readExactFile(i.root,i.path,i.sha256);
+for(const [file,data]of [[visualPath,visualRaw],[path.join(work,'layout_visual_resolution.json'),jb(resolution)]]){const f=await fs.open(file,'wx');try{await f.writeFile(data);await f.sync();}finally{await f.close();}need((await readExactFile(LAYOUT_ROOT,file,sha(data))).equals(data),'saved observation drift');}
+console.log(JSON.stringify({visualReview:ref(visualPath,sha(visualRaw)),resolution:ref(path.join(work,'layout_visual_resolution.json'),sha(jb(resolution))),actualReviewedPages:31,actualFullSizePages:[4,7,12,14,16,17,18,20,21,22,25,26,31],actualMediaPhases:3,acceptanceOrPublicationPerformed:false}));

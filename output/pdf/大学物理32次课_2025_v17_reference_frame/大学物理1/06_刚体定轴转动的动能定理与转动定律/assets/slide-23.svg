@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>三分钟知识图谱</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">三分钟知识图谱</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="60" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="295" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">角运动</tspan></text>
+<rect x="565" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="800" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">力矩与惯量</tspan></text>
+<rect x="1070" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1305" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1305" dy="0">转动能量</tspan></text>
+<circle cx="295" cy="625" r="140" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="295" y1="625" x2="435" y2="625" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="625" x2="365" y2="746.24" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="625" x2="225" y2="746.24" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="625" x2="155" y2="625" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="625" x2="225" y2="503.76" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="625" x2="365" y2="503.76" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="295" cy="625" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<path d="M 468.86664873203233 671.5874281184538 A 180 180 0 0 0 326.2566719800475 447.73460445780256" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="353.60" y1="454.81" x2="326.26" y2="447.73" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M326.26,447.73 L347.44,443.53 L342.75,461.68 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="295" y="885" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">θ → ω → α</tspan></text>
+<circle cx="800" cy="625" r="140" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="800" y1="625" x2="940" y2="625" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="625" x2="870" y2="746.24" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="625" x2="730" y2="746.24" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="625" x2="660" y2="625" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="625" x2="730" y2="503.76" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="625" x2="870" y2="503.76" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="800" cy="625" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<line x1="940" y1="625" x2="940" y2="400" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M940,400 L950.93,422.70 L929.07,422.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="975" y="345" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="975" dy="0">F</tspan></text>
+<text x="800" y="885" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">M = Iα</tspan></text>
+<circle cx="1305" cy="625" r="140" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="1305" y1="625" x2="1445" y2="625" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1305" y1="625" x2="1375" y2="746.24" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1305" y1="625" x2="1235" y2="746.24" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1305" y1="625" x2="1165" y2="625" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1305" y1="625" x2="1235" y2="503.76" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1305" y1="625" x2="1375" y2="503.76" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1305" cy="625" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<path d="M 1482.2653955421974 656.2566719800475 A 180 180 0 0 0 1273.7433280199525 447.73460445780256" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1301.86" y1="445.03" x2="1273.74" y2="447.73" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1273.74,447.73 L1292.22,436.54 L1294.01,455.20 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1305" y="885" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1305" dy="0">K = ½Iω²</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">所有力矩、惯量与角量必须对应同一根轴</tspan></text></svg>

@@ -52,6 +52,7 @@ def load_prepare_exam_response(*, compile_fails: bool = False):
         "parse_exam_blueprint": lambda _raw: SimpleNamespace(
             kind="exam",
             summary="已完成命题",
+            questions=(),
         ),
         "render_exam_tex": lambda _blueprint: (
             "\\documentclass{ctexart}\\begin{document}试卷\\end{document}",
@@ -153,7 +154,8 @@ def test_exam_ui_reports_targeted_structural_repairs_without_regenerating_conten
     assert 'payload.get("fill_question_numbers", ())' in request_block
     assert "重复选项" in request_block
     assert "填空标记" in request_block
-    assert "仅修复以上列出的结构字段" in request_block
+    assert "仅修复以上列出的字段" in request_block
+    assert 'payload.get("fill_answer_question_numbers", ())' in request_block
     assert "其他题目、答案和评分标准均不重新生成" in request_block
     assert "修复后将重新校验完整试卷" in request_block
     assert "正在重新校验完整试卷" in request_block
@@ -179,7 +181,7 @@ def test_only_full_exam_intent_enters_blueprint_and_artifact_pipeline() -> None:
     assert "if not is_full_exam_generation:" in request_block
 
 
-def test_all_teacher_exam_requests_share_the_single_deepseek_queue() -> None:
+def test_all_teacher_tasks_share_the_selected_model_queue() -> None:
     source = APP_SOURCE.read_text(encoding="utf-8")
     request_block = source[source.index("if question:"):]
     tracked_start = request_block.index("def tracked_stream():")
@@ -187,7 +189,10 @@ def test_all_teacher_exam_requests_share_the_single_deepseek_queue() -> None:
         tracked_start:request_block.index("        try:\n            last_render_at", tracked_start)
     ]
 
-    assert "uses_dedicated_exam_model = agent_mode == PORTAL_TEACHING_EXAM" in request_block
+    assert "teacher_model_identity = is_verified_teacher(account_state)" in request_block
+    assert "agent_mode == PORTAL_TEACHING_EXAM\n        or (teacher_model_identity" in request_block
+    assert 'bool(setting("PHYSICS_TEACHER_MODEL").strip())' in request_block
+    assert "teacher_identity=teacher_model_identity" in tracked_block
     assert "if uses_dedicated_exam_model:" in tracked_block
     assert "generation_lease = exam_generation_queue().acquire(" in tracked_block
     assert "on_wait=update_queue_wait" in tracked_block

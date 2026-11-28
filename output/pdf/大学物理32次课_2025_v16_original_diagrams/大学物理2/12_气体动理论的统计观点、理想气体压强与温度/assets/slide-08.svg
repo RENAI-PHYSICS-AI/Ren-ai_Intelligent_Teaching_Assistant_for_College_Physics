@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>碰撞往返时间与冲量</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">碰撞往返时间与冲量</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="240" y="280" width="1040" height="530" rx="0" fill="#103454" stroke="#b8c9d9" stroke-width="5"/>
+<line x1="1280" y1="240" x2="1280" y2="850" stroke="#f7fbff" stroke-width="10" stroke-linecap="round"/>
+<circle cx="820" cy="490" r="26" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="860" y1="490" x2="1240" y2="490" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M1240,490 L1214.05,502.50 L1214.05,477.50 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1020" y="445" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1020" dy="0">+vₓ</tspan></text>
+<circle cx="820" cy="650" r="26" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1240" y1="650" x2="860" y2="650" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M860,650 L885.95,637.50 L885.95,662.50 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1040" y="715" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1040" dy="0">−vₓ</tspan></text>
+<text x="780" y="215" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="780" dy="0">碰撞前 / 碰撞后</tspan></text>
+<text x="1330" y="590" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1330" dy="0">壁</tspan></text>
+<line x1="240" y1="910" x2="1280" y2="910" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1280,910 L1261.98,918.68 L1261.98,901.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1280" y1="910" x2="240" y2="910" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M240,910 L258.02,901.32 L258.02,918.68 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="760" y="883" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="760" dy="0">L</tspan></text>
+<text x="800" y="970" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">壁获得冲量 2mvₓ；往返时间 2L / |vₓ|</tspan></text></svg>

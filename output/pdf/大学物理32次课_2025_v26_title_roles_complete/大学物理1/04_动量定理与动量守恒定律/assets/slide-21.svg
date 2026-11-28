@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>碰撞安全的物理依据</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<line x1="220" y1="860" x2="1400" y2="860" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1400,860 L1380.54,869.37 L1380.54,850.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="220" y1="860" x2="220" y2="330" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M220,330 L229.37,349.46 L210.63,349.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1400" y="965" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1400" dy="0">停止时间 t</tspan></text>
+<text x="225" y="275" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="225" dy="0">力 F</tspan></text>
+<text x="205" y="910" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="205" dy="0">O</tspan></text>
+<polygon points="361.6,860 456,330 550.4,860" fill="#ff8e83" opacity="0.16"/>
+<polygon points="621.2,860 928,697.025 1234.8,860" fill="#20c9d8" opacity="0.16"/>
+<polyline points="361.60,860 456,330 550.40,860" fill="none" stroke="#ff8e83" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="621.20,860 928,697.02 1234.80,860" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="455" y="270" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="455" dy="0">硬碰撞</tspan></text>
+<text x="980" y="535" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="980" dy="0">缓冲停止</tspan></text>
+<text x="925" y="700" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="925" dy="0">面积相同：Δp 相同</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">延长停止时间可减小平均作用力</tspan></text></svg>

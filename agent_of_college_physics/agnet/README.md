@@ -147,7 +147,7 @@ Windows 联网搜索配置位于 `.streamlit/secrets.toml`。该文件使用 TOM
 
 四门课程分别有16、16、20、20课短版，共72课，实际约15–32分钟。大学物理1、2另有16+16课90分钟版，可在主页面切换“短版 / 90 分钟版”；A、B暂无90分钟版。页面显示当前版本的实际时长，支持播放、暂停、拖动进度与全屏，默认不自动播放。对应PDF已上架时显示“下载本课 PDF 课件”。
 
-课程清单为本目录的 `course_videos.json`，视频与课件默认位于上级目录 `教学素材/视频课程/<课程ID>/`，分别使用 `lessonNN.mp4`、`lessonNN-90min.mp4` 和 `lessonNN.pdf`。环境变量 `PHYSICS_COURSE_VIDEO_DIR`、`PHYSICS_COURSE_VIDEO_CATALOG` 可覆盖媒体根目录和清单；相对路径以本目录为基准。媒体单独部署、不随本次文档更新上传到GitHub，视频迁移时应按清单核对文件大小及SHA-256，PDF另行核对。
+课程清单为本目录的 `course_videos.json`，视频与课件默认位于上级目录 `教学素材/视频课程/<课程ID>/`，分别使用 `lessonNN.mp4`、`lessonNN-90min.mp4` 和 `lessonNN.pdf`。环境变量 `PHYSICS_COURSE_VIDEO_DIR`、`PHYSICS_COURSE_VIDEO_CATALOG` 可覆盖媒体根目录和清单；相对路径以本目录为基准。媒体通过Git LFS发布，克隆后运行 `git lfs pull` 获取完整文件；视频迁移时应按清单核对文件大小及SHA-256，PDF另行核对。
 
 播放需通过统一网关访问（本地 `http://localhost:8501`，校园服务器使用现有HTTPS入口）。网关的 `/course-videos/...` 路由支持视频Range拖动、HEAD和缓存校验，并兼容 `/agent/` 前缀；视频直接从磁盘流式传输，不加载到Streamlit媒体内存，也不调用模型。完整目录结构与空间需求见[上级说明](../README.md)。
 

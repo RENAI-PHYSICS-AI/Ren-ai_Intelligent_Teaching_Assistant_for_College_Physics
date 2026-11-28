@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>变式：振幅加倍、频率减半</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">变式：振幅加倍、频率减半</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">同一介质，波速不变；比较平均传输功率</tspan></text>
+<line x1="220" y1="480" x2="1410" y2="480" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="310" y1="405" x2="310" y2="555" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<line x1="280" y1="405" x2="340" y2="405" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="280" y1="393" x2="280" y2="417" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="340" y1="393" x2="340" y2="417" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="310" y="464" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="310" dy="0"></tspan></text>
+<text x="500" y="380" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="500" dy="0">原振幅A</tspan></text>
+<circle cx="310" cy="405" r="16" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="220" y1="785" x2="1410" y2="785" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="310" y1="635" x2="310" y2="935" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<line x1="280" y1="635" x2="340" y2="635" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="280" y1="623" x2="280" y2="647" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="340" y1="623" x2="340" y2="647" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="310" y="694" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="310" dy="0"></tspan></text>
+<text x="500" y="610" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="500" dy="0">振幅2A</tspan></text>
+<circle cx="310" cy="635" r="16" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1120" y="425" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1120" dy="0">频率f</tspan></text>
+<text x="1120" y="665" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1120" dy="0">频率f/2</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

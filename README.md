@@ -140,6 +140,23 @@ flowchart LR
 
 Windows 版和 Rocky 版是两套独立部署。修改其中一套的运行数据不会自动同步到另一套。
 
+### 获取完整源码与教学资源
+
+仓库通过 Git LFS 保存视频、PDF、PPT/PPTX、图片及其他大文件。安装 Git LFS 后获取完整资源：
+
+```bash
+git lfs install
+git clone https://github.com/RENAI-PHYSICS-AI/Ren-ai_Intelligent_Teaching_Assistant_for_College_Physics.git
+cd Ren-ai_Intelligent_Teaching_Assistant_for_College_Physics
+git lfs pull
+```
+
+完整资源包含四门课的正式课件、逐字稿、配套图件与短动画，72课短版视频、32课90分钟版及72份对应PDF，以及历史课件版本和教学验证资料。正式课件位于 `教学素材/课程课件/`，相对路径清单为该目录的 `manifest.json`；历史版本位于 `output/`，共用图件位于 `assets/`。Windows与独立Rocky目录均包含视频课程所需媒体，重复媒体由Git LFS按内容去重保存。
+
+完整克隆还会保留本地LFS缓存，建议为资源、工作副本和运行环境预留至少50 GB可用空间。若看到只有几行 `oid sha256` 的文件，表示只取得LFS指针，需完成 `git lfs pull` 后再播放或打开课件。
+
+账号数据库、密钥、私人名册、原始个人录音、构建缓存及同步冲突副本继续留在本地；它们不属于可公开的教学资源。代码采用GPL v3，第三方教材、模型及教学资料仍遵守各自的授权条件。
+
 ### 视频课程
 
 本节记录学校服务器截至2026-11-27已部署的视频课程功能与资源；媒体文件需独立提供。
@@ -158,7 +175,7 @@ Windows 版和 Rocky 版是两套独立部署。修改其中一套的运行数�
 
 短版使用正式讲解成片，实际约15–32分钟，按原时长播放，不统一裁剪为20分钟。大学物理1、2的课次提供“短版 / 90 分钟版”切换，页面显示所选版本的实际时长。播放器支持播放、暂停、拖动进度和全屏，默认不自动播放。已上架对应 PDF 的课次显示“下载本课 PDF 课件”；未上架时显示提示。
 
-课程清单位于 `agnet/course_videos.json`，记录课次、时长、媒体相对路径、文件大小和 SHA-256。MP4 与 PDF 单独部署，默认目录结构为：
+课程清单位于 `agnet/course_videos.json`，记录课次、时长、媒体相对路径、文件大小和 SHA-256。MP4 与 PDF 通过 Git LFS 发布，默认目录结构为：
 
 ```text
 教学素材/视频课程/
@@ -181,7 +198,7 @@ PHYSICS_COURSE_VIDEO_CATALOG=course_videos.json
 
 浏览器通过统一网关的 `/course-videos/<课程ID>/<课次ID>.mp4` 或 `.pdf` 获取资源，兼容 `/agent/` 前缀、HTTPS 和外网映射；90分钟版的课次ID使用 `lessonNN-90min`。视频采用磁盘流式服务，支持 HTTP Range 拖动、HEAD 和缓存校验，不将整段视频放入 Streamlit 内存，也不调用模型。课程目录只允许访问清单中的课次及其对应媒体。直接运行 Streamlit 的8502端口无法提供这些网关路由，本地播放应通过 `http://localhost:8501` 访问。
 
-视频迁移后应核对清单中的文件大小与 SHA-256，PDF需另行核对；清单记录哈希不代表每次播放都会重新计算整段视频哈希。短版视频合计约3.23 GiB，当前32课90分钟版另需约4.93 GiB，PDF、运行环境与后续视频更新还需额外空间。视频和课件保留各自的版权与授权条件，不随本次 README 更新上传到 GitHub。
+视频迁移后应核对清单中的文件大小与 SHA-256，PDF需另行核对；清单记录哈希不代表每次播放都会重新计算整段视频哈希。短版视频合计约3.23 GiB，当前32课90分钟版另需约4.93 GiB，PDF、运行环境与后续视频更新还需额外空间。视频和课件已纳入Git LFS，保留各自的版权与授权条件。
 
 ### 物理实验数据处理
 
@@ -745,6 +762,8 @@ Rocky 目录已同步全部二十二套实验，内部端口为 `9384`–`9405`�
 `agent_of_college_physics` 文件夹是某次迁移时生成的完整快照。Windows 版后续新增的账号、历史、教材或知识库不会自动进入 Rocky 版；需要重新执行安全迁移或有选择地同步相应数据文件。迁移数据库时应先停止写入，或使用 SQLite 在线备份，避免复制到不一致的 WAL 状态。
 
 迁移前后均可检查源码中的个人绝对路径、知识库以及 SQLite 的文件路径元数据：
+
+路径审计覆盖 `agnet/`、Rocky 发布目录的运行代码、根目录启动脚本与配置，以及 `tools/check_runtime_sync.py`、`tools/package_rocky_release.py` 两个部署工具；知识库的主索引、专题和私有索引元数据，以及部署目录下数据库的路径字段仍单独检查。`output/`、`assets/`、`设计报告/` 是课件制作历史与资源，其他 `tools/` 制作或审核脚本可能绑定已审核的原始输入，不作为网页部署的可迁移源码；Markdown 说明中的历史安装示例也不在源码硬编码检查范围。遍历会跳过依赖、缓存和 OneDrive 冲突副本，避免把本机制作记录误判为运行配置。
 
 ```powershell
 .\agnet\.venv\Scripts\python.exe .\check_portable_paths.py

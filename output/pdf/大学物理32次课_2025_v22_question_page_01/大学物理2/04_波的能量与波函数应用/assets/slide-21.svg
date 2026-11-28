@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>超声传播与回波</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">超声传播与回波</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="190" y="410" width="100" height="270" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="240" y="780" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="240" dy="0">探头</tspan></text>
+<rect x="1110" y="250" width="185" height="590" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="5"/>
+<text x="1200" y="935" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1200" dy="0">介质 / 界面</tspan></text>
+<line x1="330" y1="460" x2="1080" y2="460" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1080,460 L1057.30,470.93 L1057.30,449.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1080" y1="675" x2="330" y2="675" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M330,675 L349.46,665.63 L349.46,684.37 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="720" y="400" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="720" dy="0">发射超声</tspan></text>
+<text x="720" y="755" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="720" dy="0">较弱回波</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">回波强度受扩散、吸收和界面反射共同影响</tspan></text></svg>

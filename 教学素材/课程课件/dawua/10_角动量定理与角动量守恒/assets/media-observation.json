@@ -1,0 +1,17 @@
+{
+  "topic_id": "arm_extension",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\arm_extension\\encode\\arm_extension_r1_00001_.mp4",
+  "video_sha256": "25b56dbe487e40ce2f16131eb1f043c008232da74179177548b782aba2bdd6cb",
+  "poster_sha256": "f8d61a3bada26e79c03f03284c31d93f629253f2fa1d938a437926c3cbf3f0fe",
+  "duration_seconds": 8,
+  "course": "大学物理A",
+  "lessonNo": 10,
+  "page": 30,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_mechanics.mjs",
+  "source_asset_sha256": "6401ae925ab084a0c79293171f71302c69d6d62b92dce14e1b4ee7e9ce2b7adc",
+  "prompt_id": "4f3704b0-08e6-43d6-89c6-882ffac09c3c",
+  "boundary": "水平旋转的理想对称双质量块模型，I₀=1 kg·m²、每块m=0.5 kg；对应伸臂的角动量分析，不强令动能守恒。",
+  "disclosure": "公式驱动模型，非实拍"
+}

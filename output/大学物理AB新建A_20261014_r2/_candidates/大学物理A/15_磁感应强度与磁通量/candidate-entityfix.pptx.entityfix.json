@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\15_磁感应强度与磁通量\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\15_磁感应强度与磁通量\\candidate-entityfix.pptx",
+  "inputSha256": "80d687a80f040088967e56bd09b00e83b5dc20ed6ba3b729721ec48024bba225",
+  "outputSha256": "80d687a80f040088967e56bd09b00e83b5dc20ed6ba3b729721ec48024bba225",
+  "sourceUnchanged": true
+}

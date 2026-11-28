@@ -1,0 +1,21 @@
+{
+  "topic_id": "carnot_efficiency",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\OneDrive\\桌面\\仁爱学院\\2_自己的教学文档\\00_长期教学资源\\大学物理与实验\\01_大学物理\\05_个人维护课件\\new\\大学物理A和B\\大学物理B\\18_卡诺循环与效率极限\\assets\\media-observation.mp4",
+  "video_sha256": "93692729ae917edc927287fe07a0a75f85a5add58562b510ab419327b72b9a38",
+  "poster_sha256": "3790c810487d326191663e6f0c0856458889af571648733097521c38f89c7b3a",
+  "duration_seconds": 8,
+  "course": "大学物理B",
+  "lessonNo": 18,
+  "page": 30,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_thermal.mjs",
+  "source_asset_sha256": "5774388b4ea176508feb31115a364f378e28accf6b42f54b6a68ab5941695b6e",
+  "prompt_id": "3493198a-cbf7-4d7f-97be-35b155a20da1",
+  "boundary": "理想气体可逆卡诺循环；任何与同一对热源工作的热机η≤1−Tc/Th；不可逆例未虚构其具体p-V路径。",
+  "disclosure": "公式驱动模型，非实拍",
+  "notation_revision": "2026-10-18: 标签采用真实下标，模型状态、几何和时长保持。",
+  "notation_physics_data_unchanged": true,
+  "notation_generation_evidence": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_notation_20261018\\media_labels\\media_repair_report.json",
+  "notation_prompt_id": "406796b2-9eda-4719-a65c-0cb705f7ad37"
+}

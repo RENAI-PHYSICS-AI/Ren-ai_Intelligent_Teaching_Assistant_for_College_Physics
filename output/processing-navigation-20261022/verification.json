@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "visualStyle": {
+    "background": "rgb(30, 43, 56)",
+    "color": "rgb(237, 243, 248)",
+    "border": "1px solid rgb(66, 90, 112)",
+    "borderRadius": "12px",
+    "minHeight": "43.2px",
+    "width": 240
+  },
+  "processingStyle": {
+    "background": "rgb(30, 43, 56)",
+    "color": "rgb(237, 243, 248)",
+    "border": "1px solid rgb(66, 90, 112)",
+    "borderRadius": "12px",
+    "minHeight": "43.2px",
+    "width": 240
+  },
+  "checks": [
+    "grouped buttons",
+    "matching visual styles",
+    "three experiments switch",
+    "drafts restored",
+    "mode restored",
+    "mobile sidebar"
+  ]
+}

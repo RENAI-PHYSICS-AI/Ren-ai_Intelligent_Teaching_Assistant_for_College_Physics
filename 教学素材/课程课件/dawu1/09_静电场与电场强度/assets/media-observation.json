@@ -1,0 +1,17 @@
+{
+  "topic_id": "coulomb_distance",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\coulomb_distance\\encode\\coulomb_distance_r1_00001_.mp4",
+  "video_sha256": "92155584aff915cb0a3c001bd82d81f002bcb77f74e893a05f04886519867af3",
+  "poster_sha256": "ea4676a91f74ef60681b5c2ac379e89a05b9540b424c6d8104bc66363bbb51fe",
+  "duration_seconds": 8,
+  "course": "大学物理1",
+  "lessonNo": 9,
+  "page": 32,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_electromagnetism.mjs",
+  "source_asset_sha256": "48fcd6e457dc977dd0539ff67a1241378e047b21a8ba8cc30eb18aae37eaa94e",
+  "prompt_id": "e8803ba1-b73a-4241-af72-b8c158e1e6d3",
+  "boundary": "静电点电荷近似；间距由外部控制，不是两带电体的自由运动。力箭头只表示给定电荷之间的相互作用。",
+  "disclosure": "公式驱动模型，非实拍"
+}

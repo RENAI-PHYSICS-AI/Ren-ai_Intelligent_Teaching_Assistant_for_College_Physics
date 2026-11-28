@@ -210,3 +210,47 @@ def test_database_attachments_audit_filename_not_payload(tmp_path, monkeypatch, 
     portable.audit_databases(errors)
     assert bool(errors) == (name != "main.tex")
     assert all(WINDOWS_PATH not in error for error in errors)
+
+
+@pytest.mark.parametrize("relative", [
+    "output/history/settings.json", "assets/history/figure.svg", "设计报告/history.py",
+    "tools/author_course.py", "tools/production/narration.py", "README.md", "deployment-guide.md",
+    "agnet/app-AORUS-B550I.py", "app-AORUS-B550I.py",
+])
+def test_authoring_history_and_conflict_copies_are_not_deployment_source(tmp_path, monkeypatch, relative):
+    monkeypatch.setattr(portable, "ROOT", tmp_path)
+    file = tmp_path / relative
+    file.parent.mkdir(parents=True, exist_ok=True)
+    file.write_text(f"historical_input={WINDOWS_PATH}\n", encoding="utf-8")
+    errors = []
+    portable.audit_source_text(errors)
+    assert errors == []
+
+
+@pytest.mark.parametrize("relative", [
+    "agnet/module.py", "agent_of_college_physics/agnet/module.py",
+    "config/service.env", "launch.ps1", "application.toml", "settings.yaml",
+    "tools/check_runtime_sync.py", "tools/package_rocky_release.py",
+    "future_runtime/module.py", "agnet/assets/config.json", "agnet/output/worker.py",
+])
+def test_deployed_and_future_sources_still_reject_machine_paths(tmp_path, monkeypatch, relative):
+    monkeypatch.setattr(portable, "ROOT", tmp_path)
+    file = tmp_path / relative
+    file.parent.mkdir(parents=True, exist_ok=True)
+    file.write_text(f"configured_input={WINDOWS_PATH}\n", encoding="utf-8")
+    errors = []
+    portable.audit_source_text(errors)
+    assert len(errors) == 1
+    assert errors[0].startswith("硬编码盘符：")
+
+
+def test_resource_root_name_in_checkout_ancestor_does_not_hide_runtime(tmp_path, monkeypatch):
+    checkout = tmp_path / "output" / "project"
+    source = checkout / "agnet/module.py"
+    source.parent.mkdir(parents=True)
+    source.write_text(f"configured_input={WINDOWS_PATH}\n", encoding="utf-8")
+    monkeypatch.setattr(portable, "ROOT", checkout)
+    errors = []
+    portable.audit_source_text(errors)
+    assert len(errors) == 1
+    assert "module.py" in errors[0]

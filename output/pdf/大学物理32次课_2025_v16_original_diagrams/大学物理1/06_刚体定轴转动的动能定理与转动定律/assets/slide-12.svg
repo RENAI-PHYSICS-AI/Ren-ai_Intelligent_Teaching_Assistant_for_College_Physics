@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>微例题｜细杆绕端点</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">微例题｜细杆绕端点</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="275" y1="600" x2="1340" y2="600" stroke="#20c9d8" stroke-width="34" stroke-linecap="round"/>
+<line x1="807.50" y1="290" x2="807.50" y2="920" stroke="#f4c95d" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 10"/>
+<line x1="275" y1="290" x2="275" y2="920" stroke="#ff8e83" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 10"/>
+<text x="807.50" y="245" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="807.50" dy="0">中心轴 C</tspan></text>
+<text x="275" y="245" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="275" dy="0">端点轴 O</tspan></text>
+<line x1="275" y1="825" x2="807.50" y2="825" stroke="#b8c9d9" stroke-width="7" stroke-linecap="round"/>
+<path d="M807.50,825 L784.80,835.93 L784.80,814.07 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="541.25" y="805" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="541.25" dy="0">d = L/2</tspan></text>
+<text x="1110" y="435" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1110" dy="0">均匀细杆 M、L</tspan></text>
+<text x="1040" y="965" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1040" dy="0">I_O = I_C + Md² = ML²/3</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">平行轴定理的中心轴必须通过质心</tspan></text></svg>

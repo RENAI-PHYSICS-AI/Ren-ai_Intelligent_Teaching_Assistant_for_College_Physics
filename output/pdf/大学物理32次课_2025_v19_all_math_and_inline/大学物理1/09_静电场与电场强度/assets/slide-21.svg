@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>导电液中的电极与场线</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">导电液中的电极与场线</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="800" cy="590" rx="640" ry="350" fill="#103454" stroke="#b8c9d9" stroke-width="7"/>
+<circle cx="535" cy="580" r="30" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="535" y="595" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="535" dy="0">+</tspan></text>
+<circle cx="1065" cy="580" r="30" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1065" y="595" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1065" dy="0">−</tspan></text>
+<line x1="577" y1="580" x2="1023" y2="580" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1023,580 L1003.54,589.37 L1003.54,570.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 525 550 C 445 406 1155 406 1075 550" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="449.80" x2="830" y2="449.80" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,449.80 L811.98,458.48 L811.98,441.12 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 525 610 C 445 754 1155 754 1075 610" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="710.20" x2="830" y2="710.20" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,710.20 L811.98,718.88 L811.98,701.52 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 525 550 C 445 246.5 1155 246.5 1075 550" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="330.45" x2="830" y2="330.45" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,330.45 L811.98,339.13 L811.98,321.77 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 525 610 C 445 913.5 1155 913.5 1075 610" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="829.55" x2="830" y2="829.55" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,829.55 L811.98,838.23 L811.98,820.87 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 525 550 C 445 87 1155 87 1075 550" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="211.10" x2="830" y2="211.10" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,211.10 L811.98,219.78 L811.98,202.42 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 525 610 C 445 1073 1155 1073 1075 610" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="948.90" x2="830" y2="948.90" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,948.90 L811.98,957.58 L811.98,940.22 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="510" y="700" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="510" dy="0">正电极</tspan></text>
+<text x="1010" y="700" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1010" dy="0">负电极</tspan></text>
+<line x1="650" y1="440" x2="690" y2="420" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<line x1="910" y1="420" x2="950" y2="440" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<line x1="640" y1="710" x2="680" y2="730" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<line x1="915" y1="730" x2="955" y2="710" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<line x1="750" y1="580" x2="790" y2="580" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<line x1="810" y1="580" x2="850" y2="580" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<text x="800" y="1000" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">粒子取向显示方向；定量数值仍需计算</tspan></text></svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>从位置到位移</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">从位置到位移</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="260" y1="860" x2="1290" y2="860" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1290,860 L1270.54,869.37 L1270.54,850.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="260" y1="860" x2="260" y2="290" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M260,290 L269.37,309.46 L250.63,309.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1290" y="965" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1290" dy="0">x</tspan></text>
+<text x="265" y="235" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="265" dy="0">y</tspan></text>
+<text x="245" y="910" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="245" dy="0">O</tspan></text>
+<circle cx="500" cy="720" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="522" y="700" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="522" dy="0">A</tspan></text>
+<circle cx="1220" cy="355" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1242" y="335" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1242" dy="0">B</tspan></text>
+<path d="M 500 720 C 520 290 800 890 1220 355" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="500" y1="720" x2="1220" y2="355" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1220,355 L1204.69,375.02 L1194.81,355.51 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="930" y="610" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="930" dy="0">Δr</tspan></text>
+<line x1="260" y1="860" x2="500" y2="720" stroke="#b8c9d9" stroke-width="7" stroke-linecap="round"/>
+<path d="M500,720 L485.90,740.88 L474.88,722 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="720" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="350" dy="0">r₁</tspan></text>
+<line x1="260" y1="860" x2="1220" y2="355" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1220,355 L1205,375.25 L1194.82,355.89 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="700" y="550" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="700" dy="0">r₂</tspan></text>
+<text x="800" y="230" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">轨迹长度与初末位置变化</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">位移箭头必须从起点 A 指向终点 B</tspan></text></svg>

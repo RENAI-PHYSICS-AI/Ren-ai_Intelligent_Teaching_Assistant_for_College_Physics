@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>物理学怎样研究运动</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">物理学怎样研究运动</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="90" y="220" width="640" height="690" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="410" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="410" dy="0">真实运动：地球绕太阳</tspan></text>
+<rect x="870" y="220" width="640" height="690" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1190" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">理想模型：质量与位置</tspan></text>
+<ellipse cx="410" cy="580" rx="230" ry="160" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="12 10"/>
+<circle cx="410" cy="580" r="60" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="625" cy="524" r="40" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 615 496 Q 640 513 616 540" fill="none" stroke="#f7fbff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 646.6518274408218 643.4106660501176 A 245 245 0 0 1 388.6468430268237 824.0677010324777" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="427.09" y1="824.40" x2="388.65" y2="824.07" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M388.65,824.07 L408.19,814.87 L408.03,833.61 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="730" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="330" dy="0">太阳</tspan></text>
+<text x="568" y="430" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="568" dy="0">地球</tspan></text>
+<ellipse cx="1180" cy="580" rx="230" ry="160" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="12 10"/>
+<circle cx="1180" cy="580" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="1202" y="560" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1202" dy="0">M</tspan></text>
+<circle cx="1395" cy="524" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1417" y="504" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1417" dy="0">m</tspan></text>
+<line x1="1180" y1="580" x2="1395" y2="524" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<path d="M1395,524 L1375.78,540.30 L1370.27,519.14 Z" fill="#f7fbff" stroke="#f7fbff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1290" y="480" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1290" dy="0">r</tspan></text>
+<text x="1190" y="790" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">大小远小于轨道尺度</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">模型选择取决于所研究的问题</tspan></text></svg>

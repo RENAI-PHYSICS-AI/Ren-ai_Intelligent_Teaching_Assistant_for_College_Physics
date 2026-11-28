@@ -1,0 +1,358 @@
+{
+  "galileo": {
+    "prompt": "Scientific educational illustration of a shallow inclined plane with a rolling brass ball and water timing vessel. Navy, cyan and gold. No text. Pedagogical schematic, not historical reconstruction.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理1/02_位移、速度、加速度与质点运动描述/assets/history-galileo.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c1_l02_galileo",
+    "course": "大学物理1",
+    "lessonNo": 2,
+    "title": "伽利略的斜面实验",
+    "slide": 5,
+    "sha256": "915b917fa5a2190c88dd3a93a9438f5e843462b199c95c4cd4a0c0455e2c1617",
+    "sources": [
+      {
+        "title": "Museo Galileo：Inclined plane教学模型及位移时间关系",
+        "url": "https://catalogue.museogalileo.it/object/ModelInclinedPlane.html"
+      },
+      {
+        "title": "Museo Galileo：Inclined plane馆藏与史实边界",
+        "url": "https://catalogue.museogalileo.it/object/InclinedPlane.html"
+      }
+    ],
+    "factsCaveats": "斜面实验用于降低运动速度并检验匀加速关系。滚动小球的加速度不等于g。Museo Galileo的铃铛斜面为19世纪演示器，馆方明确没有文献证明伽利略做过该特定铃铛实验。避免比萨斜塔及吊灯故事。"
+  },
+  "newton": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. A restrained still life: an unlabeled closed 17th-century scholarly book with a geometric orbital sketch sheet beside it. Above the book, a small Earth and a small Moon in a faint circular orbital arc. The book is a symbolic connection to Newton's Principia, not a facsimile. No legible printed text and no equations.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理1/03_质点运动描述进阶与牛顿运动定律/assets/history-newton.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c1_l03_newton",
+    "course": "大学物理1",
+    "lessonNo": 3,
+    "title": "牛顿《自然哲学的数学原理》",
+    "slide": 5,
+    "sha256": "980d288d916bf01d9bb47b4bb5c0b028b0003c3336dad0cedcc51fa0d6531769",
+    "sources": [
+      {
+        "title": "Royal Society：Principia手稿、哈雷协助及1687年第一版",
+        "url": "https://royalsociety.org/blog/2014/07/principia/"
+      }
+    ],
+    "factsCaveats": "1687是第一版出版年份。研究过程经历多年，哈雷对推动出版发挥作用。避免把苹果传说当作三定律的直接发现过程。"
+  },
+  "coulomb": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. An educational torsion balance. A glass cylindrical enclosure, a very fine vertical suspension fibre attached to the midpoint of a light horizontal insulating rod. One small metallic sphere fixed at one end of the rod, and a second similar charged sphere held on a separate insulating stem nearby inside the cylinder. A simple plain angular scale at the top. The suspension fibre must visibly connect to the rod midpoint. No sparks. No numeric ticks, no letters.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理1/09_静电场与电场强度/assets/history-coulomb.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c1_l09_coulomb",
+    "course": "大学物理1",
+    "lessonNo": 9,
+    "title": "库仑扭秤与微弱电力的测量",
+    "slide": 3,
+    "sha256": "d15cc233fbddf7c35e3054b8aad66ea6219bedc8d277fd7501a8231d3cd07b0e",
+    "sources": [
+      {
+        "title": "Smithsonian Libraries：Coulomb原始著作与扭秤研究",
+        "url": "https://www.sil.si.edu/ondisplay/heraldsofscience/heralds_books.cfm?category=electricity+and+magnetism"
+      },
+      {
+        "title": "Science Museum Group：1872年制库仑扭秤馆藏",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co6187/coulombs-torsion-balance"
+      },
+      {
+        "title": "American Physical Society：Coulomb Measures the Electric Force",
+        "url": "https://www.aps.org/apsnews/2016/06/coulomb-measures-electric-force"
+      }
+    ],
+    "factsCaveats": "扭秤测得力矩，需标定并处理力臂与几何关系。电荷泄漏、潮湿及小球尺寸影响实验。Science Museum Group所列展品制于1872年，不能称库仑1785年原器。"
+  },
+  "oersted": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. A straight horizontal copper wire stretching left to right, supported above a round compass on a wooden laboratory base. A compact period-style battery and closed return wire form one obvious electrical circuit. The compass needle is tilted relative to its faint unpowered direction shown as a thin gray ghost line. The straight test wire sits above the compass, not inside it. No arrows, no symbols, no text.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理1/12_磁感应强度与磁场的高斯定理/assets/history-oersted.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c1_l12_oersted",
+    "course": "大学物理1",
+    "lessonNo": 12,
+    "title": "奥斯特实验与电流的磁效应",
+    "slide": 3,
+    "sha256": "bcfd5af5edba9e8d18b5d0a91d4277e74d7faf02d1e1c60597ffb661c85459fd",
+    "sources": [
+      {
+        "title": "Museo Galileo：Oersted实验装置与操作",
+        "url": "https://catalogue.museogalileo.it/multimedia/OerstedsExperimentBis.html"
+      },
+      {
+        "title": "Smithsonian Libraries：Oersted 1820年原始报告",
+        "url": "https://www.sil.si.edu/ondisplay/heraldsofscience/heralds_books.cfm?category=electricity+and+magnetism"
+      },
+      {
+        "title": "Museo Galileo：约1850年的奥斯特实验演示器",
+        "url": "https://catalogue.museogalileo.it/object/DemonstrationModelOerstedsExperiment.html"
+      }
+    ],
+    "factsCaveats": "不把发现描述成一次偶然课堂瞬间完成全部结论。地磁场不可默认消失，电流反转不等于磁针必转180度。Museo Galileo展品约1850年制作，为复现实验用演示器。"
+  },
+  "ampere": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. Two long straight parallel vertical wires on insulating supports, carrying currents in the same upward direction shown by one small cyan arrow on each wire. The wires bow very slightly toward one another, with two small gold force arrows pointing inward. A restrained laboratory-style conceptual apparatus, visually clear symmetry. No magnets, no sparks, no text.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理1/13_安培定律与毕奥—萨伐尔定律/assets/history-ampere.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c1_l13_ampere",
+    "course": "大学物理1",
+    "lessonNo": 13,
+    "title": "安培与两电流的相互作用",
+    "slide": 3,
+    "sha256": "7ea233d781d84f0536df7a93a8a2dfba28b57043bba51bb8917d8f2141f9e9aa",
+    "sources": [
+      {
+        "title": "Ampère Archives：1820至1821年电动力学研究与平行电流实验",
+        "url": "https://ampere-archives.fr/histoire-electricite/parcours-historique/lois-courants/ampere-electrodynamique/eng"
+      }
+    ],
+    "factsCaveats": "安培的历史研究经历多种实验和理论发展。课堂用无限长平行电流模型解释规律，实际有限导体及回线有边缘影响。避免宣称一个实验立即证明一切磁现象。"
+  },
+  "faraday": {
+    "prompt": "Simplify the ring apparatus: keep only the iron ring and two independent insulated copper windings with four short open lead ends. Omit all external circuits, battery, switch and meter. Navy background and copper/brass scientific teaching illustration. No text.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理1/15_电磁感应基本定律与动生电动势/assets/history-faraday.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c1_l15_faraday",
+    "course": "大学物理1",
+    "lessonNo": 15,
+    "title": "法拉第的感应环实验",
+    "slide": 5,
+    "sha256": "4d429b45c02384ab8fd32732c6a907e6298a62b425c762af95aeb2a3f4c9b554",
+    "sources": [
+      {
+        "title": "Royal Institution：Faraday 1831年感应环实物及实验",
+        "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus"
+      },
+      {
+        "title": "Smithsonian Libraries：Faraday Experimental researches in electricity",
+        "url": "https://www.sil.si.edu/ondisplay/heraldsofscience/heralds_books.cfm?category=electricity+and+magnetism"
+      }
+    ],
+    "factsCaveats": "现代课堂磁通量解释与历史原始术语区分。实际装置有暂态，稳态直流才无持续感应。左右偏转取决于绕向接线，不预设绝对指针方向。相关历史研究还包括亨利等人，避免夸张唯一发现者叙事。"
+  },
+  "field": {
+    "prompt": "Bar magnet and physically plausible iron filings pattern only, dark navy background. No compass, overlay curves or arrows. Clean teaching illustration, not an archival photograph.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理1/16_感生电动势、自感与磁场能量/assets/history-field.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c1_l16_field",
+    "course": "大学物理1",
+    "lessonNo": 16,
+    "title": "法拉第与麦克斯韦的电磁场思想",
+    "slide": 3,
+    "sha256": "86b72370b83b30b90a6159c958d7ea9454d63b2027ea3ddc6d263989fe0ce0b8",
+    "sources": [
+      {
+        "title": "Royal Institution：1845年磁光实验与场理论发展",
+        "url": "https://www.rigb.org/explore-science/explore/collection/history-research-ri"
+      },
+      {
+        "title": "Royal Society：A dynamical theory of the electromagnetic field原稿档案",
+        "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=PT%2F72%2F7&src=CalmView.Catalog"
+      },
+      {
+        "title": "Royal Society：1865年电磁场论文与光的电磁解释",
+        "url": "https://www.royalsociety.org/-/media/journals/publishing/publishing-350-exhibition-catalogue.pdf"
+      }
+    ],
+    "factsCaveats": "Maxwell论文1864年宣读、1865年发表，不混淆两个时间。现代理论关系用于课堂解释，并非称法拉第当时直接写出麦克斯韦方程。场线是描述工具，不能画成实物绳线。"
+  },
+  "huygens": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. A clear cutaway-style illustration of a historical pendulum clock. One clock face with minimal unnumbered tick marks, gears and a visible anchor escapement near the top. One long rigid pendulum rod below, with one brass bob. Faint ghost outlines show two nearby positions at small amplitude of about five degrees each side. The pendulum must be attached to the clock mechanism. No text, no numbers.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理2/01_简谐振动的规律与描述/assets/history-huygens.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c2_huygens",
+    "course": "大学物理2",
+    "lessonNo": 1,
+    "title": "惠更斯摆钟与计时精度",
+    "slide": 4,
+    "sha256": "4de5f3a586e2fcdae05516071cf4cdff7eda543bd76ab5e0c5c7a7abff5886ed",
+    "sources": [
+      {
+        "title": "Museum Boerhaave：Christiaan Huygens的技术与计时仪器",
+        "url": "https://webspace.science.uu.nl/~gent0113/hovo/downloads/huygens_boerhaave_2.pdf"
+      }
+    ],
+    "factsCaveats": "1656年为惠更斯实现摆钟设计的年份。实际摆钟和理想单摆应区分。圆弧单摆只在小角度条件下近似等时，不能把任意振幅严格等时归于普通单摆。惠更斯还研究过摆线等时问题，本页不将摆线装置与圆弧单摆混为一谈。"
+  },
+  "young": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. A modern classroom double-slit apparatus viewed in slight top-down perspective: compact monochromatic cyan light source at left, one vertical dark plate with exactly two narrow parallel vertical slits in the middle, an observation screen at right showing a vertical sequence of evenly spaced bright and dark stripes. Light direction left to right; stripes on screen should be parallel to the slits, vertical. Show wave propagation subtly, not a ray triangle filled with arbitrary lines. No labels, no equations. Correction: exactly two long narrow vertical slits side by side at the same height, separated horizontally, never stacked vertically.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理2/07_分波面干涉/assets/history-young.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c2_young",
+    "course": "大学物理2",
+    "lessonNo": 7,
+    "title": "杨氏干涉与光的波动证据",
+    "slide": 4,
+    "sha256": "ce5965577bbf1802d450b8b36bd7b483e7aa61af2cf7872351ef44622cb1c5a9",
+    "sources": [
+      {
+        "title": "Royal Society Archives：杨氏《Experiments and observations relative to physical optica》手稿",
+        "url": "https://makingscience.royalsociety.org/items/l-and-p_12_60/paper-experiments-and-observations-relative-to-physical-optica-bakerian-lecture-by-thomas-young"
+      }
+    ],
+    "factsCaveats": "杨氏早期干涉研究包含多种实验安排。避免把现代激光双缝装置称为1801年原装置，也不把1801年论文宣读时间直接当成一次特定双缝实验的唯一日期。这里用现代经典波动模型解释光学现象，不讨论量子测量。"
+  },
+  "poisson": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. A clear modern optics teaching illustration. A monochromatic light source at left, a small opaque round disk suspended in its path at center, and a screen at right with a sharply legible circular dark geometrical shadow containing one tiny bright central spot and faint concentric diffraction rings. The bright central spot must be inside the shadow, not on the disk. Dark room backdrop, emphasize source, opaque disk and screen. No labels, no equations.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理2/09_光的衍射/assets/history-poisson.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c2_fresnel",
+    "course": "大学物理2",
+    "lessonNo": 9,
+    "title": "菲涅耳衍射与泊松亮斑",
+    "slide": 4,
+    "sha256": "f4bcf569395ca9b51a84df2e11ec69ffd03096885856c459e8819ad2ac16f489",
+    "sources": [
+      {
+        "title": "American Physical Society：Fresnel’s Evidence for the Wave Theory of Light",
+        "url": "https://www.aps.org/apsnews/2016/07/fresnel-wave-theory-light"
+      }
+    ],
+    "factsCaveats": "只陈述泊松依据菲涅耳理论提出中心亮斑预测及后续实验检验，不编造戏剧化反驳情节。泊松亮斑来自不透明圆盘衍射，不能标成圆孔的艾里斑。"
+  },
+  "fraunhofer": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. A precision optical spectrometer on a wooden lab bench: a vertical narrow illuminated slit, collimator tube directed at a small diffraction grating mounted vertically at the center of a circular unnumbered angle scale, a rotatable viewing telescope pointing toward the grating from the right. In a subtle inset-like area near the apparatus, show several thin separated colored spectral lines on black. No prism, no labels, no printed numbers.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理2/10_衍射光栅/assets/history-fraunhofer.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c2_fraunhofer",
+    "course": "大学物理2",
+    "lessonNo": 10,
+    "title": "夫琅禾费的光谱测量",
+    "slide": 4,
+    "sha256": "66c3d8089f0c1695bee2680cbd3a9517b0e510654ab04d50e0806cf8dc734046",
+    "sources": [
+      {
+        "title": "Deutsches Museum：Fraunhofer光栅光谱仪与精密测角",
+        "url": "https://www.deutsches-museum.de/en/museum-island/exhibitions/classical-optics/tracing-fraunhofer/surveying"
+      }
+    ],
+    "factsCaveats": "馆藏光栅光谱仪体现夫琅禾费及其合作仪器制造者的工作。避免首次发明光栅、首次发现所有太阳谱线等过度归功。课堂图只表达测角原理，不代替馆藏装置细节。"
+  },
+  "brewster": {
+    "prompt": "Qualitative glass reflection and analyzer apparatus. One incident beam and one reflected beam symmetric about the surface normal. Omit refracted beam and all paths inside glass. Navy brass scientific illustration. No angle values or text.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理2/11_光的偏振/assets/history-brewster.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c2_brewster",
+    "course": "大学物理2",
+    "lessonNo": 11,
+    "title": "布儒斯特的反射偏振研究",
+    "slide": 12,
+    "sha256": "4a6490989a2150de96ada61b2f48b5c7f2fbd046ab2ecad131751abcb7099e76",
+    "sources": [
+      {
+        "title": "Royal Society Archives：Brewster反射偏振规律论文手稿，1815",
+        "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=PT%2F9%2F9%2F1&src=CalmView.Catalog"
+      }
+    ],
+    "factsCaveats": "1815年反射偏振论文来自皇家学会原稿目录。布儒斯特角的完全线偏振结论适用于理想非吸收介质的普通界面，不泛化到所有材料、所有波段和所有角度。"
+  },
+  "brownian": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. A scientific microscopy teaching illustration: a circular microscope field with a few visibly large suspended pollen-like specks in water, one speck followed by a thin short jagged cyan trail indicating irregular motion. No bacterium shapes, no swimmers, no drawn internal engines. Below or beside it a separate small magnified conceptual region with many faint tiny dots around one larger sphere, making size difference obvious. No arrows implying one-way flow. No text.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/history-brownian.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c2_perrin",
+    "course": "大学物理2",
+    "lessonNo": 12,
+    "title": "布朗运动与分子存在的证据",
+    "slide": 4,
+    "sha256": "2c789e8fdf3ea3a1450d5a27325df9f3e566bacfb517cc7ccc33dd21082e9e14",
+    "sources": [
+      {
+        "title": "Jean Baptiste Perrin：1926年诺贝尔演讲《Discontinuous Structure of Matter》",
+        "url": "https://www.nobelprize.org/prizes/physics/1926/perrin/lecture/"
+      }
+    ],
+    "factsCaveats": "布朗运动中直接观察的是悬浮微粒而非液体分子。佩兰的定量工作包括沉降平衡和布朗运动测量，其理论背景涉及爱因斯坦、斯莫卢霍夫斯基等人的贡献，不将整个分子理论归为单个人独立完成。"
+  },
+  "maxwell": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. A conceptual microscopic gas illustration: one transparent square-sided vessel holding many small identical pale cyan spheres at scattered positions, each with a short unobtrusive velocity arrow in various directions and distinctly varied lengths. No sphere has a fixed track or orbit. Beside the vessel, a faint qualitative single-peaked distribution silhouette rising from zero and falling gradually to the right, without axes, numbers or formulas. No text.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理2/13_能量均分定理、理想气体内能与麦克斯韦速率分布/assets/history-maxwell.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c2_maxwell_boltzmann",
+    "course": "大学物理2",
+    "lessonNo": 13,
+    "title": "麦克斯韦与气体的统计描述",
+    "slide": 12,
+    "sha256": "c15293865228820c5f5806c8d82cb3208a389f74026432f781e1e34dced326a6",
+    "sources": [
+      {
+        "title": "James Clerk Maxwell Foundation：Maxwell-Boltzmann Distribution",
+        "url": "https://www.clerkmaxwellfoundation.org/Maxwell-Boltzmann.pdf"
+      }
+    ],
+    "factsCaveats": "1860年速率分布研究与玻尔兹曼后续发展应区分。经典麦克斯韦速率分布面向适用条件下的平衡气体，不将非平衡气体或量子简并气体一概套用。统计分布稳定不表示每个分子速率固定。"
+  },
+  "joule": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. A scientifically plausible teaching model of Joule's paddle-wheel experiment: a central insulated cylindrical water calorimeter in cutaway, containing a vertical rotating shaft with submerged paddle blades. Above it a spool on the shaft with cord passing over two symmetric support pulleys to two suspended heavy weights on either side. A slender thermometer enters the water separately. Weights descending drive the shaft; all visible cords are continuous. No fire, no flame, no sparks, no text, no formulas.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理2/14_热力学第一定律及应用一/assets/history-joule.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c2_joule",
+    "course": "大学物理2",
+    "lessonNo": 14,
+    "title": "焦耳搅拌实验与功热关系",
+    "slide": 5,
+    "sha256": "69267278d576d6f023358a3ee1a77fd37b8b1d3651b101a6fd0d76cf59809669",
+    "sources": [
+      {
+        "title": "Science Museum Group：Paddlewheel Replica与焦耳功热实验说明",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8404651/paddlewheel-replica-model-representation"
+      }
+    ],
+    "factsCaveats": "科学博物馆所引展品为1900至1969年制作的复制品。课堂图只表达装置原理，不作为原物证据。现代说明区分做功与传热，实际焦耳实验需考虑装置热容量、机械损耗和散热，不能直接把全部重力势能下降无条件等同于水单独吸收的热量。"
+  },
+  "carnot": {
+    "prompt": "Use case: scientific-educational. One landscape 3:2 image for an existing university physics slide. Dark navy background #0a1f38, restrained cyan, warm gold and pale gray palette matching the entire deck. Clean polished semi-realistic educational illustration, generous clear margins, one unified composition, accurate essential apparatus and phenomena. Clearly an illustration, not an archival photo or exact historical reconstruction. No portrait, no watermark, no slide border, no title. A conceptual heat engine illustration for university teaching, not a historical machine photograph. A large subtly warm gold heat reservoir across the upper area, a small piston-cylinder engine in the middle, a cool cyan heat reservoir across the lower area. A thick gold arrow leads down from the upper reservoir into the engine, a narrower cyan arrow leads down from the engine into the lower reservoir, and a gold work arrow leads horizontally right from the engine to a small lifted weight. Make all three distinct energy paths clear. No letters, no temperatures, no formulas, no text.",
+    "generator": "built-in image_gen",
+    "disclosure": "AI生成教学示意，不是历史照片或原物复原",
+    "path": "大学物理2/16_循环过程与卡诺循环/assets/history-carnot.png",
+    "pathKind": "relative-to-stage",
+    "moduleId": "c2_carnot",
+    "course": "大学物理2",
+    "lessonNo": 16,
+    "title": "卡诺的热机效率问题",
+    "slide": 9,
+    "sha256": "d73823bba368ed7271136e7494e985ff031542e9e58c99a9de8df9cc7368af2f",
+    "sources": [
+      {
+        "title": "Sadi Carnot：Reflections on the Motive Power of Heat，原著英译与后续评述",
+        "url": "https://www.gutenberg.org/files/78610/78610-h/78610-h.htm"
+      },
+      {
+        "title": "Université de Liège：1824年《Réflexions sur la puissance motrice du feu》原版馆藏",
+        "url": "https://donum.uliege.be/handle/2268.1/13610?locale=fr"
+      }
+    ],
+    "factsCaveats": "1824年原著使用热质理论背景。现代能量账本、第二定律和绝对温度效率公式与历史原有解释应明确区分。不能宣称卡诺直接以今天的开尔文温标写出效率公式，也不把可逆极限等同于现实发动机能够达到的效率。"
+  }
+}

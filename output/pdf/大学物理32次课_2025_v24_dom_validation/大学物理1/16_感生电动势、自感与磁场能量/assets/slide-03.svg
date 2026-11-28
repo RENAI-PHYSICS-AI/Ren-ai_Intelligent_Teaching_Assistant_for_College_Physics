@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>变化磁场中的闭合感生电场</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">变化磁场中的闭合感生电场</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="605" r="185" fill="#103454" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="12 8"/>
+<circle cx="660" cy="505" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="648" y1="493" x2="672" y2="517" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="648" y1="517" x2="672" y2="493" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="660" cy="615" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="648" y1="603" x2="672" y2="627" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="648" y1="627" x2="672" y2="603" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="770" cy="505" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="758" y1="493" x2="782" y2="517" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="758" y1="517" x2="782" y2="493" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="770" cy="615" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="758" y1="603" x2="782" y2="627" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="758" y1="627" x2="782" y2="603" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="880" cy="505" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="868" y1="493" x2="892" y2="517" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="868" y1="517" x2="892" y2="493" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="880" cy="615" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="868" y1="603" x2="892" y2="627" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="868" y1="627" x2="892" y2="603" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="760" cy="605" r="245" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<polyline points="997.38,544.39 994.89,535.33 992.04,526.38 988.86,517.55 985.34,508.84 981.49,500.28 977.31,491.86 972.82,483.62 968.01,475.55 962.90,467.68 957.48,460 951.78,452.54 945.80,445.30 939.54,438.30 933.02,431.54 926.25,425.04 919.23,418.80 911.97,412.83 904.50,407.15 896.81,401.76 888.92,396.66 880.84,391.87 872.58,387.40 864.16,383.25 855.59,379.42 846.87,375.92 838.03,372.76 829.07,369.94 820.01,367.46 810.86,365.34 801.64,363.56" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820.01" y1="367.46" x2="801.64" y2="363.56" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M801.64,363.56 L822.62,358.44 L818.73,376.77 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="522.62,665.61 525.11,674.67 527.96,683.62 531.14,692.45 534.66,701.16 538.51,709.72 542.69,718.14 547.18,726.38 551.99,734.45 557.10,742.32 562.52,750 568.22,757.46 574.20,764.70 580.46,771.70 586.98,778.46 593.75,784.96 600.77,791.20 608.03,797.17 615.50,802.85 623.19,808.24 631.08,813.34 639.16,818.13 647.42,822.60 655.84,826.75 664.41,830.58 673.13,834.08 681.97,837.24 690.93,840.06 699.99,842.54 709.14,844.66 718.36,846.44" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="699.99" y1="842.54" x2="718.36" y2="846.44" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M718.36,846.44 L697.38,851.56 L701.27,833.23 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="760" cy="605" r="350" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<polyline points="1099.12,518.41 1095.55,505.48 1091.49,492.69 1086.94,480.07 1081.92,467.63 1076.41,455.39 1070.45,443.38 1064.03,431.60 1057.16,420.07 1049.85,408.82 1042.12,397.86 1033.97,387.20 1025.43,376.86 1016.49,366.85 1007.17,357.20 997.49,347.91 987.47,339 977.11,330.47 966.43,322.35 955.44,314.65 944.17,307.37 932.63,300.53 920.83,294.14 908.80,288.21 896.55,282.74 884.10,277.74 871.47,273.23 858.67,269.20 845.73,265.66 832.66,262.63 819.49,260.09" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="845.73" y1="265.66" x2="819.49" y2="260.09" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M819.49,260.09 L840.47,254.97 L836.58,273.30 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="420.88,691.59 424.45,704.52 428.51,717.31 433.06,729.93 438.08,742.37 443.59,754.61 449.55,766.62 455.97,778.40 462.84,789.93 470.15,801.18 477.88,812.14 486.03,822.80 494.57,833.14 503.51,843.15 512.83,852.80 522.51,862.09 532.53,871 542.89,879.53 553.57,887.65 564.56,895.35 575.83,902.63 587.37,909.47 599.17,915.86 611.20,921.79 623.45,927.26 635.90,932.26 648.53,936.77 661.33,940.80 674.27,944.34 687.34,947.37 700.51,949.91" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="674.27" y1="944.34" x2="700.51" y2="949.91" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M700.51,949.91 L679.53,955.03 L683.42,936.70 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1300" y="425" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1300" dy="0">磁场向内增大</tspan></text>
+<text x="1300" y="605" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1300" dy="0">感生电场逆时针</tspan></text>
+<text x="800" y="1035" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">闭合电场线；沿闭合路径的环流不为零</tspan></text></svg>

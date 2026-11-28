@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>例题｜均匀带电实心球</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">均匀带电实心球，半径R，体电荷密度ρ</tspan></text>
+<circle cx="800" cy="625" r="210" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="800" cy="625" r="115" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="12 10"/>
+<circle cx="800" cy="625" r="285" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="12 10"/>
+<circle cx="800" cy="625" r="11" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<text x="780" y="700" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="780" dy="0">O</tspan></text>
+<line x1="800" y1="625" x2="981.87" y2="520" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="1000" y="490" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1000" dy="0">R</tspan></text>
+<text x="800" y="975" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">球内、球外的同心球形高斯面</tspan></text></svg>

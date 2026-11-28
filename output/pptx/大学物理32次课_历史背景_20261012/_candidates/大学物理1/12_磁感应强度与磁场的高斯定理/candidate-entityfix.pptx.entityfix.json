@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_历史背景_20261012\\_candidates\\大学物理1\\12_磁感应强度与磁场的高斯定理\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_历史背景_20261012\\_candidates\\大学物理1\\12_磁感应强度与磁场的高斯定理\\candidate-entityfix.pptx",
+  "inputSha256": "90f45c9f441de5325de0fdd4cdd232ded28f2ef3ceee0c9454073e5c65eb61e9",
+  "outputSha256": "90f45c9f441de5325de0fdd4cdd232ded28f2ef3ceee0c9454073e5c65eb61e9",
+  "sourceUnchanged": true
+}

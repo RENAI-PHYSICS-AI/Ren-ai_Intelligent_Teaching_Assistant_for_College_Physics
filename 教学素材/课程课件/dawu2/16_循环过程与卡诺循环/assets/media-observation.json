@@ -1,0 +1,21 @@
+{
+  "topic_id": "reverse_cycle",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\OneDrive\\桌面\\仁爱学院\\2_自己的教学文档\\00_长期教学资源\\大学物理与实验\\01_大学物理\\05_个人维护课件\\new\\大学物理1和2\\大学物理2\\16_循环过程与卡诺循环\\assets\\media-observation.mp4",
+  "video_sha256": "126d98527a11f8850522f53e66c8f79919d7dd5bb83ed6ad9465a8a6e9668ef8",
+  "poster_sha256": "78786d54317da738caa97a20d37475059fb2085d2a3005f63ed19d383d836a8d",
+  "duration_seconds": 8,
+  "course": "大学物理2",
+  "lessonNo": 16,
+  "page": 32,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_thermal.mjs",
+  "source_asset_sha256": "5774388b4ea176508feb31115a364f378e28accf6b42f54b6a68ab5941695b6e",
+  "prompt_id": "9e4477d7-c288-44f6-86d8-1c60d03f68ea",
+  "boundary": "理想气体可逆卡诺制冷循环；两个恒温热源Th=1.5、Tc=1；两段等温、两段准静态绝热；净输入功为正。",
+  "disclosure": "公式驱动模型，非实拍",
+  "notation_revision": "2026-10-18: 标签采用真实下标，模型状态、几何和时长保持。",
+  "notation_physics_data_unchanged": true,
+  "notation_generation_evidence": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_notation_20261018\\media_labels\\media_repair_report.json",
+  "notation_prompt_id": "ed45750b-b29f-4e0c-9770-e24b66793ace"
+}

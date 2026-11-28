@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>拓展例题｜有惯量的滑轮</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">拓展例题｜有惯量的滑轮</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="200" x2="800" y2="270" stroke="#b8c9d9" stroke-width="9" stroke-linecap="round"/>
+<circle cx="800" cy="405" r="130" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="800" y1="405" x2="930" y2="405" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="405" x2="865" y2="517.58" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="405" x2="735" y2="517.58" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="405" x2="670" y2="405" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="405" x2="735" y2="292.42" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="405" x2="865" y2="292.42" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="800" cy="405" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<line x1="670" y1="405" x2="670" y2="720" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<line x1="930" y1="405" x2="930" y2="620" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<rect x="595" y="720" width="150" height="120" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="670" y="795" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="670" dy="0">3 kg</tspan></text>
+<rect x="855" y="620" width="150" height="120" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="930" y="695" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="930" dy="0">2 kg</tspan></text>
+<line x1="670" y1="707" x2="670" y2="568" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M670,568 L680.93,590.70 L659.07,590.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="570" y="620" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="570" dy="0">T₁</tspan></text>
+<line x1="930" y1="607" x2="930" y2="477" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M930,477 L940.93,499.70 L919.07,499.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1025" y="540" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1025" dy="0">T₂</tspan></text>
+<line x1="670" y1="841" x2="670" y2="962" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M670,962 L659.07,939.30 L680.93,939.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="558" y="925" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="558" dy="0">m₁g</tspan></text>
+<line x1="930" y1="742" x2="930" y2="870" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M930,870 L919.07,847.30 L940.93,847.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1045" y="830" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1045" dy="0">m₂g</tspan></text>
+<line x1="535" y1="580" x2="535" y2="730" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M535,730 L524.07,707.30 L545.93,707.30 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="580" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="500" dy="0">a</tspan></text>
+<line x1="1075" y1="790" x2="1075" y2="640" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1075,640 L1085.93,662.70 L1064.07,662.70 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1110" y="730" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1110" dy="0">a</tspan></text>
+<text x="800" y="435" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">I ≠ 0</tspan></text>
+<text x="280" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="280" dy="0">R = 0.20 m</tspan></text>
+<text x="1170" y="310" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">I = 0.10 kg·m²</tspan></text>
+<text x="415" y="440" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="415" dy="0">T₁ &gt; T₂</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">a ≈ 1.31 m/s²；张力差提供滑轮所需力矩</tspan></text></svg>

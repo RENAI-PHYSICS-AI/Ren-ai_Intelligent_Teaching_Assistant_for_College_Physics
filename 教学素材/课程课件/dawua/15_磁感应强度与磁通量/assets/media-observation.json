@@ -1,0 +1,17 @@
+{
+  "topic_id": "oersted_reverse",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\oersted_reverse\\encode\\oersted_reverse_r1_00001_.mp4",
+  "video_sha256": "5d11e8a6ed87cc2e8cbd388d3dc4693b450e63d66556cc3f3409c715bd46cdf5",
+  "poster_sha256": "4469f9d595e126fcfde11f947906842a0f234d739a95f35e2835a4899345cc4e",
+  "duration_seconds": 8,
+  "course": "大学物理A",
+  "lessonNo": 15,
+  "page": 32,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_electromagnetism.mjs",
+  "source_asset_sha256": "48fcd6e457dc977dd0539ff67a1241378e047b21a8ba8cc30eb18aae37eaa94e",
+  "prompt_id": "b1ad3272-bab3-4ae6-a421-936f36e167c4",
+  "boundary": "准静态平衡方向序列，忽略磁针惯性与阻尼的暂态；背景磁场不可省略。不是磁场传播速度演示。",
+  "disclosure": "公式驱动模型，非实拍"
+}

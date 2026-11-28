@@ -1,0 +1,1157 @@
+{
+  "checkedAt": "2026-10-12T11:02:51.921Z",
+  "passed": true,
+  "summary": {
+    "lessons": 32,
+    "slides": 967,
+    "preservedOriginalPages": 935,
+    "insertedPages": 32,
+    "questions": 207,
+    "answers": 207,
+    "newQuestionAnswerPairs": 8,
+    "historyPngs": 16,
+    "targetBaselineFilesChecked": 637,
+    "originalAssetsChecked": 471,
+    "untouchedLessonFilesChecked": 80,
+    "slidePdfsChecked": 32,
+    "transcriptPdfsChecked": 32,
+    "pptxDecksChecked": 32,
+    "exactSpeakerNotesChecked": 967,
+    "historyPngsEmbedded": 16,
+    "svgPicturesWithRealPngFallback": 780
+  },
+  "finalPptxRender": {
+    "decks": 16,
+    "slides": 498,
+    "renderer": "artifact-tool import of final PPTX; Microsoft Office automation unavailable"
+  },
+  "originalSlideRegression": {
+    "passed": true,
+    "summary": {
+      "decks": 16,
+      "expectedOldPages": 466,
+      "comparedOldPages": 466,
+      "exactCoreMatches": 16,
+      "candidateCount": 416,
+      "errorCount": 0,
+      "maxMeanAbsoluteChannelDifference": 0.82677461,
+      "maxPixelsOver8": 4089,
+      "withinChannelTolerance2IncludingExact": 461,
+      "withinChannelTolerance2ExcludingExact": 445,
+      "subscriptImprovementPagesVisuallyReviewed": 5,
+      "blockingFindings": 0,
+      "finalAcceptedOldPages": 466
+    },
+    "method": "PIL RGB decoding and NumPy per-channel absolute pixel comparison",
+    "review": null
+  },
+  "visualReviews": {
+    "qa_history_final_course1.json": {
+      "reviewer": "/root",
+      "scope": "All 15 added University Physics 1 slides, imported from the finalized PPTX and rendered at 1280x720",
+      "result": "passed",
+      "pages": {
+        "大学物理1:2": [
+          5,
+          6,
+          7
+        ],
+        "大学物理1:3": [
+          5
+        ],
+        "大学物理1:9": [
+          3,
+          4,
+          5
+        ],
+        "大学物理1:12": [
+          3,
+          4,
+          5
+        ],
+        "大学物理1:13": [
+          3
+        ],
+        "大学物理1:15": [
+          5,
+          6,
+          7
+        ],
+        "大学物理1:16": [
+          3
+        ]
+      },
+      "checks": [
+        "Titles, editable text, historical illustrations, captions and footers are complete and do not overlap",
+        "Four question-only pages hide all reference answers; each following answer page repeats the complete question",
+        "No duplicate internal micro-example titles, source footer, or answer suffix",
+        "Coulomb slide image and caption are complete; the earlier reference-screenshot compositor clipping does not occur in final PDF or PPTX"
+      ],
+      "issues": [],
+      "limitation": "Artifact Tool rendering inspected; no claim of native Microsoft PowerPoint execution"
+    },
+    "qa_history_final_course2.json": {
+      "reviewer": "history_content_course2",
+      "course": "大学物理2",
+      "status": "passed-new-pages-visual-review",
+      "passed": true,
+      "scope": "9个历史模块的17张最终PPTX重新导入渲染页，逐张以view_image检查",
+      "renderer": "artifact-tool import of final PPTX",
+      "microsoftPowerPointOpened": false,
+      "allRevisedDecksRendered": 16,
+      "allRevisedSlidesRendered": 498,
+      "humanReviewedNewCourse2Pages": 17,
+      "full498PageHumanReviewAsserted": false,
+      "renderAudit": "qa_pptx/render_audit.json",
+      "renderReceipt": "qa_pptx/watch_receipt.json",
+      "checks": [
+        "历史标题和图注无重复标题问题",
+        "图像、标题、正文和页脚无明显裁切或重叠",
+        "4个重点模块的问题页不含参考答案",
+        "4个重点模块答案页保留完整题目与参考答案",
+        "答案页标题无额外解答后缀",
+        "9个历史图与已审阅讲稿的指图对象一致",
+        "课堂页面没有资料来源行",
+        "历史图景未标为历史原装置或档案照片"
+      ],
+      "blockers": [],
+      "lowRiskNotes": [
+        "焦耳图是简化的能量传递图景，卷筒和搅拌轴之间的机械换向细节省略，教师不应据此逐件讲解机械构造。"
+      ],
+      "artifacts": [
+        {
+          "lessonNo": 1,
+          "directory": "大学物理2/01_简谐振动的规律与描述",
+          "slideCount": 32,
+          "pptxSha256": "66dd7fc79df3cedc8a58768727596d7c39a9494bea79862dfa10cb76fa1f90fe",
+          "reviewedPages": [
+            4,
+            5,
+            6
+          ],
+          "reviewedPngs": [
+            "slide-04.png",
+            "slide-05.png",
+            "slide-06.png"
+          ],
+          "result": "摆钟图景、模型限定及5°和40°题答页面清楚，未见泄漏或重叠"
+        },
+        {
+          "lessonNo": 7,
+          "directory": "大学物理2/07_分波面干涉",
+          "slideCount": 32,
+          "pptxSha256": "5b0df9746a2b147e9dd4248545868f5e8c4ac6a97a317cc81795d62a9d4d5e3f",
+          "reviewedPages": [
+            4,
+            5,
+            6
+          ],
+          "reviewedPngs": [
+            "slide-04.png",
+            "slide-05.png",
+            "slide-06.png"
+          ],
+          "result": "现代双缝模型声明清楚，遮住一缝的题答隔离正确，文字完整"
+        },
+        {
+          "lessonNo": 9,
+          "directory": "大学物理2/09_光的衍射",
+          "slideCount": 30,
+          "pptxSha256": "c126a210b3fe3032e6a9837a748e813342c3732fe1bcdfff46dc73d46a6b42bc",
+          "reviewedPages": [
+            4
+          ],
+          "reviewedPngs": [
+            "slide-04.png"
+          ],
+          "result": "圆盘、阴影中心亮斑和观察屏可辨认，文字与图景一致"
+        },
+        {
+          "lessonNo": 10,
+          "directory": "大学物理2/10_衍射光栅",
+          "slideCount": 30,
+          "pptxSha256": "aa76c058250c31263af6d9519e80e7d728507af4f092984f966c58da59cc06ed",
+          "reviewedPages": [
+            4
+          ],
+          "reviewedPngs": [
+            "slide-04.png"
+          ],
+          "result": "光栅、分光和测角望远镜图景完整，无明显布局问题"
+        },
+        {
+          "lessonNo": 11,
+          "directory": "大学物理2/11_光的偏振",
+          "slideCount": 30,
+          "pptxSha256": "b4def2c8fa210b25e092b54c9de2813079a508f4571f82f0caaebbae1dd17dee",
+          "reviewedPages": [
+            12
+          ],
+          "reviewedPngs": [
+            "slide-12.png"
+          ],
+          "result": "入射光、玻璃界面、反射光和检偏器清楚，讲稿已不指向省略的折射光"
+        },
+        {
+          "lessonNo": 12,
+          "directory": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度",
+          "slideCount": 30,
+          "pptxSha256": "cf31d204b0ea992df365b7e7c2e3f5306664f1b43173b92daab91204c379347a",
+          "reviewedPages": [
+            4
+          ],
+          "reviewedPngs": [
+            "slide-04.png"
+          ],
+          "result": "显微悬浮粒子与分子解释图景完整，图注和讲稿区分观察对象与微观模型"
+        },
+        {
+          "lessonNo": 13,
+          "directory": "大学物理2/13_能量均分定理、理想气体内能与麦克斯韦速率分布",
+          "slideCount": 30,
+          "pptxSha256": "e57638a5b683116df9eb809d7514665f304a0e2a1e0c7bb9a8faeeff28663e77",
+          "reviewedPages": [
+            12
+          ],
+          "reviewedPngs": [
+            "slide-12.png"
+          ],
+          "result": "粒子运动方向和速率差异可辨认，分布图仅作定性示意，未见文字挤压"
+        },
+        {
+          "lessonNo": 14,
+          "directory": "大学物理2/14_热力学第一定律及应用一",
+          "slideCount": 32,
+          "pptxSha256": "7e0f51905646b7871ccfd07f3e4127700852f88940f197766af097ad4ca53102",
+          "reviewedPages": [
+            5,
+            6,
+            7
+          ],
+          "reviewedPngs": [
+            "slide-05.png",
+            "slide-06.png",
+            "slide-07.png"
+          ],
+          "result": "搅拌装置与能量路径清楚，问题页无答案，答案页保留题目和功热区别"
+        },
+        {
+          "lessonNo": 16,
+          "directory": "大学物理2/16_循环过程与卡诺循环",
+          "slideCount": 32,
+          "pptxSha256": "c3e31cba7a84e7d20ae808aaea1b049e41c500093a40e3f623adbab53b6897df",
+          "reviewedPages": [
+            9,
+            10,
+            11
+          ],
+          "reviewedPngs": [
+            "slide-09.png",
+            "slide-10.png",
+            "slide-11.png"
+          ],
+          "result": "冷热源、循环装置和做功图景明确，热机效率题答完整且隔离正确"
+        }
+      ]
+    },
+    "qa_pdf_course1.json": {
+      "reviewer": "history_content_course1",
+      "reviewDate": "2026-10-12",
+      "status": "pass",
+      "scope": "大学物理1七份受影响课件：直接从阶段版lesson.pdf渲染全部15张新增历史/问答页；从对应教师逐字稿.pdf渲染历史内容、史实资料与长链接、相邻边界页及每份开头末尾，共35页。",
+      "sourceStage": "D:/OneDrive/文档/我的文件/git/TJRAC/仁爱大学物理智能助教/output/大学物理课件_历史背景版_20261012",
+      "rendering": {
+        "tool": "Poppler pdftoppm",
+        "dpi": 100,
+        "pngDirectory": "D:/OneDrive/文档/我的文件/git/TJRAC/仁爱大学物理智能助教/tmp/physics_history_20261012/pdf_qa_course1",
+        "method": "PDF逐页单独渲染并逐张view_image检查；没有使用source_layout截图作为本轮PDF证据。"
+      },
+      "lessonPdfPagesReviewed": 15,
+      "transcriptPdfPagesReviewed": 35,
+      "artifacts": [
+        {
+          "lessonNo": 2,
+          "directory": "大学物理1/02_位移、速度、加速度与质点运动描述",
+          "lessonPdfPageCount": 33,
+          "lessonPages": [
+            5,
+            6,
+            7
+          ],
+          "transcriptPdfPageCount": 16,
+          "transcriptPages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            16
+          ],
+          "status": "pass",
+          "notes": "伽利略历史图页及时间加倍问题/答案页完整。题目页无参考答案，答案页重复题目。水计时装置提示与图片一致。Museo Galileo来源链接完整，末页时间88—90分钟。"
+        },
+        {
+          "lessonNo": 3,
+          "directory": "大学物理1/03_质点运动描述进阶与牛顿运动定律",
+          "lessonPdfPageCount": 31,
+          "lessonPages": [
+            5
+          ],
+          "transcriptPdfPageCount": 15,
+          "transcriptPages": [
+            1,
+            2,
+            3,
+            4,
+            15
+          ],
+          "status": "pass",
+          "notes": "牛顿历史页标题、插画、正文和页脚无截断。教师操作指向概念插画的书籍与天体运动，不再声称画面展示手稿修改痕迹。Royal Society资料完整。"
+        },
+        {
+          "lessonNo": 9,
+          "directory": "大学物理1/09_静电场与电场强度",
+          "lessonPdfPageCount": 32,
+          "lessonPages": [
+            3,
+            4,
+            5
+          ],
+          "transcriptPdfPageCount": 15,
+          "transcriptPages": [
+            1,
+            2,
+            3,
+            4,
+            15
+          ],
+          "status": "pass",
+          "notes": "库仑扭秤历史页直接PDF渲染下半部、图注和页脚均完整。距离与电力问题/答案分离正确。Smithsonian长链接在正文栏内换行，后续字符完整。开头教师操作已改用试探电荷讨论页主题名，不含失效的第7页引用。"
+        },
+        {
+          "lessonNo": 12,
+          "directory": "大学物理1/12_磁感应强度与磁场的高斯定理",
+          "lessonPdfPageCount": 32,
+          "lessonPages": [
+            3,
+            4,
+            5
+          ],
+          "transcriptPdfPageCount": 15,
+          "transcriptPages": [
+            1,
+            2,
+            3,
+            4,
+            15
+          ],
+          "status": "pass",
+          "notes": "奥斯特图页与反向电流问答页完整。题目说明导线在磁针正上方且平行，答案区分导线磁场反向与地磁场合成后的磁针转角。链接换行完整，无遮挡或页脚冲突。"
+        },
+        {
+          "lessonNo": 13,
+          "directory": "大学物理1/13_安培定律与毕奥—萨伐尔定律",
+          "lessonPdfPageCount": 30,
+          "lessonPages": [
+            3
+          ],
+          "transcriptPdfPageCount": 15,
+          "transcriptPages": [
+            1,
+            2,
+            3,
+            15
+          ],
+          "status": "pass",
+          "notes": "安培历史页完整，与先产场后求力的教学逻辑一致。长Ampère Archives链接在栏内自然换行，结尾ynamique/eng完整。未将示意装置冒称历史原物。"
+        },
+        {
+          "lessonNo": 15,
+          "directory": "大学物理1/15_电磁感应基本定律与动生电动势",
+          "lessonPdfPageCount": 32,
+          "lessonPages": [
+            5,
+            6,
+            7
+          ],
+          "transcriptPdfPageCount": 15,
+          "transcriptPages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            15
+          ],
+          "status": "pass",
+          "notes": "法拉第历史页、稳态与暂态问题/答案完整；答案页完整复现题目，暂态正反偏转与接线方向依赖说明合理。讲稿明确图中省略外接回路，与插画一致。Royal Institution与Smithsonian来源完整，长链接正常换行。"
+        },
+        {
+          "lessonNo": 16,
+          "directory": "大学物理1/16_感生电动势、自感与磁场能量",
+          "lessonPdfPageCount": 30,
+          "lessonPages": [
+            3
+          ],
+          "transcriptPdfPageCount": 15,
+          "transcriptPages": [
+            1,
+            2,
+            3,
+            15
+          ],
+          "status": "pass",
+          "notes": "电磁场思想历史页完整，讲稿指向铁屑所显示的磁场分布并口头过渡到下一页环形感生电场，没有误称本图绘有电场。1864宣读与1865发表的史实限定清楚。三个资料链接均在栏内完整显示。"
+        }
+      ],
+      "globalChecks": {
+        "projectedSourcesAbsent": true,
+        "historyIllustrationsAndTextUnclipped": true,
+        "mainStoryQuestionAnswerSeparation": true,
+        "answerPagesRepeatQuestion": true,
+        "answerTitleNoSolutionSuffix": true,
+        "noRepeatedInnerSlideTitle": true,
+        "transcriptHistoryAndCuesMatchImages": true,
+        "transcriptLongSourceLinksWrapWithinPage": true,
+        "transcriptHeadingAndFooterNoCollision": true,
+        "allSevenLessonsEndAt90Minutes": true
+      },
+      "blockingIssues": [],
+      "referenceScreenshotIssue": {
+        "lessonNo": 9,
+        "page": 3,
+        "description": "上一轮source_layout参考截图下半页横向遮挡未在直接Poppler渲染lesson.pdf中复现，PDF内容完整；原记录只针对旧截图，不应视作最终PDF缺陷。"
+      },
+      "limitations": "本轮仅审核大学物理1指定七课的PDF，所有新增课件页及选定逐字稿页均已逐张查看。未覆盖大学物理2、原有课件全页或最终PPTX渲染；最终PPTX仍需主代理单独检查。未改动stage或发布目录。"
+    },
+    "qa_pdf_course2.json": {
+      "scope": "17 newly added University Physics 2 slides, rendered directly from final lesson.pdf using Poppler and visually inspected at 1280x720",
+      "reviewer": "/root",
+      "renderer": "pdftoppm",
+      "result": "passed",
+      "pages": {
+        "大学物理2:1": [
+          4,
+          5,
+          6
+        ],
+        "大学物理2:7": [
+          4,
+          5,
+          6
+        ],
+        "大学物理2:9": [
+          4
+        ],
+        "大学物理2:10": [
+          4
+        ],
+        "大学物理2:11": [
+          12
+        ],
+        "大学物理2:12": [
+          4
+        ],
+        "大学物理2:13": [
+          12
+        ],
+        "大学物理2:14": [
+          5,
+          6,
+          7
+        ],
+        "大学物理2:16": [
+          9,
+          10,
+          11
+        ]
+      },
+      "checks": [
+        "Titles, body text, illustrations, captions and footers are visible without overlap or clipping",
+        "Each main story question page hides the reference answer; the following answer page retains the complete question",
+        "Uniform navy, cyan and gold theme; no visible source footers or repeated illustration title",
+        "Illustrations carry pedagogical/model captions rather than claiming to be historical photographs"
+      ],
+      "issues": []
+    },
+    "qa_transcript_pdf_course2.json": {
+      "schemaVersion": "physics-history-transcript-visual-qa.v1",
+      "reviewedAt": "2026-10-12T10:55:41.318Z",
+      "reviewer": "history_pipeline_scout",
+      "course": "大学物理2",
+      "passed": true,
+      "confirmation": "all-selected-pages-opened-and-reviewed",
+      "allSelectedPagesViewedIndividually": true,
+      "method": "Poppler直接渲染后，逐张以原尺寸打开审阅；不是仅提取PDF文本或只看缩略图。",
+      "renderer": "Poppler pdftoppm, 120 dpi",
+      "lessonCount": 9,
+      "inspectedPdfPages": 36,
+      "scope": "九份逐字稿的首尾页、全部新增历史/历史题/历史答案对应部分、后续正文以及资料长链接换行。",
+      "checks": [
+        "标题、正文、教师操作、时间段与页脚可读，无重叠、截断、溢出或缺字乱码。",
+        "资料长链接在可用页宽内完整显示，跨行内容未被裁切。",
+        "新增历史题与答案的逐字稿内容可读；答案部分保留原题。",
+        "最后一页课程时间以90:00结束，教材作业段完整。"
+      ],
+      "sourcePdfHashesUnchangedAfterRendering": true,
+      "renderedImageHashesVerifiedAfterReview": true,
+      "writesLimitedToPrivateQaFiles": true,
+      "findings": [],
+      "errors": [],
+      "lessons": [
+        {
+          "course": "大学物理2",
+          "lessonNo": 1,
+          "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理课件_历史背景版_20261012\\大学物理2\\01_简谐振动的规律与描述\\逐字稿.pdf",
+          "pdfSha256": "5d32b4f2bc1d15d720709ca676510946a40fbf1cdc9b3fdd58d22330ae8208c4",
+          "pdfPages": 17,
+          "insertedSlidePages": [
+            4,
+            5,
+            6
+          ],
+          "pngs": [
+            {
+              "pdfPage": 1,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-01\\pdf-page-01.png",
+              "sha256": "56fd39c8b3c5b827dcd36bbdf1af1a1eaa3216573edebb20a4661f43d32a6532",
+              "containsSlidePages": [
+                1
+              ],
+              "reasons": [
+                "first-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 3,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-01\\pdf-page-03.png",
+              "sha256": "73bad7abcb6fa93dedd0bded574be8e0bb54b432aef7b063c8d6a30591042cbd",
+              "containsSlidePages": [
+                4,
+                5
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer",
+                "sources-and-long-links"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 4,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-01\\pdf-page-04.png",
+              "sha256": "7526de89418d796a9aee26e61edc488b7cfd87f90848382a0a424b2c1b26a34a",
+              "containsSlidePages": [
+                6,
+                7
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 17,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-01\\pdf-page-17.png",
+              "sha256": "c7766acaf2466302f5779b642a6a2226ba44a5f437d8b7a890e463a5826d8402",
+              "containsSlidePages": [
+                32
+              ],
+              "reasons": [
+                "last-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            }
+          ],
+          "observation": "首尾完整；惠更斯摆钟历史、历史题和答案均清晰；资料长链接在页边距内。"
+        },
+        {
+          "course": "大学物理2",
+          "lessonNo": 7,
+          "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理课件_历史背景版_20261012\\大学物理2\\07_分波面干涉\\逐字稿.pdf",
+          "pdfSha256": "a6dcb0750668d2bbcd84ca0ef3f4b6d3fd45b5c51c9dd5ccd6d7d4f8e2b19a6a",
+          "pdfPages": 16,
+          "insertedSlidePages": [
+            4,
+            5,
+            6
+          ],
+          "pngs": [
+            {
+              "pdfPage": 1,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-07\\pdf-page-01.png",
+              "sha256": "84aa80b721255231d86b8c41cfe441991f8f342415a2efc4c326463821a232fc",
+              "containsSlidePages": [
+                1,
+                2
+              ],
+              "reasons": [
+                "first-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 2,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-07\\pdf-page-02.png",
+              "sha256": "b9a0e4c5e774f48399434b4bee768fedf14997d2d4640f73f8872e27e738519c",
+              "containsSlidePages": [
+                3,
+                4
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer",
+                "sources-and-long-links"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 3,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-07\\pdf-page-03.png",
+              "sha256": "2046a5c3a7e7258141edd713885e0631067a92398a191250802b45f2dc3b11e1",
+              "containsSlidePages": [
+                5,
+                6,
+                7
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 16,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-07\\pdf-page-16.png",
+              "sha256": "fbbc677c0059c0a6502c360309b4e7a2dfde5d23a99867dc97d63df416b48ebe",
+              "containsSlidePages": [
+                32
+              ],
+              "reasons": [
+                "last-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            }
+          ],
+          "observation": "首尾完整；杨氏干涉历史、题答均清晰；来源长链接自然分为两行，无截断。"
+        },
+        {
+          "course": "大学物理2",
+          "lessonNo": 9,
+          "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理课件_历史背景版_20261012\\大学物理2\\09_光的衍射\\逐字稿.pdf",
+          "pdfSha256": "c6a5489b1af668fc9580662c27a9f78fac67235a547f9a4d6fde5542be0e72a7",
+          "pdfPages": 15,
+          "insertedSlidePages": [
+            4
+          ],
+          "pngs": [
+            {
+              "pdfPage": 1,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-09\\pdf-page-01.png",
+              "sha256": "7eb058a0ee3833cf0e6dfee7c734e95424fdb11bcab0062f932178379dc3f53e",
+              "containsSlidePages": [
+                1,
+                2
+              ],
+              "reasons": [
+                "first-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 2,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-09\\pdf-page-02.png",
+              "sha256": "6ac3828bb3e97d8b7c782f75f0d85390d9ab0ad539928e5a8c98e487f0c5eaab",
+              "containsSlidePages": [
+                3,
+                4
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer",
+                "sources-and-long-links"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 3,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-09\\pdf-page-03.png",
+              "sha256": "ded13ed3490828a6c3cdbf7d8540aae41303396d2288e72881fb283c4bc0ad1e",
+              "containsSlidePages": [
+                5,
+                6
+              ],
+              "reasons": [
+                "history-section-and-continuation"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 15,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-09\\pdf-page-15.png",
+              "sha256": "f3bd1bf222e695197d22e1fc4dfa6c20e4ec89186cd8e7776d7cf9c06397aea8",
+              "containsSlidePages": [
+                29,
+                30
+              ],
+              "reasons": [
+                "last-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            }
+          ],
+          "observation": "首尾完整；菲涅耳与泊松亮斑历史页及后续正文清晰；来源链接完整。"
+        },
+        {
+          "course": "大学物理2",
+          "lessonNo": 10,
+          "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理课件_历史背景版_20261012\\大学物理2\\10_衍射光栅\\逐字稿.pdf",
+          "pdfSha256": "2df94dd482c01980c0d9b5054b341f53cf4fca48f8571cc76fbf42c68c9aa51a",
+          "pdfPages": 15,
+          "insertedSlidePages": [
+            4
+          ],
+          "pngs": [
+            {
+              "pdfPage": 1,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-10\\pdf-page-01.png",
+              "sha256": "18a235e213a60065420029bcff7cd17090bbb9d93377ce059b1b47b528effc11",
+              "containsSlidePages": [
+                1,
+                2
+              ],
+              "reasons": [
+                "first-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 2,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-10\\pdf-page-02.png",
+              "sha256": "637608e83ded2ded6358d70ec375eab0f95a08bc17df784029288a5a8fd0f865",
+              "containsSlidePages": [
+                3,
+                4
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer",
+                "sources-and-long-links"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 3,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-10\\pdf-page-03.png",
+              "sha256": "0114776abf67c29b0cc59fbedb9b30ab482537549838b43458816cf7e3d23b51",
+              "containsSlidePages": [
+                5,
+                6
+              ],
+              "reasons": [
+                "history-section-and-continuation"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 15,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-10\\pdf-page-15.png",
+              "sha256": "56b6f6b049999a8592ecc38fca2652b4476505421491635b00148a472251e8cc",
+              "containsSlidePages": [
+                29,
+                30
+              ],
+              "reasons": [
+                "last-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            }
+          ],
+          "observation": "首尾完整；夫琅禾费历史页清晰；博物馆长链接换行为两行，无越界。"
+        },
+        {
+          "course": "大学物理2",
+          "lessonNo": 11,
+          "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理课件_历史背景版_20261012\\大学物理2\\11_光的偏振\\逐字稿.pdf",
+          "pdfSha256": "8a3ad27310820557524858b3f3963420daf440063dfdaeb7754c168209a72a35",
+          "pdfPages": 15,
+          "insertedSlidePages": [
+            12
+          ],
+          "pngs": [
+            {
+              "pdfPage": 1,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-11\\pdf-page-01.png",
+              "sha256": "805fe5a0a02e18d74a0ba85e6ac499f3a3003c28e7aefb5fc600403d3e5c0dde",
+              "containsSlidePages": [
+                1,
+                2
+              ],
+              "reasons": [
+                "first-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 6,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-11\\pdf-page-06.png",
+              "sha256": "8491bed5878fa266256552c2977ad9003289c06b9e7425362f4289ad489302ac",
+              "containsSlidePages": [
+                11,
+                12
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer",
+                "sources-and-long-links"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 7,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-11\\pdf-page-07.png",
+              "sha256": "a12e722a2eeb194dba63f0641b1b8dc7db580932f1a5e515f641cd3ab515fb7e",
+              "containsSlidePages": [
+                13,
+                14
+              ],
+              "reasons": [
+                "history-section-and-continuation"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 15,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-11\\pdf-page-15.png",
+              "sha256": "0b5f41a425828afbf21b58dcfb00848a3b8a62b1d3a69e039c861b2328aa517d",
+              "containsSlidePages": [
+                29,
+                30
+              ],
+              "reasons": [
+                "last-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            }
+          ],
+          "observation": "首尾完整；布儒斯特历史及前后正文清晰；档案长链接完整，未碰到页边距。"
+        },
+        {
+          "course": "大学物理2",
+          "lessonNo": 12,
+          "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理课件_历史背景版_20261012\\大学物理2\\12_气体动理论的统计观点、理想气体压强与温度\\逐字稿.pdf",
+          "pdfSha256": "888f11ddc3b5d6635e4862ba7b3d5e566fe86fc27344f00286a5fcc930b90f92",
+          "pdfPages": 15,
+          "insertedSlidePages": [
+            4
+          ],
+          "pngs": [
+            {
+              "pdfPage": 1,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-12\\pdf-page-01.png",
+              "sha256": "8463b1b49537259e7261905ba358d65982ea5f6648035cfd20e1732b45139a0f",
+              "containsSlidePages": [
+                1,
+                2
+              ],
+              "reasons": [
+                "first-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 2,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-12\\pdf-page-02.png",
+              "sha256": "98e8e48637a5e257a15aae54136a15b3e6cfd5b48394c8c5b08c2c6de20b3553",
+              "containsSlidePages": [
+                3,
+                4
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer",
+                "sources-and-long-links"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 3,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-12\\pdf-page-03.png",
+              "sha256": "f2ee74f2b1b12cdde66962392f9f500268268c1f9ae41907cd24837bf87208bc",
+              "containsSlidePages": [
+                5,
+                6
+              ],
+              "reasons": [
+                "history-section-and-continuation"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 15,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-12\\pdf-page-15.png",
+              "sha256": "1b39e112a0fed700f6fc716d91247850ca7b88611b15c5491e3f5beaa4a76dbd",
+              "containsSlidePages": [
+                29,
+                30
+              ],
+              "reasons": [
+                "last-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            }
+          ],
+          "observation": "首尾完整；布朗运动与佩兰历史及后续正文清晰；诺贝尔资料链接完整。"
+        },
+        {
+          "course": "大学物理2",
+          "lessonNo": 13,
+          "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理课件_历史背景版_20261012\\大学物理2\\13_能量均分定理、理想气体内能与麦克斯韦速率分布\\逐字稿.pdf",
+          "pdfSha256": "68d7d00d5bbc8bb91638b8549be3b95ac6e1de27a7be27af38aab7ae37fd68d8",
+          "pdfPages": 15,
+          "insertedSlidePages": [
+            12
+          ],
+          "pngs": [
+            {
+              "pdfPage": 1,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-13\\pdf-page-01.png",
+              "sha256": "ab2396fe8975f05c7f59a9f03868a8534ec3b04c3ae06eb248eb34ae47f076f9",
+              "containsSlidePages": [
+                1,
+                2
+              ],
+              "reasons": [
+                "first-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 6,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-13\\pdf-page-06.png",
+              "sha256": "6f054e95ed0e40ff2a04ad10b4b85445eff48b4f5b6a4ac590a965d003997122",
+              "containsSlidePages": [
+                11,
+                12
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer",
+                "sources-and-long-links"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 7,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-13\\pdf-page-07.png",
+              "sha256": "b865f30992a642960aa87d3a2abbd5d6c738777a27fd416c4e2cb81feef74e40",
+              "containsSlidePages": [
+                13,
+                14
+              ],
+              "reasons": [
+                "history-section-and-continuation"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 15,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-13\\pdf-page-15.png",
+              "sha256": "2bf976caa9819b2e461dbb60a724162456e2ba885054e808d62a7d75bf46e064",
+              "containsSlidePages": [
+                29,
+                30
+              ],
+              "reasons": [
+                "last-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            }
+          ],
+          "observation": "首尾完整；麦克斯韦统计描述历史及后续正文清晰；PDF资料链接完整。"
+        },
+        {
+          "course": "大学物理2",
+          "lessonNo": 14,
+          "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理课件_历史背景版_20261012\\大学物理2\\14_热力学第一定律及应用一\\逐字稿.pdf",
+          "pdfSha256": "72496621626b61dfa438957c8e3a0e7dc4b33b2378fb91f3f3c7d220b66d6e95",
+          "pdfPages": 16,
+          "insertedSlidePages": [
+            5,
+            6,
+            7
+          ],
+          "pngs": [
+            {
+              "pdfPage": 1,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-14\\pdf-page-01.png",
+              "sha256": "37b96f3855ade6a7ca4246d920fd45047532fa359c6207db22e691046e8e09cf",
+              "containsSlidePages": [
+                1,
+                2
+              ],
+              "reasons": [
+                "first-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 3,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-14\\pdf-page-03.png",
+              "sha256": "acd29c23a2a1768bdf16207715a53d486423c6b1225b39de6fb4647268763ca3",
+              "containsSlidePages": [
+                5,
+                6
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer",
+                "sources-and-long-links"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 4,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-14\\pdf-page-04.png",
+              "sha256": "88b8e6fae833ce3a1b420a98080d000ed15925cea52ce691bf3bf708d4eed7b4",
+              "containsSlidePages": [
+                7,
+                8
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 16,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-14\\pdf-page-16.png",
+              "sha256": "93c7c356d14a56baf0568c8434812877fdb5eb4ad6e18b7fd11a286025adbc66",
+              "containsSlidePages": [
+                31,
+                32
+              ],
+              "reasons": [
+                "last-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            }
+          ],
+          "observation": "首尾完整；焦耳历史、历史题和含原题的答案均清晰；长链接跨行无截断。"
+        },
+        {
+          "course": "大学物理2",
+          "lessonNo": 16,
+          "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理课件_历史背景版_20261012\\大学物理2\\16_循环过程与卡诺循环\\逐字稿.pdf",
+          "pdfSha256": "13bf39c24b3e86144222de810a504702e396094bae8baf9f8098eba66345d58f",
+          "pdfPages": 16,
+          "insertedSlidePages": [
+            9,
+            10,
+            11
+          ],
+          "pngs": [
+            {
+              "pdfPage": 1,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-16\\pdf-page-01.png",
+              "sha256": "6b7b4b886554a19f244a691595da63811e309610bdc57880b5a8b43aab35c74b",
+              "containsSlidePages": [
+                1,
+                2
+              ],
+              "reasons": [
+                "first-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 5,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-16\\pdf-page-05.png",
+              "sha256": "8555fda6ba0458a7c7947bd1b71b0bf310164887817daf3d8e672583310b9cab",
+              "containsSlidePages": [
+                9,
+                10
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer",
+                "sources-and-long-links"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 6,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-16\\pdf-page-06.png",
+              "sha256": "aa25e72b50c9fe347783fcf60b2667deb40e17d4a2c6325b8dd6d6e0615c954f",
+              "containsSlidePages": [
+                11,
+                12
+              ],
+              "reasons": [
+                "history-section-and-continuation",
+                "inserted-history-question-or-answer"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            },
+            {
+              "pdfPage": 16,
+              "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_history_20261012\\qa_transcript_pdf_course2\\lesson-16\\pdf-page-16.png",
+              "sha256": "f0e4764517b7c478eb03e632d2cb5467eab7915cfce2ffd6ac8c03d2e4166367",
+              "containsSlidePages": [
+                31,
+                32
+              ],
+              "reasons": [
+                "last-page"
+              ],
+              "individuallyOpened": true,
+              "visualResult": "pass"
+            }
+          ],
+          "observation": "首尾完整；卡诺历史、历史题和含原题的答案均清晰；两项资料链接均完整。"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Bitmap contents require the separate full-size visual review; this script does not infer text or scientific correctness from PNG pixels."
+  ]
+}

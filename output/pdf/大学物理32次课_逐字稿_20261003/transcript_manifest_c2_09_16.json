@@ -1,0 +1,2229 @@
+{
+  "version": 1,
+  "artifacts": [
+    {
+      "course": "大学物理2",
+      "lessonNo": 9,
+      "title": "光的衍射",
+      "folder": "09_光的衍射",
+      "sourceSha256": "4c0f3b3a06d9df00a0f7f8c0ecf70f1c47127cdfef80b51f2dd5e57b8410ad93",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 5605,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\09_光的衍射\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\09_光的衍射\\逐字稿.md",
+      "pdfSha256": "5d020d382e3e9e80f61007546cc528740bed52b1e6a5c9276bd5b6111ad1d134",
+      "markdownSha256": "9dfaa17454f2b3f4df77e34e0b2a2f068cb853a03a753794c22d602918d7b74c",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "光的衍射",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 217,
+          "speechSha256": "6d5bbdce6829115d8dcb74d7d4fe6fdcac43a790ff140ac0c3c8c0adf3250443"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 230,
+          "speechSha256": "f03364c0b9f6f3e80047f22b3ab7100f09c3dcc3a8607a28409022815b84903d"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "光的衍射的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 242,
+          "speechSha256": "0e89923e2c82e29299468aa926649bc0082814d1f63d2eb4cca486219a931c0c"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "衍射现象与原理",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 254,
+          "speechSha256": "75894e7e23d97f87dc1712bb9c9e264310c30ce147ccd7d24caa76cd0c05ba10"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "单缝夫琅禾费衍射",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 251,
+          "speechSha256": "13ee9ea0cabcb22f1890b530a85f4f90bb9610b7ba978af178aaf9740c4d85a4"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "子波叠加决定衍射图样",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 243,
+          "speechSha256": "3b179d53744a7a33634d84f7c5835c1e0d1fe84d47c70156aada79cfc733f244"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：狭缝越窄会怎样",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 128,
+          "speechSha256": "cb1812ff63404ca509ec0dc9d50380e997685c1f7c45e3eb027597831c3cde7d"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：狭缝越窄会怎样",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 114,
+          "speechSha256": "38a041fc0c074e42bb5440a601d51e27ede8c0cf60be491cf136a23b88cd19b1"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "半波带法得到暗纹条件",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 246,
+          "speechSha256": "ea90a9c7954655d6e4ad94cb797ca542ed583c13b0179dc29102633abe54b698"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：中央明纹宽度",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 131,
+          "speechSha256": "5c18c071342b425c7bf50591daba0e65a2cec71e4f20de70954f0ea88f394f64"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：中央明纹宽度",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 109,
+          "speechSha256": "2f72e7a7c9abda2bc406bb0c20d313687227fc3ce201624d8c734da9b2dfc700"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "暗纹与中央明纹",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 232,
+          "speechSha256": "4625fecb7e847ec2b1317b074a62c1a228bea25fadc3e7dc2a34e046b7d7a938"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 230,
+          "speechSha256": "e8a93c9d3297c2d46a86d84e24a82a8c537fe7ae00cee9acb1356fae2890d13d"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "单缝衍射计算方法",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 229,
+          "speechSha256": "1f0bdc7935c1d8cb670a711ea6bec9b78a94bc04d89722a16dfa8f72c3ded1da"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：干涉与衍射",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 133,
+          "speechSha256": "453d725c57f4c70abac8252fcfa4cad097769f28c1da6061f368ee2906e4f17d"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：干涉与衍射",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 117,
+          "speechSha256": "b4949fd463ec18c25dcf6ab7c580cbfa87dc933bc6d2eb25bf3d1c4827ced09c"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "圆孔衍射限制分辨率",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 246,
+          "speechSha256": "397d9bb0716e893a1dfab8cff047e43a4a0e5043f24e2f0ce58b681b7ba2fdb4"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：中央明纹宽度",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 143,
+          "speechSha256": "7b523e9d082fc74c50b5447c1d78ac86ee6ea4f59d700b37b16ab6bb4fde2297"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 233,
+          "speechSha256": "8289bfa8995b4b8b925c26f147b231423d0fdd37398f1169b9905a0f16a3b382"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 217,
+          "speechSha256": "8f0ef3579528deac82e2177a970dd6f485fd24fed3bc02140399770c45e5b87b"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "从几何图读中央明纹",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 224,
+          "speechSha256": "a867e1fb0073178af4c25f9928310eab32545a11b7a773ef6100b0a1f05936bc"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 235,
+          "speechSha256": "478f66a11235e49c8ed0202024522845d39dde703b49cb51897321c934999fa8"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：比较红光与蓝光",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 140,
+          "speechSha256": "bb9c0040ae119f58bee11a0bacb816eebd90ea835e2b034b16e07d3d1dcee2ce"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：比较红光与蓝光",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 106,
+          "speechSha256": "035e9c89e8b2add19e4d9a0b67e87cb616ba7ea91fd30787ce7502bc50265dda"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "日常图像中的衍射",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 242,
+          "speechSha256": "43e451dd6c4ef3c0f240e37e755b165c829fc7b9ade258576ef05d0457dfe376"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 137,
+          "speechSha256": "0514e4ce8f97928f4af0420340f0ad1f6130784231752e51eddbebba26f7d1af"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 109,
+          "speechSha256": "f5569a35b2c8f1f688fedda7c7066162442722e2418f7d76f905bbd50215ba05"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 232,
+          "speechSha256": "dc6f596d618662e7bc93b91180522ae1dfbd27c1e3355dd51fcd330654e7a47e"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 235,
+          "speechSha256": "c3e8a5754c3679e66a54d64d73e32736bfdd9e24149ef83b07db5fab127b3ba7"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 10,
+      "title": "衍射光栅",
+      "folder": "10_衍射光栅",
+      "sourceSha256": "044fd535d04b6275a555d0112d595426f8b8c6874555cecab9da91586939c6cb",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 5471,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\10_衍射光栅\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\10_衍射光栅\\逐字稿.md",
+      "pdfSha256": "a0cef4dfb0bae7336ae308e14e3dde431e107f2c79525e3dee7bfc28572eb130",
+      "markdownSha256": "10711e92e6ea491bfadc9a93842e457931c65ccd3121bfe135e62dd48e6e9bd1",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "衍射光栅",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 209,
+          "speechSha256": "63b8b25ac8168c8696290e7dea73daeb1c2deb8b8b3d344600178bfdb798e75f"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 224,
+          "speechSha256": "233374d526fe2d1e7a7a9bc0a4b2082090c5ac00880dd4ce748aa7896adf16cd"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "衍射光栅的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 234,
+          "speechSha256": "de027fe9e00302a83513138796d4c50156cf33c02c8e9db51ae11f8cd8fce775"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "光栅常量与多缝干涉",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 228,
+          "speechSha256": "b07839769dc5330f3febceed6b46d04664dd77fce3cd279d201c1f6b18f5489a"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "光栅主极大",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 228,
+          "speechSha256": "7fa1c9b8aeb8e061fe8e87c0c3d6b3b02f831c98acc461f46e51933a3223713b"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "多缝让主极大更窄更亮",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 233,
+          "speechSha256": "09becac42dec0bb11fb07fc4dbbc7e52f6a1a981e99410fff14657f98bd216ad"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：缝数增加改变什么",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 136,
+          "speechSha256": "90f0d6ddd25c74fdca56878c4827193ed25b09028f5433fd06935c1e795ad40f"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：缝数增加改变什么",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 106,
+          "speechSha256": "ea5d7c94f4a92c2f22fcbf58399a685ec5b993b37db7ad5563ade05a06410cc2"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "相邻缝同相给出光栅方程",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 233,
+          "speechSha256": "bd6f7477237e9b99337e602be3cb11ffcbcec0882e2b7c50f29c1faa725f3d77"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：线密度换算",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 133,
+          "speechSha256": "c7d8c64dec6bdcf5e10702d0abcb13dfdff4738a7d41b8d0ba623ba8fc9a4031"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：线密度换算",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 100,
+          "speechSha256": "5928cebd892027dd3079c017c30505b944bf5f773f120701c2cc18c47b4bc422"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "级次、色散与分辨",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 244,
+          "speechSha256": "9daec814c020af343cb8b8f7f3c706dec143cc92a3157c41b5509d6adb0ec875"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 232,
+          "speechSha256": "89cb6f3ada4ca92cff29a5721a37f317a6c790ba2d01650ffbee16c146499ef2"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "光栅题的计算流程",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 230,
+          "speechSha256": "0da2f0b0a648a7bb70dbd0a41c665829fa38a2582e10d030b2e828db317a8b9e"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：级次为何有限",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 134,
+          "speechSha256": "c0bd19adf5027e042f2a8adecbecc5872e3abb0309cebc3feacf9bd968afd712"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：级次为何有限",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 103,
+          "speechSha256": "efd0954092c4459abb2ccd4229eb45eafe509e1a04899e298d346720cccfe17c"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "光栅把波长差变成角度差",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 230,
+          "speechSha256": "bf9cecdfbf6ebc7b2fe0cacc5a7923998fb610132ffe6f81df0e7c8f96d770d1"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：光栅谱线方向",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 142,
+          "speechSha256": "45d315d90e1d6243cc28850950c4d17cbad87d93d30a1ddef4757b9be222544a"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 228,
+          "speechSha256": "d030b505d54c141f9f0a7826e8293f6c3ad28b2ce39e894bb8d2e7ec72b09fca"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 216,
+          "speechSha256": "5f407954ec35668de1784b8a034b09f0d0c64cf21984d019a4b472440ded2082"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "在角度图上核对第二级",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 225,
+          "speechSha256": "71f8bd1e27a7c90a968de5833921de722b2f1755ab6c4074402fa60d4e454cea"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 233,
+          "speechSha256": "32a4d67edb1f04a09eb2378b55b359262188241b60784af3c3f57e90d98673c1"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：估算光栅分辨本领",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 133,
+          "speechSha256": "15bd88df868eb07f25c5124cd5e33369c095b41c93877153245bd242e244a97c"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：估算光栅分辨本领",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 110,
+          "speechSha256": "391493c4fb3479cd68c294fa98e9e3296aee84a8af0bd047ae07644535a14bee"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "从实验室光谱到天文观测",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 248,
+          "speechSha256": "137589b6491ab4de6cd2dfc68c14a04d249f80eb615ecef2f123d10a4afc5cd1"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 136,
+          "speechSha256": "0189cdf7391df0b32c9e675dd141457d88d2cea01795ee94029b2d304b3f5c28"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 105,
+          "speechSha256": "f6cc93c2298b5a84b0dc607a1067fb533f91a7e2ec83e613f34d22c05f3e9d5a"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 223,
+          "speechSha256": "a14693ee9bf14cc2d5d4c2b8456729bf61df6f5eb5b17bcbb8d6392559f6b8c9"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 235,
+          "speechSha256": "6195a5b894b4160e204960e556a8b34bb23147c1913b8c77a77766401eeea162"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 11,
+      "title": "光的偏振",
+      "folder": "11_光的偏振",
+      "sourceSha256": "06d26f947e3a2fb674a7c9c97edd577d14ccabe9519a20d47d5c626e25974715",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 5467,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\11_光的偏振\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\11_光的偏振\\逐字稿.md",
+      "pdfSha256": "20e8d29e0fc7abf29f5fd9a85c4296d7a04c20f20888d8583a06796f4b084a42",
+      "markdownSha256": "2a3c05a428a271c97b8c4c197811a42da7ea51c2828b19f2307eb6a4ac7b7c4f",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "光的偏振",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 209,
+          "speechSha256": "0e66ec5d5a6a7c2a7e2f52b2bce24b65fd9897d2d87a3ad1c0f1f239fc959ede"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 218,
+          "speechSha256": "422561cf76febdb1d01c1085cb5a55a4b81861762fef71dc1eaa665674b654e9"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "光的偏振的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 236,
+          "speechSha256": "e13d6b0e7f9bc3470b4adaa05c730c2147e2fa63eccb0ffce33b087660fcb117"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "偏振与横波性",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 242,
+          "speechSha256": "6a301d09b36b07119d93a5a41ce981a3151d975914e9aafcb84eaae871f9b67f"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "偏振片与马吕斯定律",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 229,
+          "speechSha256": "1e313f0b27169bed1c3820b7368e2fa36c2f29ae41a257846919c8ebb82725e9"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "起偏与检偏的两步逻辑",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 235,
+          "speechSha256": "e7f59f3ab118822394d09a5536e93f12eec902f0222e28143d553fb5e19be7e3"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：正交偏振片之间加一片",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 135,
+          "speechSha256": "3a51310a97436936b42b4ae7363aed2ebb2b59dd0938afec78ea6a86adef23e1"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：正交偏振片之间加一片",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 106,
+          "speechSha256": "335d5fc08becf23d4587fa87e65922c21b1574c706d8db8b81eb6d3e665c474c"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "马吕斯定律来自振幅投影",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 232,
+          "speechSha256": "c3f8a928d7901093a40d9329f1e94141c54f72a8b50450b82cb25fc5a7634739"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：三片偏振片",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 130,
+          "speechSha256": "322417c6d39333265dcc71c7544df0fbd48ba58f8f284a7c0dbc735a06b81dac"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：三片偏振片",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 107,
+          "speechSha256": "297a83784b0d15d31ef4b6283cbc4b1587d4a1a05ccfd481423a711f6a68cb40"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "反射光的偏振",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 235,
+          "speechSha256": "b5ae68ed0a9e1e7118acede801a15030b8dfd96e90c012e1fe7c694680ba7fb9"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 228,
+          "speechSha256": "bdd9a53d0bbc78bcf8cfb2226c8711c868bf4e4e81c781923cb0faed8f7c912b"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "多片偏振片的计算方法",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 230,
+          "speechSha256": "c3daa988376e15aa1eb0dceed3f05b072c209714f368f6c78da069ef1f33ca0c"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：布儒斯特角",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 131,
+          "speechSha256": "fdda193e74b622515a5513832341e5ed5ca6ba9be2da3347aa3f57b3de71e5fe"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：布儒斯特角",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 109,
+          "speechSha256": "d9a09fae15884c04bae756584b6473e1fb374381c92515327ed47f37d8c4c056"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "偏振太阳镜为何能减弱眩光",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 241,
+          "speechSha256": "9d9cf357db16c5cbb875916093c24c2616f66b93b33875f92e9247f60326fa12"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：起偏器与检偏器",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 135,
+          "speechSha256": "4b8e7daa93c82a32bf2dd96b8eed72d995178cc6c3b59e4fcc7726385f9722fb"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 237,
+          "speechSha256": "76498c2146b63ca1f33f580238992ef7cb3d552c3516acdad3bc116bb362690a"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 213,
+          "speechSha256": "7e7df069f90d5b377f892b676e198c8ee627c2e54132bc9772a048077888dead"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "把60°例题逐级画出来",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 220,
+          "speechSha256": "49507e5e20c12434daebe28227955b220042bb02a1afe834367f226e2cb21f14"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 227,
+          "speechSha256": "5596417654b77dbd22e118f4c5f39a914a4d9ddef537fdccd37fdb318774dea1"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：在60°两片之间加入平分轴",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 136,
+          "speechSha256": "971407f5dc0bdd31f5897053d05d7b007a5f62d02c4619cbc61b870389c2b016"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：在60°两片之间加入平分轴",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 113,
+          "speechSha256": "49e413598a02829c337fec80cfefe6aaca34ebdba66b35dc625488fcc3f6a890"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "偏振技术的更多用途",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 236,
+          "speechSha256": "4cf9e0517900baf0e18b58efb01a892547aeaf5aefae5c2714102834c2fc33c8"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 142,
+          "speechSha256": "66050e49ef09e671fd73ecc6c0aca0c32e62e623ce8f284782a6ce4a1f15a320"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 104,
+          "speechSha256": "f050f96e1f9b312afe6172b632e7cb5b56b5fe199616eb861d85f9dd88a70211"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 217,
+          "speechSha256": "37fc891ad2fb5ccf71a56b143392da32a0293ef47598b863c146c4563af9ae7f"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 234,
+          "speechSha256": "f455085df8e87b18808c2473fd68a6e5595ff68dd77500b248b44603839419d0"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 12,
+      "title": "气体动理论的统计观点、理想气体压强与温度",
+      "folder": "12_气体动理论的统计观点、理想气体压强与温度",
+      "sourceSha256": "531f1dd615ce432a0b5c027255073ee4a60441129d85d3c1cf8c5d135913106e",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 5572,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\12_气体动理论的统计观点、理想气体压强与温度\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\12_气体动理论的统计观点、理想气体压强与温度\\逐字稿.md",
+      "pdfSha256": "2ccbdbef47bb112219f35132d1f44f2c385daae6cbbc888096d58753bb98d38d",
+      "markdownSha256": "0110050d269b6ecc298fa161e0993e723f84ad8c61aa2161f0213ee59a9c1cb6",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "气体动理论的统计观点、理想气体压强与温度",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 222,
+          "speechSha256": "8b6bec1c1368f8fe8cb027ef6f0eb9aba81fe78eb5f96afaad4d5ae1bf5e5a36"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 228,
+          "speechSha256": "e77b352ac3f0f88e409e4eaac49258ee688f0fbc8c46bfeff52f660f7097f70c"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "气体动理论的统计观点、理想气体压强与温度的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 254,
+          "speechSha256": "d8b0a606de7e1314d872d4d67f4c1f71a006a0d87f1e323eba4ff89db453f730"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "统计观点与理想气体模型",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 231,
+          "speechSha256": "13c71eadb085bd2b3bf6a7ad51e605edd2f667e89733847ecee4794eeb5316be"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "压强的微观本质",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 251,
+          "speechSha256": "b9614397dfe930b53405434a21dc37c252fe9f3d4895da2904b50f8536fce1dc"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "压强是碰撞冲量的统计平均",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 239,
+          "speechSha256": "4b566c2cbe3b66fe20e8ee597cae2add4d1efd7c51bf5cff75fbdbb9d3395d5c"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：同温度速率是否相同",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 137,
+          "speechSha256": "e477324f2e05d3b7f0e7ed9c2d1c1d9eea917215c106e42e5650b91056919279"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：同温度速率是否相同",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 126,
+          "speechSha256": "a973f3ae6efc69042a865d6da64c19d4d614b63b16a8e8145da39a1b709d8553"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "压强公式的三步推导",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 244,
+          "speechSha256": "f86d976ceb720271447faaf1681c43a522ab6f2bc98984ebcac4bb0cc1a28b0c"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：估算分子数密度",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 131,
+          "speechSha256": "77c48c8def82e3ceb9d9918336c0ffe6d1cc76d4bb4cfa68c192aa79fdd75641"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：估算分子数密度",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 109,
+          "speechSha256": "efe2649fca371d11c28c7c92299d686ce78cb3cf32c96461db0a69d2324ad567"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "温度的微观意义",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 241,
+          "speechSha256": "6b9dc67c4b2a1d1b6b80a8b0953a4db418ef511b141ea4b995fbfe46cb0a89ab"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 244,
+          "speechSha256": "0b2557f59c81dcff498145848774d7dadb168f314b1ab3de3bbd8d0b0e3294ff"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "方均根速率计算",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 233,
+          "speechSha256": "b5f8ab87eb677205a8c3588452c0cd3a6960027a8d05610645b4b86a4f46e36f"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：宏观量与微观量",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 134,
+          "speechSha256": "9579ae338bf2a956834c0514ef94e3bed4fd271d01f3c19e86edb0b41f3fe3ab"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：宏观量与微观量",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 108,
+          "speechSha256": "1b6af8ceec5e99f8f7538b09892d33b1171ade71ea89de0ee84ab8d810f65a9b"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "理想气体状态方程连接两种尺度",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 233,
+          "speechSha256": "6af6641e0f6adbd4bce1b1f6b2cf338b83c459c31c7c4f9d7a1a7c9f7ad5499f"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：氮气分子的方均根速率",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 139,
+          "speechSha256": "5c18f390b0eae1a9bc635ae1f9a3be7935c6b6b7ed5a2dcf0b6791d1c6f39208"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 228,
+          "speechSha256": "1e269054bd40905e6b82946d48d49be59310b130fbedfe44e64bd01ab518d566"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 212,
+          "speechSha256": "64187d182960b78d53ea97bedc9a89a72e546251732985b188405b4cbc9f7712"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "氮气方均根速率的量级",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 234,
+          "speechSha256": "1c8ec9792bc8b713a494500a4c2de494c715874d6ec85f5f65f349b30323a6a4"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 219,
+          "speechSha256": "9129ea739526338f71b1b2db439f69a560d9bfb12a4e087d2ead78fb12c10299"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：温度和分子质量同时改变",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 134,
+          "speechSha256": "2ab305a4907011bc777d5ffdef6bb44260c4483f3aed07354434e0340b7f49ed"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：温度和分子质量同时改变",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 100,
+          "speechSha256": "06158fd54acecfbd9acdc477201cd52ab0bfc9f3eb1baf911f58d1ee85b6688a"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "轮胎升温为何压强升高",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 241,
+          "speechSha256": "d815e5db994d27925b6f5735765fdfc4163accc96341db54030dac0f2c373a20"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 134,
+          "speechSha256": "ac88693f07b216486c3aa7b9fcacfdece3e2f1b334b67c170194501dbcd6856e"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 105,
+          "speechSha256": "3674500375bed7c1503e28e319acaf7ba9b30f88b7ef2c57e90d97fbff087bfe"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 230,
+          "speechSha256": "b040e94eac88b49ae0131ade744a6044ead4cd3e5aff9be8945665c07862980a"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 231,
+          "speechSha256": "6474abab7c11b592339d3c034228dc31f17110401ef57b765167ecafa4ccd6d6"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 13,
+      "title": "能量均分定理、理想气体内能与麦克斯韦速率分布",
+      "folder": "13_能量均分定理、理想气体内能与麦克斯韦速率分布",
+      "sourceSha256": "8764afade97cab547c435a63a40c9f2f4a0dad041633b41533d5d2ac9edc0ccc",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 5488,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\13_能量均分定理、理想气体内能与麦克斯韦速率分布\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\13_能量均分定理、理想气体内能与麦克斯韦速率分布\\逐字稿.md",
+      "pdfSha256": "588bbf74ff69dafc443bc701390d0e5ea5d95cd70900e64ebe02640e3eecb0a8",
+      "markdownSha256": "79e005a8e80ea67bafc809bcc9a01d0cc7cb7418c8eb631f895d1017d8d5edb8",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "能量均分定理、理想气体内能与麦克斯韦速率分布",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 230,
+          "speechSha256": "836d3a7f77f2dba6cd5ce98011c67f6430d9163e6481b8b281f84a11d0a3f501"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 234,
+          "speechSha256": "300c18882e6c3d20e97ce2ebfed5f4842d564b3ea30179100eda0cfba878d28a"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "能量均分定理、理想气体内能与麦克斯韦速率分布的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 240,
+          "speechSha256": "647258ae694e0f6a97187047ab0f3ad98d2846e43e15061348cb15f00055dfa4"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "自由度与能量均分",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 237,
+          "speechSha256": "c19ef270b856679289b82bc841e750dbb56d801a31dadd4dcf0c79e517d0c703"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "理想气体的内能与热容",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 237,
+          "speechSha256": "d9ff6da7117ad90e4b7ab20d30600f17027c8199a972f382e567f27192979dbe"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "自由度决定平均能量",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 241,
+          "speechSha256": "366c2e72a59c1f2d6ccc82ad1f60efed511bb66aef8a6597073351cbe25ae1c9"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：所有分子是否同速",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 122,
+          "speechSha256": "0d7aaf64d765fb46ecc143e3811b7beeacf8b48e719039d1cd049fed36c34f9c"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：所有分子是否同速",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 123,
+          "speechSha256": "eaa781f8b84832616d1cd590d33638c29346e3f5efad9990537b33088d52cf06"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "从单分子平均能量到内能",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 238,
+          "speechSha256": "0169b9f9fe8b745271716f643772977ee6d1f5b293e588569211a3ee51e8ab28"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：单原子气体内能",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 121,
+          "speechSha256": "f004066719451a05a2dc343b3c6c6cf17f3f490ccab6918661742e413e491392"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：单原子气体内能",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 112,
+          "speechSha256": "dcc6a10d06393d229997cbcfc5e45133df7769c1a2ec0b730050ed87bedbc1d4"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "麦克斯韦速率分布",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 219,
+          "speechSha256": "26044c92cf6b3cdee09ddf34aaabda6c24ea9c16664f5c7fd3e4deb92766d217"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 224,
+          "speechSha256": "e5a1a07a79cadc7366962261543fc33fa4a7edf574d6176079f1ff8689fe32d8"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "三种统计速率",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 219,
+          "speechSha256": "18cff1f9ac666a49125ae0afd37c7c1b70d8cd9ceb0bbe0fa01c985fdf0707c1"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：读速率分布曲线",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 128,
+          "speechSha256": "ea64956bc908ca244fdf08daf59f81f5fda989fa981718d4c401bae43f7847c2"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：读速率分布曲线",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 118,
+          "speechSha256": "93545eaf30e5ad2e4e86660e091ce9b811cf12ea6bbe11143a19efa9694f1e38"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "概率用曲线下面积表示",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 227,
+          "speechSha256": "8d267d1f7634979ffcd484504a64a445b1a877b3dd9e7ba39a2c8af63c96cdda"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：双原子理想气体的内能变化",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 134,
+          "speechSha256": "352707696475de582827b3138147266df9764547f33691bcc1808264c37647a5"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 218,
+          "speechSha256": "647c9cb04acc2388f54f001b5b252ba578c2ab3e1499c3652262a3411dd60f86"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 209,
+          "speechSha256": "c10822c08363e093d374e1a9a492b8d1b227491e59b01cd1b66491e83c215a48"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "内能变化只看温差",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 239,
+          "speechSha256": "0c3b9164f12456d41e5416db0244e9360250a6e56d04cfc694febf8aa021c78d"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 201,
+          "speechSha256": "7202ed80d051fef7745cf5be416c3218b700b034f322436f0a448c256a425e85"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：同温度比较特征速率",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 126,
+          "speechSha256": "2e77f65e83fe7ddbdabf4a8af959038699f5f91a098c3aca13a95bf3afb6e3eb"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：同温度比较特征速率",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 126,
+          "speechSha256": "f0e6038222adc7518d32a6e1afceb6c9f5ddc6d25a7253adb54a467fbceebf37"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "蒸发来自分布的高速尾部",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 247,
+          "speechSha256": "1f0a7c2ef434e280f195ea4240080587c08e7d0da5c9c33745ef20157cb32cf0"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 129,
+          "speechSha256": "0b3b9d263e25f9c9f7a4150028a6cb87044056b6987dd383092d9bf3f14edf5c"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 120,
+          "speechSha256": "2780f45738de4efbfdb373d5d5e70102c8f2744828c996778da36dbf0f5bfacb"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 230,
+          "speechSha256": "c790b591d0a9f34a2ce24318c9285a8e8444ec62eb033f67fea589dd44ca6a9e"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 239,
+          "speechSha256": "4b118d091b8929227f0d019b15b6a65f1100d4a15a01db244a94664c3963f696"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 14,
+      "title": "热力学第一定律及应用一",
+      "folder": "14_热力学第一定律及应用一",
+      "sourceSha256": "10665a3f95fb8573c5876821e48884f2b0e3c4a2946dfba31fb56b1b95acd2f8",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 5373,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\14_热力学第一定律及应用一\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\14_热力学第一定律及应用一\\逐字稿.md",
+      "pdfSha256": "46fad3ebc84f30d55bfe50d700765631e91adf62af05519f115acb22823f6545",
+      "markdownSha256": "febdf366bd0906b88902b8160c2a9cb5f56ab8601d24883d6f006e32b317a21d",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "热力学第一定律及应用一",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 205,
+          "speechSha256": "c47a2673f7db17cd01d87b82a431c79e62a8725fd048e7450375af0d2fa5678c"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 223,
+          "speechSha256": "ebe41f49c4065043ede7aa644e69beb2903b6074a34d679137ba97a49cc24b61"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "热力学第一定律及应用一的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 229,
+          "speechSha256": "a008f87c62d01021239b414e0929ebe7acb69d1e4166cca4f4dd789fb75e2485"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "状态量与过程量",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 226,
+          "speechSha256": "ecc3a4381cdc9d1bbfdf903b5a6021fe1f8f5b9e0b9dfca14b4f6cc65759a52e"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "热力学第一定律",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 231,
+          "speechSha256": "97cf99104d4223aafd32a98dbd901d6c56d171f87c06bb3b50d1b94e829cde7f"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "先统一第一定律的符号",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 227,
+          "speechSha256": "602b29fc9e27c2f7f13c3a667a71290f169b307f1ed24bf9252cb0e248f29bb5"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：吸热一定升温吗",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 128,
+          "speechSha256": "989fd72ef62f2fb8d3a6a9c5548338b276c9ed30853e718efc3d47533635a398"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：吸热一定升温吗",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 119,
+          "speechSha256": "d1b661b6673808b9e6c56faea4ed819753daab9e27f9c63c3e482de3b72e85f0"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "准静态体积功与p—V面积",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 221,
+          "speechSha256": "de433e6473998368f63d7ac689ea7055066ce76892f14a9ae2fe81b6b8bcca6e"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：等体升温",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 121,
+          "speechSha256": "7f9aad7fef2c5c7957a0e25eaeb896c70e205a1365a0e59953fe69877b126ed7"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：等体升温",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 109,
+          "speechSha256": "769a0cc7a929c4b15a9a7901f902c7898601bd22fbad11cc50064003d7a38bc3"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "准静态过程的体积功",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 220,
+          "speechSha256": "83aa447a7e9b38954f5c50cfb988e71f73ae6a99d8ee695a255162786425c722"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 229,
+          "speechSha256": "c66736e2a6be7b2aea750506899808c33b730cf84dea29119d27d81b6512cfb6"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "等体与等压过程",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 219,
+          "speechSha256": "d9bc80b5200c87bc08c93b0ad31c944d07114f1147cf6fd29e8d8565a31727db"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：路径决定哪些量",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 127,
+          "speechSha256": "ad3f41c4e23b77ed775f386636eec2423b6d46f5c6a98d11b5d11bc1534cabe9"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：路径决定哪些量",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 123,
+          "speechSha256": "e72cb7e76492b8b41e9d37ab2c5aa00c2274db4f5c5ff2aa9a47146a8444d8bb"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "等压过程的能量分配",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 239,
+          "speechSha256": "2f68311274534a2ce6664fff433b7495a66a52f83ceabae70169e7d0aea9be5a"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：单原子气体等压加热",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 127,
+          "speechSha256": "9e3901ea6ae7b8ba5e35a989ebea9a4b3edc942684c1c13202c9bbc780c2b792"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 216,
+          "speechSha256": "e55e1a160742f4bd301090c162dcdde8ef95e2d4a426c56c5551d886bf96646d"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 200,
+          "speechSha256": "3a31b33e5b152120a14263b436e96a385c40ab888629c9f949fef81ee3cc8b35"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "用能量账本复核例题",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 229,
+          "speechSha256": "1c5f310cdc3cf3627d0d77602a0b03da698f716bac251712d7d1974c7ccf78ad"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 214,
+          "speechSha256": "13eb2fe4dc3f0963fee6c5c559ed31c6c83048658f9c5411282061e5be3586a8"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：等压降温",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 124,
+          "speechSha256": "bcdcb120b3d990ab88cfafb9640f55e25877fdd9f6746a3cd222f2eba77b107f"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：等压降温",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 130,
+          "speechSha256": "1edde39711595677aa6788ce98895352bffa869edafc34ce67af038a7b96076f"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "活塞模型帮助判断功的方向",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 236,
+          "speechSha256": "f3ea3e390d08e9c89f73b0175bd87363e6e58d947223f2571fb3fa97e6758d7b"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 129,
+          "speechSha256": "392ed976b561800444a82a3630035401cfce6af1811f8ab51dc4d46e908f5417"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 115,
+          "speechSha256": "0409ec12ffbccfad6691cdaff67ba577980ca6246663693b25372c04cc37f31f"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 220,
+          "speechSha256": "f6af9d0e37496aa2acc05bf792509a3c1f6897322bfc0040301fdeecc53a51ec"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 237,
+          "speechSha256": "787a3068d9130b1b0e85c5d5a0242daad4497e8d3633a5a32f1b5419f3b2a40e"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 15,
+      "title": "热力学第一定律及应用二",
+      "folder": "15_热力学第一定律及应用二",
+      "sourceSha256": "afc0194de073415b6878530cd88e7bb8771f23ef27b1df2dd04336ca4a0e7f0b",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 5304,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\15_热力学第一定律及应用二\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\15_热力学第一定律及应用二\\逐字稿.md",
+      "pdfSha256": "8205f041d1cfa274e79c5e26603561df1bf580a9d229a261613d66ee7c465317",
+      "markdownSha256": "3e3bb71519c83acb672bc62594de826835cb22693eba30a2dd8d1cd8246b2d95",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "热力学第一定律及应用二",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 215,
+          "speechSha256": "e0875dbb9fa3edb5bbfc2515456baf138cd76ee08d4ce26eac12a91da8e7c1a1"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 223,
+          "speechSha256": "ed8e3f34dd2d7aed5ecb31955e626a34f70612b045316d753fdc161e28eaa60d"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "热力学第一定律及应用二的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 221,
+          "speechSha256": "8b6f44047c8edc07ae4689bb76460bf0f94a8a44d9c827ed6e97022d311b8061"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "理想气体可逆等温过程",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 217,
+          "speechSha256": "177e789c7c09d4e07d839ba7fcd61c3ca0c2b937720cc1b33d5d4ba6b4ac0da1"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "理想气体可逆绝热过程",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 218,
+          "speechSha256": "665ae29b60e70d9ffeaf9f1c19ef2f2c75905018e77c073f34c30e0cf3010ce3"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "同一起点的等温线与绝热线",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 222,
+          "speechSha256": "fcc8f303192aa949324c767ad0efac9970f5d5d6025a53dfd10a0356d5146f9a"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：绝热膨胀的内能与温度变化",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 119,
+          "speechSha256": "c1b703d590389b077af6ea17c381da63c61ed11d0d8462368124039ec9cd870b"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：绝热膨胀的内能与温度变化",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 120,
+          "speechSha256": "c8adcca9aa9439c6ac0cd6e14265b754f2d5fd1dadfd095001f419f14ee36c66"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "泊松方程的推导主线",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 233,
+          "speechSha256": "f867ed08b23ca49f192ac0431775e496b98b78d22830b0a1af3b8b673b4ce033"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：绝热膨胀温度比",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 122,
+          "speechSha256": "ec56e28378ee491f316e0f8795c473ad6685376198d696d1819c4bb9936cd615"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：绝热膨胀温度比",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 119,
+          "speechSha256": "b61b001d6111b50316e62ac3035d7e1d2f2d2490d483cdca6e8b62bf752e0475"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "绝热过程的功",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 222,
+          "speechSha256": "727b0ce50db89088dc9e02977e92c1245e5a957673da23a31c8db1ac842d6fd8"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 222,
+          "speechSha256": "723479887cd32d8dea94f3e762d149e6bce31dfb2c544aef925c67875cb4043c"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "可逆等温与绝热过程比较",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 225,
+          "speechSha256": "d7a0e0927e20c11f8bb7f4c09a9fa5a60996f298a3c69728bb61e6d9c1c03c2b"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：选对过程方程",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 122,
+          "speechSha256": "acd93b0308e3e4f16ba901a9439e81f46d11df429e4ef25201c4365c9465cb5b"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：选对过程方程",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 116,
+          "speechSha256": "41455427ee1f77b60458bf3585d8a1c31ccfa102da642277be1626ca49fc76d4"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "快速压缩可近似绝热",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 240,
+          "speechSha256": "439289df003ab53fbf9f6109ed59f37e6feed9d93d218bf6f7f54d7f9c65d6b3"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：可逆等温膨胀",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 117,
+          "speechSha256": "5589d373b8a22a5f4fbf227af1b0a9488a7a876bdbc1df44f919e6d69c556c97"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 217,
+          "speechSha256": "a443d64575f04f9a8d3e29c1427f120954b8186a1f779f6131a41f73f3b3c200"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 206,
+          "speechSha256": "5dde14eb7d0214c65726be2cdea32f35a0416292b9e21ba21c9c318f6ff6b810"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "等温膨胀例题的三项结论",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 220,
+          "speechSha256": "03857aafd384f5fcf7e15c8f5cda276860f8a7536aabe84f7c579d6eb8901a14"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 199,
+          "speechSha256": "1e06db54863b05a9ea00848327315fa53664ef2429a15a1bfd61ca0666abaa75"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：理想气体自由膨胀",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 127,
+          "speechSha256": "2e45c7d29e452b3ecf62479e21d6e5f82270bb4845e512264b2cc31e87b120ed"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：理想气体自由膨胀",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 111,
+          "speechSha256": "ab3c4109fd05ad290bc3ede99135b0e2bf316693b19fd0a4eff461d22a5a169e"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "大气上升与绝热降温",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 231,
+          "speechSha256": "0012b82f184d282ff93bc9d7bed716d14617af74c3dc6031b856da5372f1d186"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 124,
+          "speechSha256": "e773580a7b73e9d3e91b040fe00d7cde099f381b38fa88d1776ffbae8f3b082a"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 114,
+          "speechSha256": "5c79f947a0f771c50c690da7681b71f56dfeb1d7c1ffc27e6984abafb9a7c66f"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 225,
+          "speechSha256": "da7047726147e92f8721b12e54c6e7a7928c206fff7b7cc23d9c34bced1a3417"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 237,
+          "speechSha256": "34fe229fd2fdca67067ea4cca49a8725219580cd3806d028aa8b9faece949eb3"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 16,
+      "title": "循环过程与卡诺循环",
+      "folder": "16_循环过程与卡诺循环",
+      "sourceSha256": "76733915712611151a622ed5b8a438e054b6ac60851644c8ce0da9ce3ba905a4",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 5350,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\16_循环过程与卡诺循环\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\16_循环过程与卡诺循环\\逐字稿.md",
+      "pdfSha256": "54eecf00860e3fbf321d09a9c6f86fa39c6f7f8ffbe9c9d9f39bce8b335f57e0",
+      "markdownSha256": "e8102398f14e52fb974553a4fc9bccb863ce7b2bfdfc9d8001be3dae42b8eea0",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "循环过程与卡诺循环",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 207,
+          "speechSha256": "badbd5522eb0d0c0eb80c76cdec5c25678cea05cb047528e2cd03a0005fecbda"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 204,
+          "speechSha256": "0a9d026a3ac30a7b004ccdb02f12df13cf229d35c20060fe71edba2b76fe0ce2"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "循环过程与卡诺循环的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 222,
+          "speechSha256": "7d3097ec237b9063220c4523c246ccb32cc2a919ba3ecb3c8ccf6c7315d96537"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "循环过程的能量关系",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 207,
+          "speechSha256": "36cbff951533b2bee38acb6d37239b9c93ff9fb35f1c549767cd9060a55862a9"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "热机效率",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 217,
+          "speechSha256": "facfe9c95df85f4cdeac2e6b746064edd50204a1c28ca572e629e35686728809"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "循环方向决定净功符号",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 223,
+          "speechSha256": "ca3e6ea83926699a84df2edc9f8714be9e5a2899ad2264b9e2feaa5dcbcdeb7e"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：逆循环能做什么",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 129,
+          "speechSha256": "c775a60fc4f126bf4569d5ca44e28fa3d4d84d742f4c2463eaed3bfcdfd31e2b"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：逆循环能做什么",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 119,
+          "speechSha256": "4115190e9ab6f296a3e5c0e691294968ee6585216a3da7dda1c44b809e981662"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "卡诺效率只由温度决定",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 250,
+          "speechSha256": "530ad94bcf98db58a98691fe2ec8cb5afccd286ac2f98d58e5d11d6dabd5b937"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：先做能量账本",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 124,
+          "speechSha256": "387fc444ab6541786d66731c924a6a38451314b9c6f664ae6a177335a46bf784"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：先做能量账本",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 106,
+          "speechSha256": "3433aed8e954b19f6ca425aaf474a6736cc7042eaf5749476311fa9d0391d89f"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "卡诺循环与卡诺效率",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 222,
+          "speechSha256": "008617406f59bf346de6e834bb8c153a3da9f79bbb7857d0adbcf551bb3e871d"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 216,
+          "speechSha256": "48433d5ac83a2308678decf4cfa69391cad838694c89865db36a23331226e020"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "循环题的求解顺序",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 204,
+          "speechSha256": "c125d35889a34c4ed2924500ed7d96675dc6fa7c7d59e6999e4e8c359ba1434d"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：卡诺极限",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 121,
+          "speechSha256": "452572af908e056ae52e5f88817e1e138173024d8df2712e39d304ef91799662"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：卡诺极限",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 114,
+          "speechSha256": "d6c6ac9d293d3636c6d5cfe3c187c9975613465729343156dfcbfb67e482716d"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "制冷系数衡量搬热能力",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 231,
+          "speechSha256": "59d1e30deb7b4cda8df3ce15d01418f014ad8ba5a24756157d377d22309bc91c"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：热机效率与卡诺上限",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 135,
+          "speechSha256": "211ce37aad21d25a4bc17c851fbcd96b95f5ad8c7e01f9bf242afe2500f1d97f"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 224,
+          "speechSha256": "e3364a256188cad55ef060f4d077dd8845e0c37f283aa681eba4e60bd37b69b4"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 200,
+          "speechSha256": "00a0d404f14885972f37e407c90da7fc1294a04383217219ad73217399603e57"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "实际效率等于卡诺值意味着什么",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 234,
+          "speechSha256": "421fc59bc48963bd084a1fcc76942b61673abeda308640f2f03a029da79b8134"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 215,
+          "speechSha256": "dade20e52023d6cac1912469f74b097b73a6c15d22f28351813ba4033e7d01db"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：求最大可能做功",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 133,
+          "speechSha256": "6245fc95ce794f4623b33b31f6d8b870aaa57566501aa1685af4573f0039ab47"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：求最大可能做功",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 116,
+          "speechSha256": "f008febbd92037aa4bef63ef1826af2469bc52ff6a0eb78f305bae12f3b82c82"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "提高发动机效率的现实约束",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 243,
+          "speechSha256": "f841b14ab6062f3f3d210e6a817db0caf0d3ccf4f358f3807b80c2cfb1ebc603"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 127,
+          "speechSha256": "24ad1771248065bf7c06d91e6cd2dd55e4410ad9d0c44fb558e3eeeb31d0a8d2"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 112,
+          "speechSha256": "595dea996f88e31cda62229f0dd5794c7a9520b9e16b91a054fd1a4cb6bce66a"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 256,
+          "speechSha256": "27dee18d643a6fbc84ea1536632f595cabea68fc2df383eb94070cdd4194d183"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 239,
+          "speechSha256": "dc0ea28f9923d49fc938bd5fb5776e6b1861dda74771cbb9adc33ae17caace6c"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1549 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-09-19T14:09:59.266Z",
+  "artifactCount": 32,
+  "pairCount": 32,
+  "courses": [
+    {
+      "course": "大学物理1",
+      "lessonCount": 16,
+      "source": "tmp/lesson_data/course1.json"
+    },
+    {
+      "course": "大学物理2",
+      "lessonCount": 16,
+      "source": "tmp/lesson_data/course2.json"
+    }
+  ],
+  "format": {
+    "markdownEncoding": "UTF-8",
+    "slidesPerLesson": 10,
+    "pdfPageSizePt": {
+      "width": 960,
+      "height": 540
+    },
+    "aspectRatio": "16:9"
+  },
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "week": "第十二周",
+      "chapter": "绪论；第一章；1.1 质点运动的描述之一",
+      "title": "绪论与质点运动描述基础",
+      "directory": "大学物理1/01_绪论与质点运动描述基础",
+      "markdown": "大学物理1/01_绪论与质点运动描述基础/lesson.md",
+      "pdf": "大学物理1/01_绪论与质点运动描述基础/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "ced9feb1fde2e4b33a9a6b2a8595ec59bed2dc486576a66e0a3364363f4734a1",
+        "pdf": "4bae73a80b58a02f4fdcb9707974fb90a9c259a24b0cbedbac3518ada9e8d488"
+      },
+      "bytes": {
+        "markdown": 3154,
+        "pdf": 496419
+      },
+      "formulas": [
+        {
+          "hash": "85e434ff93c6",
+          "status": "svg"
+        },
+        {
+          "hash": "80aa967603e8",
+          "status": "svg"
+        },
+        {
+          "hash": "3ece550e999b",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/01_绪论与质点运动描述基础/p01.png",
+        "大学物理1/01_绪论与质点运动描述基础/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 2,
+      "week": "第十二周",
+      "chapter": "1.1 质点运动的描述之一（续）",
+      "title": "位移、速度、加速度与质点运动描述",
+      "directory": "大学物理1/02_位移、速度、加速度与质点运动描述",
+      "markdown": "大学物理1/02_位移、速度、加速度与质点运动描述/lesson.md",
+      "pdf": "大学物理1/02_位移、速度、加速度与质点运动描述/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "c0c0aef524279668d226ba84fb55369a5fe84170c9100fcee4befcbbf50c1542",
+        "pdf": "4e1a721c9b7461a9edbe000881ad06ebb350c92a614f4388cc59756ecd7582fa"
+      },
+      "bytes": {
+        "markdown": 3301,
+        "pdf": 481718
+      },
+      "formulas": [
+        {
+          "hash": "673dcb66a3e1",
+          "status": "svg"
+        },
+        {
+          "hash": "e755a6ebb740",
+          "status": "svg"
+        },
+        {
+          "hash": "3ed418bd2a8f",
+          "status": "svg"
+        },
+        {
+          "hash": "23fc28b3df86",
+          "status": "svg"
+        },
+        {
+          "hash": "b46bc2d9d012",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/02_位移、速度、加速度与质点运动描述/p01.png",
+        "大学物理1/02_位移、速度、加速度与质点运动描述/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 3,
+      "week": "第十三周",
+      "chapter": "1.2 质点运动的描述之二；第二章；2.1 牛顿运动定律",
+      "title": "质点运动描述进阶与牛顿运动定律",
+      "directory": "大学物理1/03_质点运动描述进阶与牛顿运动定律",
+      "markdown": "大学物理1/03_质点运动描述进阶与牛顿运动定律/lesson.md",
+      "pdf": "大学物理1/03_质点运动描述进阶与牛顿运动定律/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "87b5c5a1b4b11b1f35ce4bab7bceb3d20e375e97a0a2a025a0870366acbcabe5",
+        "pdf": "14caa6d1aabd004e52a8e65bc2895e824ccfb643c136151947c6ebb04799c92d"
+      },
+      "bytes": {
+        "markdown": 3285,
+        "pdf": 525079
+      },
+      "formulas": [
+        {
+          "hash": "f54f4f60759e",
+          "status": "svg"
+        },
+        {
+          "hash": "a0da5046c06a",
+          "status": "svg"
+        },
+        {
+          "hash": "3fa8c0b4b33f",
+          "status": "svg"
+        },
+        {
+          "hash": "e0374ad7791c",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/03_质点运动描述进阶与牛顿运动定律/p01.png",
+        "大学物理1/03_质点运动描述进阶与牛顿运动定律/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "week": "第十三周",
+      "chapter": "2.2 动量定理和动量守恒定律",
+      "title": "动量定理与动量守恒定律",
+      "directory": "大学物理1/04_动量定理与动量守恒定律",
+      "markdown": "大学物理1/04_动量定理与动量守恒定律/lesson.md",
+      "pdf": "大学物理1/04_动量定理与动量守恒定律/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "cce47d4e3e8a7f771a53e7f96fd89130b995c7c7aa1ba8f5628966286721394c",
+        "pdf": "f47f326264a134362b499a8f340ce6c3cbffe3b9567f7a0da2385e5c4c4708b2"
+      },
+      "bytes": {
+        "markdown": 3338,
+        "pdf": 491004
+      },
+      "formulas": [
+        {
+          "hash": "abe07140eea7",
+          "status": "svg"
+        },
+        {
+          "hash": "3e18900312e1",
+          "status": "svg"
+        },
+        {
+          "hash": "2964e688e2b0",
+          "status": "svg"
+        },
+        {
+          "hash": "8d60df720733",
+          "status": "svg"
+        },
+        {
+          "hash": "7ce08e9fe951",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/04_动量定理与动量守恒定律/p01.png",
+        "大学物理1/04_动量定理与动量守恒定律/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 5,
+      "week": "第十四周",
+      "chapter": "2.3 功 动能定理；2.4 功能原理 机械能守恒定律",
+      "title": "功、动能定理、功能原理与机械能守恒",
+      "directory": "大学物理1/05_功、动能定理、功能原理与机械能守恒",
+      "markdown": "大学物理1/05_功、动能定理、功能原理与机械能守恒/lesson.md",
+      "pdf": "大学物理1/05_功、动能定理、功能原理与机械能守恒/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "f9673ef206e133d9dcc6879dfddf92caaed03d9948bf5375e58561b784a9cfd7",
+        "pdf": "db91f86ab2153bc7e4bf9b6669109568c81b7aee7b99558f78e97dda01ebcc05"
+      },
+      "bytes": {
+        "markdown": 3379,
+        "pdf": 503277
+      },
+      "formulas": [
+        {
+          "hash": "1f8e98c0d319",
+          "status": "svg"
+        },
+        {
+          "hash": "202d044b95ae",
+          "status": "svg"
+        },
+        {
+          "hash": "575f2cbc2cc3",
+          "status": "svg"
+        },
+        {
+          "hash": "7bbb6a0e1e52",
+          "status": "svg"
+        },
+        {
+          "hash": "954ef3686491",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/05_功、动能定理、功能原理与机械能守恒/p01.png",
+        "大学物理1/05_功、动能定理、功能原理与机械能守恒/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 6,
+      "week": "第十四周",
+      "chapter": "第三章；3.1 刚体定轴的动能定理和转动定律",
+      "title": "刚体定轴转动的动能定理与转动定律",
+      "directory": "大学物理1/06_刚体定轴转动的动能定理与转动定律",
+      "markdown": "大学物理1/06_刚体定轴转动的动能定理与转动定律/lesson.md",
+      "pdf": "大学物理1/06_刚体定轴转动的动能定理与转动定律/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "36b9cfa930e0e3aa3f8b3527aabd204d14363fd05a620306d529fb2a151daf25",
+        "pdf": "66b96cae4db15fafef73b65d7083fd80d0e0ece742a45ed99a1c23935e4ba243"
+      },
+      "bytes": {
+        "markdown": 3455,
+        "pdf": 482991
+      },
+      "formulas": [
+        {
+          "hash": "608245876103",
+          "status": "svg"
+        },
+        {
+          "hash": "cab6105cfb26",
+          "status": "svg"
+        },
+        {
+          "hash": "2a58cee59dc3",
+          "status": "svg"
+        },
+        {
+          "hash": "f507b496e27f",
+          "status": "svg"
+        },
+        {
+          "hash": "8024ef7ef78c",
+          "status": "svg"
+        },
+        {
+          "hash": "195d334dd29d",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/06_刚体定轴转动的动能定理与转动定律/p01.png",
+        "大学物理1/06_刚体定轴转动的动能定理与转动定律/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 7,
+      "week": "第十五周",
+      "chapter": "3.2 定轴转动的角动量定理（前半部分）",
+      "title": "定轴转动的角动量定理",
+      "directory": "大学物理1/07_定轴转动的角动量定理",
+      "markdown": "大学物理1/07_定轴转动的角动量定理/lesson.md",
+      "pdf": "大学物理1/07_定轴转动的角动量定理/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "9c69a44b8269c0da8361dd71c86bcb646cc64a2d3550409d23d7cc2d64e803b8",
+        "pdf": "62a21c1eb21419cba75d7166c5a85386383f3c624576e0d233fdd958cef5963d"
+      },
+      "bytes": {
+        "markdown": 3287,
+        "pdf": 458721
+      },
+      "formulas": [
+        {
+          "hash": "2890f421f280",
+          "status": "svg"
+        },
+        {
+          "hash": "5cfed30725ad",
+          "status": "svg"
+        },
+        {
+          "hash": "b1d1664312a7",
+          "status": "svg"
+        },
+        {
+          "hash": "39646b1b9231",
+          "status": "svg"
+        },
+        {
+          "hash": "c2082e88579b",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/07_定轴转动的角动量定理/p01.png",
+        "大学物理1/07_定轴转动的角动量定理/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 8,
+      "week": "第十五周",
+      "chapter": "3.2 定轴转动的角动量守恒定律（后半部分）",
+      "title": "角动量守恒定律及应用",
+      "directory": "大学物理1/08_角动量守恒定律及应用",
+      "markdown": "大学物理1/08_角动量守恒定律及应用/lesson.md",
+      "pdf": "大学物理1/08_角动量守恒定律及应用/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "b668d795e729054011d4b06db8ebd86ed0e998396af3e8d300776201cfc9d8d6",
+        "pdf": "feecc4bf2f80b16c05dd15acb70e3cca6b4393fcae21272fe460f099d30ac5f2"
+      },
+      "bytes": {
+        "markdown": 3375,
+        "pdf": 476057
+      },
+      "formulas": [
+        {
+          "hash": "e2f7f5cf16a6",
+          "status": "svg"
+        },
+        {
+          "hash": "cdeb3b721e02",
+          "status": "svg"
+        },
+        {
+          "hash": "d029cba0b851",
+          "status": "svg"
+        },
+        {
+          "hash": "c4d21876691a",
+          "status": "svg"
+        },
+        {
+          "hash": "dbd66d2727dd",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/08_角动量守恒定律及应用/p01.png",
+        "大学物理1/08_角动量守恒定律及应用/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 9,
+      "week": "第十六周",
+      "chapter": "第六章；6.1 电场强度",
+      "title": "静电场与电场强度",
+      "directory": "大学物理1/09_静电场与电场强度",
+      "markdown": "大学物理1/09_静电场与电场强度/lesson.md",
+      "pdf": "大学物理1/09_静电场与电场强度/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "1690ce04751b9034566f7421d27b5ed6e311e08ca16cf30500fc4aa05ebec262",
+        "pdf": "5c25014412ef35f4c8d32f8cba9894d59d1dea3a6e79ee4769a8d4635b339169"
+      },
+      "bytes": {
+        "markdown": 3470,
+        "pdf": 486641
+      },
+      "formulas": [
+        {
+          "hash": "7a71a91299d5",
+          "status": "svg"
+        },
+        {
+          "hash": "dcb3de3d95c7",
+          "status": "svg"
+        },
+        {
+          "hash": "f4efb564a1a7",
+          "status": "svg"
+        },
+        {
+          "hash": "be82097b4602",
+          "status": "svg"
+        },
+        {
+          "hash": "57573d88f236",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/09_静电场与电场强度/p01.png",
+        "大学物理1/09_静电场与电场强度/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 10,
+      "week": "第十六周",
+      "chapter": "6.2 高斯定理",
+      "title": "高斯定理及其应用",
+      "directory": "大学物理1/10_高斯定理及其应用",
+      "markdown": "大学物理1/10_高斯定理及其应用/lesson.md",
+      "pdf": "大学物理1/10_高斯定理及其应用/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "f6460c0c738d3561dde4dad1940c3ab124dcc4004150c612522fd8c4cbc038c3",
+        "pdf": "13b79f629f0d3a67c320ba1c1f0598152561732b08d7411501dcdac53164c981"
+      },
+      "bytes": {
+        "markdown": 3475,
+        "pdf": 496700
+      },
+      "formulas": [
+        {
+          "hash": "18d840aee0df",
+          "status": "svg"
+        },
+        {
+          "hash": "030a38229740",
+          "status": "svg"
+        },
+        {
+          "hash": "0342042456c0",
+          "status": "svg"
+        },
+        {
+          "hash": "ed9384097b0c",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/10_高斯定理及其应用/p01.png",
+        "大学物理1/10_高斯定理及其应用/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 11,
+      "week": "第十七周",
+      "chapter": "6.3 电势",
+      "title": "电势与电势能",
+      "directory": "大学物理1/11_电势与电势能",
+      "markdown": "大学物理1/11_电势与电势能/lesson.md",
+      "pdf": "大学物理1/11_电势与电势能/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "98e9a8f079f7661ed10bbc4f432c02d35b7fbc7df1eec0e21cb7d4026d9c87fe",
+        "pdf": "f3ab254e7e79794158f671de3aab609294ae654a61de74a4a5a860ba738d9d46"
+      },
+      "bytes": {
+        "markdown": 3372,
+        "pdf": 460682
+      },
+      "formulas": [
+        {
+          "hash": "2fc6642459e8",
+          "status": "svg"
+        },
+        {
+          "hash": "bf72894fa29c",
+          "status": "svg"
+        },
+        {
+          "hash": "e1ec7592d9aa",
+          "status": "svg"
+        },
+        {
+          "hash": "1cc3576ded5e",
+          "status": "svg"
+        },
+        {
+          "hash": "add8fa8e87b7",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/11_电势与电势能/p01.png",
+        "大学物理1/11_电势与电势能/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 12,
+      "week": "第十七周",
+      "chapter": "第七章；7.1 磁感应强度 磁场的高斯定理",
+      "title": "磁感应强度与磁场的高斯定理",
+      "directory": "大学物理1/12_磁感应强度与磁场的高斯定理",
+      "markdown": "大学物理1/12_磁感应强度与磁场的高斯定理/lesson.md",
+      "pdf": "大学物理1/12_磁感应强度与磁场的高斯定理/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "82b67069ca2ef3d01333f23713bac277deff3a09d54bb0682dad17c8a16fbea5",
+        "pdf": "4e4f119fcaf6c4733b41eb7cb16ee978e65f2cd96579c0e1e4341f35173570a7"
+      },
+      "bytes": {
+        "markdown": 3411,
+        "pdf": 536714
+      },
+      "formulas": [
+        {
+          "hash": "816412c4cb46",
+          "status": "svg"
+        },
+        {
+          "hash": "858bf984ee9b",
+          "status": "svg"
+        },
+        {
+          "hash": "81a316945da2",
+          "status": "svg"
+        },
+        {
+          "hash": "d4f47b40ab54",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/12_磁感应强度与磁场的高斯定理/p01.png",
+        "大学物理1/12_磁感应强度与磁场的高斯定理/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 13,
+      "week": "第十八周",
+      "chapter": "7.2 安培定律；7.3 毕奥—萨伐尔定律",
+      "title": "安培定律与毕奥—萨伐尔定律",
+      "directory": "大学物理1/13_安培定律与毕奥—萨伐尔定律",
+      "markdown": "大学物理1/13_安培定律与毕奥—萨伐尔定律/lesson.md",
+      "pdf": "大学物理1/13_安培定律与毕奥—萨伐尔定律/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "5962e226a6c94e27f27be5111f4cf0c020fd5d0cd5326201e8a8530f10150964",
+        "pdf": "c398f51e6af308330f3c1758fabd94b836ffbcb995006e3076c3707afb2637bb"
+      },
+      "bytes": {
+        "markdown": 3467,
+        "pdf": 465799
+      },
+      "formulas": [
+        {
+          "hash": "3d8981b9455e",
+          "status": "svg"
+        },
+        {
+          "hash": "79cd017a5bc5",
+          "status": "svg"
+        },
+        {
+          "hash": "f1ccf32baffc",
+          "status": "svg"
+        },
+        {
+          "hash": "d5d2d4a0710f",
+          "status": "svg"
+        },
+        {
+          "hash": "b056223d305a",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/13_安培定律与毕奥—萨伐尔定律/p01.png",
+        "大学物理1/13_安培定律与毕奥—萨伐尔定律/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 14,
+      "week": "第十八周",
+      "chapter": "7.4 安培环路定理",
+      "title": "安培环路定理及其应用",
+      "directory": "大学物理1/14_安培环路定理及其应用",
+      "markdown": "大学物理1/14_安培环路定理及其应用/lesson.md",
+      "pdf": "大学物理1/14_安培环路定理及其应用/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "d2532ab2437b4a0fca96fc1920ba226b8ebd1d1203c317c7af0ff94e98e2c621",
+        "pdf": "e1c5624153b9dd27ab7cc6efe1582e53168a4562d3a760b7b8b0052b47f2947e"
+      },
+      "bytes": {
+        "markdown": 3425,
+        "pdf": 513295
+      },
+      "formulas": [
+        {
+          "hash": "ff6ce44c72d9",
+          "status": "svg"
+        },
+        {
+          "hash": "832b96843f5c",
+          "status": "svg"
+        },
+        {
+          "hash": "102290b690f2",
+          "status": "svg"
+        },
+        {
+          "hash": "e069a6c3b3b6",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/14_安培环路定理及其应用/p01.png",
+        "大学物理1/14_安培环路定理及其应用/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 15,
+      "week": "第十九周",
+      "chapter": "第八章；8.1 电磁感应的基本定律；8.2 动生电动势（前半部分）",
+      "title": "电磁感应基本定律与动生电动势",
+      "directory": "大学物理1/15_电磁感应基本定律与动生电动势",
+      "markdown": "大学物理1/15_电磁感应基本定律与动生电动势/lesson.md",
+      "pdf": "大学物理1/15_电磁感应基本定律与动生电动势/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "dc420b5b1a69ffd71d1a7c336f207840ac247e9fc0186495078f68185edb026b",
+        "pdf": "68914e2f643b94c518191bf46446a4c6f3bb12beaeeea1fd89b3943dc4e565b7"
+      },
+      "bytes": {
+        "markdown": 3664,
+        "pdf": 512909
+      },
+      "formulas": [
+        {
+          "hash": "bbcb8a6cff6f",
+          "status": "svg"
+        },
+        {
+          "hash": "ac7d93900ee1",
+          "status": "svg"
+        },
+        {
+          "hash": "c6cddd4a44d4",
+          "status": "svg"
+        },
+        {
+          "hash": "0818e83ed6d8",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/15_电磁感应基本定律与动生电动势/p01.png",
+        "大学物理1/15_电磁感应基本定律与动生电动势/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 16,
+      "week": "第十九周",
+      "chapter": "8.2 感生电动势（后半部分）；8.3 自感 磁场的能量",
+      "title": "感生电动势、自感与磁场能量",
+      "directory": "大学物理1/16_感生电动势、自感与磁场能量",
+      "markdown": "大学物理1/16_感生电动势、自感与磁场能量/lesson.md",
+      "pdf": "大学物理1/16_感生电动势、自感与磁场能量/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "964fda925da41efeef080d7dd473138bcfc90c27b87a72f232d706232b262601",
+        "pdf": "149aa51cea8a46dbec7cbe57a0322f5de76a33f85c27b3f98f2b1fc261ba6faf"
+      },
+      "bytes": {
+        "markdown": 3635,
+        "pdf": 501669
+      },
+      "formulas": [
+        {
+          "hash": "0c6684f2e47d",
+          "status": "svg"
+        },
+        {
+          "hash": "a081f40fafd9",
+          "status": "svg"
+        },
+        {
+          "hash": "3f0aa817bd9b",
+          "status": "svg"
+        },
+        {
+          "hash": "8ac3dbb13d42",
+          "status": "svg"
+        },
+        {
+          "hash": "81580282a31d",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/16_感生电动势、自感与磁场能量/p01.png",
+        "大学物理1/16_感生电动势、自感与磁场能量/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 1,
+      "week": "第一周",
+      "chapter": "第九章；9.1；9.2",
+      "title": "简谐振动的规律与描述",
+      "directory": "大学物理2/01_简谐振动的规律与描述",
+      "markdown": "大学物理2/01_简谐振动的规律与描述/lesson.md",
+      "pdf": "大学物理2/01_简谐振动的规律与描述/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "063e1c064ab66f7d01432550da66ba177333f68bc5d5db83189e34e8d2b9d948",
+        "pdf": "efea49df46abb7d8dec8c2f849f5262fc2e8a0927465fe79ce0349a2e053ebe9"
+      },
+      "bytes": {
+        "markdown": 3585,
+        "pdf": 505458
+      },
+      "formulas": [
+        {
+          "hash": "a7c0f3d7ee6f",
+          "status": "svg"
+        },
+        {
+          "hash": "157e38d42554",
+          "status": "svg"
+        },
+        {
+          "hash": "b99e2c8a12c8",
+          "status": "svg"
+        },
+        {
+          "hash": "ab05c4bc0b31",
+          "status": "svg"
+        },
+        {
+          "hash": "b5451f6e7049",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/01_简谐振动的规律与描述/p01.png",
+        "大学物理2/01_简谐振动的规律与描述/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 2,
+      "week": "第一周",
+      "chapter": "第九章；9.3",
+      "title": "简谐振动的合成",
+      "directory": "大学物理2/02_简谐振动的合成",
+      "markdown": "大学物理2/02_简谐振动的合成/lesson.md",
+      "pdf": "大学物理2/02_简谐振动的合成/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "97b5c98525c41fb21e1c46b45a47f71a3448092286cd5c729d4f32091433fcd6",
+        "pdf": "fd41d2afc6455e1a3276416e719a620f1df324722d836da88768e489a9235d15"
+      },
+      "bytes": {
+        "markdown": 3393,
+        "pdf": 447590
+      },
+      "formulas": [
+        {
+          "hash": "bcffb52f189e",
+          "status": "svg"
+        },
+        {
+          "hash": "b483743c14a5",
+          "status": "svg"
+        },
+        {
+          "hash": "c8cc33348693",
+          "status": "svg"
+        },
+        {
+          "hash": "9e32e3f7073e",
+          "status": "svg"
+        },
+        {
+          "hash": "80577166d874",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/02_简谐振动的合成/p01.png",
+        "大学物理2/02_简谐振动的合成/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 3,
+      "week": "第二周",
+      "chapter": "第十章；10.1；10.2",
+      "title": "波动的基本概念与平面简谐波波函数",
+      "directory": "大学物理2/03_波动的基本概念与平面简谐波波函数",
+      "markdown": "大学物理2/03_波动的基本概念与平面简谐波波函数/lesson.md",
+      "pdf": "大学物理2/03_波动的基本概念与平面简谐波波函数/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "68c50bb87b40a1e353de1618df9f427e292fadbdcea3657780b84841d4840d55",
+        "pdf": "f33937e8ad42ce9a07c7fd0f445cd308dd17543ca5e19704be5f8583fcfffbdb"
+      },
+      "bytes": {
+        "markdown": 3509,
+        "pdf": 526450
+      },
+      "formulas": [
+        {
+          "hash": "d5023b158601",
+          "status": "svg"
+        },
+        {
+          "hash": "1000352a2507",
+          "status": "svg"
+        },
+        {
+          "hash": "ddd1961c4e7f",
+          "status": "svg"
+        },
+        {
+          "hash": "39e29ff2dd80",
+          "status": "svg"
+        },
+        {
+          "hash": "cc34633ed6c9",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/03_波动的基本概念与平面简谐波波函数/p01.png",
+        "大学物理2/03_波动的基本概念与平面简谐波波函数/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 4,
+      "week": "第二周",
+      "chapter": "第十章；10.3；10.2—10.3综合",
+      "title": "波的能量与波函数应用",
+      "directory": "大学物理2/04_波的能量与波函数应用",
+      "markdown": "大学物理2/04_波的能量与波函数应用/lesson.md",
+      "pdf": "大学物理2/04_波的能量与波函数应用/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "e6d684c5d7735523b661c0d0ec6038185bc983d881d8dda1f2ea8640b3464f38",
+        "pdf": "67276d016998eb7e40cbd1f803a884beeae1d02e2cebfab70faae17b1abbf121"
+      },
+      "bytes": {
+        "markdown": 3452,
+        "pdf": 491144
+      },
+      "formulas": [
+        {
+          "hash": "241f2d4c6b81",
+          "status": "svg"
+        },
+        {
+          "hash": "4a06f8f7b1f1",
+          "status": "svg"
+        },
+        {
+          "hash": "d485cb59b693",
+          "status": "svg"
+        },
+        {
+          "hash": "09f4b0292278",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/04_波的能量与波函数应用/p01.png",
+        "大学物理2/04_波的能量与波函数应用/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 5,
+      "week": "第三周",
+      "chapter": "第十章；10.4",
+      "title": "波的叠加、干涉与驻波",
+      "directory": "大学物理2/05_波的叠加、干涉与驻波",
+      "markdown": "大学物理2/05_波的叠加、干涉与驻波/lesson.md",
+      "pdf": "大学物理2/05_波的叠加、干涉与驻波/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "4d0ea1f5d8782f155442e53d762198d3618dd131643f5dd80af507c11f86e1a0",
+        "pdf": "de481e31448db0e30af24ecde586c5d67eeec9a26b93dc4ef473ae67dd6bd630"
+      },
+      "bytes": {
+        "markdown": 3449,
+        "pdf": 509542
+      },
+      "formulas": [
+        {
+          "hash": "823a02f7a0e2",
+          "status": "svg"
+        },
+        {
+          "hash": "98bc31513bee",
+          "status": "svg"
+        },
+        {
+          "hash": "4e7758cf816a",
+          "status": "svg"
+        },
+        {
+          "hash": "46804eaf6b81",
+          "status": "svg"
+        },
+        {
+          "hash": "eba28683902c",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/05_波的叠加、干涉与驻波/p01.png",
+        "大学物理2/05_波的叠加、干涉与驻波/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 6,
+      "week": "第三周",
+      "chapter": "第十一章；11.1",
+      "title": "光的相干性与光程",
+      "directory": "大学物理2/06_光的相干性与光程",
+      "markdown": "大学物理2/06_光的相干性与光程/lesson.md",
+      "pdf": "大学物理2/06_光的相干性与光程/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "3911dd04cb616bec09d82e6291bd6923ae635ddf19dffb5a6457bbd9918325b4",
+        "pdf": "f74e2b0fca22e03ad0077dae4b65c373fdb8f2d18f94ff740c99639b5502ab1e"
+      },
+      "bytes": {
+        "markdown": 3648,
+        "pdf": 518166
+      },
+      "formulas": [
+        {
+          "hash": "0f33857d4a78",
+          "status": "svg"
+        },
+        {
+          "hash": "930846300e1a",
+          "status": "svg"
+        },
+        {
+          "hash": "e2cdbb88ecb7",
+          "status": "svg"
+        },
+        {
+          "hash": "9a709add7e57",
+          "status": "svg"
+        },
+        {
+          "hash": "10463e0e6af6",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/06_光的相干性与光程/p01.png",
+        "大学物理2/06_光的相干性与光程/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 7,
+      "week": "第四周",
+      "chapter": "第十一章；11.2",
+      "title": "分波面干涉",
+      "directory": "大学物理2/07_分波面干涉",
+      "markdown": "大学物理2/07_分波面干涉/lesson.md",
+      "pdf": "大学物理2/07_分波面干涉/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "59b0f5b6d424e5583f56954a5a5ee9d2736f18f332add8995fd3ebc5240898bf",
+        "pdf": "8ffc37b3c3f91144dcee2b4a962456dd09fe54dc198f14869499dfd6e5695a2a"
+      },
+      "bytes": {
+        "markdown": 3408,
+        "pdf": 505386
+      },
+      "formulas": [
+        {
+          "hash": "3d2bd2ba6e81",
+          "status": "svg"
+        },
+        {
+          "hash": "b73ba09e440d",
+          "status": "svg"
+        },
+        {
+          "hash": "628e2ac8a8dd",
+          "status": "svg"
+        },
+        {
+          "hash": "1ab6edcdc3db",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/07_分波面干涉/p01.png",
+        "大学物理2/07_分波面干涉/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 8,
+      "week": "第四周",
+      "chapter": "第十一章；11.3",
+      "title": "分振幅干涉",
+      "directory": "大学物理2/08_分振幅干涉",
+      "markdown": "大学物理2/08_分振幅干涉/lesson.md",
+      "pdf": "大学物理2/08_分振幅干涉/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "8150b27f7de5f58bf343873cfaa82611a830c144374cfb8c5d41840b9275f579",
+        "pdf": "6dae13ebdce9729df4cba298df247b27097c6072dd154bd909a56bd014ee9e15"
+      },
+      "bytes": {
+        "markdown": 3603,
+        "pdf": 531386
+      },
+      "formulas": [
+        {
+          "hash": "f424f4c3796c",
+          "status": "svg"
+        },
+        {
+          "hash": "3991bdb5de86",
+          "status": "svg"
+        },
+        {
+          "hash": "6328539e7b4c",
+          "status": "svg"
+        },
+        {
+          "hash": "1a7528e894da",
+          "status": "svg"
+        },
+        {
+          "hash": "f433d2bfed71",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/08_分振幅干涉/p01.png",
+        "大学物理2/08_分振幅干涉/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 9,
+      "week": "第五周",
+      "chapter": "第十一章；11.4",
+      "title": "光的衍射",
+      "directory": "大学物理2/09_光的衍射",
+      "markdown": "大学物理2/09_光的衍射/lesson.md",
+      "pdf": "大学物理2/09_光的衍射/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "447667d8487db71867d5a7b38ecf081cadea4aed8eec48d6f044d03d969ef47c",
+        "pdf": "2a483b28b908cd86a38864a6348f98824ffbbb4e5fe428f8e33a492fb1fe82e2"
+      },
+      "bytes": {
+        "markdown": 3437,
+        "pdf": 496422
+      },
+      "formulas": [
+        {
+          "hash": "dd82e4f81dc8",
+          "status": "svg"
+        },
+        {
+          "hash": "19f9b184a5ce",
+          "status": "svg"
+        },
+        {
+          "hash": "c79fbbbc415a",
+          "status": "svg"
+        },
+        {
+          "hash": "477282fc70fb",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/09_光的衍射/p01.png",
+        "大学物理2/09_光的衍射/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 10,
+      "week": "第五周",
+      "chapter": "第十一章；11.5",
+      "title": "衍射光栅",
+      "directory": "大学物理2/10_衍射光栅",
+      "markdown": "大学物理2/10_衍射光栅/lesson.md",
+      "pdf": "大学物理2/10_衍射光栅/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "c4b55ff364a534956a3d0abc3ababf782062692a90747c067e7afc5454058948",
+        "pdf": "a1e5985d62c0a066b272b5c70ea666f8104b4acfd5b1826f960315d0262ebabf"
+      },
+      "bytes": {
+        "markdown": 3388,
+        "pdf": 506914
+      },
+      "formulas": [
+        {
+          "hash": "4e95552d2570",
+          "status": "svg"
+        },
+        {
+          "hash": "24a5d98cc45a",
+          "status": "svg"
+        },
+        {
+          "hash": "a4633158bad8",
+          "status": "svg"
+        },
+        {
+          "hash": "8080bbdd976c",
+          "status": "svg"
+        },
+        {
+          "hash": "4509073eba73",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/10_衍射光栅/p01.png",
+        "大学物理2/10_衍射光栅/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 11,
+      "week": "第六周",
+      "chapter": "第十一章；11.6",
+      "title": "光的偏振",
+      "directory": "大学物理2/11_光的偏振",
+      "markdown": "大学物理2/11_光的偏振/lesson.md",
+      "pdf": "大学物理2/11_光的偏振/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "dd035b665cad844364ee0822aea8bd0b78f1df5124dc7fef890153426fdc16b6",
+        "pdf": "61225d0391434a737bb5410c1776a15e3c4bfd87aa603ac87a04d6bcdd0b05d2"
+      },
+      "bytes": {
+        "markdown": 3379,
+        "pdf": 476106
+      },
+      "formulas": [
+        {
+          "hash": "2687fbec1fbd",
+          "status": "svg"
+        },
+        {
+          "hash": "a9e864d35d1b",
+          "status": "svg"
+        },
+        {
+          "hash": "96d48d47c8d1",
+          "status": "svg"
+        },
+        {
+          "hash": "a5c8767ca64c",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/11_光的偏振/p01.png",
+        "大学物理2/11_光的偏振/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 12,
+      "week": "第六周",
+      "chapter": "第四章；4.1；4.2",
+      "title": "气体动理论的统计观点、理想气体压强与温度",
+      "directory": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度",
+      "markdown": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/lesson.md",
+      "pdf": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "fbe320fe11178b3286d699f8af51fddbbb6452eb835e9abde5fc1fce742ddbaf",
+        "pdf": "be86d7bea6c7f5caaf2cf16572857ff9346fca27418d6b1247dc8349ddb5b39e"
+      },
+      "bytes": {
+        "markdown": 3578,
+        "pdf": 521620
+      },
+      "formulas": [
+        {
+          "hash": "f8a4deae9856",
+          "status": "svg"
+        },
+        {
+          "hash": "e253629388f1",
+          "status": "svg"
+        },
+        {
+          "hash": "de45d09ab968",
+          "status": "svg"
+        },
+        {
+          "hash": "da8f0cba1008",
+          "status": "svg"
+        },
+        {
+          "hash": "39298e91be13",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p01.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 13,
+      "week": "第七周",
+      "chapter": "第四章；4.3；4.4",
+      "title": "能量均分定理、理想气体内能与麦克斯韦速率分布",
+      "directory": "大学物理2/13_能量均分定理、理想气体内能与麦克斯韦速率分布",
+      "markdown": "大学物理2/13_能量均分定理、理想气体内能与麦克斯韦速率分布/lesson.md",
+      "pdf": "大学物理2/13_能量均分定理、理想气体内能与麦克斯韦速率分布/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "000f60ce25e14e41249dc064b87e909815b9d593a37600cde5850cd620f000e4",
+        "pdf": "f6dde5a1e25311af5c2f2ffd3b9ae8e53bc4f0512b0cfc1fb1a15d08d5a13f55"
+      },
+      "bytes": {
+        "markdown": 3666,
+        "pdf": 521158
+      },
+      "formulas": [
+        {
+          "hash": "624bfe8854d0",
+          "status": "svg"
+        },
+        {
+          "hash": "466a29596a89",
+          "status": "svg"
+        },
+        {
+          "hash": "6ff12d00cf96",
+          "status": "svg"
+        },
+        {
+          "hash": "a27a4284802c",
+          "status": "svg"
+        },
+        {
+          "hash": "016df755a865",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/13_能量均分定理、理想气体内能与麦克斯韦速率分布/p01.png",
+        "大学物理2/13_能量均分定理、理想气体内能与麦克斯韦速率分布/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 14,
+      "week": "第七周",
+      "chapter": "第五章；5.1（1）",
+      "title": "热力学第一定律及应用一",
+      "directory": "大学物理2/14_热力学第一定律及应用一",
+      "markdown": "大学物理2/14_热力学第一定律及应用一/lesson.md",
+      "pdf": "大学物理2/14_热力学第一定律及应用一/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "8cb5b9368d80e24a5cd7617ff1bc7b8e50f83cb5f5faf782201cb67df6ff0bd6",
+        "pdf": "adce64a15e5c4153d056165df151e7409fe4d2d31e6589bcefcde6829c8b77ba"
+      },
+      "bytes": {
+        "markdown": 3438,
+        "pdf": 461000
+      },
+      "formulas": [
+        {
+          "hash": "ee00652bff77",
+          "status": "svg"
+        },
+        {
+          "hash": "b0962555b649",
+          "status": "svg"
+        },
+        {
+          "hash": "8492665660f5",
+          "status": "svg"
+        },
+        {
+          "hash": "1dd138b0b232",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/14_热力学第一定律及应用一/p01.png",
+        "大学物理2/14_热力学第一定律及应用一/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 15,
+      "week": "第八周",
+      "chapter": "第五章；5.1（2）",
+      "title": "热力学第一定律及应用二",
+      "directory": "大学物理2/15_热力学第一定律及应用二",
+      "markdown": "大学物理2/15_热力学第一定律及应用二/lesson.md",
+      "pdf": "大学物理2/15_热力学第一定律及应用二/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "efe116c228fd80016a9544a3facae87830140f4c1bb202dfcd087d035c99b0c9",
+        "pdf": "1d8209400edffbb768e162ce895119dcbb3fb0ed9ccda176afd378d54facc409"
+      },
+      "bytes": {
+        "markdown": 3590,
+        "pdf": 481555
+      },
+      "formulas": [
+        {
+          "hash": "7401f9df9d93",
+          "status": "svg"
+        },
+        {
+          "hash": "b8bd90a38ef2",
+          "status": "svg"
+        },
+        {
+          "hash": "ce8d655e6fff",
+          "status": "svg"
+        },
+        {
+          "hash": "7bcc1fbb59ee",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/15_热力学第一定律及应用二/p01.png",
+        "大学物理2/15_热力学第一定律及应用二/p10.png"
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 16,
+      "week": "第八周",
+      "chapter": "第五章；5.2",
+      "title": "循环过程与卡诺循环",
+      "directory": "大学物理2/16_循环过程与卡诺循环",
+      "markdown": "大学物理2/16_循环过程与卡诺循环/lesson.md",
+      "pdf": "大学物理2/16_循环过程与卡诺循环/lesson.pdf",
+      "slideCount": 10,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "db5cce0b9a87d6de872c628942563a14dc60c402aa36fec7f1299c6ad7bcff0a",
+        "pdf": "9fc6c0605b88f9ed89196633b07397c37b1ea5c51d1b248efadd967f28766d3d"
+      },
+      "bytes": {
+        "markdown": 3619,
+        "pdf": 491218
+      },
+      "formulas": [
+        {
+          "hash": "1cc8e6a2634d",
+          "status": "svg"
+        },
+        {
+          "hash": "ed1974015522",
+          "status": "svg"
+        },
+        {
+          "hash": "6fecd1bbcbfb",
+          "status": "svg"
+        },
+        {
+          "hash": "0ea6bda1d652",
+          "status": "svg"
+        },
+        {
+          "hash": "5f3a89af65ef",
+          "status": "svg"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/16_循环过程与卡诺循环/p01.png",
+        "大学物理2/16_循环过程与卡诺循环/p10.png"
+      ]
+    }
+  ]
+}

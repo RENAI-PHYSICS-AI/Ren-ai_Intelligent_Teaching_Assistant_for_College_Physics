@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>电势零点改变：曲线整体平移</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">电势零点改变：曲线整体平移</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="230" y1="850" x2="1410" y2="850" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M1410,850 L1391.98,858.68 L1391.98,841.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="230" y1="850" x2="230" y2="300" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M230,300 L238.68,318.02 L221.32,318.02 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1400" y="912" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="1400" dy="0">x</tspan></text>
+<text x="205" y="320" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="205" dy="0">V</tspan></text>
+<text x="208" y="902" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="208" dy="0">0</tspan></text>
+<polyline points="260,430 287.25,446.29 314.50,462.18 341.75,477.64 369,492.70 396.25,507.34 423.50,521.58 450.75,535.39 478,548.80 505.25,561.79 532.50,574.38 559.75,586.54 587,598.30 614.25,609.64 641.50,620.58 668.75,631.09 696,641.20 723.25,650.89 750.50,660.18 777.75,669.04 805,677.50 832.25,685.54 859.50,693.18 886.75,700.39 914,707.20 941.25,713.59 968.50,719.58 995.75,725.14 1023,730.30 1050.25,735.04 1077.50,739.38 1104.75,743.29 1132,746.80 1159.25,749.89 1186.50,752.58 1213.75,754.84 1241,756.70 1268.25,758.14 1295.50,759.18 1322.75,759.79" fill="none" stroke="#20c9d8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="260,250 287.25,266.29 314.50,282.18 341.75,297.64 369,312.70 396.25,327.34 423.50,341.58 450.75,355.39 478,368.80 505.25,381.79 532.50,394.38 559.75,406.54 587,418.30 614.25,429.64 641.50,440.58 668.75,451.09 696,461.20 723.25,470.89 750.50,480.18 777.75,489.04 805,497.50 832.25,505.54 859.50,513.18 886.75,520.39 914,527.20 941.25,533.59 968.50,539.58 995.75,545.14 1023,550.30 1050.25,555.04 1077.50,559.38 1104.75,563.29 1132,566.80 1159.25,569.89 1186.50,572.58 1213.75,574.84 1241,576.70 1268.25,578.14 1295.50,579.18 1322.75,579.79" fill="none" stroke="#f4c95d" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1170" y="475" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1170" dy="0">V + C</tspan></text>
+<text x="1170" y="740" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1170" dy="0">V</tspan></text>
+<line x1="940" y1="675" x2="940" y2="495" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="927" y1="675" x2="953" y2="675" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="927" y1="495" x2="953" y2="495" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="1005" y="563" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1005" dy="0">C</tspan></text>
+<line x1="590" y1="835" x2="590" y2="360" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="13 9"/>
+<line x1="1040" y1="835" x2="1040" y2="360" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="13 9"/>
+<text x="590" y="925" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="590" dy="0">A</tspan></text>
+<text x="1040" y="925" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1040" dy="0">B</tspan></text>
+<text x="800" y="1020" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">相同斜率 → 相同 E；相同 ΔV</tspan></text></svg>

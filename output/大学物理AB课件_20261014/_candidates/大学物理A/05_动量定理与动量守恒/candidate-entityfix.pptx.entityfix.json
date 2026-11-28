@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\05_动量定理与动量守恒\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\05_动量定理与动量守恒\\candidate-entityfix.pptx",
+  "inputSha256": "c70f23b2ae0599e734bbd79d336f84987b9a1ba2f3dd346cf566f73807bbab2e",
+  "outputSha256": "c70f23b2ae0599e734bbd79d336f84987b9a1ba2f3dd346cf566f73807bbab2e",
+  "sourceUnchanged": true
+}

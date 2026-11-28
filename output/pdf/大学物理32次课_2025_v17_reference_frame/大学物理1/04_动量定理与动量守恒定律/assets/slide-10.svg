@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>碰撞解题方法</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">碰撞解题方法</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="80" y="225" width="670" height="705" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="415" y="285" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="415" dy="0">第一步：带符号的速度</tspan></text>
+<rect x="850" y="225" width="670" height="705" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="285" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">第二步：碰撞类型</tspan></text>
+<rect x="185" y="600" width="160" height="110" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="265" y="670" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="265" dy="0">m₁</tspan></text>
+<rect x="505" y="600" width="160" height="110" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="585" y="670" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="585" dy="0">m₂</tspan></text>
+<line x1="180" y1="425" x2="375" y2="425" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M375,425 L352.30,435.93 L352.30,414.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="277.50" y="405" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="277.50" dy="0">v₁ &gt; 0</tspan></text>
+<line x1="650" y1="485" x2="465" y2="485" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M465,485 L487.70,474.07 L487.70,495.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="557.50" y="465" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="557.50" dy="0">v₂ &lt; 0</tspan></text>
+<line x1="130" y1="810" x2="680" y2="810" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M680,810 L660.54,819.37 L660.54,800.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="645" y="875" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="645" dy="0">+x</tspan></text>
+<rect x="1050" y="565" width="155" height="115" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1127.50" y="637.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1127.50" dy="0">m₁</tspan></text>
+<rect x="1205" y="565" width="175" height="115" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1292.50" y="637.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1292.50" dy="0">m₂</tspan></text>
+<line x1="1070" y1="425" x2="1430" y2="425" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1430,425 L1407.30,435.93 L1407.30,414.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1250" y="405" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1250" dy="0">粘连后共同 v</tspan></text>
+<text x="1180" y="830" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">动能一般不守恒</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">统一参考系和正向；动量方程要用代数量</tspan></text></svg>

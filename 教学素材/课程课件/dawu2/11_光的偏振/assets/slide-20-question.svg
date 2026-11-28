@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>变式：在60°两片之间加入平分轴</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">自然光入射，首片与末片相差60°</tspan></text>
+<text x="800" y="267" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">中间片与两者各差30°</tspan></text>
+<line x1="170" y1="660" x2="1450" y2="660" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1450,660 L1430.54,669.37 L1430.54,650.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="320" y1="660" x2="170" y2="660" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="309.95" y1="697.50" x2="180.05" y2="622.50" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="282.50" y1="724.95" x2="207.50" y2="595.05" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="245" y1="735" x2="245" y2="585" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="207.50" y1="724.95" x2="282.50" y2="595.05" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="180.05" y1="697.50" x2="309.95" y2="622.50" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<text x="245" y="880" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="245" dy="0">自然光I₀</tspan></text>
+<ellipse cx="490" cy="660" rx="100" ry="215" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<line x1="490" y1="800" x2="490" y2="520" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<text x="490" y="365" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="43" font-weight="400" text-anchor="middle"><tspan x="490" dy="0">0°</tspan></text>
+<ellipse cx="860" cy="660" rx="100" ry="215" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<line x1="790" y1="781.24" x2="930" y2="538.76" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<text x="860" y="365" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="43" font-weight="400" text-anchor="middle"><tspan x="860" dy="0">30°</tspan></text>
+<ellipse cx="1230" cy="660" rx="100" ry="215" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<line x1="1108.76" y1="730" x2="1351.24" y2="590" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<text x="1230" y="365" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="43" font-weight="400" text-anchor="middle"><tspan x="1230" dy="0">60°</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

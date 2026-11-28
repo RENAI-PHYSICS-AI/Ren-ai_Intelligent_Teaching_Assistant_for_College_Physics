@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>60°投影使强度变为I₀/8</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">60°投影使强度变为I₀/8</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="100" y1="540" x2="1450" y2="540" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M1450,540 L1431.98,548.68 L1431.98,531.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="110" y1="540" x2="250" y2="540" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="119.38" y1="505" x2="240.62" y2="575" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="145" y1="479.38" x2="215" y2="600.62" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="180" y1="470" x2="180" y2="610" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="215" y1="479.38" x2="145" y2="600.62" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="240.62" y1="505" x2="119.38" y2="575" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="180" y="710" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="180" dy="0">自然光</tspan></text>
+<ellipse cx="350" cy="540" rx="110" ry="225" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<line x1="350" y1="705" x2="350" y2="375" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M350,375 L359.37,394.46 L340.63,394.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="265" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="350" dy="0">0°</tspan></text>
+<text x="350" y="835" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="350" dy="0">I₀/2</tspan></text>
+<ellipse cx="1250" cy="540" rx="110" ry="225" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<line x1="1146.08" y1="622.50" x2="1353.92" y2="457.50" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M1353.92,457.50 L1344.51,476.94 L1332.85,462.26 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1250" y="265" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1250" dy="0">60°</tspan></text>
+<text x="1250" y="835" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1250" dy="0">I₀/8</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">首次自然光起偏乘1/2；检偏再乘cos²60°=1/4</tspan></text></svg>

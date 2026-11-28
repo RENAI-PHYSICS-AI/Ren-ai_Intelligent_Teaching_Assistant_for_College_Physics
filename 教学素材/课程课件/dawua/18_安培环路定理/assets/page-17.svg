@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>例题｜长螺线管</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">空气芯长螺线管n=1000 m⁻¹，I=0.50 A</tspan></text>
+<text x="800" y="267" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">忽略边缘效应</tspan></text>
+<rect x="230" y="475" width="1130" height="295" rx="0" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<ellipse cx="270" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="328" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="386" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="444" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="502" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="560" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="618" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="676" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="734" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="792" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="850" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="908" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="966" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="1024" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="1082" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="1140" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="1198" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="1256" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="1314" cy="623" rx="25" ry="155" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<line x1="230" y1="623" x2="1390" y2="623" stroke="#b8c9d9" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 10"/>
+<text x="800" y="875" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">长螺线管装置示意</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

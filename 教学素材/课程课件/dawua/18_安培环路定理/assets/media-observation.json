@@ -1,0 +1,17 @@
+{
+  "topic_id": "ampere_loop",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\ampere_loop\\encode\\ampere_loop_r1_00001_.mp4",
+  "video_sha256": "0684e2a6c6eedb6d675c2bcf75a7a7b7f3ca84e5fa542ea335ff816d00b20881",
+  "poster_sha256": "d51f5d81bb9cd2f260d39081e331f21d4814045bafbcef6cdebc4b54424718b2",
+  "duration_seconds": 8,
+  "course": "大学物理A",
+  "lessonNo": 18,
+  "page": 29,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_electromagnetism.mjs",
+  "source_asset_sha256": "48fcd6e457dc977dd0539ff67a1241378e047b21a8ba8cc30eb18aae37eaa94e",
+  "prompt_id": "89b32da4-6d19-4db1-8505-716f0b754c3b",
+  "boundary": "长螺线管内部近似均匀，外部近似零，忽略端部效应和位移电流。积分环路是数学路径，不是电荷运动轨道。",
+  "disclosure": "公式驱动模型，非实拍"
+}

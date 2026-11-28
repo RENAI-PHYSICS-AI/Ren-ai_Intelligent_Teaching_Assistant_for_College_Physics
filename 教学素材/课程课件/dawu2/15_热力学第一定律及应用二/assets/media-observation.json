@@ -1,0 +1,17 @@
+{
+  "topic_id": "adiabatic_expansion",
+  "video_kind": "analytic_quasistatic_adiabatic_model",
+  "video_path": "D:/gittemp/仁爱大学物理智能助教/tmp/physics_motion_revision_20261018/adiabatic_comfy/adiabatic_true_motion_00001_.mp4",
+  "video_sha256": "4ce90076bf29cd6e5bab00355cede122a955e4f7b71535c9b5d112962e5d3fa9",
+  "poster_sha256": "85caf38403b5ee1a684e041a75d5020bcf1b6bb4649605106e10bdf41977549b",
+  "duration_seconds": 8,
+  "course": "大学物理2",
+  "lessonNo": 15,
+  "page": 29,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\animate_adiabatic_model.mjs",
+  "source_asset_sha256": "ab8bf5fa0b05fcc22f6ba12035e2bcc0da92c773890b6ee664d64451e1c1f216",
+  "prompt_id": "379293bc-4b6f-45dc-87d8-f53f8fc3c77b",
+  "boundary": "一定量单原子理想气体，可逆准静态绝热、无摩擦，γ=5/3。外压缓慢变化并近似匹配内压。24个粒子仅二维投影示意，不是精确微观仿真。状态量按宏观绝热方程计算，演示时间不是实际过程时间，不适用于真空自由膨胀。",
+  "disclosure": "公式驱动模型，非实拍"
+}

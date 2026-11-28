@@ -1,0 +1,17 @@
+{
+  "topic_id": "potential_release",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\potential_release\\encode\\potential_release_r1_00001_.mp4",
+  "video_sha256": "9c6fb72d87fcf5b73ca0e07ecd99c683e315fedae29820c268b73a506668266d",
+  "poster_sha256": "a3180ee6bd8f638183fd36d21cb54f09e7553ab4e3cefb9b940d5f48d78aa52f",
+  "duration_seconds": 8,
+  "course": "大学物理1",
+  "lessonNo": 11,
+  "page": 29,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_electromagnetism.mjs",
+  "source_asset_sha256": "48fcd6e457dc977dd0539ff67a1241378e047b21a8ba8cc30eb18aae37eaa94e",
+  "prompt_id": "3d089922-447b-4f29-b5a4-607b2aad000d",
+  "boundary": "固定匀强电场中的正试验电荷，忽略重力和辐射。图中采用归一化变量，时间压缩，不代表实验测量。",
+  "disclosure": "公式驱动模型，非实拍"
+}

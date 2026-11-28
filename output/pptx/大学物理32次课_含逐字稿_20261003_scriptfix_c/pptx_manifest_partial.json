@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 16,
+      "title": "感生电动势、自感与磁场能量",
+      "directory": "大学物理1/16_感生电动势、自感与磁场能量",
+      "pptx": "大学物理1/16_感生电动势、自感与磁场能量/lesson.pptx",
+      "slideCount": 29,
+      "pptxSha256": "2164184754ee9ebcfc1291cae050d9d35fa1a9aa33800f880dda2d287b9e5e60",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_c\\_candidates\\大学物理1\\16_感生电动势、自感与磁场能量\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_c\\_candidates\\大学物理1\\16_感生电动势、自感与磁场能量\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_c\\_candidates\\大学物理1\\16_感生电动势、自感与磁场能量\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "7800b9d132f05b98ef63aadf47ffc7b77937c6bb3d830cf887bb89f638de4e33",
+      "sourcePdfSha256": "02af0c30ca58b4946709875f0c9fc3b7dca32bdb19e766a54d7ee28cc9427a00",
+      "notesSourceSha256": "f02808a323e702e343482dba661b1f20c6990d1bb40ffb58663c858f2432dc18",
+      "nativeTextObjects": 249,
+      "figureObjects": 14,
+      "equationObjects": 12
+    }
+  ]
+}

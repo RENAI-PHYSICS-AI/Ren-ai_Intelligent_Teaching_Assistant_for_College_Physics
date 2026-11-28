@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>即时练习｜无限大平面</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">即时练习｜无限大平面</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">无限大均匀带电平面，面电荷密度σ</tspan></text>
+<path d="M360 485 L1220 375 L1380 795 L520 905 Z" fill="#103454" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="815" cy="495" rx="155" ry="40" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="10 8"/>
+<ellipse cx="815" cy="805" rx="155" ry="40" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="10 8"/>
+<line x1="660" y1="495" x2="660" y2="805" stroke="#f4c95d" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="970" y1="495" x2="970" y2="805" stroke="#f4c95d" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="1150" y="750" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="start"><tspan x="1150" dy="0">σ</tspan></text>
+<text x="815" y="345" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="815" dy="0">底面A</tspan></text>
+<text x="815" y="940" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="815" dy="0">底面A</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

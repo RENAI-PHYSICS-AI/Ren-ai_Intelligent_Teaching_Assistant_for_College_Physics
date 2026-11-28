@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>匀变速解题链</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">匀变速解题链</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="150" y1="820" x2="1480" y2="820" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<rect x="200" y="734" width="180" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 238 734 L 265 691 L 315 691 L 345 734" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="242" cy="798" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="338" cy="798" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<rect x="645" y="734" width="180" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 683 734 L 710 691 L 760 691 L 790 734" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="687" cy="798" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="783" cy="798" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<rect x="1240" y="734" width="180" height="59" rx="15" fill="#103454" stroke="#f4c95d" stroke-width="4"/>
+<path d="M 1278 734 L 1305 691 L 1355 691 L 1385 734" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1282" cy="798" r="24" fill="#0a1f38" stroke="#f4c95d" stroke-width="5"/>
+<circle cx="1378" cy="798" r="24" fill="#0a1f38" stroke="#f4c95d" stroke-width="5"/>
+<line x1="200" y1="400" x2="390" y2="400" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M390,400 L367.30,410.93 L367.30,389.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="295" y="380" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">v₀</tspan></text>
+<line x1="625" y1="400" x2="910" y2="400" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M910,400 L887.30,410.93 L887.30,389.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="767.50" y="380" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="767.50" dy="0">v₀ + at</tspan></text>
+<line x1="1130" y1="400" x2="1510" y2="400" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1510,400 L1487.30,410.93 L1487.30,389.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1320" y="380" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1320" dy="0">v</tspan></text>
+<line x1="450" y1="620" x2="1090" y2="620" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1090,620 L1067.30,630.93 L1067.30,609.07 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="770" y="600" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="770" dy="0">恒定加速度 a</tspan></text>
+<text x="300" y="935" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="300" dy="0">t = 0</tspan></text>
+<text x="740" y="935" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="740" dy="0">t</tspan></text>
+<text x="1330" y="935" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1330" dy="0">2t</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">等时间间隔内，速度增量相同，位置间隔逐渐增大</tspan></text></svg>

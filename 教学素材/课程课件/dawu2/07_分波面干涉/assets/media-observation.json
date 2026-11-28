@@ -1,0 +1,17 @@
+{
+  "topic_id": "double_slit_block",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r2\\double_slit_block\\encode\\double_slit_block_r2_00001_.mp4",
+  "video_sha256": "45a15714542e719d0525be3d7eb24e926c64d0fd0966c82ef32d52a1a4e26626",
+  "poster_sha256": "5806949e7985a75a7b4ce1bf2e8c6c3f920ecf92a45a07a367e868f11ced94d3",
+  "duration_seconds": 8,
+  "course": "大学物理2",
+  "lessonNo": 7,
+  "page": 32,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_waves_optics.mjs",
+  "source_asset_sha256": "83c7ae3adfaf45bd82390528f5c4b3656641cbd09fa3e25a0abd0a0ab4f15577",
+  "prompt_id": "52faea31-4ad4-474f-a9fa-d8a04b5e88ed",
+  "boundary": "单色、相干、同偏振、远场标量模型，a/d=0.2。扫描的是整条缝的均匀振幅透射率，不等同于遮光片横向切掉部分缝宽。",
+  "disclosure": "公式驱动模型，非实拍"
+}

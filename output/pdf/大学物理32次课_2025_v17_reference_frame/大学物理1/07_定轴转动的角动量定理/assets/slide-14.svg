@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>例题｜飞轮制动</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">例题｜飞轮制动</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="715" cy="625" r="250" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="715" y1="625" x2="965" y2="625" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="715" y1="625" x2="840" y2="841.51" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="715" y1="625" x2="590" y2="841.51" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="715" y1="625" x2="465" y2="625" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="715" y1="625" x2="590" y2="408.49" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="715" y1="625" x2="840" y2="408.49" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="715" cy="625" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<path d="M 1014.4370061496112 705.2339039817814 A 310 310 0 0 0 715 315" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="763.49" y1="318.82" x2="715" y2="315" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M715,315 L735.14,307.18 L733.67,325.87 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="970" y="555" width="85" height="140" rx="10" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<line x1="965" y1="625" x2="965" y2="865" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M965,865 L954.07,842.30 L975.93,842.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1190" y="830" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">制动力</tspan></text>
+<text x="350" y="270" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="350" dy="0">I = 2.0 kg·m²</tspan></text>
+<text x="1160" y="380" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1160" dy="0">ω₀ = 6.0 rad/s</tspan></text>
+<text x="1175" y="530" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1175" dy="0">力矩 −3.0 N·m</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">作用 2.0 s 后 ω = 3.0 rad/s，仍保持原方向</tspan></text></svg>

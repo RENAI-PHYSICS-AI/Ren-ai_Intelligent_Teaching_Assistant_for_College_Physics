@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>势能与机械能</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">势能与机械能</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="75" y="220" width="700" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="425" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="425" dy="0">重力势能：高度</tspan></text>
+<rect x="845" y="220" width="680" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">弹性势能：形变</tspan></text>
+<line x1="180" y1="860" x2="685" y2="860" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<circle cx="435" cy="425" r="45" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="435" cy="820" r="45" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="10 10"/>
+<line x1="435" y1="470" x2="435" y2="730" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M435,730 L424.07,707.30 L445.93,707.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="550" y="600" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="550" dy="0">mg</tspan></text>
+<line x1="260" y1="430" x2="260" y2="860" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<text x="200" y="650" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="200" dy="0">h</tspan></text>
+<text x="440" y="355" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="440" dy="0">U_g = mgh</tspan></text>
+<line x1="920" y1="775" x2="1450" y2="775" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<line x1="930" y1="460" x2="930" y2="775" stroke="#b8c9d9" stroke-width="8" stroke-linecap="round"/>
+<polyline points="930,630 952,630 952,605 961.30,655 970.60,605 979.90,655 989.20,605 998.50,655 1007.80,605 1017.10,655 1026.40,605 1035.70,655 1045,605 1054.30,655 1063.60,605 1072.90,655 1082.20,605 1091.50,655 1100.80,605 1110.10,655 1119.40,605 1128.70,655 1138,605 1138,630 1160,630" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1160" y="565" width="170" height="130" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1245" y="645" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1245" dy="0">m</tspan></text>
+<line x1="1240" y1="390" x2="1405" y2="390" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1405,390 L1382.30,400.93 L1382.30,379.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1322.50" y="370" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1322.50" dy="0">形变量 x</tspan></text>
+<text x="1195" y="880" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1195" dy="0">U_s = ½kx²</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">保守力做正功时，所对应势能减少</tspan></text></svg>

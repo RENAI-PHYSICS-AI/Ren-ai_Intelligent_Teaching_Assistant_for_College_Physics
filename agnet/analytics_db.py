@@ -189,6 +189,7 @@ def _init_db_once(conn):
             teacher_approval_status TEXT NOT NULL DEFAULT 'not_required',
             teacher_approval_reviewed_at TEXT,
             session_version INTEGER NOT NULL DEFAULT 1,
+            must_change_password INTEGER NOT NULL DEFAULT 0,
             created_at TEXT NOT NULL,
             last_login TEXT,
             is_active INTEGER DEFAULT 1
@@ -300,6 +301,7 @@ def _init_db_once(conn):
     )
     _ensure_column(conn, "users", "teacher_approval_reviewed_at", "TEXT")
     _ensure_column(conn, "users", "session_version", "INTEGER NOT NULL DEFAULT 1")
+    _ensure_column(conn, "users", "must_change_password", "INTEGER NOT NULL DEFAULT 0")
     _ensure_column(conn, "users", "last_login", "TEXT")
     _ensure_column(conn, "users", "is_active", "INTEGER DEFAULT 1")
     # Compatibility with accounts created by the original lightweight user system.
@@ -623,6 +625,12 @@ def get_identity_roster_stats(limit=1000):
            LIMIT ?""",
         (limit,),
     ).fetchall()
+    pending = conn.execute(
+        """SELECT COUNT(*) FROM identity_roster r
+           JOIN users u ON u.id = r.bound_user_id
+           WHERE r.is_active=1 AND r.identity_type='teacher'
+             AND u.teacher_approval_status='pending'"""
+    ).fetchone()[0]
     conn.close()
     summary = {
         "student_total": 0,
@@ -637,13 +645,53 @@ def get_identity_roster_stats(limit=1000):
             summary[f"{prefix}_total"] = int(row["total"] or 0)
             summary[f"{prefix}_bound"] = int(row["bound"] or 0)
     summary["list"] = [dict(row) for row in rows]
-    summary["teacher_pending"] = sum(
-        1
-        for row in rows
-        if row["identity_type"] == "teacher"
-        and row["teacher_approval_status"] == "pending"
-    )
+    summary["teacher_pending"] = int(pending)
     return summary
+
+
+def get_identity_roster_page(*, q="", identity_type="all", binding="all", page=1, page_size=10):
+    """Search the complete active roster, returning only a bounded page."""
+    if identity_type not in {"all", "student", "teacher"}:
+        raise ValueError("Invalid identity type")
+    if binding not in {"all", "bound", "unbound"}:
+        raise ValueError("Invalid binding status")
+    page = max(1, int(page))
+    page_size = max(1, min(50, int(page_size)))
+    clauses = ["r.is_active=1"]
+    params = []
+    if identity_type != "all":
+        clauses.append("r.identity_type=?")
+        params.append(identity_type)
+    if binding != "all":
+        clauses.append("r.bound_user_id IS " + ("NOT NULL" if binding == "bound" else "NULL"))
+    query = str(q or "").strip()
+    if query:
+        # Literal substring search: %, _ and quotes are data, never SQL wildcards.
+        clauses.append("""(instr(lower(r.real_name), lower(?)) > 0
+                         OR instr(lower(r.institutional_id), lower(?)) > 0
+                         OR instr(lower(COALESCE(u.username, '')), lower(?)) > 0)""")
+        params.extend([query] * 3)
+    source = "FROM identity_roster r LEFT JOIN users u ON u.id=r.bound_user_id"
+    where = " WHERE " + " AND ".join(clauses)
+    conn = _get_conn()
+    try:
+        # Keep counts and rows consistent even if another admin imports/deletes.
+        conn.execute("BEGIN")
+        total_all = conn.execute("SELECT COUNT(*) FROM identity_roster WHERE is_active=1").fetchone()[0]
+        total = conn.execute("SELECT COUNT(*) " + source + where, params).fetchone()[0]
+        total_pages = max(1, (total + page_size - 1) // page_size)
+        page = min(page, total_pages)
+        rows = conn.execute(
+            """SELECT r.id, r.identity_type, r.institutional_id, r.real_name,
+                      r.is_active, r.bound_user_id, r.bound_at,
+                      u.username """ + source + where +
+            " ORDER BY r.identity_type, r.institutional_id, r.id LIMIT ? OFFSET ?",
+            [*params, page_size, (page - 1) * page_size],
+        ).fetchall()
+        return {"list": [dict(row) for row in rows], "total": total, "total_all": total_all,
+                "page": page, "page_size": page_size, "total_pages": total_pages}
+    finally:
+        conn.close()
 
 
 def create_user(username, password, display_name="", identity_type="", institutional_id="", real_name=""):
@@ -796,7 +844,7 @@ def get_user_by_username(username):
     row = conn.execute(
         """SELECT id, username, display_name, role, identity_type, institutional_id,
                   real_name, identity_verified, teacher_approval_status,
-                  teacher_approval_reviewed_at, session_version,
+                  teacher_approval_reviewed_at, session_version, must_change_password,
                   created_at, last_login, is_active
            FROM users WHERE username=?""",
         ((username or "").strip(),),
@@ -1104,7 +1152,7 @@ def get_user_by_id(user_id):
     row = conn.execute(
         """SELECT id, username, display_name, role, identity_type, institutional_id,
                   real_name, identity_verified, teacher_approval_status,
-                  teacher_approval_reviewed_at, session_version,
+                  teacher_approval_reviewed_at, session_version, must_change_password,
                   created_at, last_login, is_active
            FROM users WHERE id=?""",
         (user_id,),

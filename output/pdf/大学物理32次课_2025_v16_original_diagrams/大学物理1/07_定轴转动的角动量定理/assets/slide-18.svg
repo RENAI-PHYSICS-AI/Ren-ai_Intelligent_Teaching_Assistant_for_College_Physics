@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>拓展例题｜转轴受短时冲击</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">拓展例题｜转轴受短时冲击</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="65" y="220" width="725" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="427.50" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="427.50" dy="0">短时外力矩</tspan></text>
+<rect x="845" y="220" width="690" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1190" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">冲击后的运动</tspan></text>
+<line x1="180" y1="825" x2="660" y2="825" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M660,825 L640.54,834.37 L640.54,815.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="180" y1="825" x2="180" y2="395" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M180,395 L189.37,414.46 L170.63,414.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="660" y="930" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="660" dy="0">t / s</tspan></text>
+<text x="185" y="340" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="185" dy="0">M / (N·m)</tspan></text>
+<text x="165" y="875" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="165" dy="0">O</tspan></text>
+<polygon points="180,825 180,395 660,395 660,825" fill="#f4c95d" opacity="0.16"/>
+<polyline points="180,395 185.33,395 190.67,395 196,395 201.33,395 206.67,395 212,395 217.33,395 222.67,395 228,395 233.33,395 238.67,395 244,395 249.33,395 254.67,395 260,395 265.33,395 270.67,395 276,395 281.33,395 286.67,395 292,395 297.33,395 302.67,395 308,395 313.33,395 318.67,395 324,395 329.33,395 334.67,395 340,395 345.33,395 350.67,395 356,395 361.33,395 366.67,395 372,395 377.33,395 382.67,395 388,395 393.33,395 398.67,395 404,395 409.33,395 414.67,395 420,395 425.33,395 430.67,395 436,395 441.33,395 446.67,395 452,395 457.33,395 462.67,395 468,395 473.33,395 478.67,395 484,395 489.33,395 494.67,395 500,395 505.33,395 510.67,395 516,395 521.33,395 526.67,395 532,395 537.33,395 542.67,395 548,395 553.33,395 558.67,395 564,395 569.33,395 574.67,395 580,395 585.33,395 590.67,395 596,395 601.33,395 606.67,395 612,395 617.33,395 622.67,395 628,395 633.33,395 638.67,395 644,395 649.33,395 654.67,395 660,395" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="430" y="730" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">1.2 N·m·s</tspan></text>
+<line x1="660" y1="816" x2="660" y2="834" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="660" y="880" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="660" dy="0">0.10</tspan></text>
+<circle cx="1190" cy="580" r="185" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="1190" y1="580" x2="1375" y2="580" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1190" y1="580" x2="1282.50" y2="740.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1190" y1="580" x2="1097.50" y2="740.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1190" y1="580" x2="1005" y2="580" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1190" y1="580" x2="1097.50" y2="419.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1190" y1="580" x2="1282.50" y2="419.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1190" cy="580" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<path d="M 1416.505783192808 619.939080863394 A 230 230 0 0 0 1150.0609191366061 353.4942168071922" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1185.99" y1="350.04" x2="1150.06" y2="353.49" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1150.06,353.49 L1168.53,342.30 L1170.33,360.96 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1190" y="865" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">ω = 1.5 rad/s</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">I = 0.80 kg·m²；初静止，角冲量全部成为末角动量</tspan></text></svg>

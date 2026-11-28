@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T05:40:14.585Z",
+  "artifactCount": 1,
+  "pairCount": 1,
+  "courses": [
+    {
+      "course": "大学物理1",
+      "lessonCount": 1,
+      "source": "tmp/lesson_data/course1_expanded.json"
+    }
+  ],
+  "format": {
+    "markdownEncoding": "UTF-8",
+    "slidesPerLesson": 24,
+    "teachingHoursPerLesson": 2,
+    "classDurationMinutes": 90,
+    "visualsPerLesson": 12,
+    "visualSlides": [
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      14,
+      15,
+      18,
+      20,
+      21,
+      23
+    ],
+    "pdfPageSizePt": {
+      "width": 960,
+      "height": 540
+    },
+    "aspectRatio": "16:9"
+  },
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "week": "第十二周",
+      "chapter": "绪论；第一章；1.1 质点运动的描述之一",
+      "title": "绪论与质点运动描述基础",
+      "teachingHours": 2,
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 3
+        },
+        {
+          "slide": 10,
+          "minutes": 4
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 3
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 5
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 3
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 2
+        }
+      ],
+      "directory": "大学物理1/01_绪论与质点运动描述基础",
+      "markdown": "大学物理1/01_绪论与质点运动描述基础/lesson.md",
+      "pdf": "大学物理1/01_绪论与质点运动描述基础/lesson.pdf",
+      "slideCount": 24,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "dd6fdbfa10c72f156c11fd3cc8c8f45ad47708c31b6f46758ed56b305457fc5d",
+        "pdf": "b2a18da8f3fba44ba8952cf2e2b5df26f148e23368897b078441688dc0b9138d"
+      },
+      "bytes": {
+        "markdown": 9810,
+        "pdf": 1095511
+      },
+      "formulas": [
+        {
+          "hash": "85e434ff93c6",
+          "status": "svg"
+        },
+        {
+          "hash": "0b1df98715f9",
+          "status": "svg"
+        },
+        {
+          "hash": "4b674518dc44",
+          "status": "svg"
+        },
+        {
+          "hash": "80aa967603e8",
+          "status": "svg"
+        },
+        {
+          "hash": "83ecd74fa957",
+          "status": "svg"
+        },
+        {
+          "hash": "025850853d10",
+          "status": "svg"
+        },
+        {
+          "hash": "3ece550e999b",
+          "status": "svg"
+        },
+        {
+          "hash": "3f1a7711b0cd",
+          "status": "svg"
+        }
+      ],
+      "visuals": [
+        {
+          "slide": 3,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-03.svg",
+          "sha256": "8fa68ecdd3a4ce90cc20ee9de05883beecbea23c46fe3a354cbc555a87295ce4",
+          "bytes": 4009,
+          "width": 1600,
+          "height": 1100,
+          "alt": "物理学怎样研究运动的原绘物理示意图",
+          "caption": "物理学怎样研究运动：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+          "sourcePage": 6,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 5,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-05.svg",
+          "sha256": "74980e6fa4cf445ac177d26e7e766824ccbb4b059b2480b9d3a208f66fe02e55",
+          "bytes": 4807,
+          "width": 1600,
+          "height": 1100,
+          "alt": "质点模型的原绘物理示意图",
+          "caption": "质点模型：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-运动学（1+1合并）.pdf",
+          "sourcePage": 5,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        },
+        {
+          "slide": 6,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-06.svg",
+          "sha256": "7c87814307b66caab4943cd2aaed521d7be20adb4cbbfa4119a6f6ce2d8707f0",
+          "bytes": 17755,
+          "width": 1600,
+          "height": 1100,
+          "alt": "参考系与位置的原绘物理示意图",
+          "caption": "两条位矢从各自原点指向同一乘客 A；乘客站定于车厢。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+          "sourcePage": 8,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 8,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-08.svg",
+          "sha256": "e3927db8563bc16d80ddace972a4a62f2282f6773868e8189f100b275a59d0ae",
+          "bytes": 4047,
+          "width": 1600,
+          "height": 1100,
+          "alt": "从位置到位移的原绘物理示意图",
+          "caption": "从位置到位移：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-运动学（1+1合并）.pdf",
+          "sourcePage": 14,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        },
+        {
+          "slide": 10,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-10.svg",
+          "sha256": "bebbb068ebd49e94748cb9120127d8d9ddedf306ca53f1ec8c13732888cbee98",
+          "bytes": 3349,
+          "width": 1600,
+          "height": 1100,
+          "alt": "位移的表示方法的原绘物理示意图",
+          "caption": "位移的表示方法：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+          "sourcePage": 12,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 12,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-12.svg",
+          "sha256": "cd4efb0b11fa1329bbba19cb1bb4880665d5be8c4c0eceb6451047432f0cb4ea",
+          "bytes": 3611,
+          "width": 1600,
+          "height": 1100,
+          "alt": "微例题｜二维位移的原绘物理示意图",
+          "caption": "微例题｜二维位移：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+          "sourcePage": 14,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        },
+        {
+          "slide": 14,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-14.svg",
+          "sha256": "20007036bd1642204fd7ef12c865095b963180c2935505953a71499cf5507220",
+          "bytes": 3783,
+          "width": 1600,
+          "height": 1100,
+          "alt": "例题｜直线运动的位置的原绘物理示意图",
+          "caption": "例题｜直线运动的位置：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+          "sourcePage": 120,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 15,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-15.svg",
+          "sha256": "6ab3a7758d04c0a75a03c572dc4b19863b513d767eaa4632704e4389749407b7",
+          "bytes": 3761,
+          "width": 1600,
+          "height": 1100,
+          "alt": "例题建模清单的原绘物理示意图",
+          "caption": "例题建模清单：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+          "sourcePage": 119,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        },
+        {
+          "slide": 18,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-18.svg",
+          "sha256": "3b4c5c54c9d8f93a856a02c9888b174df3246d2b5cf3c873f89bbbb403db7446",
+          "bytes": 4246,
+          "width": 1600,
+          "height": 1100,
+          "alt": "拓展例题｜往返运动的原绘物理示意图",
+          "caption": "拓展例题｜往返运动：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+          "sourcePage": 13,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 20,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-20.svg",
+          "sha256": "4325d1a46ae350e70cb9ca2f7b5476eaf054378efa7f0b009d4499bd6f4f6332",
+          "bytes": 3721,
+          "width": 1600,
+          "height": 1100,
+          "alt": "即时练习｜坐标变了会怎样的原绘物理示意图",
+          "caption": "即时练习｜坐标变了会怎样：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-运动学（1+1合并）.pdf",
+          "sourcePage": 42,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        },
+        {
+          "slide": 21,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-21.svg",
+          "sha256": "f42a410bc65e7cfe6027fd53e43930a34366777fe1ae01f175aa6fd5612f3152",
+          "bytes": 4808,
+          "width": 1600,
+          "height": 1100,
+          "alt": "运动描述的实际链条的原绘物理示意图",
+          "caption": "运动描述的实际链条：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+          "sourcePage": 24,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 23,
+          "file": "大学物理1/01_绪论与质点运动描述基础/assets/slide-23.svg",
+          "sha256": "025cd3d77176f6bd83d3de2eb7fded4077584aa70b38acea5d052161b9146e79",
+          "bytes": 4946,
+          "width": 1600,
+          "height": 1100,
+          "alt": "三分钟知识图谱的原绘物理示意图",
+          "caption": "三分钟知识图谱：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-运动学（1+1合并）.pdf",
+          "sourcePage": 9,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/01_绪论与质点运动描述基础/p01.png",
+        "大学物理1/01_绪论与质点运动描述基础/p02.png",
+        "大学物理1/01_绪论与质点运动描述基础/p03.png",
+        "大学物理1/01_绪论与质点运动描述基础/p04.png",
+        "大学物理1/01_绪论与质点运动描述基础/p05.png",
+        "大学物理1/01_绪论与质点运动描述基础/p06.png",
+        "大学物理1/01_绪论与质点运动描述基础/p07.png",
+        "大学物理1/01_绪论与质点运动描述基础/p08.png",
+        "大学物理1/01_绪论与质点运动描述基础/p09.png",
+        "大学物理1/01_绪论与质点运动描述基础/p10.png",
+        "大学物理1/01_绪论与质点运动描述基础/p11.png",
+        "大学物理1/01_绪论与质点运动描述基础/p12.png",
+        "大学物理1/01_绪论与质点运动描述基础/p13.png",
+        "大学物理1/01_绪论与质点运动描述基础/p14.png",
+        "大学物理1/01_绪论与质点运动描述基础/p15.png",
+        "大学物理1/01_绪论与质点运动描述基础/p16.png",
+        "大学物理1/01_绪论与质点运动描述基础/p17.png",
+        "大学物理1/01_绪论与质点运动描述基础/p18.png",
+        "大学物理1/01_绪论与质点运动描述基础/p19.png",
+        "大学物理1/01_绪论与质点运动描述基础/p20.png",
+        "大学物理1/01_绪论与质点运动描述基础/p21.png",
+        "大学物理1/01_绪论与质点运动描述基础/p22.png",
+        "大学物理1/01_绪论与质点运动描述基础/p23.png",
+        "大学物理1/01_绪论与质点运动描述基础/p24.png"
+      ]
+    }
+  ]
+}

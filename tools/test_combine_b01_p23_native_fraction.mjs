@@ -1,0 +1,12 @@
+// Pure exports only; never invokes main, inspect, helper, finalizer, or materials.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import {OUT,PINS,exactNames,priorIdentity,validateProof} from './combine_b01_p23_native_fraction.mjs';
+function proof(){return {kind:'b01_fraction_combined_saved_structure_not_ready',fractionChanged:true,dynamicChanged:false,sourceReady:false,publicationReady:false,visualVerified:false,outputs:[{path:path.join(OUT,'grafted/lesson.pptx'),sha256:'a'.repeat(64),bytes:1},{path:path.join(OUT,'final/lesson.pdf'),sha256:'b'.repeat(64),bytes:2}],structure:{savedPdf:{other24PagesRawDecodedContentsNativePreserved:true,all25PageResourcesFontsBoxesAnnotationsAndOwnersPreserved:true,catalogNamesAndEmbeddedMediaPreserved:true}}};}
+test('fixed private root and exact13 actual pins',()=>{assert.equal(path.basename(OUT),'fraction-static-combined-attempt-001');assert.equal(Object.keys(PINS).length,13);assert.equal(Object.values(PINS).filter(h=>/^[a-f0-9]{64}$/u.test(h)).length,13);});
+test('exact file names reject extras/missing/duplicate',()=>{assert.equal(exactNames(['a','b'],['b','a']),true);for(const actual of [[],['a'],['a','a'],['a','b','c']])assert.throws(()=>exactNames(actual,['a','b']));});
+test('prior Node identity exact and samebytes inode replacement rejected',()=>{const r={path:'fixed',realpath:'physical',dev:'1',ino:'2',bytes:3,mtimeNs:'4',nlink:1,sha256:'a'.repeat(64)};assert.equal(priorIdentity({...r},r),true);for(const k of Object.keys(r))assert.throws(()=>priorIdentity({...r,[k]:k==='bytes'?4:k==='nlink'?2:'changed'},r));});
+test('only expected partial proof accepted',()=>assert.equal(validateProof(proof()),true));
+test('all approval/dynamic/proof omissions reject',()=>{for(const k of ['sourceReady','publicationReady','visualVerified','dynamicChanged']){const p=proof();p[k]=true;assert.throws(()=>validateProof(p));}const p=proof();p.fractionChanged=false;assert.throws(()=>validateProof(p));for(const k of Object.keys(proof().structure.savedPdf)){const q=proof();q.structure.savedPdf[k]=false;assert.throws(()=>validateProof(q));}});
+test('foreign output/missing/duplicate/hash/byte rejection',()=>{for(const change of [p=>p.outputs.pop(),p=>p.outputs[0].path=path.join(OUT,'other.pptx'),p=>p.outputs[1].path=p.outputs[0].path,p=>p.outputs[0].sha256='invalid',p=>p.outputs[0].bytes=0,p=>p.outputs[0].bytes=1.5]){const p=proof();change(p);assert.throws(()=>validateProof(p));}});

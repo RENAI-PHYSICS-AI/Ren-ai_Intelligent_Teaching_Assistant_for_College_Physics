@@ -1,0 +1,195 @@
+{
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\14_静电场中的导体和电介质\\candidate-entityfix.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\14_静电场中的导体和电介质\\candidate-portable.pptx",
+  "inputSha256": "50f335f941fb1cf60a8737bc9aac7ef30cec62f799bdd3bb227e6f1a0145e33c",
+  "outputSha256": "10dd222740a440c01a4ba5e43f901d9e053e98120557593aad836026449be197",
+  "fallbackCount": 12,
+  "allPngVerified": true,
+  "nonFallbackPartsByteIdentical": true,
+  "sourceUnchanged": true,
+  "pngChecks": [
+    {
+      "pngPart": "ppt/media/image18.png",
+      "svgPart": "ppt/media/image7.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 97611,
+      "sha256": "66da5ea873fa58d0863b248a985da230176148d03610c391424cf868c94b7c0a",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image32.png",
+      "svgPart": "ppt/media/image8.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 257,
+      "bytes": 18693,
+      "sha256": "28174a80c5f828b754dfeacb6e4fd1e47371e05f04fbf8365323f59d6d674cea",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        257
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image38.png",
+      "svgPart": "ppt/media/image9.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 166,
+      "bytes": 20641,
+      "sha256": "20826a3032175eff3c39bc0c556af0cac4fceadf19b825e8464c5fbad5239bc1",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        166
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image41.png",
+      "svgPart": "ppt/media/image10.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 301,
+      "bytes": 29896,
+      "sha256": "94b020045ec5a8c4e7871e73981b74c97d57dfef2b595a8eb804463283d6b23a",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        301
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image49.png",
+      "svgPart": "ppt/media/image11.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 123,
+      "bytes": 16915,
+      "sha256": "032883aeacac6790d19d53e9476a29f19bc52a49b0746bf2326f5b86b644a955",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        123
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image51.png",
+      "svgPart": "ppt/media/image12.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 189,
+      "bytes": 25141,
+      "sha256": "91cf870da25e7cfed896a9ac035cc381e6e728d87cc383dc9ae1d2cd95736bfd",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        189
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image5.png",
+      "svgPart": "ppt/media/image.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 135,
+      "bytes": 18278,
+      "sha256": "1d5d6113b3e98ebd69e8629b0ff596f70ead047f0eac90830eaa97cb6daebdda",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        135
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image6.png",
+      "svgPart": "ppt/media/image2.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 42757,
+      "sha256": "a30615f024f6166bee8a6520956a72625a3df40b45a1561042e00df7dd17cf54",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image8.png",
+      "svgPart": "ppt/media/image3.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 222,
+      "bytes": 19924,
+      "sha256": "b4947816f332e1cd5abee9a8bd275d73301c774d7cad077bd67e3b3fee12f8e2",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        222
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image9.png",
+      "svgPart": "ppt/media/image4.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 42757,
+      "sha256": "a30615f024f6166bee8a6520956a72625a3df40b45a1561042e00df7dd17cf54",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image14.png",
+      "svgPart": "ppt/media/image5.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 166,
+      "bytes": 20812,
+      "sha256": "06593da7b477c16f232013289287999acd6aed1064b740fd0176dacde940f990",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        166
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image15.png",
+      "svgPart": "ppt/media/image6.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 42757,
+      "sha256": "a30615f024f6166bee8a6520956a72625a3df40b45a1561042e00df7dd17cf54",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    }
+  ],
+  "rasterizer": "Microsoft Edge / Playwright; individual embedded SVG, transparent canvas",
+  "rendered": 8,
+  "cacheHits": 2
+}

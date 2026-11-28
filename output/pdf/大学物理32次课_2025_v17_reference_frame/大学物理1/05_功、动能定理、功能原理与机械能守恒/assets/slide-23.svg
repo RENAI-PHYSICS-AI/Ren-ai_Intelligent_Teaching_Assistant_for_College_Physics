@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>三分钟知识图谱</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">三分钟知识图谱</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="60" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="295" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">力沿路程做功</tspan></text>
+<rect x="565" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="800" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">总功改变动能</tspan></text>
+<rect x="1070" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1305" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1305" dy="0">摩擦耗散机械能</tspan></text>
+<rect x="190" y="635" width="135" height="100" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="257.50" y="700" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="257.50" dy="0">m</tspan></text>
+<line x1="320" y1="585" x2="485" y2="450" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M485,450 L474.35,472.84 L460.50,455.91 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="402.50" y="497.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="402.50" dy="0">F</tspan></text>
+<line x1="190" y1="795" x2="440" y2="795" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M440,795 L417.30,805.93 L417.30,784.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315" y="775" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="315" dy="0">Δr</tspan></text>
+<circle cx="710" cy="630" r="50" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<line x1="770" y1="630" x2="980" y2="630" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M980,630 L957.30,640.93 L957.30,619.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="875" y="610" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="875" dy="0">v</tspan></text>
+<text x="795" y="820" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="795" dy="0">K 增加</tspan></text>
+<path d="M 1155 840 L 1435 840 L 1435 620 Z" fill="#103454" stroke="#b8c9d9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1405" cy="640" r="20" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1390" y1="675" x2="1205" y2="805" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1205,805 L1215.53,786.14 L1226.31,801.48 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1280" y="905" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1280" dy="0">U → K + 内能</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">功、动能和机械能关系可在同一物理过程里检验</tspan></text></svg>

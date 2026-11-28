@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_a\\_candidates\\大学物理2\\10_衍射光栅\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_a\\_candidates\\大学物理2\\10_衍射光栅\\candidate-entityfix.pptx",
+  "inputSha256": "c1b5acde8c7a661eab4f69ccb1204b85671d63fd569e87602d5406d55f7735bf",
+  "outputSha256": "c1b5acde8c7a661eab4f69ccb1204b85671d63fd569e87602d5406d55f7735bf",
+  "sourceUnchanged": true
+}

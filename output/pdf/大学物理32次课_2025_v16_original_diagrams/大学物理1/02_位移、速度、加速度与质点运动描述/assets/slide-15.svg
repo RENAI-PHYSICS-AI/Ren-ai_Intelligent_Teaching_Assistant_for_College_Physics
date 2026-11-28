@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>制动题的模型选择</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">制动题的模型选择</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="240" y1="850" x2="1300" y2="850" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1300,850 L1280.54,859.37 L1280.54,840.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="240" y1="850" x2="240" y2="300" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M240,300 L249.37,319.46 L230.63,319.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1300" y="955" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1300" dy="0">t / s</tspan></text>
+<text x="245" y="245" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="245" dy="0">v / (m/s)</tspan></text>
+<text x="225" y="900" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="225" dy="0">O</tspan></text>
+<polygon points="240,850 240,300 997.1428571428571,850" fill="#20c9d8" opacity="0.16"/>
+<line x1="240" y1="300" x2="997.14" y2="850" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="997.14" y1="850" x2="1300" y2="850" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<line x1="997.14" y1="850" x2="1300" y2="970" stroke="#ff8e83" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 12"/>
+<line x1="997.14" y1="841" x2="997.14" y2="859" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="997.14" y="905" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="997.14" dy="0">5</tspan></text>
+<line x1="231" y1="300" x2="249" y2="300" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="220" y="312" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="220" dy="0">20</tspan></text>
+<text x="650" y="600" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="start"><tspan x="650" dy="0">50 m</tspan></text>
+<text x="1210" y="650" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1210" dy="0">停车</tspan></text>
+<text x="955" y="975" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="955" dy="0">虚线延伸无效</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">有效时段 0 ≤ t ≤ 5 s；后续速度保持零</tspan></text></svg>

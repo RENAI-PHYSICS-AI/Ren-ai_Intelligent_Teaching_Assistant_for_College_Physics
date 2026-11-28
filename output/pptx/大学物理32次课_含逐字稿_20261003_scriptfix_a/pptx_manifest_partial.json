@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理2",
+      "lessonNo": 10,
+      "title": "衍射光栅",
+      "directory": "大学物理2/10_衍射光栅",
+      "pptx": "大学物理2/10_衍射光栅/lesson.pptx",
+      "slideCount": 29,
+      "pptxSha256": "7fdf9a6f560a57b12940ea836398132d277b0be105f91b3aa27466662b2699f5",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_a\\_candidates\\大学物理2\\10_衍射光栅\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_a\\_candidates\\大学物理2\\10_衍射光栅\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_a\\_candidates\\大学物理2\\10_衍射光栅\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "044fd535d04b6275a555d0112d595426f8b8c6874555cecab9da91586939c6cb",
+      "sourcePdfSha256": "4a7714b4075dba06ab78172d882116319cf6cd38d1fd2d21d7d58be2575c081d",
+      "notesSourceSha256": "10711e92e6ea491bfadc9a93842e457931c65ccd3121bfe135e62dd48e6e9bd1",
+      "nativeTextObjects": 251,
+      "figureObjects": 13,
+      "equationObjects": 10
+    }
+  ]
+}

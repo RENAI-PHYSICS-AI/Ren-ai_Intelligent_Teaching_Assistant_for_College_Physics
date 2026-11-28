@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理A",
+      "lessonNo": 1,
+      "title": "位置与位移",
+      "directory": "大学物理A/01_位置与位移",
+      "pptx": "大学物理A/01_位置与位移/lesson.pptx",
+      "slideCount": 4,
+      "pptxSha256": "ebad4999292bd0cced6da68af90785df28cef4ef3a307d51083199173710cd37",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\physics_ab_pipeline_smoke\\_candidates\\大学物理A\\01_位置与位移\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\physics_ab_pipeline_smoke\\_candidates\\大学物理A\\01_位置与位移\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\physics_ab_pipeline_smoke\\_candidates\\大学物理A\\01_位置与位移\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "a12131962657e0eac9ad03c889c72be0a8dc06fe050f82c3b677888b4f4132f6",
+      "sourcePdfSha256": "152570a0b7bbe4df8c26a70eeab25971117a23db9c2f0e3e156d393c111b32dc",
+      "notesSourceSha256": "4c96a64fae43df723d766c84ddbb91e3ad3a8ebcdd129fb437ffec6a3cfc8c19",
+      "nativeTextObjects": 30,
+      "figureObjects": 1,
+      "equationObjects": 1
+    }
+  ]
+}

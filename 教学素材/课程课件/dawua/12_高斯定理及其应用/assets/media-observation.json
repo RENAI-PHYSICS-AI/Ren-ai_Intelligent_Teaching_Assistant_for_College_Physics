@@ -1,0 +1,17 @@
+{
+  "topic_id": "gaussian_surfaces",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\gaussian_surfaces\\encode\\gaussian_surfaces_r1_00001_.mp4",
+  "video_sha256": "64a4364685650a485d6a8be2d2661eea3bc1ab101f1a825d2a855e03feed606f",
+  "poster_sha256": "8e2f79eefdf78a3849070078f9164e7864d971c4bf75399917713315f5da4527",
+  "duration_seconds": 8,
+  "course": "大学物理A",
+  "lessonNo": 12,
+  "page": 29,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_electromagnetism.mjs",
+  "source_asset_sha256": "48fcd6e457dc977dd0539ff67a1241378e047b21a8ba8cc30eb18aae37eaa94e",
+  "prompt_id": "10a62dc7-09f4-46e7-8cfa-d94c34e73108",
+  "boundary": "仅演示球对称电荷分布外的静电场。改变高斯面是数学参数扫描，不是电场传播或带电球膨胀。",
+  "disclosure": "公式驱动模型，非实拍"
+}

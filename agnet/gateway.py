@@ -11,6 +11,7 @@ from aiohttp import ClientError, ClientSession, ClientTimeout, ServerTimeoutErro
 from multidict import CIMultiDict
 
 from config import resolve_app_path
+from course_video_catalog import resolve_courseware_path, resolve_video_path
 
 
 LOGGER = logging.getLogger("physics_gateway")
@@ -356,6 +357,35 @@ async def websocket_proxy(request: web.Request) -> web.WebSocketResponse:
 
 
 async def http_proxy(request: web.Request) -> web.StreamResponse:
+    path = upstream_path(request)
+    if path == "/course-videos" or path.startswith("/course-videos/"):
+        if request.method not in {"GET", "HEAD"}:
+            raise web.HTTPMethodNotAllowed(request.method, ["GET", "HEAD"])
+        parts = path.split("/")
+        if len(parts) != 4:
+            raise web.HTTPNotFound()
+        course_id = parts[2]
+        lesson_id, _, extension = parts[3].rpartition(".")
+        if extension not in {"mp4", "pdf"}:
+            raise web.HTTPNotFound()
+        is_pdf = extension == "pdf"
+        try:
+            resolver = resolve_courseware_path if is_pdf else resolve_video_path
+            file = resolver(course_id, lesson_id)
+        except FileNotFoundError:
+            raise web.HTTPNotFound() from None
+        except (ValueError, OSError, KeyError, TypeError, RuntimeError):
+            LOGGER.warning("Course video catalog is unavailable")
+            raise web.HTTPServiceUnavailable(text="Course videos are temporarily unavailable.") from None
+        # FileResponse streams from disk and supports seeking, HEAD and cache validation.
+        headers = {
+            "Content-Type": "application/pdf" if is_pdf else "video/mp4",
+            "X-Content-Type-Options": "nosniff",
+            "Cache-Control": "public, max-age=0, must-revalidate",
+        }
+        if is_pdf:
+            headers["Content-Disposition"] = f'attachment; filename="{course_id}-{lesson_id}.pdf"'
+        return web.FileResponse(file, headers=headers)
     if request.headers.get("Upgrade", "").lower() == "websocket":
         return await websocket_proxy(request)
 
@@ -412,6 +442,9 @@ def create_app() -> web.Application:
 
     async def store_session(app: web.Application):
         async with ClientSession(
+            # Proxy the original wire bytes: response headers retain Content-Encoding.
+            # Decompressing here would make browsers decode an already-decoded download.
+            auto_decompress=False,
             timeout=ClientTimeout(
                 total=None,
                 connect=UPSTREAM_CONNECT_TIMEOUT,

@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 14,
+      "title": "安培环路定理及其应用",
+      "directory": "大学物理1/14_安培环路定理及其应用",
+      "pptx": "大学物理1/14_安培环路定理及其应用/lesson.pptx",
+      "slideCount": 29,
+      "pptxSha256": "daab3090fc2d0c42312646447f3a0f8aa982962e1cc689456d8fbb2615a443fa",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_v2\\_candidates\\大学物理1\\14_安培环路定理及其应用\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_v2\\_candidates\\大学物理1\\14_安培环路定理及其应用\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_v2\\_candidates\\大学物理1\\14_安培环路定理及其应用\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "a8edd6363d04106cc903f4aa8b78e87d1ae03bfd5bd2ec14f0bbb98c920a764e",
+      "sourcePdfSha256": "9e3e9c564ed82448490864e0cc2a0f178294c31aae4e7f21727be68d117d3c54",
+      "notesSourceSha256": "0edeba8c227914da0dffebfad39b403737c6d19151a1d98c591976613e9fde48",
+      "nativeTextObjects": 249,
+      "figureObjects": 14,
+      "equationObjects": 10
+    }
+  ]
+}

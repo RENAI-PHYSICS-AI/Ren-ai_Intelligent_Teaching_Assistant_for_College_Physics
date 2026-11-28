@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>角冲量在工程中的角色</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<rect x="70" y="220" width="700" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="420" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">制动器：持续反向力矩</tspan></text>
+<rect x="835" y="220" width="700" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">冲击扳手：短时大力矩</tspan></text>
+<circle cx="420" cy="595" r="185" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="420" y1="595" x2="605" y2="595" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="595" x2="512.50" y2="755.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="595" x2="327.50" y2="755.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="595" x2="235" y2="595" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="595" x2="327.50" y2="434.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="595" x2="512.50" y2="434.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="420" cy="595" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<rect x="610" y="520" width="60" height="155" rx="0" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<line x1="605" y1="595" x2="605" y2="810" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M605,810 L594.07,787.30 L615.93,787.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="525" y="860" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="525" dy="0">制动力</tspan></text>
+<path d="M 645.526228988618 677.0848343981605 A 240 240 0 0 0 461.6755626400633 358.64613927707006" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="498.14" y1="368.08" x2="461.68" y2="358.65" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M461.68,358.65 L482.86,354.45 L478.17,372.59 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1030" y1="735" x2="1320" y2="430" stroke="#20c9d8" stroke-width="32" stroke-linecap="round"/>
+<circle cx="1040" cy="725" r="75" fill="none" stroke="#f4c95d" stroke-width="12"/>
+<path d="M 1350 330 L 1420 390 L 1370 445 L 1300 385 Z" fill="#103454" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1370" y1="450" x2="1450" y2="560" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1450,560 L1427.80,548.07 L1445.49,535.21 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1310" y="645" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1310" dy="0">冲击 F</tspan></text>
+<text x="1170" y="865" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">转轴附近的螺母</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">工程系统通过力矩的时间历程控制角动量变化</tspan></text></svg>

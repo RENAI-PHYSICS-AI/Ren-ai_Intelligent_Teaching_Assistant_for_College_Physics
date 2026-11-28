@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>火箭喷气与系统动量</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">火箭喷气与系统动量</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="72" y="184" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="36" font-weight="400" text-anchor="start"><tspan x="72" dy="0">选定同一时刻的火箭与喷出燃气作为系统</tspan></text>
+<ellipse cx="820" cy="547" rx="655" ry="282" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="16 12"/>
+<text x="850" y="311" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="850" dy="0">系统边界</tspan></text>
+<rect x="518" y="448" width="565" height="172" rx="0" fill="#103454" stroke="#20c9d8" stroke-width="6"/>
+<path d="M1083 448 Q1210 480 1260 534 Q1210 590 1083 620 Z" fill="#103454" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620 448 L735 384 L793 448 M620 620 L735 684 L793 620" fill="#103454" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="475" y="473" width="43" height="122" rx="0" fill="#0a1f38" stroke="#20c9d8" stroke-width="6"/>
+<text x="860" y="549" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="72" font-weight="400" text-anchor="middle"><tspan x="860" dy="0">m</tspan></text>
+<text x="900" y="733" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="900" dy="0">火箭</tspan></text>
+<circle cx="240" cy="463" r="9" fill="#f4c95d" stroke="#f4c95d" stroke-width="1"/>
+<circle cx="312" cy="463" r="16" fill="#f4c95d" stroke="#f4c95d" stroke-width="1"/>
+<circle cx="384" cy="463" r="15" fill="#f4c95d" stroke="#f4c95d" stroke-width="1"/>
+<circle cx="240" cy="529" r="14" fill="#f4c95d" stroke="#f4c95d" stroke-width="1"/>
+<circle cx="312" cy="529" r="13" fill="#f4c95d" stroke="#f4c95d" stroke-width="1"/>
+<circle cx="384" cy="529" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="1"/>
+<circle cx="240" cy="595" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="1"/>
+<circle cx="312" cy="595" r="10" fill="#f4c95d" stroke="#f4c95d" stroke-width="1"/>
+<circle cx="384" cy="595" r="9" fill="#f4c95d" stroke="#f4c95d" stroke-width="1"/>
+<text x="330" y="385" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="330" dy="0">喷出燃气 dm</tspan></text>
+<line x1="406" y1="696" x2="200" y2="696" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M200,696 L222.70,685.07 L222.70,706.93 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="308" y="763" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="308" dy="0">u：向后</tspan></text>
+<line x1="1200" y1="390" x2="1430" y2="390" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1430,390 L1407.30,400.93 L1407.30,379.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1300" y="347" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1300" dy="0">v：向前</tspan></text>
+<line x1="190" y1="905" x2="1490" y2="905" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M1490,905 L1471.98,913.68 L1471.98,896.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1490" y="966" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="end"><tspan x="1490" dy="0">x</tspan></text>
+<text x="795" y="971" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="41" font-weight="400" text-anchor="middle"><tspan x="795" dy="0">气体与火箭的速度均相对同一参考系</tspan></text>
+<text x="800" y="1060" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">沿 x 方向：外力冲量可忽略时，系统总动量守恒</tspan></text></svg>

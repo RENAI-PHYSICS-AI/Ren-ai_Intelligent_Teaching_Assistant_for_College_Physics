@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\physics_ab_pipeline_smoke\\_candidates\\大学物理A\\01_位置与位移\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\physics_ab_pipeline_smoke\\_candidates\\大学物理A\\01_位置与位移\\candidate-entityfix.pptx",
+  "inputSha256": "832688fae8cd11bfd498abf6d7dff41be6e12e04cce402df20ac30fc67bbfdc4",
+  "outputSha256": "832688fae8cd11bfd498abf6d7dff41be6e12e04cce402df20ac30fc67bbfdc4",
+  "sourceUnchanged": true
+}

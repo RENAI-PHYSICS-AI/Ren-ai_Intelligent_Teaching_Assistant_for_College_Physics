@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>上升气团绝热膨胀降温</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">上升气团绝热膨胀降温</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 160 895 L 470 530 L 760 895 Z" fill="#103454" stroke="#b8c9d9" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="820" cy="765" rx="155" ry="70" fill="#103454" stroke="#f4c95d" stroke-width="5"/>
+<ellipse cx="820" cy="350" rx="260" ry="120" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<line x1="820" y1="660" x2="820" y2="475" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<path d="M820,475 L830.93,497.70 L809.07,497.70 Z" fill="#f7fbff" stroke="#f7fbff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1190" y="775" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">低处：p大，V小</tspan></text>
+<text x="1190" y="310" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">高处：p小，V大</tspan></text>
+<text x="1190" y="510" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">膨胀做功，T下降</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图示气团随高度上升膨胀，传热较慢时近似绝热</tspan></text></svg>

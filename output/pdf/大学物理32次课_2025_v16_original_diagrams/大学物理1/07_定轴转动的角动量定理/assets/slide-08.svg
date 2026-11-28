@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>角动量定理由牛顿定律而来</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">角动量定理由牛顿定律而来</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="330" cy="820" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="352" y="800" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="352" dy="0">O</tspan></text>
+<circle cx="1000" cy="580" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1022" y="560" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1022" dy="0">m</tspan></text>
+<line x1="330" y1="820" x2="1000" y2="580" stroke="#b8c9d9" stroke-width="7" stroke-linecap="round"/>
+<path d="M1000,580 L982.31,597.95 L974.94,577.36 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650" y="735" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="650" dy="0">r</tspan></text>
+<line x1="1000" y1="580" x2="1200" y2="330" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1200,330 L1194.35,354.56 L1177.28,340.90 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1270" y="345" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1270" dy="0">p</tspan></text>
+<line x1="1000" y1="580" x2="1320" y2="290" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1320,290 L1310.52,313.35 L1295.83,297.14 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1370" y="520" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1370" dy="0">外力 F</tspan></text>
+<line x1="1000" y1="580" x2="1375" y2="446" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1375,446 L1357.30,463.94 L1349.94,443.34 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1280" y="630" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1280" dy="0">径向分量</tspan></text>
+<circle cx="600" cy="360" r="55" fill="none" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="600" cy="360" r="10" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="700" y="375" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="700" dy="0">r × F 改变角动量</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">通过参考点的径向力分量不产生力矩</tspan></text></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>即时练习｜环形线圈</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">理想空气芯环形线圈，取平均半径r处同心环路</tspan></text>
+<ellipse cx="800" cy="645" rx="390" ry="255" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<ellipse cx="800" cy="645" rx="180" ry="118" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<line x1="980" y1="645" x2="1190" y2="645" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="973.87" y1="675.54" x2="1176.71" y2="711" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="955.88" y1="704" x2="1137.75" y2="772.50" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="927.28" y1="728.44" x2="1075.77" y2="825.31" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="890" y1="747.19" x2="995" y2="865.84" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="846.59" y1="758.98" x2="900.94" y2="891.31" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="763" x2="800" y2="900" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="753.41" y1="758.98" x2="699.06" y2="891.31" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="710" y1="747.19" x2="605" y2="865.84" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="672.72" y1="728.44" x2="524.23" y2="825.31" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="644.12" y1="704" x2="462.25" y2="772.50" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="626.13" y1="675.54" x2="423.29" y2="711" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="620" y1="645" x2="410" y2="645" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="626.13" y1="614.46" x2="423.29" y2="579" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="644.12" y1="586" x2="462.25" y2="517.50" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="672.72" y1="561.56" x2="524.23" y2="464.69" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="710" y1="542.81" x2="605" y2="424.16" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="753.41" y1="531.02" x2="699.06" y2="398.69" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="527" x2="800" y2="390" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="846.59" y1="531.02" x2="900.94" y2="398.69" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="890" y1="542.81" x2="995" y2="424.16" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="927.28" y1="561.56" x2="1075.77" y2="464.69" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="955.88" y1="586" x2="1137.75" y2="517.50" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="973.87" y1="614.46" x2="1176.71" y2="579" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="800" cy="645" rx="290" ry="186" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="800" y="635" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">中央孔</tspan></text>
+<text x="1150" y="915" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1150" dy="0">N匝，电流I</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

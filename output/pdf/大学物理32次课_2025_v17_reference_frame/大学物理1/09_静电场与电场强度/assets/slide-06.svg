@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>电偶极子的电场线</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">电偶极子的电场线</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="525" cy="585" r="44" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="525" y="600" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="525" dy="0">+</tspan></text>
+<circle cx="1075" cy="585" r="44" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1075" y="600" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1075" dy="0">−</tspan></text>
+<line x1="581" y1="585" x2="1019" y2="585" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1019,585 L999.54,594.37 L999.54,575.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 515 541 C 435 411 1165 411 1085 541" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="454.80" x2="830" y2="454.80" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,454.80 L811.98,463.48 L811.98,446.12 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 515 629 C 435 759 1165 759 1085 629" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="715.20" x2="830" y2="715.20" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,715.20 L811.98,723.88 L811.98,706.52 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 515 541 C 435 251.5 1165 251.5 1085 541" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="335.45" x2="830" y2="335.45" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,335.45 L811.98,344.13 L811.98,326.77 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 515 629 C 435 918.5 1165 918.5 1085 629" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="834.55" x2="830" y2="834.55" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,834.55 L811.98,843.23 L811.98,825.87 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 515 541 C 435 92 1165 92 1085 541" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="216.10" x2="830" y2="216.10" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,216.10 L811.98,224.78 L811.98,207.42 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 515 629 C 435 1078 1165 1078 1085 629" fill="none" stroke="#20c9d8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770" y1="953.90" x2="830" y2="953.90" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,953.90 L811.98,962.58 L811.98,945.22 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="725" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="500" dy="0">+q</tspan></text>
+<text x="1060" y="725" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1060" dy="0">−q</tspan></text>
+<text x="800" y="1015" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">场线切线：方向；场线疏密：相对强弱</tspan></text></svg>

@@ -1,0 +1,17 @@
+{
+  "topic_id": "spring_energy",
+  "video_kind": "formula_driven_original_pixel_spring_motion",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_comfy_20261018\\analytic_spring_hd_final\\analytic_spring_final_00002_.mp4",
+  "video_sha256": "64450c62e45b16d559a1feb2df681a8474d7d1e7ed197d1bc7bbda67c1956515",
+  "poster_sha256": "3b59f0da4b3f235505466280ccf8bff1331c7260cfb87b44343d5e6522105788",
+  "duration_seconds": 6,
+  "course": "大学物理2",
+  "lessonNo": 1,
+  "page": 18,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:/OneDrive/桌面/仁爱学院/2_自己的教学文档/00_长期教学资源/大学物理与实验/01_大学物理/05_个人维护课件/new/大学物理A和B/大学物理B/01_简谐振动的规律与动力学/assets/page-11.svg",
+  "source_asset_sha256": "3ea765c7cc210b7cf9e52d982166e82cb9e7512ef89713743dd6a5671f177943",
+  "prompt_id": null,
+  "boundary": "理想无阻尼水平线性弹簧模型，动画由简谐方程驱动。播放速度可作教学缩放，不能当作实验计时。",
+  "disclosure": "公式驱动模型，非实拍"
+}

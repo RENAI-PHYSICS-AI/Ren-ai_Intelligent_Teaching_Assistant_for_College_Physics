@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>三分钟知识图谱</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">三分钟知识图谱</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="90" y="220" width="440" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="310" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="310" dy="0">模型</tspan></text>
+<rect x="580" y="220" width="440" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="800" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">坐标与位置</tspan></text>
+<rect x="1070" y="220" width="440" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1290" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1290" dy="0">位移</tspan></text>
+<circle cx="300" cy="540" r="130" fill="none" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="300" cy="540" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="322" y="520" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="322" dy="0">m</tspan></text>
+<text x="310" y="785" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="310" dy="0">保留质量和位置</tspan></text>
+<line x1="655" y1="785" x2="955" y2="785" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M955,785 L935.54,794.37 L935.54,775.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="655" y1="785" x2="655" y2="385" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M655,385 L664.37,404.46 L645.63,404.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="955" y="890" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="955" dy="0">x</tspan></text>
+<text x="660" y="330" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="660" dy="0">y</tspan></text>
+<text x="640" y="835" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="640" dy="0">O</tspan></text>
+<line x1="655" y1="785" x2="900" y2="460" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M900,460 L895.06,484.71 L877.60,471.55 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="805" y="570" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="805" dy="0">r</tspan></text>
+<circle cx="900" cy="460" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1150" cy="760" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1172" y="740" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1172" dy="0">A</tspan></text>
+<circle cx="1430" cy="440" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1452" y="420" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1452" dy="0">B</tspan></text>
+<path d="M 1150 760 Q 1460 790 1430 440" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1150" y1="760" x2="1430" y2="440" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1430,440 L1423.28,464.29 L1406.82,449.89 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1310" y="585" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1310" dy="0">Δr</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">研究目的 → 参考系与坐标 → 初末位置变化</tspan></text></svg>

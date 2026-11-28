@@ -16,6 +16,14 @@ if str(REPOSITORY_ROOT) not in sys.path:
 from tools import package_rocky_release
 
 
+@pytest.fixture(autouse=True)
+def isolated_git_configuration(monkeypatch):
+    # These local temporary repositories must not inherit IDE command-line Git
+    # overrides. On Windows, earlier environment mocks can drop empty VALUEs
+    # from the native environment while leaving an inherited CONFIG_COUNT.
+    monkeypatch.setenv("GIT_CONFIG_COUNT", "0")
+
+
 def _git(repo: Path, *arguments: str) -> None:
     subprocess.run(
         ["git", "-C", str(repo), *arguments],

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>从活塞约束判断过程</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">从活塞约束判断过程</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="180" y1="870" x2="1370" y2="870" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M1370,870 L1351.98,878.68 L1351.98,861.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="180" y1="870" x2="180" y2="280" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M180,280 L188.68,298.02 L171.32,298.02 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1392" y="882" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1392" dy="0">V</tspan></text>
+<text x="140" y="256" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="140" dy="0">p</tspan></text>
+<line x1="691.70" y1="722.50" x2="691.70" y2="368.50" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M691.70,368.50 L702.63,391.20 L680.77,391.20 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="920" y="565" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="920" dy="0">ΔV=0，A=0</tspan></text>
+<line x1="690" y1="480" x2="1230" y2="480" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1230,480 L1207.30,490.93 L1207.30,469.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1060" y="415" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1060" dy="0">等压路径</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">竖直：等体无体积功；水平：等压功=pΔV</tspan></text></svg>

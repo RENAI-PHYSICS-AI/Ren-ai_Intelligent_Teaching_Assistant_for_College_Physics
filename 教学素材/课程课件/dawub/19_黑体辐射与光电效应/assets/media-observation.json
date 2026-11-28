@@ -1,0 +1,21 @@
+{
+  "topic_id": "photoelectric",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\OneDrive\\桌面\\仁爱学院\\2_自己的教学文档\\00_长期教学资源\\大学物理与实验\\01_大学物理\\05_个人维护课件\\new\\大学物理A和B\\大学物理B\\19_黑体辐射与光电效应\\assets\\media-observation.mp4",
+  "video_sha256": "765163da123d956c20f9dee87cc9d57afdd3a3c510d6e7bca3427642bcd930a1",
+  "poster_sha256": "1cb189f38b2f71a540845d244a894864ad557d7ee84a51b5d9fff75a8df70253",
+  "duration_seconds": 8,
+  "course": "大学物理B",
+  "lessonNo": 19,
+  "page": 30,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_waves_optics.mjs",
+  "source_asset_sha256": "83c7ae3adfaf45bd82390528f5c4b3656641cbd09fa3e25a0abd0a0ab4f15577",
+  "prompt_id": "5e852a18-4b74-4e2c-917b-4c06f5e0e5c9",
+  "boundary": "固定金属表面与逸出功，单光子光电效应。Kmax为出射瞬间最大初动能。金属晶格可吸收动量，不能当作自由电子完整吸收一个光子的模型。无发射时遏止电压不定义。",
+  "disclosure": "公式驱动模型，非实拍",
+  "notation_revision": "2026-10-18: 标签采用真实下标，模型状态、几何和时长保持。",
+  "notation_physics_data_unchanged": true,
+  "notation_generation_evidence": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_notation_20261018\\media_labels\\media_repair_report.json",
+  "notation_prompt_id": "3ba6b31f-38ca-4162-9a83-b63fcba97564"
+}

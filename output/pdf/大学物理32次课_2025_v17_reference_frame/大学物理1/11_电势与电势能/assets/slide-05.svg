@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>从高电势到低电势</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">从高电势到低电势</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="260" y1="270" x2="260" y2="885" stroke="#ff8e83" stroke-width="15" stroke-linecap="round"/>
+<line x1="1320" y1="270" x2="1320" y2="885" stroke="#20c9d8" stroke-width="15" stroke-linecap="round"/>
+<text x="260" y="230" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="260" dy="0">高电势 VA</tspan></text>
+<text x="1320" y="230" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1320" dy="0">低电势 VB</tspan></text>
+<line x1="330" y1="400" x2="1250" y2="400" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1250,400 L1227.30,410.93 L1227.30,389.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="330" y1="570" x2="1250" y2="570" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1250,570 L1227.30,580.93 L1227.30,559.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="330" y1="740" x2="1250" y2="740" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1250,740 L1227.30,750.93 L1227.30,729.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="570" r="45" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="600" y="585" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="600" dy="0">+</tspan></text>
+<text x="600" y="680" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="600" dy="0">q &gt; 0</tspan></text>
+<line x1="670" y1="650" x2="1090" y2="650" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M1090,650 L1064.05,662.50 L1064.05,637.50 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="900" y="735" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="900" dy="0">电场功为正</tspan></text>
+<text x="800" y="1000" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">VA − VB = WAB/q；ΔU = −WAB</tspan></text></svg>

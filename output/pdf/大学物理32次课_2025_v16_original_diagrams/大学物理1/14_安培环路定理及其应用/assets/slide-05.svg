@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>长直电流的同心圆环路</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">长直电流的同心圆环路</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="590" r="55" fill="none" stroke="#f4c95d" stroke-width="3"/>
+<circle cx="760" cy="590" r="7" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="760" cy="590" r="140" fill="none" stroke="#20c9d8" stroke-width="6"/>
+<polyline points="895.65,555.36 894.22,550.19 892.60,545.08 890.78,540.03 888.77,535.05 886.57,530.16 884.18,525.35 881.61,520.64 878.86,516.03 875.94,511.53 872.85,507.14 869.59,502.88 866.17,498.74 862.60,494.74 858.87,490.88 855,487.16 850.99,483.60 846.84,480.19 842.57,476.94 838.18,473.86 833.67,470.95 829.05,468.21 824.33,465.66 819.52,463.28 814.62,461.09 809.64,459.10 804.59,457.29 799.47,455.68 794.29,454.26 789.07,453.05 783.80,452.04" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="794.29" y1="454.26" x2="783.80" y2="452.04" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M783.80,452.04 L804.78,446.91 L800.89,465.24 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="624.35,624.64 625.78,629.81 627.40,634.92 629.22,639.97 631.23,644.95 633.43,649.84 635.82,654.65 638.39,659.36 641.14,663.97 644.06,668.47 647.15,672.86 650.41,677.12 653.83,681.26 657.40,685.26 661.13,689.12 665,692.84 669.01,696.40 673.16,699.81 677.43,703.06 681.82,706.14 686.33,709.05 690.95,711.79 695.67,714.34 700.48,716.72 705.38,718.91 710.36,720.90 715.41,722.71 720.53,724.32 725.71,725.74 730.93,726.95 736.20,727.96" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="725.71" y1="725.74" x2="736.20" y2="727.96" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M736.20,727.96 L715.22,733.09 L719.11,714.76 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="760" cy="590" r="260" fill="none" stroke="#20c9d8" stroke-width="6"/>
+<polyline points="1011.92,525.67 1009.27,516.07 1006.25,506.57 1002.87,497.19 999.14,487.95 995.05,478.86 990.62,469.94 985.85,461.19 980.75,452.63 975.32,444.27 969.58,436.12 963.52,428.20 957.17,420.52 950.53,413.09 943.61,405.92 936.42,399.02 928.98,392.40 921.28,386.07 913.34,380.03 905.19,374.31 896.81,368.91 888.24,363.83 879.48,359.08 870.54,354.67 861.44,350.60 852.19,346.89 842.81,343.54 833.30,340.55 823.69,337.92 813.98,335.66 804.19,333.78" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="823.69" y1="337.92" x2="804.19" y2="333.78" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M804.19,333.78 L825.17,328.66 L821.28,346.99 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="508.08,654.33 510.73,663.93 513.75,673.43 517.13,682.81 520.86,692.05 524.95,701.14 529.38,710.06 534.15,718.81 539.25,727.37 544.68,735.73 550.42,743.88 556.48,751.80 562.83,759.48 569.47,766.91 576.39,774.08 583.58,780.98 591.02,787.60 598.72,793.93 606.66,799.97 614.81,805.69 623.19,811.09 631.76,816.17 640.52,820.92 649.46,825.33 658.56,829.40 667.81,833.11 677.19,836.46 686.70,839.45 696.31,842.08 706.02,844.34 715.81,846.22" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="696.31" y1="842.08" x2="715.81" y2="846.22" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M715.81,846.22 L694.83,851.34 L698.72,833.01 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="760" cy="590" r="390" fill="none" stroke="#20c9d8" stroke-width="6"/>
+<polyline points="1137.88,493.51 1133.90,479.10 1129.38,464.85 1124.31,450.79 1118.71,436.93 1112.58,423.30 1105.93,409.91 1098.77,396.78 1091.12,383.94 1082.98,371.40 1074.36,359.18 1065.29,347.31 1055.76,335.78 1045.80,324.64 1035.42,313.88 1024.64,303.53 1013.46,293.59 1001.92,284.10 990.02,275.05 977.78,266.47 965.22,258.36 952.36,250.74 939.22,243.62 925.81,237 912.16,230.91 898.29,225.34 884.21,220.31 869.95,215.82 855.53,211.88 840.97,208.50 826.29,205.67" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="855.53" y1="211.88" x2="826.29" y2="205.67" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M826.29,205.67 L847.27,200.55 L843.38,218.88 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="382.12,686.49 386.10,700.90 390.62,715.15 395.69,729.21 401.29,743.07 407.42,756.70 414.07,770.09 421.23,783.22 428.88,796.06 437.02,808.60 445.64,820.82 454.71,832.69 464.24,844.22 474.20,855.36 484.58,866.12 495.36,876.47 506.54,886.41 518.08,895.90 529.98,904.95 542.22,913.53 554.78,921.64 567.64,929.26 580.78,936.38 594.19,943 607.84,949.09 621.71,954.66 635.79,959.69 650.05,964.18 664.47,968.12 679.03,971.50 693.71,974.33" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="664.47" y1="968.12" x2="693.71" y2="974.33" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M693.71,974.33 L672.73,979.45 L676.62,961.12 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="760" cy="590" r="260" fill="none" stroke="#ff8e83" stroke-width="5" stroke-dasharray="15 10"/>
+<line x1="1020" y1="580" x2="1020" y2="370" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1020,370 L1030.93,392.70 L1009.07,392.70 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1090" y="435" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1090" dy="0">dℓ ∥ B</tspan></text>
+<line x1="760" y1="960" x2="1020" y2="960" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="760" y1="947" x2="760" y2="973" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1020" y1="947" x2="1020" y2="973" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="890" y="938" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="890" dy="0">r</tspan></text>
+<text x="800" y="220" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">B·2πr = μ₀I</tspan></text></svg>

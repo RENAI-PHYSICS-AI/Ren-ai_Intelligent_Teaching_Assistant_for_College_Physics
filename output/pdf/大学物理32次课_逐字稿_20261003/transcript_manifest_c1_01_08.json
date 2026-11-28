@@ -1,0 +1,1153 @@
+{
+  "version": 1,
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "title": "绪论与质点运动描述基础",
+      "folder": "01_绪论与质点运动描述基础",
+      "sourceSha256": "1016f4e56197ca2fc2c457b0ee10d495dcb2f5cd1319b38578ce6258362d06f8",
+      "sourcePages": 30,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "spokenHanCount": 5232,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\01_绪论与质点运动描述基础\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\01_绪论与质点运动描述基础\\逐字稿.md",
+      "pdfSha256": "32a1b9e30f341163d89b190c9c4114867fa03e0757116fbbf0f9df84fe0be894",
+      "markdownSha256": "aeb1361afda818e0233ef72b72e115a63112237d02f5b3e565d447901926c603",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第1次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 161,
+          "speechSha256": "db35856c2e0f38c154400801a7fcc544a4f734f07c6d2d207c45a699af164aba"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 171,
+          "speechSha256": "ddd1aa893a4c26ba216d8db1e973ca0e92599e0157d069c2675b8d0dcbbf7bb5"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "物理学怎样研究运动",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 196,
+          "speechSha256": "864f1e4ba2dcc5e9b4a8ee21d6942806d334f79c4bed14baed5ec185150962c6"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "建模不是“忽略一切”",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 196,
+          "speechSha256": "daa8aab524a1ce00b61f72fd211f9fa4c02c137921685a22b310b334311e4c2c"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "质点模型",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 212,
+          "speechSha256": "15c49daf1b675af802be944a2bc63be79439a6f0093e25e455ea169de7323705"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "参考系与位置",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 193,
+          "speechSha256": "991a2e9777751f51e6e3936c7d1f104c341faf0905080f0bdbd65e1380a47537"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "参考系改变，描述随之改变",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 206,
+          "speechSha256": "8fa9e54c5b39f01b6a03184b43907896cffe6a4d97a9fb79907b2fd04bcd02aa"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "从位置到位移",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 204,
+          "speechSha256": "9d64ac00069d2897376ab187c13c413a847dceb45f5666784fc6a498a9b7213d"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴讨论｜谁走得更远",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 144,
+          "speechSha256": "59f6d41f2d55042d1d0b1233eff2189e652d8ef279a680a0e7602b1621a628b1"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴讨论｜谁走得更远",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 126,
+          "speechSha256": "9ce49ff52bb2b0631f09ec5eefb2a9ae6cc18336b71df33356964e6532a36afe"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "位移的表示方法",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 196,
+          "speechSha256": "81bc30c03c1182c448342566814ef1acf39ced03c3339a0e3eb915b145a8d31b"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "时刻与时间间隔",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 196,
+          "speechSha256": "fd2eb1789762ffaac848e7ad4f7e2b4923fb398daf2e6dc90024e7f00ee05271"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "微例题｜二维位移",
+          "role": "题目",
+          "minutes": 3,
+          "time": "42:00-45:00",
+          "spokenHanCount": 142,
+          "speechSha256": "463f537c0ebb1283eb21a08ba81cb436af4743351c446d72dda01b4db542332e"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "微例题｜二维位移",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "45:00-46:00",
+          "spokenHanCount": 128,
+          "speechSha256": "f9a97db4ede90c57875311c42b88209886a449a42c7104490d9724dee7b16a71"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜概念边界",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 149,
+          "speechSha256": "743f3c0459f516d175a3a7aa3fecd3e72935c0f0e20dea5d10688ee9c44c5908"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查｜概念边界",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 150,
+          "speechSha256": "d75cde85caec9a50351fb9dc6f6c2090278a4d94fdcfc26485004422dc6e18bf"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "例题｜直线运动的位置",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 162,
+          "speechSha256": "b62f4c50582c516b5e3c8652e463929426133fae331eff6b8df7ee26d88fc333"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题建模清单",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 190,
+          "speechSha256": "c0f650d941bb4afc14536de6d99485d1a7867dd371793e532ec1271df2e40eb5"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 276,
+          "speechSha256": "a4c4fd9f6acec47416b52194796d01a099e69690427ac6f38976ffc9eaed29a8"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "结果怎样自检",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 185,
+          "speechSha256": "25b73006db2140d484c86ad333b94e1629e55269879fb64a93ecb24b6001ab10"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜往返运动",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 155,
+          "speechSha256": "be8f4898995a6277e1267db825c5d826a847759b6ae35231b3153645af10bc0d"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展例题｜往返运动",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 138,
+          "speechSha256": "063cf764db8347988354874064ce4842f38be16c6a31ef9e37e126907445cea9"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "拓展解答｜标量与矢量",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 192,
+          "speechSha256": "0be773e302c033289660dd26974ce375bd69beeee371cd6cac7eab315acbfa0e"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜坐标变了会怎样",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 151,
+          "speechSha256": "2f3c1fde907c2175bb62250b3a2af6b7f50591d7ab6c19febe2a5fcc5badfab9"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "即时练习｜坐标变了会怎样",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 144,
+          "speechSha256": "3252de02d3a19da2fe0f47f55e939bd04733f14104aeb0dc3a8a6709145b2993"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "运动描述的实际链条",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 199,
+          "speechSha256": "7b84dd21c0de12dedca46b669691176030165191344c74abd3803e72d7e16db7"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 145,
+          "speechSha256": "f13f91593591618e794304ac026cbd166c4115db714c7e5c9a5456ecaa1603bb"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 154,
+          "speechSha256": "00c86484d691dd40e36cb0a0d132d22c85e06b01d37dffad134cb788317ceff9"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 191,
+          "speechSha256": "8033e2fb11acff9df9479348cef8d0270ba3e788d4748ec942fd867133ddbadb"
+        },
+        {
+          "sourcePage": 30,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 180,
+          "speechSha256": "74c27217788c09c49cde44153e1be49f4089a707a331c2fc34e2038f49c3104d"
+        }
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 2,
+      "title": "位移、速度、加速度与质点运动描述",
+      "folder": "02_位移、速度、加速度与质点运动描述",
+      "sourceSha256": "064ba35d7bbbb114312c6c7b5463b8b023f0d137a36faa3d1107f2df8c439646",
+      "sourcePages": 30,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "spokenHanCount": 5279,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\02_位移、速度、加速度与质点运动描述\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\02_位移、速度、加速度与质点运动描述\\逐字稿.md",
+      "pdfSha256": "e195a615b9adc8d1ed522e734e5f7e4c91fc1d03fba16471f1f7d9105d549828",
+      "markdownSha256": "b9e40844d7a38784d0516f119e581264aa92f0dd0e844d2939dafb0169116dda",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第2次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 147,
+          "speechSha256": "53064e6aded19b335984ba235e8ec6a3a41d17279eef0ec18cb570edb0ae5af6"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 191,
+          "speechSha256": "024baa947619525913f3970c3893379d12131991eacbd6b093bf670ef9bf6263"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "平均速度与瞬时速度",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 201,
+          "speechSha256": "977114b1576e1556a1f7708870fb0cd3b060dfbaa9dbfed42b03de1807451db4"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "平均速度不等于平均速率",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 199,
+          "speechSha256": "149dfdc363599562f2340d17573382df97e0e34031c74c04ec84f755603394d5"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "加速度的含义",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 200,
+          "speechSha256": "cc177ee6b9f717fde3ed43c92b0e33e392548f1cf948309ce82fe5da3e4b602b"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "运动图像会说话",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 204,
+          "speechSha256": "41f066cedaaf673d639c72e26cec3472abae551147468aa813a82af73dd55def"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "导数给出瞬时变化率",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 206,
+          "speechSha256": "c153038377e4b6d61fca0c2612b50b694c94c8fb64a1451e996445239f120d28"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "速度变化才产生加速度",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 216,
+          "speechSha256": "2107e6fe8347b15e2bf8af8430fa2f7e860acfb8ca8035f2aad28b5579737a79"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴判断｜v与a",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 144,
+          "speechSha256": "f077378f528079d19803ecb202b1a8cdd15e89db16bcc20db1b397e23063c557"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴判断｜v与a",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 140,
+          "speechSha256": "8086714f1e94d861bd4e5f3a93f1301d31d922411a6950514e0eb3c8a29e6065"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "匀变速解题链",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 198,
+          "speechSha256": "5c867a40d348eb44dfefb9b5d33cee5b076a3dc0e13d77caa8a9167676b2af15"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "图像的三种信息",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 194,
+          "speechSha256": "6c7c53d083eb22053c274c4f12cc5066671daacc5600b6e8419c081fa68dce2b"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图微例题｜分段速度",
+          "role": "题目",
+          "minutes": 3,
+          "time": "42:00-45:00",
+          "spokenHanCount": 147,
+          "speechSha256": "3f26039ca5d6a280b3174310690708895109d673df5fccc4eb8cdaf825ff0139"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "读图微例题｜分段速度",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "45:00-46:00",
+          "spokenHanCount": 136,
+          "speechSha256": "1df5462ce34282cfbddff14c8a404b1b4ce2c0e426e2dcbfa9b65a1c83d071ba"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜三句话辨错",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 137,
+          "speechSha256": "3b44b89e00a3c8c01390194d8c0cf7e749954bb8891b15f552f0563209423033"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查｜三句话辨错",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 140,
+          "speechSha256": "598571663a8ef2d61d3d4938d9b94bf15fd1581b76e8c8c6ceae560a4e3477a9"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "例题｜汽车制动",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 173,
+          "speechSha256": "761ed6d729f1d51ad90093016eed0e0f7800e22bdd2c7ea80b70b047ca5f9418"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "制动题的模型选择",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 204,
+          "speechSha256": "250d187cfec0c31f714a76c1b21c8989c9608ea47694bf381ab4fc3121cef15e"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 262,
+          "speechSha256": "f660c309825bb29167c1160387fab0814bbed3b4512fc22078bafbe41e84e360"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "结果交叉核验",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 168,
+          "speechSha256": "1b3a1c679917e1846d9f597bd4b34591ab53a087dbfb5ce3e4f6addcc1b8dee1"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜竖直上抛",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 171,
+          "speechSha256": "6b8dcfed9f98a118cbe19bd204ebb2e276938325d9b297bf7210960491af5eea"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展例题｜竖直上抛",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 141,
+          "speechSha256": "a5f2eb2c025ba4988379177979d66fc5e58fabd982814351c2db91947dca8000"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "拓展解答｜最高点不是静止状态",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 202,
+          "speechSha256": "f51b273906c958eca3456814e4da29b8eaa4fadbe2c5593c36e127218f64f0b8"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜由函数读运动",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 158,
+          "speechSha256": "1be7b0919bb312c0063c7e7bd5b057cae65ee3b5fe7ad1d7eb2beb335f7ed09f"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "即时练习｜由函数读运动",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 133,
+          "speechSha256": "eaaeca83e9d9d0bc54a3b66275ce9108b2ccc7dea08aa7bd5a5f771a896d3ccf"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "运动传感器怎样测速度",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 211,
+          "speechSha256": "8e46bc7229c1af8f5333a1ac9d40886b719abff08f60884a5fda863b45646a59"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 147,
+          "speechSha256": "8440add3220b9f6d364c6540a552f78925c1eed1cf8a22b71570d667e39384b0"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 148,
+          "speechSha256": "227d1d81599cea1511ceba0bc59ab32dba7852a1b50d5b2879d5767c627347a5"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 189,
+          "speechSha256": "2efc9daa6c84eb374811cc419d7c5241840316bb4efaad9890a10039aa6ea617"
+        },
+        {
+          "sourcePage": 30,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 172,
+          "speechSha256": "b28b22f9a3626f7e9e9c3c4d5f7f600b5a27de2615ad589364df8e3bcc7f5467"
+        }
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 3,
+      "title": "质点运动描述进阶与牛顿运动定律",
+      "folder": "03_质点运动描述进阶与牛顿运动定律",
+      "sourceSha256": "b61fd2245537dc88fa71dd622e82a32af7cc62dd32e46537960adb6cb18887b2",
+      "sourcePages": 30,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "spokenHanCount": 5273,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\03_质点运动描述进阶与牛顿运动定律\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\03_质点运动描述进阶与牛顿运动定律\\逐字稿.md",
+      "pdfSha256": "555469c9107c5cf69d2b507397da7d572112994acdeaa8c2f712ff084ed9cc52",
+      "markdownSha256": "beed2583d41896e9fcb08a7ecd8664d5505139f09f240d6bf62691a4f351aa02",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第3次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 152,
+          "speechSha256": "91f4c85e4e288173cb8433c49bd06c08541016e53caff879af1d1382f2bb9db6"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 192,
+          "speechSha256": "dfd5ff34806ace5c8aaadc5c25486d85d166935d0cec7978f41c8d8fbfb370c0"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "曲线运动的加速度",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 211,
+          "speechSha256": "50015ebe46c7ceac0eacc9c3374c62edb71fe3353a8b3cc4c89e20caa6aa9fc2"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "自然坐标的两种变化",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 189,
+          "speechSha256": "c41f4d5927acb3f4773accbe5e7d18674f3eae615da70ad68fcd426d52112a17"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "牛顿三定律",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 203,
+          "speechSha256": "e97914a5cffd966e34cda8da5456e211efb77633e3ae4a43e6f42b30c4c5972c"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "规范受力分析",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 193,
+          "speechSha256": "6dd75c860cf02a3910036954f4f4f9963ec92f2830e7880e9fb6200bcb63ef87"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "惯性参考系为何重要",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 212,
+          "speechSha256": "e2a9fbde8311240678ceaba118d49c5600c7134c1fe0c1d6734b4a08452e8e43"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "牛顿第二定律是矢量方程",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 206,
+          "speechSha256": "ff1e91eb356e601ba55fdc286147a491d9dee947f4af283c1106c26f3cf74861"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴审图｜哪些力不该画",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 152,
+          "speechSha256": "52432aabacb342584f0372dbc83d995ce637e81b44176bef38dcc24f111cb9ff"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴审图｜哪些力不该画",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 147,
+          "speechSha256": "f65c7120b53c6ac0f01b9d1858eacfabe170bdbc712caed273bbd450ae4ef795"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "动力学建模步骤",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 200,
+          "speechSha256": "3a3499a21b0870a83807bc9f31752a184fd54908b200177f5e3f5ba3ee9df93e"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "摩擦力先判趋势再定方向",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 210,
+          "speechSha256": "7aea72089bd82b4bcfa77c884f42d6cd9829142c51e91445be01689e3c168b60"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "约束微例题｜轻绳相连两物块",
+          "role": "题目",
+          "minutes": 3,
+          "time": "42:00-45:00",
+          "spokenHanCount": 151,
+          "speechSha256": "b9cfac0082d7408b486881efb7324d316a553df3bc56cb758ecb2b49d28175ff"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "约束微例题｜轻绳相连两物块",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "45:00-46:00",
+          "spokenHanCount": 135,
+          "speechSha256": "67bae0d66f5c58b6a45fd4c870d204a00326da91217f0e9610fcfca526b54701"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜圆周运动受力",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 147,
+          "speechSha256": "d892e0e485e1bfe7c15719d7d7b368cb0d1c4da09dceed1146d51d6dd3b7beec"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查｜圆周运动受力",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 146,
+          "speechSha256": "5c437174d36700087b3b9a9d0a0eb77a880d3d0a1dc48e3916f7113544cb2464"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "例题｜水平弯道",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 164,
+          "speechSha256": "c04fec81873d86e221459e73fab7144d4adcc2b7129824a03aea1f3f64f0d404"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "弯道例题的方程组",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 187,
+          "speechSha256": "9e799080cfd345ca1dc0e3ea9c09e160be2a6599f10a824107578ca10ab9b1b7"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 267,
+          "speechSha256": "d405d38fb9119b45ace7f6bff3e77d0eb33735e13342127693cb135e814bdfeb"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "结果的物理趋势",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 192,
+          "speechSha256": "039520337b501fc9acf3f9894ef766b6986bff86603da7b71dae02322ebde835"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜斜面上的物块",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 159,
+          "speechSha256": "9db9efb50430fd8105170e26389d559a06639768633895f45e3f3974c3efec1e"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展例题｜斜面上的物块",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 132,
+          "speechSha256": "2ae729a95993b9126fe66675f5f027bb71f49415b8f67dec48a03baac99a4368"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "拓展解答｜分量方程",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 191,
+          "speechSha256": "74c6d697d10d0035c6e2677f4ac4ddbe684e30ae75845c49ecee946289da580a"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜电梯读数",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 154,
+          "speechSha256": "f7512c0d4001c12003f214ff40d41028d1b44b957820d035f8529779fc52e492"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "即时练习｜电梯读数",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 128,
+          "speechSha256": "6e483badf78d8d737fe4d3d6062ef79bbb0313cbcb5f7f8b9ca36c316622aebf"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "从平弯到倾斜弯道",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 203,
+          "speechSha256": "b5e3ff457cc7ffede5d713fc497e6fd2ee29fd181799bfb2be1f6551cfea3346"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 143,
+          "speechSha256": "a1b806ad6b2ae1c3d6657dc50faadc217dcb32a89faf7b545523f2bfb8f50a42"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 140,
+          "speechSha256": "73e23ae7b8a0c077ba009e123c797e4f52ee4a04359efabb3704d58da5ab986d"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 188,
+          "speechSha256": "f57a7577413e42181a30e9cc8f0be1a15fe115e47352b8e2e2e9d6f990640f73"
+        },
+        {
+          "sourcePage": 30,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 179,
+          "speechSha256": "8e4e94694fabfd59e2556fd0ebd704f83f7912d696e1a03a5f492e0fbcbf96b2"
+        }
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "title": "动量定理与动量守恒定律",
+      "folder": "04_动量定理与动量守恒定律",
+      "sourceSha256": "6a6c757cb39e815852fb17eb343432ecf1a0cadc3304a709e10b5a6400491593",
+      "sourcePages": 30,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "spokenHanCount": 5230,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\04_动量定理与动量守恒定律\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\04_动量定理与动量守恒定律\\逐字稿.md",
+      "pdfSha256": "12cc5f363ad10ad4c15de6c2fa83f15c1ff8edd1be5949474820f6e88cc67851",
+      "markdownSha256": "70087a8823e626c64ef085910ee4df774bf969271697991deebd43330158c6b6",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第4次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 163,
+          "speechSha256": "72615feb7c75b317feebc731e299acd6fa80622c6827c0b4ca18cb5772119db4"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 184,
+          "speechSha256": "4288800329df6c972f5fbd0401d575e7fd50cce757e1192cb592beed27f0e863"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "动量与冲量",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 189,
+          "speechSha256": "dcdfe88bdbc0cc4b2bb4672a625609295a48d4d326bf2e8a18b027663fa9aa77"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "冲量为何适合短时过程",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 212,
+          "speechSha256": "14ec51029ed1718240b26cb135bcc9d0c3d36bd5f7a3b62ecbaad1ab2ffa2b4c"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "质点与系统的动量定理",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 196,
+          "speechSha256": "4cda47ec0900cee8127d9e09f4710f283e14e61184350396619df8507670700b"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "动量何时守恒",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 198,
+          "speechSha256": "40f2f416b9ecdf9473586efcf12d3aafb7c9c7a0f9565a2b7096563ff1a47939"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "系统边界决定内外力",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 195,
+          "speechSha256": "7ec6fd9bcefcbd386b37dc28b25d46d351232afe6afe32619d6de15e9f4c8a9b"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "守恒可以只在某个方向成立",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 198,
+          "speechSha256": "5de4ce9e6ce5c1cc57176abe644014b6c43d41dd4f36d72b6edda4e38f2f0fad"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴分类｜三种碰撞",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 155,
+          "speechSha256": "354c1e200291f4562be06cd95bd668bb36904f0ad6ed257663e1118b4ff4d452"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴分类｜三种碰撞",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 137,
+          "speechSha256": "483be3728407a8ca472cb9c71f491f7ab3de3b20b7c2590978948c4e9161695a"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "碰撞解题方法",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 188,
+          "speechSha256": "69e38072f657ac9cefa650b39984e3cf456a5a5f114ea94996ee6dc07b52964d"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "质心速度是一条捷径",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 202,
+          "speechSha256": "0f83a80d53220cb9be0a7694b341d6603a059c49fd4632ae96725dbb505b1bbe"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图微例题｜三角形冲量",
+          "role": "题目",
+          "minutes": 3,
+          "time": "42:00-45:00",
+          "spokenHanCount": 154,
+          "speechSha256": "3e1f8a71b74f7c5bc60ac6c3e00d73df6b0f6e237f018af5ee4488e44cced57a"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "读图微例题｜三角形冲量",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "45:00-46:00",
+          "spokenHanCount": 137,
+          "speechSha256": "12ca62918773453b36073e524926a9ba6734e6f1ce5107945efa3fdb347d4e08"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜守恒条件",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 152,
+          "speechSha256": "71322e276665d32efa90d82c0e5cbd47111bf5a61400abd04a7a7b791eb800ff"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查｜守恒条件",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 138,
+          "speechSha256": "33ed373e7b1e9a245cca74a7de74a4d28fa6acc72f520a93a656a7a0c45a6abf"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "例题｜小车粘连碰撞",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 152,
+          "speechSha256": "701f77f16eafc2f3a01016436be788c730acfdd11a2adf65309f3aec7a874dcc"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "粘连碰撞的建模表",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 185,
+          "speechSha256": "a10e0358209ef1604821a95aebc5ad55b607fee72c85838c52e60646c66ad72d"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 279,
+          "speechSha256": "79bb7e94a274d5034f238ea81abce5ba3a3a95bf1f5686f6dcda950475e056cd"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "能量审计不能省略",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 195,
+          "speechSha256": "2b8e4886bc4639c7c20a117fb8434f8a10d9e5ed56b340d7107f86ffef71ef8d"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜反冲",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 152,
+          "speechSha256": "be45ba19396b8d52b2ebb2fbcbdc428830efa8fdc4472c8ba0784cb28b5e5f6b"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展例题｜反冲",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 140,
+          "speechSha256": "48eea44b0da65f343583114dbbf05a2e74640186641853f3e5ff7124068855e5"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "拓展解答｜方向写进代数",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 188,
+          "speechSha256": "24fee8d96cbee61c4c6cee962620fbe6f01fe4eb09cbc2f6ce73e394c2f65f67"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜子弹与木块",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 152,
+          "speechSha256": "550da5ae653eba75a7fae5ef459818131377957698734630132ecd4b94d9dcc9"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "即时练习｜子弹与木块",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 122,
+          "speechSha256": "a52110079c0051ece9b2e48b88eb6119ca030ee11ec1a8976f3fff664faf7a6a"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "碰撞安全的物理依据",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 206,
+          "speechSha256": "67a6f68af2ad845cf6daa79e3f984e7a0443c1176f8baf732e8d5d672ddcf3e3"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 141,
+          "speechSha256": "338b2c187868fdc9b0e25bc5dbf6812e5c941ab27460076c429a24192cd2fbc0"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 149,
+          "speechSha256": "4ebbf43512a73d81e042d65975921a1c78f72cff8e2f2832e6b7da8de03627a5"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 192,
+          "speechSha256": "7bd61ebe98158352a40af3239ca89419646e5404ec1f66cebd627b9c3493fa74"
+        },
+        {
+          "sourcePage": 30,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 179,
+          "speechSha256": "dac4cf1ac94340ec7f66260cb88dee6a9a218647f86040e5e0735d86a3d3d80b"
+        }
+      ]
+    }
+  ]
+}

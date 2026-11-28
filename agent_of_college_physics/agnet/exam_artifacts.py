@@ -752,6 +752,7 @@ def build_exam_download_archive(
     asset_root: str | os.PathLike[str] | None = None,
     filename_stem: str = "大学物理试卷完整包",
     minimum_graphics: int = 1,
+    diagram_assets: dict[str, bytes] | None = None,
 ) -> ExamDownloadArchive | None:
     """Package compiled documents and their trusted local images into one ZIP.
 
@@ -806,6 +807,10 @@ def build_exam_download_archive(
         return None
     for _reference, source, archive_path in resolved_graphics:
         add_entry(archive_path.as_posix(), source.read_bytes())
+    for name, data in (diagram_assets or {}).items():
+        if not name.startswith("fig/") or not name.endswith(".svg") or len(data) > MAX_TEX_BYTES:
+            raise UnsafeTexError("生成的题图归档路径或大小无效。")
+        add_entry(name, data)
 
     if sum(len(data) for data in entries.values()) > MAX_WORKSPACE_BYTES:
         raise UnsafeTexError("试卷 ZIP 的未压缩文件总量超过安全限制。")

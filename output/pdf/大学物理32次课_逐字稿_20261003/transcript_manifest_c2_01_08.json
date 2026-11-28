@@ -1,0 +1,2229 @@
+{
+  "version": 1,
+  "artifacts": [
+    {
+      "course": "大学物理2",
+      "lessonNo": 1,
+      "title": "简谐振动的规律与描述",
+      "folder": "01_简谐振动的规律与描述",
+      "sourceSha256": "b0c60cebec72379eda288247b1320d9bd4de30cb006b1e81ef3056475a1dbb89",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 6287,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\01_简谐振动的规律与描述\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\01_简谐振动的规律与描述\\逐字稿.md",
+      "pdfSha256": "d055e8f3b1ea3adc571062b2beab76a987efb772586e194b98a4cf2173679aa2",
+      "markdownSha256": "d79a60e60b90f7c819e5360d21b8b9565f7e70211fe3e2dad23aa628257bc1a1",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "简谐振动的规律与描述",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 259,
+          "speechSha256": "f8e23539f9c403f2ac4b5c5a1249c9b4e1db403147e8976139e9ec6c327ecc29"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 261,
+          "speechSha256": "41b1488710cb51f513cafd26bea7b2186946857ff1db49fb10d982450a0642b8"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "简谐振动的规律与描述的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 252,
+          "speechSha256": "4ef5b15d9a9f872c5f6e24732125a024faa61f5f26ea3690c2143e81983210fc"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "简谐振动的动力学条件",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 280,
+          "speechSha256": "0710136b074208c209a1a3f9748e1f9d8cb8ab1c35c612d145c2fd13fa30e0bd"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "振动方程中的三个参数",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 274,
+          "speechSha256": "aa103f42ec17d0e9ad384edf93eb9b470fb38ed34ee368efeff430f65235bce4"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "相位把三种运动量连起来",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 267,
+          "speechSha256": "2fc3181281f76a2a5ed3d2c242f9eab6b1e0b994a066d87cc1b0ed71fdf363e2"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：初相位在哪个象限",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 160,
+          "speechSha256": "8f54ae45d7f0fd6991f15902ccebcec4b468248bc4caad0fffe46d7886394af4"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：初相位在哪个象限",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 123,
+          "speechSha256": "bf9e005d831207afa08224c13bcfa6d72134ced9fa72106c7ce9c645de232c15"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "从回复力推到振动方程",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 261,
+          "speechSha256": "df38a7eeea7714e3e2c1f77eb53e6681e74deede92318c6e5873798a6882e42d"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：先求系统固有量",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 178,
+          "speechSha256": "2736a30ddc2c8ccbd82f36c5f7aeea7d95584b05f51890cd600a64d11ed0764a"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：先求系统固有量",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 120,
+          "speechSha256": "ca209bb9957c496e2ea43a126042763cbecaca59beb9cd670270029a227a708f"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "速度与加速度",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 249,
+          "speechSha256": "eebf2b7395601f86712be2d8383b64b997402ef489c13e504b40274d9353c3fe"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 262,
+          "speechSha256": "13394b64aa9fc3013d52171bd677cfc8cde8b94c02578fecc3812ee034287466"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "由初始条件确定振动方程",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 270,
+          "speechSha256": "ee524964c30fac35040b98fa4a26f4e1acd5452b47e73c4142803db095e18270"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：位置与能量",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 171,
+          "speechSha256": "55025f45a3934a0fe4e2927592da75ee14a3fc3bae0c765bd0af10d6d6324642"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：位置与能量",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 115,
+          "speechSha256": "3e0c35f0214fadd63ea58f0d46bf6bbbc5c4412cc4d84f0a4c72e71819f9815b"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "两类常见简谐振子",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 261,
+          "speechSha256": "3b1c7098ad5e79c9a71685cd95886ff02e3458ee480c21044c4d59b39bb2fce8"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：弹簧振子的运动方程",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 165,
+          "speechSha256": "601f3844c0a9ff859122cd426b0aa9e14aaa1d1e59071bba66cebeb3156e1cac"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 239,
+          "speechSha256": "a8f84cdfc283d7b4704f7892bf0285cac6a3d631c44f2ab9c4f0b075dbb8a887"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 235,
+          "speechSha256": "f04c580fea4791789ffabf7c1369308b4c3918eb56772fe8e23f251b00b4dcbb"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "把例题结果放回能量图",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 249,
+          "speechSha256": "c0ee4874b98a95d4b718b0aafb971d82827769b10ed77dc919d3b8d53fe54b46"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 264,
+          "speechSha256": "42aa967fa8a9c4ce820adb1e7a9e283214e12ff15e0706157d8d59d4f9799c45"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：从平衡位置出发",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 153,
+          "speechSha256": "259ce1ae4f0cd241e670d8c849df87381dd22cebd5a6f655acf2a15e7436b772"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：从平衡位置出发",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 122,
+          "speechSha256": "3a53f8240b2bd0c95f75bcb87fb76e61bf0a9738a82fcc5947b78393d20e2a1e"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "实际振动为何会慢慢停下",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 278,
+          "speechSha256": "5f3bd1bbea6c3d17fbfaa12e3f36521402066d8aea30c334b919b53db5b643c5"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 166,
+          "speechSha256": "54211c322a0ee4b13236cf5075197369f358e9d65d832a3267ebd353c99c2286"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 119,
+          "speechSha256": "b213058ed5a14412e7712ec072881a4bf089117852c0e43fcb183574e6813462"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 266,
+          "speechSha256": "ec41f2fe983f599ad71a7a78c076fc7fb19378dd3400d156073a184d53a8448e"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 268,
+          "speechSha256": "66bb702811894592370fc92e58f7a81129df13df77d7f2d4e0eab09229a4adaf"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 2,
+      "title": "简谐振动的合成",
+      "folder": "02_简谐振动的合成",
+      "sourceSha256": "961348a6c4ccf64a441c7c4825483f689e604c4d26dece225b57d34b1b1eb4c5",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 6051,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\02_简谐振动的合成\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\02_简谐振动的合成\\逐字稿.md",
+      "pdfSha256": "408836777313b1a30073d0ffd498831ed1701967efc0b2a2d4e99fa125568031",
+      "markdownSha256": "9a20b4da497b3fc458ba3bc1fa6803a74e2a478e1216b0ac4c00a3f658980c4d",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "简谐振动的合成",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 243,
+          "speechSha256": "663f3312052aa702bc61f6eb4f89404c55c1945d38e80aab543f5bda16998408"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 241,
+          "speechSha256": "a65f0ad11f6cc4191c159c90741b0ade378237c86881fb8344ee2a7066ef5e5e"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "简谐振动的合成的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 249,
+          "speechSha256": "2e9e6a2d00367ce1e239a0c903bd6599d04f30e25d3e2f132e1d00b0ae1ceff2"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "同方向同频振动的合成",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 256,
+          "speechSha256": "fb9d428452b0309636f2d0c1e45672c8dad24ae1e7bc4a4c854f9e7a170040fd"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "相位差决定加强或减弱",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 252,
+          "speechSha256": "4743d2031f806594f0195e0b21524d127c82ab3e947a0031dc9576d6cf7af50e"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "合振幅不是简单相加",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 268,
+          "speechSha256": "2dd85a36be504b222d3264799b1ab44603da5a5d765363ef96207983fe685eac"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：相差60°会多强",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 149,
+          "speechSha256": "844a4300b7da4eacbd1944cc28aa5dd52ae4ba86a766ab6b9f6947beeef9aef2"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：相差60°会多强",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 119,
+          "speechSha256": "9b28bfad39e2478f94adff8451752cc1250645c3c911d668f46d75ab0d526ce7"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "相量分量给出合初相位",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 254,
+          "speechSha256": "65706aa1ca4f298239a05da70bc9711d7e7d13e49ab61a8627331c907d7adac5"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：等幅反相",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 167,
+          "speechSha256": "1cbeac86d8a99afbf990f937bc78ce230ff7d0eb8aaa839fd59ef18518a177da"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：等幅反相",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 116,
+          "speechSha256": "5c8a29422cd63baddee08ed8700d111849d8b9c19781135d9cf8012ab00fc17c"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "互相垂直振动的合成",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 254,
+          "speechSha256": "5701136bcfd5462113bff954b0e489b0593ec426d47304d3b9211d1c977c5758"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 250,
+          "speechSha256": "3b970d5c637dca3741b488ed02b697ebe44b0d7e161d2acd10619e6e7a78942c"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "相量法的计算步骤",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 249,
+          "speechSha256": "608f729b41cd283443efd7cd3a4b40eca73a9bbb21aeb9a447b2199e0ff96ef0"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：三种相位差",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 162,
+          "speechSha256": "afac146c5855be785501446ca9473e9636231ad1fccf0621d190e00d124ed6d2"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：三种相位差",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 116,
+          "speechSha256": "c9415d0784d8a5d414dbd1e67c2564e5352f4e9ba7094fc5bbbe8159f3b11f1f"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "频率接近时出现拍",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 263,
+          "speechSha256": "088d4b0649bd86bf8314231d91a526bf3249b885bf74bff5c5ce96cdf1dec25f"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：两个同频振动的合成",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 172,
+          "speechSha256": "1b04290fb925a47ff93575f54ec7549671bf83585ea84c2d6d94ff7f5c5251ab"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 225,
+          "speechSha256": "d32ce0360a55fdfcc23b0f95744251ccbe8b9f200b315096d35a8358e0d84ebe"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 211,
+          "speechSha256": "9dddb9ebafb9f281929a488758ff92dcd84ccb10716b42ded09482ceee19736c"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "用3—4—5相量三角形复核",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 255,
+          "speechSha256": "5c94507bdae33b964b6f471c41d9a43bb586ac168898206fb462e0ecd393f866"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 242,
+          "speechSha256": "1574f13a7ce274494974a763002852660f25e55dd7b7ffed63753cd3a84a50bd"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：第二个振动改为反相",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 179,
+          "speechSha256": "0ce08ad948287d98675c09e7f1d193253e5dd1707e1f9f22acb23d501342f87e"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：第二个振动改为反相",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 118,
+          "speechSha256": "a6d785f861a7a57fd90a1d403bef21fe63a50763c76ac7b33c77db50cca7b209"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "李萨如图形用于频率比较",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 263,
+          "speechSha256": "1a1ef23a4b0a558735d41853c2b1b7c688eea16a1b9a7d09b0af82bfee9a4598"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 172,
+          "speechSha256": "cee1c119d39998ee586903286de0429d7d5971946e644fd5ad5fee4a3bc78237"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 110,
+          "speechSha256": "34df85c975bd11f738fa93d1c69fd249dad0a107f875fdc70f268a5501aae43c"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 248,
+          "speechSha256": "0928916f2887320b8cb6210cf41969aabb5189a63c5c47c8834d6a40bd1f117d"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 248,
+          "speechSha256": "2eca781c01d624573c4aec0e56859342448f451b48a114bf79faea98824c5409"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 3,
+      "title": "波动的基本概念与平面简谐波波函数",
+      "folder": "03_波动的基本概念与平面简谐波波函数",
+      "sourceSha256": "772ffd83b9f97f37b4b002cea550e0fc325e5de8beccc1d3c410e80572a3d199",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 6165,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\03_波动的基本概念与平面简谐波波函数\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\03_波动的基本概念与平面简谐波波函数\\逐字稿.md",
+      "pdfSha256": "61cbee4ae7b62dc209de5c33cb4b1381874fa7f5a4abbf464ed02cb19084a547",
+      "markdownSha256": "4706726d0e3d1cb44578ee93e7a9c75419f42a2251ccd708f77dbbddbffc3827",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "机械波与平面简谐波波函数",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 228,
+          "speechSha256": "9fe672b27a4a5ded2f60bc23d2b727756e72808f1a7e1e34f0345df9e7d7724d"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 228,
+          "speechSha256": "b3ba4526478d7a423e55b323b47866d7258e52fcf2c46a20911654cf11fa4d5f"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "波动的基本概念与平面简谐波波函数的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 275,
+          "speechSha256": "c626fa34d03a7d2ebb73c4079c7f27a77d3b97b8d6098ffce3ebbde2552406e9"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "机械波的形成",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 266,
+          "speechSha256": "dd028f9863d5b75f40dfd096a50d4ca60f771cbaa674b3deef2cbc78671e345c"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "平面简谐波波函数",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 268,
+          "speechSha256": "1de824d5f0fa0c0234fd9b94829c51e4bc810947822d81f96449967818ebee1e"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "波函数同时编码时间与空间",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 248,
+          "speechSha256": "d5b1d13a5085bd793f693dfa1d6be1992542c61c22b206b78029a1a47c47b2a3"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：空间项如何判方向",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 168,
+          "speechSha256": "6315a6d5e11282a3cf2377099c4c64cde1c1943b2c3c7cd829e9cf6840e28d3d"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：空间项如何判方向",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 115,
+          "speechSha256": "a74c67cbb1558ce34b5d80b6beffc7dfe925d6155f3e636035986b5d0f28b59d"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "传播延迟导出波函数",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 273,
+          "speechSha256": "91e755bd40d5244fdad07e4dfda69e5ae976ad57c4b665a8ee652e765eaca446"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：读出四个波参量",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 177,
+          "speechSha256": "08c8299f3c297f10f89bb2b202c093dd1b88342b68e0e8e19074937976b2a8b3"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：读出四个波参量",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 117,
+          "speechSha256": "ff1a045e04528966eb4a55abc639fae0559a5791a1d42a80716e0247342b39d7"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "相位与传播时间",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 239,
+          "speechSha256": "e50d1bff9d8d3970f68d4723a63b093edf6843f8f6e91f9562d44c9b6e9087aa"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 256,
+          "speechSha256": "20aff6247cdb887d04b80ba731f58cea9d18e94c635f8ba4a93ae51e96e429f0"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "建立波函数的方法",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 268,
+          "speechSha256": "dbff0c165641aeaa0a09841bbd16bc44ef9890cacbe7d66606ecf75ac9d5d3c0"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：不要混淆两种图",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 180,
+          "speechSha256": "e7aa295eb5563aa3ee5ecfa5e5b530877935e1cd17c7d8b62d41097840f59b5b"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：不要混淆两种图",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 119,
+          "speechSha256": "a9feca9c451081010c6c2a02a7e086b9e79463464ad1555958c04e4bf277b608"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "相位差可用于测量距离",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 259,
+          "speechSha256": "71269524c5d3c6f4c924bacf259ba83ea8d7b4a809abb051a45b6b258290df93"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：由波源振动写波函数",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 168,
+          "speechSha256": "a05360efa62ac5f9d08c2e473467ed00be7e4a92fc7bdcec705180f591be7049"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 233,
+          "speechSha256": "1b52ee4c9e521cd75b291c9464564bd991f1621810bb31ed2f5622059f34a099"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 236,
+          "speechSha256": "93229f7ae398c55638e0b3ba1e467d8d96a214c5bf9cc50cedcc12084f04a497"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "用波形平移复核传播方向",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 264,
+          "speechSha256": "f8c4f854c5326e9b8a678c3ab826d156d8b55fcd6aa8f0b9d142f72b783d21ac"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 236,
+          "speechSha256": "37fc9d02739751135163a2200b701f8df2d7d9591c7141d2bd4f791f83d8807c"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：改为沿负方向传播",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 173,
+          "speechSha256": "fe147a45d8604885285a278e1202934c53660832b67371496d325a54ad5a51b3"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：改为沿负方向传播",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 117,
+          "speechSha256": "b78afbf38f074dff44b89833d67951cdfc70429e8797f3997152be67bfddc50f"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "地震波揭示地下结构",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 257,
+          "speechSha256": "a69aaa6af25624879d6255145de93e6febe481d4aaf401e8e8cb8c9082d0056d"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 178,
+          "speechSha256": "ca18ece30362a53c1b4863ea4d86c20b973d0a59fedf9acbfa55410f26349a70"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 120,
+          "speechSha256": "736455b64322897e15bbb288800e7cd9cdce54be95defa0acd4df48ddb17276d"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 252,
+          "speechSha256": "e89dfad45fb96f9eb5bc5a59de40f82390288baa1eb7f0cd649b106a75a7088b"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 247,
+          "speechSha256": "ea20601561ba92497911609b8cfd405f896bef012cf4fb1eca76ba03c40d89f3"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 4,
+      "title": "波的能量与波函数应用",
+      "folder": "04_波的能量与波函数应用",
+      "sourceSha256": "7fd02102cb5e25b8baf8b01d6019d6c81578dcd4c9525654294d866b613ea809",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 6075,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\04_波的能量与波函数应用\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\04_波的能量与波函数应用\\逐字稿.md",
+      "pdfSha256": "5488839bd719db87b9b4d8dbc912ec4812725a55245011975575507338e9b2d4",
+      "markdownSha256": "d51e5293c9c4292ffdbcfb40c7f5c7b1d0b9475ca4cdf8f3e7e68da818d8c66f",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "波的能量与波函数应用",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 246,
+          "speechSha256": "6b3baa475caf8fb8665fc6c92d9530418f3dd6403a38c1919065ff39e2ef13ff"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 230,
+          "speechSha256": "bc023a0cff74aeb4259c355e0eb92d297c86b4d8c1781c844fb9fcf57e558f51"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "波的能量与波函数应用的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 251,
+          "speechSha256": "bfbd71bd4201c3e5e537cca00dd57831449d0c84505af1946a3e911fb30bfcf3"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "波动能量的特点",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 253,
+          "speechSha256": "6a56a0b9d0479b3cfd6a86986fe04c172ea2a803b7aa4c72f38243b72265656d"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "平均能流与强度",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 260,
+          "speechSha256": "00cd67ed80f29a32e6809f58a46695ec6b0bdea258a28b6cc503e9d7f10b5fea"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "体介质与弦的能流模型",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 268,
+          "speechSha256": "da25dc3d45587beaf7926cc9798c0bfbf765c6f97e0c0e3e21e476491708b19e"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：波峰处能量最大吗",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 155,
+          "speechSha256": "2008a92a8e77ac3e25aa43773695fbc41674d7f604bf342c2953cdcf615e436f"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：波峰处能量最大吗",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 122,
+          "speechSha256": "0b9cffa0fc9f43518ec3d20d128c09e7fad7c2126e82ff32d0d8f3a1f3a2e906"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "从波函数得到功率标度",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 245,
+          "speechSha256": "df293a36fb8d08448e64268adeb78e677211695a5e3f31ebbd0ad333779fa599"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：参数同时改变",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 179,
+          "speechSha256": "5f5ca756537c31cc45c494099639d2a2c6a22b0bdd83f40c82d3dda230394a34"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：参数同时改变",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 115,
+          "speechSha256": "646731d1e5d9a08ba0523ebf0e173e25b03c32ba62c03bd666de7b1b30bdb384"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "波函数提供的运动信息",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 250,
+          "speechSha256": "1c92213fe898e9b1a280568379d46da4c5a99d33bd8a301d4e29972c0487ca81"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 249,
+          "speechSha256": "bee8aafd0b435c27f367cee1f52ee563d11056e2e63300a307d4fb7bc8362cdd"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "弦上行波的平均功率",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 253,
+          "speechSha256": "c14951dc08953aed5c1c6c4785e8df1c56c571befa2c8d8bc4858dbf28acf5f2"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：两种速度与能流",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 158,
+          "speechSha256": "4c54a506b821387cd74406ae0df6d742620d1ac60b6cfdfafdc30273baad9907"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：两种速度与能流",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 122,
+          "speechSha256": "da1bd4a6c828d493b1ee19dbde4a8b2a2ad207b99bb9861a96c31dd264447123"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "球面波的强度衰减",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 262,
+          "speechSha256": "1929814f286e371bbf371ff1a33fda14cf969f609209ad9537087af0a8b2f639"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：弦上传播的平均功率",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 161,
+          "speechSha256": "820bdece9848eb646e1c2522e12e89c7f478ca194fdd0a4537ce3d07331fffe3"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 226,
+          "speechSha256": "957948e8c093131c616ea7491d7fc65dab828addf5c79cad0b403ee000d01b66"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 239,
+          "speechSha256": "55067e99496ae584987d5b03c73784adc42bc56960b4a0c7fd4f3bc1255295b0"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "把9.87 mW放回物理情境",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 256,
+          "speechSha256": "6d101efac41f71181f723ae84cd28f19ff848f926a99b3a11623ab88ec640fdf"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 249,
+          "speechSha256": "1c38a82791cece83f2abb568c085b25754a84330de34d520184110ca46718dab"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：振幅加倍、频率减半",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 162,
+          "speechSha256": "2d48d5ca7286417d954cb5b74e5214e0978c5babcecd99b629fadbe7abfd1438"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：振幅加倍、频率减半",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 106,
+          "speechSha256": "b243a0a897ddbbc01b1310653cb27ec697b7b6c39e98485321266be0cba12a7b"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "声学与超声中的能流",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 259,
+          "speechSha256": "de5df5ed325ca77b2ef9deef952a2971a8145fdc2536a86345b97cb8c4586c7f"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 166,
+          "speechSha256": "b65df19d58bbe8a4c745e2b1240d74d4b586cd4f3aeb8e98fc9506bc90358040"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 125,
+          "speechSha256": "602076086efc23df1d3698c5cf397a1eff1d7fef7009741f1e25009c71eb630a"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 255,
+          "speechSha256": "480593818b0588a981cccd6bf2aea1e722e87345e454f77a679cd724d5c39b7f"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 253,
+          "speechSha256": "1a091de1dff8d15ab62b5033ecd7434cd72006816289b4a58c26978f6fb4a007"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 5,
+      "title": "波的叠加、干涉与驻波",
+      "folder": "05_波的叠加、干涉与驻波",
+      "sourceSha256": "70d8bd97bfc77c6816ec152428b273346bf9b008b012d7e0e42410e4237f7b15",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 6244,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\05_波的叠加、干涉与驻波\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\05_波的叠加、干涉与驻波\\逐字稿.md",
+      "pdfSha256": "17a7811a02d1637e56afcb31dd65959c98250f6b9d43daa79961da8a6da18a7d",
+      "markdownSha256": "916eaef4c570890f257014ecf3dc01a068b2b2781d70f6d9f6962e69fc672681",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "波的叠加、干涉与驻波",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 234,
+          "speechSha256": "4913eb3ebedccf3c86f2f5c5ac125825b310bb7e7c655402804af44d72ccaeee"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 240,
+          "speechSha256": "256908ab62751598bf6f93fe8114e7dc9d23bf1841f4575613754813e1e9aacc"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "波的叠加、干涉与驻波的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 255,
+          "speechSha256": "951a2e14e1128e7b927a29204b09057a517a522ab61770f7f3ca1efb5ddf72d6"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "叠加原理与相干条件",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 266,
+          "speechSha256": "e824cf98a2a8d8ea07a9220c0c417bb9ec9c8237b28df80830dc3c2aad6d164a"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "干涉的加强与减弱",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 252,
+          "speechSha256": "33c6444b071745d24e77df9e30a8ae62ff01141cc15de57f06617590fdc03866"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "相干叠加把相位变成强弱",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 246,
+          "speechSha256": "5c9c1c70e3e5b982b637d64b5e1c1b32d854059634e4bdca4518eb64fc626d11"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：波节真的不动吗",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 174,
+          "speechSha256": "14bb9893d7ab7fb3d58da749c22a5152635c35a8f7672a9b6b2e8a803a2277d4"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：波节真的不动吗",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 170,
+          "speechSha256": "f3eafa827d4a3457add74809a8547af54ade219aa5b6d5e2804022e0b5d23db8"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "两列反向行波合成驻波",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 267,
+          "speechSha256": "06ab737140e5c34bfca0ade62926105c5d94511d566be3cc548927d51215a006"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：找波节与波腹",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 178,
+          "speechSha256": "943cc30fc6a8f34685aa8b9974433850e487d48bc7277b76ff691e5b711b246b"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：找波节与波腹",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 152,
+          "speechSha256": "2347a763ec5d50d6a8ec130a8c672e65f679e731a5e949746d69ae7932d93384"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "驻波的空间结构",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 254,
+          "speechSha256": "80f0b84de1b0e521ce2c0fff56920859ffe5d3abd09ef283b40dc055f114ba9a"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 260,
+          "speechSha256": "6787361a0c419e645098135550fdc59ce51f3886a1d449f57f4eb9789a901142"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "两端固定弦的固有频率",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 252,
+          "speechSha256": "c62a8c357056371d1521550fe42d853bf6d3870e09d85bcf659e7afb8974b12b"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：驻波中的能量",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 178,
+          "speechSha256": "e99266b38362fd08179f21689a9ce46425e9269e53fcdbb913e0561ba6b0c393"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：驻波中的能量",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 144,
+          "speechSha256": "7838bd942a0121a2bd2e1f95ccec94ef6194a83242cf34d5d1cfc3ead2f80026"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "边界条件筛选固有频率",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 238,
+          "speechSha256": "a8d0c4692b9c37967dc6a92debf3506a824ba0919d91e111043ebea6e11bb3e5"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：固定弦的驻波",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 169,
+          "speechSha256": "ddf130c4536fc944350b21755c2a9a5af86c3819961bf816282e4fcc9cce9e4a"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 231,
+          "speechSha256": "4398505597dd09105992f105b5505dc4ca42101400e08b9790ff4755add91d72"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 234,
+          "speechSha256": "2f4dd66d22b2cf98213d71d29e3ab02c4a4eecd3c85b0ff5358e449f37907dd8"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "用振型图复核第三谐波",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 246,
+          "speechSha256": "834bd52b1c48db72e4a7e751b9c347186dbceda564be42319143cd188ed93412"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 234,
+          "speechSha256": "eb79ad40760a365e44563f4306a59f1f10c7cf96701d141b9a8f74c50ad82d15"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：一端固定、一端自由",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 173,
+          "speechSha256": "a2c03405bbb8e31310f4d969bf718d03f18db1847c02a87597f471dcbbaf7a25"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：一端固定、一端自由",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 148,
+          "speechSha256": "7196307d36d58be05ea0a71c0024ba6cfb3aaf8fdbe690d8e8f99043b7a63aea"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "乐器音高与共鸣腔",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 254,
+          "speechSha256": "6b8d5c347c7545b03e97bc92a6ea8a1eb338274f4e9ca0765d71733cc302bdec"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 162,
+          "speechSha256": "e9db5f5946b7f86330415a0a42ab4823c7d7e708eaa5882029ceb824a33c65cb"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 131,
+          "speechSha256": "cdd736443045c27cbd7399ce3f35fae9730e987bc479626251909eb48191be41"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 250,
+          "speechSha256": "ae7e6c6083827fd1772abc96145522428440404837734461b7a97850eea4d61f"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 252,
+          "speechSha256": "bfeb493deb543aff06088ad88d14597cbc72a07b8e4c10cf9974f4c200474564"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 6,
+      "title": "光的相干性与光程",
+      "folder": "06_光的相干性与光程",
+      "sourceSha256": "e0430d7f20816941dc7089e2a6ca601dae463559688e5056c2a7131cff35f1ed",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 6268,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\06_光的相干性与光程\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\06_光的相干性与光程\\逐字稿.md",
+      "pdfSha256": "84450d61553bc38af6e733051bdb314e0d9e79600e3fcb6204f55e02896be868",
+      "markdownSha256": "090f295cdc56e471cf92a73f3dff09d70a447ef5a5cd7cf47acafbb5504928b0",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "光的相干性与光程",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 226,
+          "speechSha256": "0182fba119b76236a0fb58d4b463f8c58bb4d8a56600a1b79bb78dce60c9b2eb"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 241,
+          "speechSha256": "c3b79b1425543293ddf8ac9166d6c80ba6343b8e1fb7d414123e19ac0f21c757"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "光的相干性与光程的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 251,
+          "speechSha256": "0c142bc2141240f94113799d111b483e52d1311b9161f9fed4b01ca01688e883"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "稳定干涉与条纹可见度",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 245,
+          "speechSha256": "fea545a8e609a9a376e646901cf9647ccbc2a6a7334cc6ded5f4e425ae3aec08"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "光程与相位变化",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 251,
+          "speechSha256": "2066811c768c9b1167afab03a1d188e9211252a7b7a95c3a995da1e6f79c193b"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "相干性的时间尺度",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 270,
+          "speechSha256": "60979693b24046c82a8e53a51fd414a8eddc64ed35b1ec3f2bec9598a55fd9f8"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：同色光一定相干吗",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 178,
+          "speechSha256": "aff7c87cfb5202e5c82857a2b47d2d1ae8f6be28461b8b330f214c9337e371fe"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：同色光一定相干吗",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 151,
+          "speechSha256": "e38f2da00b374463b5447c3e900a32cbf66dbc2a1b08b23a1c3371e87ec527ef"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "光程来自相位积累",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 254,
+          "speechSha256": "9d9a1c766de694009448761c0e771569046e409077254252f44945eb374bad26"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：玻璃段增加多少光程",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 176,
+          "speechSha256": "b526b271367bdad2d902ac62e9468889540aefad91ef88ea51b72385cac5e4bf"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：玻璃段增加多少光程",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 144,
+          "speechSha256": "4f868e28d547c8d8a95515aa4f760cef66f4edcc33e7eb9b3ad505b925c3f615"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "光程差与干涉结果",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 256,
+          "speechSha256": "a6de1a8f1e384a50c6dbc3b9fe7b01e146d7fa83c545ca5b9b4aa3e907583918"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 246,
+          "speechSha256": "c5aaab3c0713cb9f90fe8983db92530d0daacdb43987224947cd079e94441906"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "介质片引起的附加光程",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 249,
+          "speechSha256": "63960fc1a4d186aaa0531d8e954c0f47d8cf4d04771596c83c61f7cd5d2a5e58"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：半波损失何时出现",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 167,
+          "speechSha256": "d9c962d8f2fb8cce8cdd3f554e4b59b1d8877dc63ad5a58b58e4c857fcd5e102"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：半波损失何时出现",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 153,
+          "speechSha256": "9ec81f815abec840cd62314d28f41ac1f65aa58499b5ab114be74d320b498e74"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "光程差是干涉测量的核心量",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 266,
+          "speechSha256": "b45e8e740941c443cc2291828700af74f95cfa796d6232e22a696bed5d1b2e20"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：插入玻璃片后的光程差",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 164,
+          "speechSha256": "4eed1a8264a6899470d06cea3e80ece0fa1563456859d60e3424efc09d7a91be"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 231,
+          "speechSha256": "c046336aea3b5e0acde20af10dc1d96f8978252f9de8c22107ee3f5459885a56"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 247,
+          "speechSha256": "e6144086cc547f31dbf6137b86afdf2a739567f0fed2340f33a2e9164834a8a5"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "整数个周期为何明暗不变",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 269,
+          "speechSha256": "4dab36eb8fbad0a92056dea7329074dd6daedf1175cf3a79590f090066b4fa35"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 253,
+          "speechSha256": "3100b4db2dba8e63dcf2031a02a0a323043d4898cdffe279513b33fe124a6b82"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：两条光路都插入同样玻璃片",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 157,
+          "speechSha256": "b2288e4509e49783ac33428120652589b5cd5588bee10e1067cc0bf65251425f"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：两条光路都插入同样玻璃片",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 147,
+          "speechSha256": "e16d51e16397ad1c7e217b524489e48e4a62d82a8738d886617001d3692909ec"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "干涉仪把相位差变成可见条纹",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 257,
+          "speechSha256": "ec9c16bbcf8520047b593d256f293af859da02dfc20987e6abc77f1abe795d89"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 170,
+          "speechSha256": "96eb805e736fe4a9c32c2e5168cdc99cb43fe1a8ac942672191565700538a7c0"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 164,
+          "speechSha256": "638e34bb889c28ff355be6024497d0b0982fb640e8e06d32f9a323b6d2a93249"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 243,
+          "speechSha256": "f9a1a1d9c75d439d15ecf2cac66318d0bb823c4c1b8e3d3c4bfc2b56da4514e6"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 242,
+          "speechSha256": "a7c7f42cf1208170b37a845e674269f3c0af58254d0db1858674053e44ae9d2b"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 7,
+      "title": "分波面干涉",
+      "folder": "07_分波面干涉",
+      "sourceSha256": "56b718d90749f049de8911f834a414d18ea3cf613a15df4cdbf010f8344a1112",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 6054,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\07_分波面干涉\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\07_分波面干涉\\逐字稿.md",
+      "pdfSha256": "c79da5c49e8c940012ba8a911b6258d6ff56147ebfc7a29651d364731174c360",
+      "markdownSha256": "af33617b7dd7065820e7fbbe10b6d7cc93170b39801eb8dc077aafcbff233378",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "分波面干涉",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 238,
+          "speechSha256": "8edfeb0c797196a0fc3a373bcc82628cbc470ba5a744c501650c716ca6605852"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 224,
+          "speechSha256": "c2194994a17a112dd326ec3441f348d16a810455fd641be6456776ca94af194e"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "分波面干涉的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 248,
+          "speechSha256": "62f220e1c7f3832c74f056f3157560767a00510fa89550bbbaba847f229f4941"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "杨氏双缝实验",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 250,
+          "speechSha256": "6c31501ea2fe6623977e77f652d68f8451849ff2065def0a84ee6089c1891d1a"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "双缝光程差",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 253,
+          "speechSha256": "90d314f23b859b1489427da0944fe1ec6e80664e1210f0ef515d20e5d35ed519"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "双缝条纹间距从几何而来",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 241,
+          "speechSha256": "2d09bc8ed043b6bb8817baad4a1d701c37aaaf4efb16049ebe171c3b7ce77867"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：缝距减小会怎样",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 175,
+          "speechSha256": "49d95614167144c80748bfa64c05fd906061db3c8654ffb0d8e9fd7b467ecf57"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：缝距减小会怎样",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 143,
+          "speechSha256": "03c49fa01fe83bf4e8f30dd44bc1c0ff5f3157c8f1dfe7860d4f5d5c355e1fd7"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "由路程差推到屏上位置",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 247,
+          "speechSha256": "096f680cb9b8bbf542f492c5cc88c1bbd9ef3f165cb7643f9057165c31f0ab1a"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：多条纹测量",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 149,
+          "speechSha256": "22c004310ee79d30f9551de5c01ec6b611dde28428d157d6b34398fb5b365952"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：多条纹测量",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 135,
+          "speechSha256": "5e6f4efa01c3679e74b234b9a9fe8c7a45aa33814d0919a601614ef28458fc6a"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "明暗条纹与间距",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 254,
+          "speechSha256": "071ef2eb27848c5c191141fa7b09915eede172c7cf338303a55e9456cc9e7bbd"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 227,
+          "speechSha256": "e39edbe5ca61917274289d392f2ea90aae66a20d2a89ad08c487f8688a36d61d"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "参数反演方法",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 235,
+          "speechSha256": "0ab8fdcb0b363d0b0c4b0f6b164e5f26ec0c11a10b7e4b5acd0e33714a6977ad"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：级次与对称性",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 170,
+          "speechSha256": "ebde5344ba566d0a00711aedc91d0482dd7ac8bd90f9ee3fb420b636dbd38637"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：级次与对称性",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 141,
+          "speechSha256": "1d672634dc8115cdd69a70e4d1852c726e6239528f0d35c93c8a1571b760514a"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "用多间隔平均法测波长",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 260,
+          "speechSha256": "fab9b777c0d89a9bf20f12b6ca83b8f934f640ca3e9a7f6ccf507365ce0a288c"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：双缝条纹间距",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 178,
+          "speechSha256": "981a14b3437fd22e556ab161344e731de766beb0a52bbd1ed381d0aa55cd8372"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 233,
+          "speechSha256": "52ddfa7c497d3ab4565e5e76304aa88949c13ad888534848b5da782fc107eab6"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 234,
+          "speechSha256": "f49e50ff35d99253d99cb0378f6500479c44a5a1d57beeb2837cee11d989344c"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "在屏上定位第三级明纹",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 242,
+          "speechSha256": "f287f7967eb9fadaf0b5e5746feb43da0ea4b58aa2d7b8f98cae9afe68735b13"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 244,
+          "speechSha256": "d89116b1a92979a8c9b2d1ebe3a7e3d497851e79860ec941d2a04f7479311ce0"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：装置浸入液体",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 171,
+          "speechSha256": "9f0a921dac109920a64bb049369813feb8af8363576a004307fede0ed9e9fa86"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：装置浸入液体",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 139,
+          "speechSha256": "481f222bdd9bdd3d40ba9afd987993e6e9b0e2e2ad8e6819250901ae4d9e0424"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "双缝实验连接波粒二象性",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 264,
+          "speechSha256": "ee8b5c8768815aaa7778f8424d9ebbf3f4ab5a474f171e4ea0a69c52ba2b191b"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 161,
+          "speechSha256": "4593b54cacda1f08cddfc2cb05c72c5e8ef14287936fda722cc2fd08da79dc4a"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 132,
+          "speechSha256": "77bcaa98fb92f0d232dcd82db68f7c123be936028afc0b6f8a563422182269e6"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 231,
+          "speechSha256": "754aa8b8e222c4e7f07299756ceaabe76fa6c92506a49bfa3a835aa3559ea044"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 235,
+          "speechSha256": "8f778bc58689fa55a23afba6eabff0753cd529fd36cf8fd527ef48e9f6fae93a"
+        }
+      ]
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 8,
+      "title": "分振幅干涉",
+      "folder": "08_分振幅干涉",
+      "sourceSha256": "c8449968a63c7a68c41f26984380c1dd2c08febf77b1790c87a24420ec869ab6",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 6148,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\08_分振幅干涉\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理2\\08_分振幅干涉\\逐字稿.md",
+      "pdfSha256": "e8ae241cd2fae66a50ed6302026dee07c53aea4aae6aa5688ee7785f8e0f6af7",
+      "markdownSha256": "c2857d1a77aa85da57c6b916e6432b4f0323bfc8c575a26d621f4d956ebb12e3",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "分振幅干涉",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 236,
+          "speechSha256": "f7d8ea58705398a50c4366b0bb1d944c7033076d0743eaeab7e0786c512c1737"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "学习目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 218,
+          "speechSha256": "e8d1a16b46458fbca16acab968529ac9f7dacfe2e37ece4822797de35b685cf7"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "分振幅干涉的整体图景",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 257,
+          "speechSha256": "ef9fe4fdd3a419f9eea8f1876bd4640b2959d4075755264fe605d49e43f02a6d"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "薄膜的分振幅过程",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 249,
+          "speechSha256": "58546368b8f787f4afdd3afa10e8dd466d2ad2196d52f3a562a751250f1297a3"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "半波损失",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 258,
+          "speechSha256": "205b5fd4ff8144cc61292c2bba6882290ad5c95a5c24f62a34f9082c647bdf0b"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "半波损失判定流程",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 261,
+          "speechSha256": "212193b0f1e8872646357fe16b6fbd553f714ddddde77428993100d08e142a53"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "同伴讨论：牛顿环中心为何暗",
+          "role": "题目",
+          "minutes": 3,
+          "time": "22:00-25:00",
+          "spokenHanCount": 156,
+          "speechSha256": "7a0fe510f76533ae3ee8342332d2861dab0dcfce3d3eb4f933d58ec6687f48ad"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "同伴讨论：牛顿环中心为何暗",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "25:00-26:00",
+          "spokenHanCount": 138,
+          "speechSha256": "d8aac9fc5993249a41cb2311fe99abff89258f1726f173d2bd82769dd02d5999"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "劈尖等间距的来源",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 256,
+          "speechSha256": "b956d4f91dd159afc1f5198e55a39986ac541af395959d555af480854585afd1"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "即时练习：牛顿环的级次差",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 160,
+          "speechSha256": "e9e94ba7f05be3428d75bfaf59ba407402b4a1340ec5fba4a480efb08f3a0628"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "即时练习：牛顿环的级次差",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 133,
+          "speechSha256": "de7c0002498f3aa17053e8daf3683bb7a4c52c69e20c72370edbd97a32585870"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "劈尖与牛顿环",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 251,
+          "speechSha256": "87068f8c3e285d58e9d151feeaeecd03cc3937711e9ccf3c612bff82c1405f63"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "读图：把规律落实到图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 254,
+          "speechSha256": "d5fe9e0e5f0cb4406e316697d72fac15014cd53ffc05b6d4c0d72a7bd5fb3c57"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "薄膜干涉的判定步骤",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 258,
+          "speechSha256": "ac53a93b3803d3356f58a4c7ba08e302663d9e821f128467a55bc907343906ae"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查：两类等厚干涉",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 168,
+          "speechSha256": "f4f4df20bc925c45678586cc420b42ebe471712d4e87201d5c840b6f553eed29"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "中场检查：两类等厚干涉",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 142,
+          "speechSha256": "14d130adf2682c9bf3f2ec23e260db18925df2bc6b6cbb167b255b9b62375303"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "等厚干涉检验表面质量",
+          "role": "",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 273,
+          "speechSha256": "963d6a4f47302eba034cf3674bb3cd508b9046a4a43b681a8b051d56ef838800"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题：空气劈尖条纹间距",
+          "role": "题目",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 178,
+          "speechSha256": "884003f8179018e27b693df6b02738b0b43f7ce54a701dbf09fbd14b9ad3cd34"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "例题建模：已知、未知、路径",
+          "role": "",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 240,
+          "speechSha256": "43e625657e928d9b920833e7326b2345c86ae1a54fcfbea6e14bf573c68ed4b0"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 244,
+          "speechSha256": "e80d0a736978fcebca79f8a84d5d8be27c9d3b71d0b39f767bc986902a7ee92c"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "劈尖例题的几何复核",
+          "role": "",
+          "minutes": 4,
+          "time": "66:00-70:00",
+          "spokenHanCount": 252,
+          "speechSha256": "c04ca0ae3afdf19d1c1b6f518df4902c2a4092bfeaecabac135a9a101391c4dc"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "结果检验：不止看数值",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 234,
+          "speechSha256": "f0e99b4a50198c7b50e3997b0e8a38f72522da79f1fd212184a48edf787e8d80"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "变式：劈尖中充入液体",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 162,
+          "speechSha256": "7d11b125641a02f8fca3ef391f8bfd92ff765d168305966a0b9afd99de101b0c"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "变式：劈尖中充入液体",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 137,
+          "speechSha256": "0f860fa2cd718bb766c02fb27d918124bf4d3cbca20cd94945eb6f8958160a82"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "薄膜干涉的两类应用",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 263,
+          "speechSha256": "b33dcd7b128574c2451642b49321cb67298d1b98fc21423316f48dd7882ec69d"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 162,
+          "speechSha256": "480918d4231594f6e043e5f2ebc13c8fa0092e91f1ed54a4dd079c9234c310d6"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 124,
+          "speechSha256": "6e9a864494a2cfcc0ac2cabb6715d15b6d7f63f0b1e876f8be6340058e4d17ba"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识网络",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 247,
+          "speechSha256": "90187eb1ce2f56887ed8c3f0237e66e7501b5add7f04df5e7bc8283fe06a1ab4"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 237,
+          "speechSha256": "adf3cca407d948bd6640074f480254b659670d138975fd3bbd40f19d1bf87e2f"
+        }
+      ]
+    }
+  ]
+}

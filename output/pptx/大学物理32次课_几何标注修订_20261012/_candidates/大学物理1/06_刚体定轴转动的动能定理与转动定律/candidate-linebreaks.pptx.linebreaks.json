@@ -1,0 +1,2941 @@
+{
+  "schemaVersion": "physics-pptx-fixed-linebreaks.v1",
+  "checkedPages": 30,
+  "matchedNativeBlocks": 269,
+  "changedSlides": 7,
+  "insertedBreaks": 10,
+  "textPreserved": true,
+  "runPropertiesPreserved": true,
+  "paragraphCountPreserved": true,
+  "otherPackagePartsByteIdentical": true,
+  "pages": [
+    {
+      "page": 1,
+      "slidePart": "ppt/slides/slide1.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-text-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "slidePart": "ppt/slides/slide2.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "slidePart": "ppt/slides/slide3.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "slidePart": "ppt/slides/slide4.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "slidePart": "ppt/slides/slide5.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "slidePart": "ppt/slides/slide6.xml",
+      "changed": true,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 2,
+          "lineBreakOffsets": [
+            20
+          ],
+          "existingBreakCount": 0,
+          "insertedBreaks": 1,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "slidePart": "ppt/slides/slide7.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "slidePart": "ppt/slides/slide8.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "slidePart": "ppt/slides/slide9.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "slidePart": "ppt/slides/slide10.xml",
+      "changed": true,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 2,
+          "lineBreakOffsets": [
+            20
+          ],
+          "existingBreakCount": 0,
+          "insertedBreaks": 1,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 9,
+          "name": "native-text-9",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 10,
+          "name": "native-text-10",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "slidePart": "ppt/slides/slide11.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "slidePart": "ppt/slides/slide12.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "slidePart": "ppt/slides/slide13.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "slidePart": "ppt/slides/slide14.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 9,
+          "name": "native-text-9",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 10,
+          "name": "native-text-10",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "slidePart": "ppt/slides/slide15.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "slidePart": "ppt/slides/slide16.xml",
+      "changed": true,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 2,
+          "lineBreakOffsets": [
+            22
+          ],
+          "existingBreakCount": 0,
+          "insertedBreaks": 1,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 9,
+          "name": "native-text-9",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 10,
+          "name": "native-text-10",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "slidePart": "ppt/slides/slide17.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "slidePart": "ppt/slides/slide18.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "slidePart": "ppt/slides/slide19.xml",
+      "changed": true,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-text-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-bullet-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-bullet-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 9,
+          "name": "native-bullet-9",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 10,
+          "name": "native-bullet-10",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 11,
+          "name": "native-text-11",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 12,
+          "name": "native-text-12",
+          "sourceLineCount": 2,
+          "lineBreakOffsets": [
+            33
+          ],
+          "existingBreakCount": 0,
+          "insertedBreaks": 1,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 13,
+          "name": "native-text-13",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 14,
+          "name": "native-text-14",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 15,
+          "name": "native-text-15",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "slidePart": "ppt/slides/slide20.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "slidePart": "ppt/slides/slide21.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "slidePart": "ppt/slides/slide22.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 9,
+          "name": "native-text-9",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 10,
+          "name": "native-text-10",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "slidePart": "ppt/slides/slide23.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "slidePart": "ppt/slides/slide24.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "slidePart": "ppt/slides/slide25.xml",
+      "changed": true,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 2,
+          "lineBreakOffsets": [
+            28
+          ],
+          "existingBreakCount": 0,
+          "insertedBreaks": 1,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 9,
+          "name": "native-text-9",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 10,
+          "name": "native-text-10",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "slidePart": "ppt/slides/slide26.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "slidePart": "ppt/slides/slide27.xml",
+      "changed": true,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 2,
+          "lineBreakOffsets": [
+            20
+          ],
+          "existingBreakCount": 0,
+          "insertedBreaks": 1,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 2,
+          "lineBreakOffsets": [
+            20
+          ],
+          "existingBreakCount": 0,
+          "insertedBreaks": 1,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "slidePart": "ppt/slides/slide28.xml",
+      "changed": true,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 2,
+          "lineBreakOffsets": [
+            20
+          ],
+          "existingBreakCount": 0,
+          "insertedBreaks": 1,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 2,
+          "lineBreakOffsets": [
+            20
+          ],
+          "existingBreakCount": 0,
+          "insertedBreaks": 1,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 2,
+          "lineBreakOffsets": [
+            22
+          ],
+          "existingBreakCount": 0,
+          "insertedBreaks": 1,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 9,
+          "name": "native-text-9",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 10,
+          "name": "native-text-10",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "slidePart": "ppt/slides/slide29.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "slidePart": "ppt/slides/slide30.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-bullet-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012\\_candidates\\大学物理1\\06_刚体定轴转动的动能定理与转动定律\\candidate-office.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012\\_candidates\\大学物理1\\06_刚体定轴转动的动能定理与转动定律\\candidate-linebreaks.pptx",
+  "layout": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_geometry_20261012\\source_layout\\大学物理1\\06_刚体定轴转动的动能定理与转动定律\\layout.json",
+  "inputSha256": "14cc5e78448e8c6d46690186a912b9940caef86d19c679a8097e56f4c1c2ccc8",
+  "outputSha256": "fc97ba0dd7c9c42a5e6a7798ea43d433640c24c4838ef3122869e6883cbbea0f",
+  "layoutSha256": "760c1f7c3639e132d359eb13624952268d8bfd7e2468eb890394fad5cd28c2cf",
+  "sourceUnchanged": true
+}

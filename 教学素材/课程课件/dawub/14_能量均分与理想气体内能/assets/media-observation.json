@@ -1,0 +1,21 @@
+{
+  "topic_id": "equipartition",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\OneDrive\\桌面\\仁爱学院\\2_自己的教学文档\\00_长期教学资源\\大学物理与实验\\01_大学物理\\05_个人维护课件\\new\\大学物理A和B\\大学物理B\\14_能量均分与理想气体内能\\assets\\media-observation.mp4",
+  "video_sha256": "fdf60af2122fb6e0722b70986489dfaea7b9bfebb60582f55d8f67ec6844d38f",
+  "poster_sha256": "9d7c25256a3e98a38a1f18f40c5d47a4a8b53d15d0e108cfc2efd07fa999df01",
+  "duration_seconds": 8,
+  "course": "大学物理B",
+  "lessonNo": 14,
+  "page": 23,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_thermal.mjs",
+  "source_asset_sha256": "5774388b4ea176508feb31115a364f378e28accf6b42f54b6a68ab5941695b6e",
+  "prompt_id": "cfa8ca7b-875b-4593-9976-84e1a8141de5",
+  "boundary": "经典平衡态；单原子f=3，线性刚性双原子f=5；双原子振动冻结，键长不变；轨迹仅示意，不宣称三维分子动力学。",
+  "disclosure": "公式驱动模型，非实拍",
+  "notation_revision": "2026-10-18: 标签采用真实下标，模型状态、几何和时长保持。",
+  "notation_physics_data_unchanged": true,
+  "notation_generation_evidence": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_notation_20261018\\media_labels\\media_repair_report.json",
+  "notation_prompt_id": "b4a69576-9cff-4e42-a586-e6b123776d19"
+}

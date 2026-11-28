@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012\\_candidates\\大学物理2\\01_简谐振动的规律与描述\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012\\_candidates\\大学物理2\\01_简谐振动的规律与描述\\candidate-entityfix.pptx",
+  "inputSha256": "2c381e6f3492e351ad83bee7ca122b4fb5a0c84ee4589effa1c2523681facc66",
+  "outputSha256": "2c381e6f3492e351ad83bee7ca122b4fb5a0c84ee4589effa1c2523681facc66",
+  "sourceUnchanged": true
+}

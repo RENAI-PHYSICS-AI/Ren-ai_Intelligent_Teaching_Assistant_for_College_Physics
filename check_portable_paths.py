@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import sqlite3
 from contextlib import closing
@@ -78,15 +79,46 @@ TEXT_SUFFIXES = {
 }
 SKIP_PARTS = {
     ".git", ".venv", ".runtime", ".codex-tmp", ".tmp",
-    "__pycache__", "教学素材", "考试素材", "tmp",
+    "__pycache__", "教学素材", "考试素材", "tmp", "node_modules", ".pytest_cache",
 }
+RESOURCE_ROOTS = frozenset({"output", "assets", "设计报告"})
+DEPLOYMENT_TOOLS = frozenset({"tools/check_runtime_sync.py", "tools/package_rocky_release.py"})
+
+
+def deployment_files():
+    """Walk deployable sources without traversing production history or caches.
+
+    Course-authoring tools intentionally bind reviewed inputs on their creator's
+    machine. They and their output history are not the portable web runtime.
+    Other source directories remain checked by default, including future ones.
+    """
+    for directory, subdirectories, filenames in os.walk(ROOT):
+        current = Path(directory)
+        relative_directory = current.relative_to(ROOT)
+        subdirectories[:] = [
+            name for name in subdirectories
+            if name not in SKIP_PARTS
+            and "-AORUS-B550I" not in name
+            and not (current == ROOT and name in RESOURCE_ROOTS)
+        ]
+        if relative_directory.parts == ("tools",):
+            subdirectories[:] = []
+        for name in filenames:
+            if "-AORUS-B550I" in name:
+                continue  # OneDrive conflict copies are not deployed modules.
+            path = current / name
+            relative = path.relative_to(ROOT)
+            if relative.parts[0] == "tools" and relative.as_posix() not in DEPLOYMENT_TOOLS:
+                continue
+            if path.is_file():
+                yield path
 
 
 def project_text_files():
-    for path in ROOT.rglob("*"):
+    for path in deployment_files():
         relative_path = path.relative_to(ROOT)
-        # Ignore project-owned subdirectories, not ancestors of the checkout.
-        if not path.is_file() or any(part in SKIP_PARTS for part in relative_path.parts):
+        # Manuals/history may quote machine-specific deployment examples.
+        if path.suffix.lower() == ".md":
             continue
         relative = relative_path.as_posix()
         if "/knowledge_base/private/" in f"/{relative}":
@@ -228,8 +260,9 @@ def audit_knowledge_base(errors: list[str]) -> None:
 
 def audit_databases(errors: list[str]) -> None:
     attachment_columns = {"images_json", "artifacts_json", "attachments_json"}
-    for database in ROOT.glob("**/data/**/*.db"):
-        if any(part in SKIP_PARTS for part in database.relative_to(ROOT).parts):
+    for database in deployment_files():
+        relative = database.relative_to(ROOT)
+        if database.suffix != ".db" or "data" not in relative.parts[:-1]:
             continue
         try:
             # URI escaping also handles relocated directories with spaces/#.

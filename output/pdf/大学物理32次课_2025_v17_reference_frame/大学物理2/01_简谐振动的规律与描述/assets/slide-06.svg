@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>相位圆与运动状态</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">相位圆与运动状态</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="450" cy="550" r="250" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="130" y1="550" x2="800" y2="550" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M800,550 L781.98,558.68 L781.98,541.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="450" y1="865" x2="450" y2="230" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M450,230 L458.68,248.02 L441.32,248.02 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="450" y1="550" x2="575" y2="333.49" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M575,333.49 L573.12,358.62 L554.18,347.69 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="498.72" y="361.62" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="498.72" dy="0">A</tspan></text>
+<line x1="575" y1="333.49" x2="575" y2="550" stroke="#f4c95d" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="575" y1="333.49" x2="450" y2="333.49" stroke="#f4c95d" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 8"/>
+<circle cx="575" cy="550" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<path d="M 520 550 A 70 70 0 0 0 485 489.3782217350893" fill="none" stroke="#f4c95d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="546.99" y="494" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="546.99" dy="0">φ</tspan></text>
+<text x="1140" y="400" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1140" dy="0">x = A cosθ</tspan></text>
+<text x="1140" y="555" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1140" dy="0">v = −Aω sinθ</tspan></text>
+<text x="1140" y="710" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1140" dy="0">a = −ω²x</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">相位用正弦和余弦共同判断，避免象限误判</tspan></text></svg>

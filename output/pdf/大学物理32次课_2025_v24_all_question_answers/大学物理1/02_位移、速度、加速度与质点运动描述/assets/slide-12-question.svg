@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>读图微例题｜分段速度</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">读图微例题｜分段速度</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">前2 s速度从0线性增加至4 m/s，其后保持3 s</tspan></text>
+<line x1="265" y1="840" x2="1295" y2="840" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1295,840 L1275.54,849.37 L1275.54,830.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="265" y1="840" x2="265" y2="360" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M265,360 L274.37,379.46 L255.63,379.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1295" y="930" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="end"><tspan x="1295" dy="0">t / s</tspan></text>
+<text x="243" y="325" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="end"><tspan x="243" dy="0">v / (m/s)</tspan></text>
+<text x="245" y="883" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="34" font-weight="400" text-anchor="end"><tspan x="245" dy="0">0</tspan></text>
+<line x1="639.55" y1="831" x2="639.55" y2="849" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="639.55" y="888" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="35" font-weight="400" text-anchor="middle"><tspan x="639.55" dy="0">2</tspan></text>
+<line x1="1201.36" y1="831" x2="1201.36" y2="849" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="1201.36" y="888" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="35" font-weight="400" text-anchor="middle"><tspan x="1201.36" dy="0">5</tspan></text>
+<line x1="256" y1="456" x2="274" y2="456" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="240" y="468" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="35" font-weight="400" text-anchor="end"><tspan x="240" dy="0">4</tspan></text>
+<polyline points="265,840 639.55,456 1201.36,456" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

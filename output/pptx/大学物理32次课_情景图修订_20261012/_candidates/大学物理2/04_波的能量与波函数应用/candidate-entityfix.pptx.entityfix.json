@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理2\\04_波的能量与波函数应用\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理2\\04_波的能量与波函数应用\\candidate-entityfix.pptx",
+  "inputSha256": "0b217a9f52e414fe421d6344f5d1bae40079bbc1b68d6128574f1f60fca94b83",
+  "outputSha256": "0b217a9f52e414fe421d6344f5d1bae40079bbc1b68d6128574f1f60fca94b83",
+  "sourceUnchanged": true
+}

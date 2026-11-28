@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>变化磁通激发金属涡流</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">变化磁通激发金属涡流</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="660" y="240" width="280" height="160" rx="0" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<rect x="660" y="400" width="280" height="160" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="800" y="340" fill="#0a1f38" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="60" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">N</tspan></text>
+<text x="800" y="500" fill="#0a1f38" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="60" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">S</tspan></text>
+<line x1="1060" y1="310" x2="1060" y2="595" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M1060,595 L1047.50,569.05 L1072.50,569.05 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1200" y="470" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1200" dy="0">接近 ↓</tspan></text>
+<ellipse cx="800" cy="795" rx="570" ry="150" fill="#103454" stroke="#b8c9d9" stroke-width="8"/>
+<ellipse cx="800" cy="795" rx="150" ry="48" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<line x1="770" y1="747" x2="830" y2="747" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M830,747 L811.98,755.68 L811.98,738.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="800" cy="795" rx="265" ry="84.80" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<line x1="747" y1="710.20" x2="853" y2="710.20" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M853,710.20 L834.98,718.88 L834.98,701.52 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="800" cy="795" rx="390" ry="124.80" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<line x1="722" y1="670.20" x2="878" y2="670.20" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M878,670.20 L859.98,678.88 L859.98,661.52 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="660" x2="800" y2="580" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M800,580 L810.93,602.70 L789.07,602.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="560" y1="520" x2="560" y2="250" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M560,250 L570.93,272.70 L549.07,272.70 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="345" y="420" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="345" dy="0">磁力阻碍接近</tspan></text>
+<text x="800" y="1015" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">金属内部形成闭合电流 → 磁阻尼与发热</tspan></text></svg>

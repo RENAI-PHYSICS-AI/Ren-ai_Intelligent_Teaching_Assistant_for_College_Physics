@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>V为零，E仍可不为零</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">V为零，E仍可不为零</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="70" y="230" width="670" height="700" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="405" y="290" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="405" dy="0">电势：代数相消</tspan></text>
+<rect x="810" y="230" width="720" height="700" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="1170" y="290" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">场强：同向相加</tspan></text>
+<line x1="160" y1="640" x2="660" y2="640" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M660,640 L641.98,648.68 L641.98,631.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="160" y1="640" x2="160" y2="340" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M160,340 L168.68,358.02 L151.32,358.02 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650" y="702" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="650" dy="0">贡献</tspan></text>
+<text x="135" y="360" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="135" dy="0">V</tspan></text>
+<text x="138" y="692" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="138" dy="0">0</tspan></text>
+<rect x="250" y="440" width="105" height="200" rx="0" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<rect x="465" y="640" width="105" height="200" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="300" y="390" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="300" dy="0">+9.0×10⁴</tspan></text>
+<text x="525" y="925" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="525" dy="0">−9.0×10⁴</tspan></text>
+<circle cx="900" cy="560" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="923" y="540" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="923" dy="0">P</tspan></text>
+<line x1="900" y1="430" x2="1070" y2="430" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1070,430 L1047.30,440.93 L1047.30,419.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="900" y1="680" x2="1240" y2="680" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1240,680 L1217.30,690.93 L1217.30,669.07 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="900" y1="560" x2="1410" y2="560" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<path d="M1410,560 L1377.57,575.62 L1377.57,544.38 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1210" y="355" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1210" dy="0">E₁</tspan></text>
+<text x="1270" y="760" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1270" dy="0">E₂</tspan></text>
+<text x="1130" y="895" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1130" dy="0">E = 1.35×10⁶ N/C</tspan></text></svg>

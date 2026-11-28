@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理2\\03_波动的基本概念与平面简谐波波函数\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理2\\03_波动的基本概念与平面简谐波波函数\\candidate-entityfix.pptx",
+  "inputSha256": "45c1ee130073e9970c0a7c0eb4d019d4b3a7401d90c89ec145213863ddf211ba",
+  "outputSha256": "45c1ee130073e9970c0a7c0eb4d019d4b3a7401d90c89ec145213863ddf211ba",
+  "sourceUnchanged": true
+}

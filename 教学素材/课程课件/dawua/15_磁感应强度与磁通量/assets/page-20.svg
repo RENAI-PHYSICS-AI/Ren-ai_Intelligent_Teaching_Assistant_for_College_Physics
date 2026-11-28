@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>例题｜质子在匀强磁场中运动</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">mₚ=1.67×10⁻²⁷ kg，e=1.60×10⁻¹⁹ C</tspan></text>
+<text x="800" y="267" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">速度垂直磁场，轨道与周期待求</tspan></text>
+<line x1="385" y1="385" x2="405" y2="405" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="385" y1="405" x2="405" y2="385" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="385" y1="510" x2="405" y2="530" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="385" y1="530" x2="405" y2="510" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="385" y1="635" x2="405" y2="655" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="385" y1="655" x2="405" y2="635" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="385" y1="760" x2="405" y2="780" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="385" y1="780" x2="405" y2="760" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="385" y1="885" x2="405" y2="905" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="385" y1="905" x2="405" y2="885" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="515" y1="385" x2="535" y2="405" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="515" y1="405" x2="535" y2="385" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="515" y1="510" x2="535" y2="530" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="515" y1="530" x2="535" y2="510" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="515" y1="635" x2="535" y2="655" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="515" y1="655" x2="535" y2="635" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="515" y1="760" x2="535" y2="780" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="515" y1="780" x2="535" y2="760" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="515" y1="885" x2="535" y2="905" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="515" y1="905" x2="535" y2="885" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="645" y1="385" x2="665" y2="405" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="645" y1="405" x2="665" y2="385" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="645" y1="510" x2="665" y2="530" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="645" y1="530" x2="665" y2="510" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="645" y1="885" x2="665" y2="905" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="645" y1="905" x2="665" y2="885" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="775" y1="385" x2="795" y2="405" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="775" y1="405" x2="795" y2="385" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="775" y1="760" x2="795" y2="780" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="775" y1="780" x2="795" y2="760" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="775" y1="885" x2="795" y2="905" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="775" y1="905" x2="795" y2="885" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="905" y1="385" x2="925" y2="405" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="905" y1="405" x2="925" y2="385" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="905" y1="760" x2="925" y2="780" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="905" y1="780" x2="925" y2="760" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="905" y1="885" x2="925" y2="905" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="905" y1="905" x2="925" y2="885" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1035" y1="385" x2="1055" y2="405" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1035" y1="405" x2="1055" y2="385" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1035" y1="760" x2="1055" y2="780" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1035" y1="780" x2="1055" y2="760" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1035" y1="885" x2="1055" y2="905" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1035" y1="905" x2="1055" y2="885" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1165" y1="385" x2="1185" y2="405" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1165" y1="405" x2="1185" y2="385" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1165" y1="760" x2="1185" y2="780" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1165" y1="780" x2="1185" y2="760" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1165" y1="885" x2="1185" y2="905" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1165" y1="905" x2="1185" y2="885" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1295" y1="385" x2="1315" y2="405" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1295" y1="405" x2="1315" y2="385" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1295" y1="510" x2="1315" y2="530" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1295" y1="530" x2="1315" y2="510" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1295" y1="635" x2="1315" y2="655" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1295" y1="655" x2="1315" y2="635" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1295" y1="760" x2="1315" y2="780" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1295" y1="780" x2="1315" y2="760" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1295" y1="885" x2="1315" y2="905" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1295" y1="905" x2="1315" y2="885" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<circle cx="620" cy="650" r="47" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="620" y="667" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="620" dy="0">+</tspan></text>
+<text x="620" y="762" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="620" dy="0">质子</tspan></text>
+<line x1="700" y1="650" x2="1070" y2="650" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1070,650 L1050.54,659.37 L1050.54,640.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="940" y="585" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="940" dy="0">v=3.0×10⁶ m/s</tspan></text>
+<text x="800" y="960" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="41" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">匀强磁场B=0.20 T（纸内）</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

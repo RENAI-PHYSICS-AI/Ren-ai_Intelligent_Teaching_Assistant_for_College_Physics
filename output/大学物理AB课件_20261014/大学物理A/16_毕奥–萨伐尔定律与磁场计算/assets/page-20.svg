@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc" data-question-scene="true">
+  <title id="title">四分之一圆弧与向外径向接线</title>
+  <desc id="desc">以O为圆心、R为半径的四分之一圆弧AB。电流从右侧径向导线进入A，沿圆弧逆时针到B，再沿上侧径向导线向外流出。OA与OB夹角为π/2；径向引线不通过O。图中没有待求磁场或答案。</desc>
+  <rect width="1600" height="1100" fill="#0a1f38"/>
+  <g fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42">
+    <text x="800" y="135" text-anchor="middle">四分之一圆弧；两端径向接线向外引出</text>
+    <text x="477" y="815">O</text>
+    <text x="910" y="825" fill="#20c9d8">A</text>
+    <text x="448" y="390" fill="#20c9d8">B</text>
+    <text x="690" y="825" text-anchor="middle" fill="#b8c9d9">R</text>
+    <text x="665" y="640" text-anchor="middle" fill="#f4c95d">φ = π/2</text>
+    <text x="1220" y="710" text-anchor="middle" fill="#ff8e83">I</text>
+    <text x="455" y="265" fill="#ff8e83">I</text>
+    <text x="850" y="460" fill="#ff8e83">I</text>
+    <text x="800" y="1020" text-anchor="middle" font-size="36" fill="#b8c9d9">虚线仅为几何辅助线；其余回路未画出</text>
+  </g>
+  <path d="M530 760 H890 M530 760 V400" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="14 14"/>
+  <path d="M1400 760 H890 A360 360 0 0 0 530 400 V170" fill="none" stroke="#20c9d8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M630 760 A100 100 0 0 0 530 660" fill="none" stroke="#f4c95d" stroke-width="4"/>
+  <circle cx="530" cy="760" r="11" fill="#b8c9d9"/>
+  <circle cx="890" cy="760" r="12" fill="#20c9d8"/>
+  <circle cx="530" cy="400" r="12" fill="#20c9d8"/>
+  <path d="M1300 760 H1115" fill="none" stroke="#ff8e83" stroke-width="8"/>
+  <path d="M1090 760 L1128 743 L1128 777 Z" fill="#ff8e83"/>
+  <path d="M530 335 V225" fill="none" stroke="#ff8e83" stroke-width="8"/>
+  <path d="M530 200 L513 238 L547 238 Z" fill="#ff8e83"/>
+  <path d="M824.89 553.51 A360 360 0 0 0 736.49 465.11" fill="none" stroke="#ff8e83" stroke-width="8"/>
+  <path d="M736.49 465.11 L749.35 485.08 L759.68 470.34 Z" fill="#ff8e83"/>
+</svg>

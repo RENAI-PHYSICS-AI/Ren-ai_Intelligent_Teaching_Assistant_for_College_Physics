@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>磁通量由法向投影决定</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">磁通量由法向投影决定</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 350 830 L 1050 830 L 1300 450 L 600 450 Z" fill="#103454" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="650" x2="800" y2="230" stroke="#ff8e83" stroke-width="9" stroke-linecap="round"/>
+<path d="M800,230 L814.06,259.19 L785.94,259.19 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="650" x2="1180" y2="270" stroke="#20c9d8" stroke-width="9" stroke-linecap="round"/>
+<path d="M1180,270 L1169.30,300.58 L1149.42,280.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="230" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="start"><tspan x="840" dy="0">n</tspan></text>
+<text x="1225" y="280" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="start"><tspan x="1225" dy="0">B</tspan></text>
+<polyline points="941.42,508.58 937.79,505.04 934.08,501.60 930.28,498.25 926.39,495 922.42,491.85 918.38,488.80 914.26,485.85 910.06,483.01 905.80,480.27 901.46,477.65 897.06,475.13 892.60,472.73 888.08,470.44 883.51,468.27 878.88,466.21 874.20,464.27 869.47,462.45 864.69,460.75 859.88,459.17 855.03,457.72 850.14,456.39 845.22,455.18 840.27,454.10 835.29,453.14 830.30,452.31 825.28,451.60 820.24,451.03 815.20,450.58 810.14,450.26 805.08,450.06" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="815.20" y1="450.58" x2="805.08" y2="450.06" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M805.08,450.06 L823.52,442.31 L822.64,459.64 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="885" y="410" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="start"><tspan x="885" dy="0">θ</tspan></text>
+<text x="1000" y="760" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="start"><tspan x="1000" dy="0">面积 S</tspan></text>
+<text x="800" y="1000" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">B、S、角度任一变化，都可能改变磁通</tspan></text></svg>

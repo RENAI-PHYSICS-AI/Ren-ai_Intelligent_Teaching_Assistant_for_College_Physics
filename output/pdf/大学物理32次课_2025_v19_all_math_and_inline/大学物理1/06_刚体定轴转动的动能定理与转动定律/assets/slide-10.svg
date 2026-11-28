@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>转动功能关系</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">转动功能关系</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="75" y="220" width="670" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="410" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="410" dy="0">切向力矩使轮转动</tspan></text>
+<rect x="845" y="220" width="680" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">M–θ 曲线下面积</tspan></text>
+<circle cx="405" cy="600" r="180" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="405" y1="600" x2="585" y2="600" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="405" y1="600" x2="495" y2="755.88" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="405" y1="600" x2="315" y2="755.88" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="405" y1="600" x2="225" y2="600" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="405" y1="600" x2="315" y2="444.12" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="405" y1="600" x2="495" y2="444.12" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="405" cy="600" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<line x1="585" y1="600" x2="585" y2="355" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M585,355 L595.93,377.70 L574.07,377.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="630" y="340" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="630" dy="0">F</tspan></text>
+<path d="M 616.4308396768295 676.9545322482754 A 225 225 0 0 0 517.5 405.14428414850136" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="546.60" y1="425.14" x2="517.50" y2="405.14" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M517.50,405.14 L538.85,408.44 L528.23,423.89 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="955" y1="825" x2="1415" y2="825" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1415,825 L1395.54,834.37 L1395.54,815.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="955" y1="825" x2="955" y2="435" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M955,435 L964.37,454.46 L945.63,454.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1415" y="930" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1415" dy="0">θ</tspan></text>
+<text x="960" y="380" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="960" dy="0">M</tspan></text>
+<text x="940" y="875" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="940" dy="0">O</tspan></text>
+<polygon points="955,825 955,565 1415,565 1415,825" fill="#f4c95d" opacity="0.16"/>
+<polyline points="955,565 960.11,565 965.22,565 970.33,565 975.44,565 980.56,565 985.67,565 990.78,565 995.89,565 1001,565 1006.11,565 1011.22,565 1016.33,565 1021.44,565 1026.56,565 1031.67,565 1036.78,565 1041.89,565 1047,565 1052.11,565 1057.22,565 1062.33,565 1067.44,565 1072.56,565 1077.67,565 1082.78,565 1087.89,565 1093,565 1098.11,565 1103.22,565 1108.33,565 1113.44,565 1118.56,565 1123.67,565 1128.78,565 1133.89,565 1139,565 1144.11,565 1149.22,565 1154.33,565 1159.44,565 1164.56,565 1169.67,565 1174.78,565 1179.89,565 1185,565 1190.11,565 1195.22,565 1200.33,565 1205.44,565 1210.56,565 1215.67,565 1220.78,565 1225.89,565 1231,565 1236.11,565 1241.22,565 1246.33,565 1251.44,565 1256.56,565 1261.67,565 1266.78,565 1271.89,565 1277,565 1282.11,565 1287.22,565 1292.33,565 1297.44,565 1302.56,565 1307.67,565 1312.78,565 1317.89,565 1323,565 1328.11,565 1333.22,565 1338.33,565 1343.44,565 1348.56,565 1353.67,565 1358.78,565 1363.89,565 1369,565 1374.11,565 1379.22,565 1384.33,565 1389.44,565 1394.56,565 1399.67,565 1404.78,565 1409.89,565 1415,565" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1200" y="745" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1200" dy="0">面积 = 转动功</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">力矩做功等于转动动能的增量</tspan></text></svg>

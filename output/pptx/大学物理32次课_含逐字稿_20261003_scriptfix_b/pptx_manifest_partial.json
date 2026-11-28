@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 10,
+      "title": "高斯定理及其应用",
+      "directory": "大学物理1/10_高斯定理及其应用",
+      "pptx": "大学物理1/10_高斯定理及其应用/lesson.pptx",
+      "slideCount": 29,
+      "pptxSha256": "24c24a77b66fb614d8bd7994b5c2f1566df474b4758d95389aa3f09620e9ac56",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_b\\_candidates\\大学物理1\\10_高斯定理及其应用\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_b\\_candidates\\大学物理1\\10_高斯定理及其应用\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_b\\_candidates\\大学物理1\\10_高斯定理及其应用\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "93d81a7cdedbd2ad800396f4cb7e3fa940ad9ff88f89cc60559b40fd53a74811",
+      "sourcePdfSha256": "b2b486e1aae3f061965a1bbd65f26e100eee3feadc9021cbf3a9395dea3f8bb8",
+      "notesSourceSha256": "e5031d7cc7e27b27107c5fed71b4691a358a0a8e5e69f329eabe189d6b774c9d",
+      "nativeTextObjects": 249,
+      "figureObjects": 14,
+      "equationObjects": 11
+    }
+  ]
+}

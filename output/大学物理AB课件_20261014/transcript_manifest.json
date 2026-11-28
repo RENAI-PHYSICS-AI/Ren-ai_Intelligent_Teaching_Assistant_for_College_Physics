@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "artifacts": [
+    {
+      "course": "大学物理A",
+      "lessonNo": 1,
+      "sourcePages": 30,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\01_绪论与质点运动描述基础\\逐字稿.pdf",
+      "pdfSha256": "3b787f6100fc9950c92ec7c289421b551e969fd7d0900cc4b82a7391fb0e43e5"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 2,
+      "sourcePages": 33,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\02_位移、速度与加速度\\逐字稿.pdf",
+      "pdfSha256": "f2a812ec46cd42597632a9380610b40f95ca7aa8ee115439738eab497d7dfb3d"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 3,
+      "sourcePages": 26,
+      "pdfPages": 10,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\03_曲线运动与自然坐标\\逐字稿.pdf",
+      "pdfSha256": "200e5131c0b32b6741a582a7708a0712931a8b3ebe43dddf05c3edc95c8d9b5d"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 4,
+      "sourcePages": 33,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\04_牛顿运动定律与受力分析\\逐字稿.pdf",
+      "pdfSha256": "037b8c91fc74ab6b32eec53eace3c93822fea520272b1aa6a4d0370a16f17316"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 5,
+      "sourcePages": 30,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\05_动量定理与动量守恒\\逐字稿.pdf",
+      "pdfSha256": "8712575c668c413db7cda64f8aa64f5afcbdf77843255f8e00349912e6415d76"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 6,
+      "sourcePages": 29,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\06_功、动能与机械能守恒\\逐字稿.pdf",
+      "pdfSha256": "f83f5a43c1044f3a545f5e199a63261d5e132ff2b56f2ed5350aeb3cbaec23d2"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 7,
+      "sourcePages": 22,
+      "pdfPages": 9,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\07_刚体角运动与力矩\\逐字稿.pdf",
+      "pdfSha256": "ab0547c4551b5f07b6bda9edd41f5b141e2d4cd380b845ee3f97a15ec3f252bb"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 8,
+      "sourcePages": 26,
+      "pdfPages": 11,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\08_转动惯量与转动动能定理\\逐字稿.pdf",
+      "pdfSha256": "3968fbc787aa3ae3daec8e9c91fb03a5b978f8687db66d84ffff0621bcdc0b82"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 9,
+      "sourcePages": 29,
+      "pdfPages": 12,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\09_转动定律及其应用\\逐字稿.pdf",
+      "pdfSha256": "b5fad6bea10f3d91e9f147df27a4eda72f2ce609eca4874cf7373f3d72a79fa9"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 10,
+      "sourcePages": 30,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\10_角动量定理与角动量守恒\\逐字稿.pdf",
+      "pdfSha256": "7db721205b9a1bef89c8996a80f5152a745cad9afb2aafc9b14d203d87e3e484"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 11,
+      "sourcePages": 32,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\11_静电场与电场强度\\逐字稿.pdf",
+      "pdfSha256": "70106e0e56ab1d989001c71c556e3a4c27fca9f94960bf78a5b14bc6b56e5ab2"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 12,
+      "sourcePages": 29,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\12_高斯定理及其应用\\逐字稿.pdf",
+      "pdfSha256": "fe59bfa81ae304dfc4354ec562b1a13e9ea43d88b5e72e315e2f944ae388a2fc"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 13,
+      "sourcePages": 29,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\13_电势与电势能\\逐字稿.pdf",
+      "pdfSha256": "67a5ac5250150ffe582c9c777f8aed7d95c0a5b321753fe8ef70ee964a3f1e30"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 14,
+      "sourcePages": 30,
+      "pdfPages": 11,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\14_静电场中的导体和电介质\\逐字稿.pdf",
+      "pdfSha256": "3ca0802d9c6cdf9cacdda758b051afb1388f52b2602a92ac01c6d8fe87d38bc3"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 15,
+      "sourcePages": 32,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\15_磁感应强度与磁通量\\逐字稿.pdf",
+      "pdfSha256": "ae410c5107c81a8149f989a1c7235a4f39d1b09627fc8ec829e7aeb55cb6c6d5"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 16,
+      "sourcePages": 23,
+      "pdfPages": 10,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\16_毕奥–萨伐尔定律与磁场计算\\逐字稿.pdf",
+      "pdfSha256": "6d3dfd6c44648e862907d66172b9edb5665b037d652fac50c649d59969b9526c"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 17,
+      "sourcePages": 27,
+      "pdfPages": 12,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\17_安培力与载流导线受力\\逐字稿.pdf",
+      "pdfSha256": "307e360a87e293deeb350a3bfedb21fcb55fa5927c472fcd42c6e8fcc63d1885"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 18,
+      "sourcePages": 29,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\18_安培环路定理\\逐字稿.pdf",
+      "pdfSha256": "17949af1b77d98d7b7721555c49d40588c6c1e8c21da9224b6424c940926ea26"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 19,
+      "sourcePages": 32,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\19_电磁感应与动生电动势\\逐字稿.pdf",
+      "pdfSha256": "ab1d1ac6ff9af480b16893f04eee9221452d1e409b4cadb4d4beddc6f93c9118"
+    },
+    {
+      "course": "大学物理A",
+      "lessonNo": 20,
+      "sourcePages": 30,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理A\\20_感生电场、自感与磁场能量\\逐字稿.pdf",
+      "pdfSha256": "51a2c20c475352bb0700aa20aaaec38e4871c87b6f9095471c2ed06e4fc936fc"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 1,
+      "sourcePages": 24,
+      "pdfPages": 10,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\01_简谐振动的规律与动力学\\逐字稿.pdf",
+      "pdfSha256": "5f181ab4b4ff09d312aa4b2c200e8005849f87f15e7b582a7bb173a5fb5340a4"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 2,
+      "sourcePages": 28,
+      "pdfPages": 12,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\02_简谐振动的相位与描述\\逐字稿.pdf",
+      "pdfSha256": "bd9db61ad2cfc411c46c219a828b0a87148bbda4869b25c4da762dec01778b91"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 3,
+      "sourcePages": 29,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\03_简谐振动的合成\\逐字稿.pdf",
+      "pdfSha256": "c0051106f55bbc99ee97c1167155e9f8e9c734e3a3002d18d67f038a76fc220c"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 4,
+      "sourcePages": 29,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\04_波动概念与平面简谐波\\逐字稿.pdf",
+      "pdfSha256": "913b900bea6ef50e6fdaf25569527c41c724f0bd7efb5ffc40279a04c42544c7"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 5,
+      "sourcePages": 29,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\05_波的能量与波函数应用\\逐字稿.pdf",
+      "pdfSha256": "868f5a3a21220670da4cb13c4e03b4f09853fbd9255ab2f21227b65579d9847e"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 6,
+      "sourcePages": 29,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\06_波的叠加与驻波\\逐字稿.pdf",
+      "pdfSha256": "2dabd6528029f7adb9c24efb471e0c385cfe79ca137d3cbe6355b084fe57b7fe"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 7,
+      "sourcePages": 29,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\07_光的相干与光程\\逐字稿.pdf",
+      "pdfSha256": "8ab529e05dd7b217a0f3c489352e420257155be920c892b466c878db407ea348"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 8,
+      "sourcePages": 32,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\08_分波面干涉与双缝\\逐字稿.pdf",
+      "pdfSha256": "89cdf02ae3f330e67add2f586b8c1db14629e13c1a0c4c5f5076767494b81c06"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 9,
+      "sourcePages": 29,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\09_分振幅干涉与薄膜\\逐字稿.pdf",
+      "pdfSha256": "47b0b3b63483705e9b980186491dbd793168a00bab9fb1c4cea1681028289c97"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 10,
+      "sourcePages": 30,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\10_光的衍射与单缝\\逐字稿.pdf",
+      "pdfSha256": "d4e32bb4a2b0507b85d4e690fd7ec1d2c7a39e89d61edb9ffcf77ad66e23be8e"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 11,
+      "sourcePages": 30,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\11_光栅衍射与光谱\\逐字稿.pdf",
+      "pdfSha256": "ba9bc228e3b0f9ef7d7c9cd5269022b0253b154f49b20c91c5ecffe859173a90"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 12,
+      "sourcePages": 30,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\12_光的偏振\\逐字稿.pdf",
+      "pdfSha256": "41f143052d52200aa407dc6de1978f20900d44fcebf87aab236f8099ee2a6ada"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 13,
+      "sourcePages": 30,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\13_气体动理论与压强温度\\逐字稿.pdf",
+      "pdfSha256": "658b4dc267f45b6bcc6c480880557366928cfef9e218f37eaca07c1f1d5ef87c"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 14,
+      "sourcePages": 23,
+      "pdfPages": 10,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\14_能量均分与理想气体内能\\逐字稿.pdf",
+      "pdfSha256": "d8d616975d7b1ab0f5d46f906196328653b18c93395a228c2f07ec5285f7dc12"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 15,
+      "sourcePages": 26,
+      "pdfPages": 12,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\15_麦克斯韦速率分布\\逐字稿.pdf",
+      "pdfSha256": "7eae5c6cee4f9f106b866ac745ca6dfc3709b6c211834a63514152d952bd4d98"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 16,
+      "sourcePages": 35,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\16_热力学第一定律及其应用\\逐字稿.pdf",
+      "pdfSha256": "a7524d7860c0096a7a5f7007827deba6dd80da5946ac49b0ed2f8774ed0bfa1f"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 17,
+      "sourcePages": 22,
+      "pdfPages": 9,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\17_循环过程、热机与制冷机\\逐字稿.pdf",
+      "pdfSha256": "387c5bc3f62a5f6e18faecd9ee7d9631111a7aff1ac17ae2df675605e12bab43"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 18,
+      "sourcePages": 30,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\18_卡诺循环与效率极限\\逐字稿.pdf",
+      "pdfSha256": "e5bd3ca42a6ab35d57ada11ca2d6de32dbd3fcddbf7f419d7f88a55c114f0c8e"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 19,
+      "sourcePages": 30,
+      "pdfPages": 11,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\19_黑体辐射与光电效应\\逐字稿.pdf",
+      "pdfSha256": "a7cb72c411f4a76785470951d9ba7fe206558d38b2acf5b78d8d4e3aba21dfa7"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 20,
+      "sourcePages": 30,
+      "pdfPages": 11,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\20_康普顿效应与玻尔氢原子\\逐字稿.pdf",
+      "pdfSha256": "190f4f0d19c8612f96ddebb80eb792b8991a4300ae15116a168db49008158786"
+    }
+  ]
+}

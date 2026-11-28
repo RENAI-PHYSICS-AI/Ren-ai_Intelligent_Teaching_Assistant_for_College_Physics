@@ -1,0 +1,17 @@
+{
+  "topic_id": "velocity_acceleration",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\velocity_acceleration\\encode\\velocity_acceleration_r1_00001_.mp4",
+  "video_sha256": "279d1f59bc39f3eb3f7b083f5ea3cd5a49962606a589fda393f15cd0ba96d2e4",
+  "poster_sha256": "24e3a626987655f6f45d92cd392a9757db89e791ab6be548e37f3e63cf42ba12",
+  "duration_seconds": 8,
+  "course": "大学物理1",
+  "lessonNo": 2,
+  "page": 33,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_mechanics.mjs",
+  "source_asset_sha256": "6401ae925ab084a0c79293171f71302c69d6d62b92dce14e1b4ee7e9ce2b7adc",
+  "prompt_id": "f88717b8-fdef-4cf5-96f1-01b6a82aa53d",
+  "boundary": "质点的一维匀变速模型；位置、速度与加速度由同一时间变量计算，箭头采用各自标度。",
+  "disclosure": "公式驱动模型，非实拍"
+}

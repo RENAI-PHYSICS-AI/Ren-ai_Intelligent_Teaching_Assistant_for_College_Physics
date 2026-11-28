@@ -1,0 +1,17 @@
+{
+  "topic_id": "static_shielding",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\static_shielding\\encode\\static_shielding_r1_00001_.mp4",
+  "video_sha256": "58d5655d61edcba5819dcf7e412a55e2fcf064115dbef3afe6c4864602b296b6",
+  "poster_sha256": "8702eb57969eef8d5e3ae0cd58f02a342dbdad23ec284d8846f72bd82db8802b",
+  "duration_seconds": 8,
+  "course": "大学物理A",
+  "lessonNo": 14,
+  "page": 30,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_electromagnetism.mjs",
+  "source_asset_sha256": "48fcd6e457dc977dd0539ff67a1241378e047b21a8ba8cc30eb18aae37eaa94e",
+  "prompt_id": "3436b9a8-0b5c-4484-aa79-c8aafef73388",
+  "boundary": "理想接地实心导体球，外正电荷沿径向缓慢移动。每帧求静电平衡解，不模拟场的传播或电荷松弛。内部E为零，不把像电荷当作真实电荷。",
+  "disclosure": "公式驱动模型，非实拍"
+}

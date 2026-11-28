@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>圆盘例题的动力学链</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">圆盘例题的动力学链</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="75" y="220" width="680" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="415" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="415" dy="0">几何给出惯量</tspan></text>
+<rect x="845" y="220" width="680" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">角速度随时间增加</tspan></text>
+<circle cx="415" cy="585" r="190" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="415" y1="585" x2="605" y2="585" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="585" x2="510" y2="749.54" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="585" x2="320" y2="749.54" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="585" x2="225" y2="585" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="585" x2="320" y2="420.46" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="585" x2="510" y2="420.46" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="415" cy="585" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="415" y="865" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="415" dy="0">I = ½MR² = 0.50</tspan></text>
+<line x1="970" y1="815" x2="1400" y2="815" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1400,815 L1380.54,824.37 L1380.54,805.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="970" y1="815" x2="970" y2="425" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M970,425 L979.37,444.46 L960.63,444.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1400" y="920" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1400" dy="0">t / s</tspan></text>
+<text x="975" y="370" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="975" dy="0">ω / (rad/s)</tspan></text>
+<text x="955" y="865" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="955" dy="0">O</tspan></text>
+<polyline points="970,815 974.78,810.67 979.56,806.33 984.33,802 989.11,797.67 993.89,793.33 998.67,789 1003.44,784.67 1008.22,780.33 1013,776 1017.78,771.67 1022.56,767.33 1027.33,763 1032.11,758.67 1036.89,754.33 1041.67,750 1046.44,745.67 1051.22,741.33 1056,737 1060.78,732.67 1065.56,728.33 1070.33,724 1075.11,719.67 1079.89,715.33 1084.67,711 1089.44,706.67 1094.22,702.33 1099,698 1103.78,693.67 1108.56,689.33 1113.33,685 1118.11,680.67 1122.89,676.33 1127.67,672 1132.44,667.67 1137.22,663.33 1142,659 1146.78,654.67 1151.56,650.33 1156.33,646 1161.11,641.67 1165.89,637.33 1170.67,633 1175.44,628.67 1180.22,624.33 1185,620 1189.78,615.67 1194.56,611.33 1199.33,607 1204.11,602.67 1208.89,598.33 1213.67,594 1218.44,589.67 1223.22,585.33 1228,581 1232.78,576.67 1237.56,572.33 1242.33,568 1247.11,563.67 1251.89,559.33 1256.67,555 1261.44,550.67 1266.22,546.33 1271,542 1275.78,537.67 1280.56,533.33 1285.33,529 1290.11,524.67 1294.89,520.33 1299.67,516 1304.44,511.67 1309.22,507.33 1314,503 1318.78,498.67 1323.56,494.33 1328.33,490 1333.11,485.67 1337.89,481.33 1342.67,477 1347.44,472.67 1352.22,468.33 1357,464 1361.78,459.67 1366.56,455.33 1371.33,451 1376.11,446.67 1380.89,442.33 1385.67,438 1390.44,433.67 1395.22,429.33 1400,425" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1400" y1="806" x2="1400" y2="824" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="1400" y="870" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1400" dy="0">3</tspan></text>
+<line x1="961" y1="425" x2="979" y2="425" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="950" y="437" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="950" dy="0">12</tspan></text>
+<text x="1170" y="470" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">α = 4.0</tspan><tspan x="1170" dy="56.70">rad/s²</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">末角速度 12 rad/s；转动动能 36 J</tspan></text></svg>

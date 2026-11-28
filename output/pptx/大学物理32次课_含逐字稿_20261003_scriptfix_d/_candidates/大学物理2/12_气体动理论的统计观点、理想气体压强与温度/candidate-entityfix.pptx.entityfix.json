@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\12_气体动理论的统计观点、理想气体压强与温度\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\12_气体动理论的统计观点、理想气体压强与温度\\candidate-entityfix.pptx",
+  "inputSha256": "35e6dfe7f50b39a8f173ffc9d8376116b42c04848f3345c0df2a2ed2bb5fe28e",
+  "outputSha256": "35e6dfe7f50b39a8f173ffc9d8376116b42c04848f3345c0df2a2ed2bb5fe28e",
+  "sourceUnchanged": true
+}

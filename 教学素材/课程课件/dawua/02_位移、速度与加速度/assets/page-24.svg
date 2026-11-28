@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜竖直上抛</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">竖直上抛，忽略空气阻力；取向上为正</tspan></text>
+<line x1="310" y1="900" x2="1300" y2="900" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<line x1="800" y1="860" x2="800" y2="410" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M800,410 L809.37,429.46 L790.63,429.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1050" y="650" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1050" dy="0">v₀=19.6 m/s</tspan></text>
+<circle cx="800" cy="860" r="27" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="430" y1="780" x2="430" y2="530" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M430,530 L439.37,549.46 L420.63,549.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="430" y="625" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle" transform="translate(-65 0)"><tspan x="430" dy="0">+y</tspan></text>
+<text x="800" y="330" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">最高点位置待求</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

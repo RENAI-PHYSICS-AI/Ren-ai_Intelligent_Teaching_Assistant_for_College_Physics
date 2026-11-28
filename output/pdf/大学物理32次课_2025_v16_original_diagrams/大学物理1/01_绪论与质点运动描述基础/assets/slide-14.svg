@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>例题｜直线运动的位置</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">例题｜直线运动的位置</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="260" y1="729" x2="1260" y2="729" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1260,729 L1240.54,738.37 L1240.54,719.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="260" y1="835" x2="260" y2="305" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M260,305 L269.37,324.46 L250.63,324.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1260" y="940" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1260" dy="0">t / s</tspan></text>
+<text x="265" y="250" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="265" dy="0">x / m</tspan></text>
+<text x="245" y="779" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="245" dy="0">O</tspan></text>
+<polyline points="260,835 1260,305" fill="none" stroke="#20c9d8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="260" cy="835" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1260" cy="305" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1260" y1="720" x2="1260" y2="738" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="1260" y="784" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1260" dy="0">5</tspan></text>
+<line x1="251" y1="835" x2="269" y2="835" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="240" y="847" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="240" dy="0">−10</tspan></text>
+<line x1="251" y1="305" x2="269" y2="305" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="240" y="317" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="240" dy="0">40</tspan></text>
+<polyline points="260,835 1260,835 1260,305" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 12"/>
+<text x="740" y="770" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="740" dy="0">Δt = 5 s</tspan></text>
+<text x="1320" y="580" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1320" dy="0">50 m</tspan></text>
+<text x="660" y="440" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="660" dy="0">平均斜率 10 m/s</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">连接初末位置的割线斜率给出平均速度</tspan></text></svg>

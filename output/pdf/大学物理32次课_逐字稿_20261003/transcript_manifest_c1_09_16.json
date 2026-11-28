@@ -1,0 +1,2229 @@
+{
+  "version": 1,
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 9,
+      "title": "静电场与电场强度",
+      "folder": "09_静电场与电场强度",
+      "sourceSha256": "d42f4d8d80b09265b17d254fc3740a466e876b1023d07563e9cddf133593690c",
+      "sourcePages": 29,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "spokenHanCount": 5167,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\09_静电场与电场强度\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\09_静电场与电场强度\\逐字稿.md",
+      "pdfSha256": "6129d130ad63e1cb915890cde9de3680cf709908085fc1bc380b086be42d72ae",
+      "markdownSha256": "eb145a3dc35b9e86f6ed076f84a98ed659015320b7325e75368ef74c056a58af",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第9次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 191,
+          "speechSha256": "6c6ce2cd45a27cda1b3edeab664a33847306279a22ccb531c6cf99412fd2aac3"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 189,
+          "speechSha256": "60b0d40cca072b453865a2e2f4549080b035e43a07b7a55ee343ef923a65d24e"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "电荷与库仑定律",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 194,
+          "speechSha256": "bea10161fbd9e7df03ae79aa1b980617ae33a60084052c344b37da3504c72918"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "电荷的三个基本事实",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 198,
+          "speechSha256": "68422738afcd6238d48d347539ee15e924f3a69abd4f573be386f4472d815f57"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "电场强度",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 194,
+          "speechSha256": "c47be6ec1cb01323b4c8fc98213f1c901eab8ab15eca5893c4800c70738868ea"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "叠加原理与电场线",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 206,
+          "speechSha256": "8912108c14d178921c6197f9bdd6baee0c87f8058c8cfb1237ba0d10565bb0ba"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "试探电荷要“足够小”",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 191,
+          "speechSha256": "1b2374f0ec0c548772db57cb559c899d66c2ba03159d4a101e136efec6043997"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "叠加原理的几何核心",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 200,
+          "speechSha256": "9a1725af12789b90d22c359e98650676401469dd20325a0420fb2d39d6534f02"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴作图｜异号电荷连线上",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 160,
+          "speechSha256": "30cd0191734d7aa25d82990da5c28c0e31944db9f1306fb293a473128dd80baf"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴作图｜异号电荷连线上",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 127,
+          "speechSha256": "6faadc7dfb8be5ce775560db76145b5755034fb360d8e5cce14d7578b430903a"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "求合场的步骤",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 200,
+          "speechSha256": "2c1d97d6d492f1a3adeff8cdd99a5bd4aeebe7acf9b44a796e3a69568a4cf785"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "连续带电体从求和到积分",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 195,
+          "speechSha256": "5a00a232edbf57217e7b1c7ec574eda964cf32571492a0b055ba84a865c82752"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "电偶极子是一种基本模型",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 207,
+          "speechSha256": "c1c424a57cab374b84f4f4a3881c50ae073fe8a491317a09ec20b928ea28260d"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "中场检查｜场与力",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 168,
+          "speechSha256": "bbd176133f25b601a9a6dc1560b7f09f7740cfea0f57b91aa687823ff21dfed6"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜场与力",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 115,
+          "speechSha256": "33ef92501523a457da8deee0a4d5ea3c74c93774d67267f54c15c51cec06874d"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "例题｜异号电荷中点场强",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 172,
+          "speechSha256": "28297e795fe5d5b92ab3b93c5c43402f29d262599b49e1cd8a0239284e27be65"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "中点例题的分场计算",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 204,
+          "speechSha256": "c40221c931385509b45339dd0ad58a7527381e0166156c7652e5ccfddd04b759"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 195,
+          "speechSha256": "aa499d61e8cc2d9dbdd3af920bdf9b36d396639569c398e9dcc17f49d0c3261f"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "结果的数量级与方向检查",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 195,
+          "speechSha256": "ff8a7bfe8363667a43767df65a781026a4e26ed658750d18454aabafd152de23"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "拓展例题｜等边三角形顶点",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 166,
+          "speechSha256": "4d629591287dd94ed856cccf067654bd017792edd67904c063c6dd32732c411e"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜等边三角形顶点",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 126,
+          "speechSha256": "f05f548ff38e4d826e4b1bc2e5fb0ebd103331a18df2ff18439fa7b2fcdc5052"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展解答｜先对称再计算",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 197,
+          "speechSha256": "f46a611c2ea1a638fab129d01e1df42f29b7d4dcab1c423e84d2022b0c39563c"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "即时练习｜电场为零的位置",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 170,
+          "speechSha256": "b4e470a0f4d2fa1598fddbbe6589d7fac98eec591ee69ab808a7e2a94851ac24"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜电场为零的位置",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 101,
+          "speechSha256": "af760891f22051aee20bbc87a47eb28c4a527aca46432b87a1f1cfc5ce50fb8d"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "静电场的可视化应用",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 215,
+          "speechSha256": "29c74a0b487cbf547e10c530a7dc54f7f13471dad39c743b2acb97b87a894b0d"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 166,
+          "speechSha256": "47dc8dde27fa2d99cd214285359bdf8538d032b3d91f7982c22b388e7bbb410d"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 114,
+          "speechSha256": "b06f16249f352d384ce04b9aadc933d059e996d5f0e11d953945dc69859a17d2"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 200,
+          "speechSha256": "8e6c3ea1aa45bfc736a444314e10eb11c1f1e5b9847ab256bfba9ee679a142df"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 211,
+          "speechSha256": "06ba7f6ca1d9e9750f369a0b5b58202228ff0293e5fd93784f864730e376fc30"
+        }
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 10,
+      "title": "高斯定理及其应用",
+      "folder": "10_高斯定理及其应用",
+      "sourceSha256": "93d81a7cdedbd2ad800396f4cb7e3fa940ad9ff88f89cc60559b40fd53a74811",
+      "sourcePages": 29,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "spokenHanCount": 5101,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\10_高斯定理及其应用\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\10_高斯定理及其应用\\逐字稿.md",
+      "pdfSha256": "a9f14821c59937146e2871c6a3b992e95b854e8af350a0ed1b3e797e31d9452b",
+      "markdownSha256": "e5031d7cc7e27b27107c5fed71b4691a358a0a8e5e69f329eabe189d6b774c9d",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第10次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 195,
+          "speechSha256": "01ecc2b08ac6eb36feab40ad9a99b59b26e0a08070666eef6dcf8066e8b486d6"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 185,
+          "speechSha256": "4133a980f5b3d502ad0b027c08d1edae64e723aeca0f7813fe0fafd2b0a805e6"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "电通量",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 202,
+          "speechSha256": "c129b59ec8255b6ef46409f5940d12b0e6c80572b15f514f71597b63e214f108"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "通量看的是法向分量",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 186,
+          "speechSha256": "b51e52727b16fc910f34780abccd7c5c42f54ddf0e958a5e00686cb2aa4619a5"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "高斯定理",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 202,
+          "speechSha256": "072093929eb9eeccfa83a0bca318dde0dd232971a3b938c22adb1761f8524b24"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "何时能直接求场强",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 209,
+          "speechSha256": "ddd84f8f1285d5882b5c92f7f7d48fa1135757b7b04cfc1eea65cbe74099e03a"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "点电荷为何给出q/ε₀",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 193,
+          "speechSha256": "39f3548188420d5dd24f81557916fb30e8219318dedd23234c9ab0c4ded10d0c"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "定理成立不等于容易求E",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 196,
+          "speechSha256": "1e91e7f6a1c7c4f3ae80208fa3bb00056172d1e64b21dc428cf90e31fe649953"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴选择｜该用哪种高斯面",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 174,
+          "speechSha256": "ea39aa314506edba2de5acce465a406bbe5190eb41cbfa6bc16384efa296468a"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴选择｜该用哪种高斯面",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 115,
+          "speechSha256": "782dd46259a384ed1ca6f213e7ca4ab0a405ba32b6c63bdb2884c477060f55b7"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "高斯法四步",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 199,
+          "speechSha256": "4e0107bdd05f30c826d057aa189a9234fc08dc394331c9fbf6b4c245f2fa19cb"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "三类对称性的有效面积",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 189,
+          "speechSha256": "be6c434e8f82fb6e1a204c7b82231d57d1b8c9fd9726d42b37ba72775b74a08b"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "导体静电平衡的高斯结论",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 204,
+          "speechSha256": "1c034008cea56d144168b4695f7e9553a2a58deb3d0e5f726a7840269426b58c"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "中场检查｜零通量与零场",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 169,
+          "speechSha256": "b61673225c46a3256ae0e4964114538bb4af0bf0191dbc1c99f1873ab9b34340"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜零通量与零场",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 109,
+          "speechSha256": "b33f41531c4d31114975b8f7534f170458162354344172e2e67e3d499f176c7a"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "例题｜均匀带电实心球",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 168,
+          "speechSha256": "d3916bc181fca0540d030e042455b310a7e230d2ecb896498b89b6761512df79"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "带电球例题的分区逻辑",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 193,
+          "speechSha256": "bca425e31bfe444d06d1ddb2aedecb923973d8a61c2c97b53574dcdc6422602c"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 173,
+          "speechSha256": "1b58f5432b92a5b73566a029e0f4755f35a9b1b23b4facf7200461a94b0ba6fc"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "连续性与极限检查",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 196,
+          "speechSha256": "f4230a670689ef9696d37759e59afe707cc438a3ed95482383f7080cf8f9abd8"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "拓展例题｜无限长线电荷",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 166,
+          "speechSha256": "3220626163a957792e869e26125e09185ba4678289a0afc7c1c18783793070aa"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜无限长线电荷",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 96,
+          "speechSha256": "32aa0114b37b98037d2f9fafefc112d2d98cf8cc163da5ce3d36ca51423c262e"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展解答｜圆柱面化简",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 196,
+          "speechSha256": "54e49fab8c7b952f7a41c73e8576fd9e36d54044df90a835df7540c5dffaea49"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "即时练习｜无限大平面",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 165,
+          "speechSha256": "a6030da064278b300234d34b61845a25615b236727b8db768b1c43a984e39e7b"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜无限大平面",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 104,
+          "speechSha256": "d8c889081300ddbdb88f4aa2d0c820bc3035f7d6341d89b73a352852986968dc"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "屏蔽与场分布",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 219,
+          "speechSha256": "ed5e4a735fe5591f40ef2a0f969f944552dad55b25b9571f6d1de6921cd7a60c"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 179,
+          "speechSha256": "541ff943888fd28149aa378390691cc614c3fb0aad009a8614a72a25cb32adb7"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 109,
+          "speechSha256": "39a538cd88588bfa299496c96a19bc165c99de6488e79dde6cc04115c7c0ff5a"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 210,
+          "speechSha256": "60c94f7367b53c16aec45290b4cfbab740541725f3877584a06a6f8d822c939c"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 200,
+          "speechSha256": "af90520e23e213b3a0cbdf395439066d44453e453b6985b11ec9536318dae0e6"
+        }
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 11,
+      "title": "电势与电势能",
+      "folder": "11_电势与电势能",
+      "sourceSha256": "f73240dbc550b3305a08906d40414530db94258fd52f3398fd07b1876afab29e",
+      "sourcePages": 29,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "spokenHanCount": 5101,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\11_电势与电势能\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\11_电势与电势能\\逐字稿.md",
+      "pdfSha256": "316b35a9de42af6864c62b74aedc608801da718f115c4336b65b32ee4432690a",
+      "markdownSha256": "c3d6402b4e1c3ebb65cc0cb55d6110324353c0c9ad4409e276e46150b4e15451",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第11次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 197,
+          "speechSha256": "3aae5625402360746351eb221c26dad164af126f5de93ffede0edf56fdb254c0"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 184,
+          "speechSha256": "688ccd7859349a9e5e493610ea049c99424dc583c63c175ddc256172359ef921"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "静电场的保守性",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 187,
+          "speechSha256": "1090762222423b56caf9c30967e976a3ef0a737a714347222b86412cfa88f968"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "从功定义电势差",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 198,
+          "speechSha256": "561a8f9ad517ba525107cc09148db9c783e69d01beea11f6953fc895d961f805"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "电势与电势差",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 201,
+          "speechSha256": "670f5e88c31c5812b3e7d36ba7cacd6812e697871dc0e73c41340b0ed6bf0da5"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "点电荷与等势面",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 196,
+          "speechSha256": "358a9107595c0e58eba76cf065af6ea46c8b55fd3fc2ab74c1b96da7f7f898b7"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "电势叠加是代数相加",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 203,
+          "speechSha256": "afa604e0f20a903f925770773c9717962c555b95fe785d5a516b8e3e721dcd70"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "零电势点是人为基准",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 212,
+          "speechSha256": "53f9e6b0538a5917f5b046c83f8cdeb45c08270a2867c99de530f40ecd5aa695"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴判断｜电势与初始加速方向",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 162,
+          "speechSha256": "5c078e4b8cc7926bba418a4dbe5e67a10e21652a5222a53cf46ec813d4c42589"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴判断｜电势与初始加速方向",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 110,
+          "speechSha256": "87bc23e1b48210b4931ed4ad55a29f3d414c437a90c0d13206bf290acedb1dd8"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "电势问题方法",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 199,
+          "speechSha256": "4e6e4ec705a9df09e5e8b5c6de8b000c6896abe7ea4a41300501d661b41131b9"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "等势面与电场线互相约束",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 200,
+          "speechSha256": "43ae483af70d4a3ee7a799f0e0f7bd41bc40becd0dda9d6e5fac8fb1e558c9ea"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "由电势反推电场",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 187,
+          "speechSha256": "d0e7b96de934f5058fc867b4668dc8ca006a68e74bc52797453a68192666ed49"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "中场检查｜场强与电势",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 156,
+          "speechSha256": "0b56a68a25da96d2f9a10bd96201749d919aaec54c6051e52b7f16e2a89f466e"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜场强与电势",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 109,
+          "speechSha256": "7034ebaf2c82a6d6b41640e53de2fc8cdfc514f3716374eb8cd5b83e3ba22fac"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "例题｜两点电荷的电势与场强",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 181,
+          "speechSha256": "b0db955a6e47e1d4f81d5f690f9d719e1ccabaface06e2f995fdacea177ed0ee"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "零电势例题的计算策略",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 197,
+          "speechSha256": "39186be6466624d13db0986b2283449cf51f1969f0f1632c27bbe0826fb921f1"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 184,
+          "speechSha256": "71ea73975a0778d573b6cdbca5d6dfc244af279b55888a9681401a864b10e776"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "结果的概念检验",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 194,
+          "speechSha256": "2b4ba7ba2fcd329e3ba974233f5a14ae1d5b916012aaef0f130ed054f1ad64bb"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "拓展例题｜电子经电压加速",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 166,
+          "speechSha256": "fe411a70dc086b284c0854b5133eaaa05b20e341d9cea0833b00ca1abb9e2b6f"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜电子经电压加速",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 111,
+          "speechSha256": "e3ddeb4c6e610c06daa2337b8326921e561cb018f0b87b6d4958727751895c8f"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展解答｜符号和大小分开",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 186,
+          "speechSha256": "d69aaca24f9107300bf64c80a26fe534be23e47385779f198e0173d19eba0f6a"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "即时练习｜电势曲线",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 166,
+          "speechSha256": "906f35ed97512a6ba745924f83f849ba8433595ca13f41462246936b92d442ab"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜电势曲线",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 101,
+          "speechSha256": "859864d462b62ebb6e86655722d497a6d80e38764ee500c3d9247f287ffcc0a4"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "电压连接微观能量尺度",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 222,
+          "speechSha256": "896d4d45f0c502d6a96c66f3a5ab7549640dd955502a1aa4553ee36940388c62"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 174,
+          "speechSha256": "d66a1244c4e48932f42549b1b87e13055efdef1c615650db6f112667ca5095a0"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 108,
+          "speechSha256": "9dd2989ad3f9293b5f667ce52ab68025a07ad3449595bf5bd082adc7372348b9"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 203,
+          "speechSha256": "57129f723d01d105d26a57a02c2ca45e615e4134a9bcd01779e38cff1b3db357"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 207,
+          "speechSha256": "66b6f73221070f773b7e0b62942642a6fce2425121f0f43f743ff3b96fa264ff"
+        }
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 12,
+      "title": "磁感应强度与磁场的高斯定理",
+      "folder": "12_磁感应强度与磁场的高斯定理",
+      "sourceSha256": "e92386900a29383a5bad93147c763821e8b63a5227595d2437bfb3373e37aae2",
+      "sourcePages": 29,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "spokenHanCount": 5105,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\12_磁感应强度与磁场的高斯定理\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\12_磁感应强度与磁场的高斯定理\\逐字稿.md",
+      "pdfSha256": "b9f26d63dafc30cc67e2339d45373c9679e9882803c7cdba0d12363ebb414686",
+      "markdownSha256": "e502e8d7d76ae6c567ee24c6c7d6bf942145f5726152000f61730f6e43c11a42",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第12次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 198,
+          "speechSha256": "eb53ba954bf985def9b7d394f80abdd94fecba13c3cbff7c39f5dc3302ff640b"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 189,
+          "speechSha256": "ca5ab6de47dea6adfa1fe3e648ab43fc2791c07c0d3d8e188d49373cc98613da"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "磁感应强度与洛伦兹力",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 188,
+          "speechSha256": "386b70adf653ce4480a978f4a7b31687e8184da34aa26424d58e77e4ea72d747"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "磁场从运动电荷而来",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 210,
+          "speechSha256": "b6e98da495b441e15608d1c2409ce60173fc2b927290d2b277c2be536f92ae2d"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "磁场中的粒子轨迹",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 195,
+          "speechSha256": "b07d9eb887ac86aa75c9a1e3d3e0b0dc9e44756b42d3bd4955e3935d77b0a25f"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "磁场线",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 207,
+          "speechSha256": "cb5beb53dcd9122d8b48b7bd21d9f04628beb20e6ca525ca1106ec26a30963d1"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "叉乘方向分三步",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 190,
+          "speechSha256": "7687872f0bc9409d0e9e59f0cddc064e706dc35ebbb45be55df7c3d356fca44d"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "把速度分解为平行与垂直分量",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 196,
+          "speechSha256": "3ade3418d172c9cb02a75b24beacdc2e39c4d2bb2efdaee0826e036a87b3af8d"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴推理｜磁力做功吗",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 164,
+          "speechSha256": "674f3f4cc6a02c02ddd28e0a0c84860441ad638b717ff3118be471216f1331e6"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴推理｜磁力做功吗",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 114,
+          "speechSha256": "b8942e045ed244ddd5bbaf158c64f9a4f8af65b4a84237f076e1d89c02515024"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "磁场的高斯定理",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 193,
+          "speechSha256": "da6949132cfb0d1e3c31c6e834264bf064c9e908b3d6255e57b50f398982d65c"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "螺旋运动的半径与螺距",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 203,
+          "speechSha256": "0497f53a32012bc6398d417ddbd71670931a80186d4a6e1dbcf7ab4600d1fc19"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "磁通量与磁场高斯定理",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 198,
+          "speechSha256": "fa50205c92419f635432472a7b25b61623aafd88f29358231938b1dad60fe575"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "中场检查｜轨迹参数",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 153,
+          "speechSha256": "1fa446a8e73a2d9a2f7fd81470d1f9ca9da09041db6af7f446854c4f97f41092"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜轨迹参数",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 111,
+          "speechSha256": "cf431db34919b6051e2da837547ee46038037344d80753ba0886618523dced77"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "例题｜质子在匀强磁场中运动",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 182,
+          "speechSha256": "b89448c01bb7d1cf764d2bd671e3355323216d9e894c1870c9a8863dce607db6"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "质子例题的受力模型",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 209,
+          "speechSha256": "c3a147704f2d513cc882fc217d63bb65475e223fd989e9179b6d90d80c64608e"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 189,
+          "speechSha256": "b705d515d821a6959252717e61e743a647ca7f2803b7b1a9c3a3e12ec94ebdf0"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "结果怎样核验",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 193,
+          "speechSha256": "920059b4c8512c8a263dbf52268bc91d98c40193b756dede09638e2baa994675"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "拓展例题｜斜入射电子",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 175,
+          "speechSha256": "01869e53e34bbba4528d0bc3e4a9cca3cf9d45bebbba9e2e4877fee0d3fba4b3"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜斜入射电子",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 110,
+          "speechSha256": "fc1c3073f562e9a180f80afc2b91035d19fd4c122b4e9c2c94234bb49ae26c07"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展解答｜三个量各司其职",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 210,
+          "speechSha256": "fe66872c00bdc45a27bf6c64de19e41dc4318c303078ecfc52099b13fa486ffd"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "即时练习｜磁场方向",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 164,
+          "speechSha256": "b98ece44f4fa4c4522117c02070a167e2c8a05206389152535ffd53e3d856023"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜磁场方向",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 93,
+          "speechSha256": "ac0d6fecc043d7ca878b67315bc11e6d56744b5fb9aa2a48e7c20cca76dbf01d"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "磁场如何筛选粒子",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 194,
+          "speechSha256": "abd44adba50a39d67b5aa170b7335bd121f61098bd776e3529d6547e21cc40d3"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 159,
+          "speechSha256": "a9096bbf970d90dda717166be6857071aac27695c26fa3cd5aabfaa964876a48"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 115,
+          "speechSha256": "6368c5f6cba041b22255305a973007e72ed1a5acb87e381129ef26afa82b6b4f"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 197,
+          "speechSha256": "72b88f4b313fd160a04df4d766e168216225f1ba0d2a5defe58870a055a24d38"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 206,
+          "speechSha256": "dc9472e5fe08f47ab63a099915f00c2be3fe90b21281260ede04b9e01a64284b"
+        }
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 13,
+      "title": "安培定律与毕奥—萨伐尔定律",
+      "folder": "13_安培定律与毕奥—萨伐尔定律",
+      "sourceSha256": "21f3a66d15f71baf9430116ad6fd3fa8695f30df03c86f69714f27a935bc998c",
+      "sourcePages": 29,
+      "pdfPages": 14,
+      "durationMinutes": 90,
+      "spokenHanCount": 5178,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\13_安培定律与毕奥—萨伐尔定律\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\13_安培定律与毕奥—萨伐尔定律\\逐字稿.md",
+      "pdfSha256": "cfd3028839c761f351bf43db56af32e2940c6df05f2df2aaace1043d76e4ad21",
+      "markdownSha256": "db023392c0e7729975e006de1ddcbb649bc993b22c3aac2311a3951729cfec06",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第13次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 201,
+          "speechSha256": "2da18f4442f39c16dafb81ec0f99d266ccba81047faef68e44744cbf85260809"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 196,
+          "speechSha256": "84c47a6fa7e3f31625086aa0affa3cdd8e24f99ba411935af3e479cabaf42ee1"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "安培力",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 193,
+          "speechSha256": "1c9cd10e7a8d3b11bd2ceaf93845507f48cb67971fe4b2efb4d6654d7e8c0724"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "电流元是磁场的微小源",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 211,
+          "speechSha256": "174c485416ffb9f213bc6f4eb3bd3b51d3dc1b8fc14a035100eb20393b06f22d"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "毕奥—萨伐尔定律",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 195,
+          "speechSha256": "9c44130b7a12c4141fec794aca3f11fa6b00e53fe0f1831ae4db84504e2b2286"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "典型电流的磁场",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 195,
+          "speechSha256": "9e9a029a293cfdb599c670ba320fc45eb4ddfcc98ca8364b56f508f5341d9baf"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "右手定则先判方向再积分",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 205,
+          "speechSha256": "0304e9d3fafcc515324ecf2a91aab660017b92f0ac3736a36b65749612f4e1ee"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "有限直导线的一般结果",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 215,
+          "speechSha256": "50ba01c684771f1562e56a5090123ae290962c580cb83f08ebef9080da2fc8db"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴推理｜圆电流中心",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 169,
+          "speechSha256": "2b9692328aa568c9a4de0d50519fa60846120afc0b3945cc0ed0147376cca1f1"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴推理｜圆电流中心",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 101,
+          "speechSha256": "9fe7ffef8420f4ea37c6058c62d1cb5c7a3c4ef2bced5b5d95f9dfe8bb156ea7"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "两平行电流的作用",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 193,
+          "speechSha256": "92520e613db39ce77fe69ef7b1b43a30b32a23aa1c55d361cab6d60d5489842b"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "载流线圈的磁矩",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 191,
+          "speechSha256": "62d1bfffb766953ff236802e6d33f4f9dbc634bc3bea0dc1cb52c2864b795126"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "两平行电流分两步求力",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 193,
+          "speechSha256": "618f25003ef382ad45b1a5a82851bcf67930f27b05beca23a987a4a3e9456af1"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "中场检查｜两个叉乘",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 161,
+          "speechSha256": "f090c9419b99271b7e7832ae6284a7cf312cf199b2eb94eb2254261b2f2871a9"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜两个叉乘",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 111,
+          "speechSha256": "c034cb41599200281700aacbf8e67ae6badf987c8a8bc23460470ad70a79d172"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "例题｜平行载流导线",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 174,
+          "speechSha256": "f0aeefd17b6ff4acdf050f30b6515be6dd3ceda68e5637d94ca4ecdb15e1b698"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "平行导线例题的两步计算",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 203,
+          "speechSha256": "18093ee60f438d97a9367307aaf3bcf36dfc60ecd4ca3b05a1987858b939d507"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 202,
+          "speechSha256": "22a0e0feaf27892a6b0e60e9b62ce2b88104bc35bca05d27bcccf5ad8e8e9dbe"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "结果的对称性检查",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 214,
+          "speechSha256": "549052721fefe07802c85dd3129716b24646fea6230d140b07af6285d12f8977"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "拓展例题｜圆线圈中心磁场",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 166,
+          "speechSha256": "18a1c0494dc12fc78375a6aed9e1a92e0f41c7cdcf9758c60a6d1cac4c301ef1"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜圆线圈中心磁场",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 114,
+          "speechSha256": "141c9bb2ac2ff0589307cd8f49fdc8ae9498dde4add7087f879d1cb450342f6a"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展解答｜从电流元到总场",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 199,
+          "speechSha256": "a4c9a7c91972cafc50c364250b03c3360d75e8eeb4dc0a754b3182b5b075bc8a"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "即时练习｜线圈转向",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 168,
+          "speechSha256": "72f0d18e75d7e5fc01c01f6caefb254e5211e2418bf70d017d13ce851657b070"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜线圈转向",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 110,
+          "speechSha256": "9f0e122d2fe3003207bdb59fdc7672c905451db6429ab653bca75adc30ef08e0"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "电动机的物理链条",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 209,
+          "speechSha256": "09895779ddd864416259fb789d0ab6f4f245ac14a9ff9240c9fef2594e4133d0"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 166,
+          "speechSha256": "18596d5f320f26bb36bf579b36883444fac35b6a75604dc4d6ee214514cd4453"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 107,
+          "speechSha256": "2673e6bfc928b25381bee0be58e1b86de0632b49cfaf83f4bc2aefb83ba10c1e"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 207,
+          "speechSha256": "997e68fdaba0f48b4f45b5ba9046447be4626d5c033809f78b4dbef61a56d602"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 209,
+          "speechSha256": "8da1b3679ad71d2908c0a685275c9821aa769a1f57c3b49da20e25ec54103436"
+        }
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 14,
+      "title": "安培环路定理及其应用",
+      "folder": "14_安培环路定理及其应用",
+      "sourceSha256": "a8edd6363d04106cc903f4aa8b78e87d1ae03bfd5bd2ec14f0bbb98c920a764e",
+      "sourcePages": 29,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "spokenHanCount": 5164,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\14_安培环路定理及其应用\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\14_安培环路定理及其应用\\逐字稿.md",
+      "pdfSha256": "6a9e4e94fc9583da1f8d876a5cf7b294556416a6c91ed9eb93cac6d711cf612a",
+      "markdownSha256": "0edeba8c227914da0dffebfad39b403737c6d19151a1d98c591976613e9fde48",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第14次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 201,
+          "speechSha256": "dca356d1ddffffa7aa0854f4ba86e07b24cd29c12daa67278fa648b679f611b0"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 182,
+          "speechSha256": "81343008d66e20f3a57fb9b7a8697eb9c78b7ee98faf64a7baae0f21fb4a3617"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "安培环路定理",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 205,
+          "speechSha256": "e1f46ef82910d7056112e2ffe5e2d06da7dc9315181e96efca6e1e0b6210f625"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "环流不是磁通量",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 210,
+          "speechSha256": "d122ef0083caf27b11d98efdfba4f0160b99e8cdf200cc292dea31be50bdbec7"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "环路怎样选",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 195,
+          "speechSha256": "f1b248ac16bf6d3ef016a0bf08c67c80cb6485a6395d7999d20ba9536615f7fd"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "三类典型结果",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 197,
+          "speechSha256": "b1055e9989e426c157f77a493a6a17e53dc227b72fdd85523fea475f93e753e4"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "包围电流按方向取代数和",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 200,
+          "speechSha256": "cdf3dbfaa164ec5933f92704639d4478c611b2950dc14c76fd0641afc39ea989"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "对称性是把积分变代数的条件",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 196,
+          "speechSha256": "7cd183c64f38ad39be81fb08bde5b0f92277e756fc1b6ad16859b72a3e00b0bc"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴选择｜三种环路",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 167,
+          "speechSha256": "381fb27caf69f5e6482bf6df8d35613fd6a63f1d543a69f5686c0cf058179018"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴选择｜三种环路",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 113,
+          "speechSha256": "e393a3b17638e66304bf0fa76cc3ecb63284525591c8b6574fd4d413802a8252"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "环路法步骤",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 206,
+          "speechSha256": "9b368b86722d3e46ad13dd289b59c4374ff6fc083aa10527723c0e83757c2d4c"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "均匀载流圆柱的分区",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 179,
+          "speechSha256": "c3907a46da91abc9ea5f5a7f46b8ec4f68c9e6e460a196ffa7e931dfafd14079"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "螺线管与环形线圈",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 211,
+          "speechSha256": "3114ccd09267731d77b0a47610aa1b6241161f97d05a076069d6a77e141228d3"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "中场检查｜环路外电流",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 167,
+          "speechSha256": "5e93ef57b3d3115a8cd934ee24c60afffc255479d8dcbdb4c546c93b75e58dfa"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜环路外电流",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 112,
+          "speechSha256": "a086d9e0ac843053916f878ad0d8b91bdcf768e33e134756aea9ca0ae2b3fc7b"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "例题｜长螺线管",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 169,
+          "speechSha256": "8947de83d09f682e273ce36600745740da86b67f8a490a7cda68af775a3b831e"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "长螺线管例题的有效边",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 182,
+          "speechSha256": "3b7f0f2fae5c610feb3b8e938a75972a931e06540b767196d029ea8066afe540"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 185,
+          "speechSha256": "e7965878c84090612241e188c49bb0cb1c3af6d1a87b564670deac5f2a0ee24a"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "结果的极限与单位检查",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 208,
+          "speechSha256": "9f3b4862e329e9437fca69dfce39858717b57166161ccf895588c1a9a9c57430"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "拓展例题｜载流圆柱内部",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 168,
+          "speechSha256": "fb8890729e5a5f05431f074e55f99ef07f7dd2c201ed5cbd148393358b31352b"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜载流圆柱内部",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 109,
+          "speechSha256": "b33de7e04ad26e4e27d72c0ee3b298ef5630538a5cfff54ce1ca6d6e88058821"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展解答｜不要包围全部电流",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 206,
+          "speechSha256": "f9425c90f080e6e997dbf92de8b15460a0eeb35102a3d9002aada827d5a16dd1"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "即时练习｜环形线圈",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 176,
+          "speechSha256": "fe5d275f6fb6fba55dbe75d639b8a2315cfa62018b16ba803c14551bb49e2e37"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜环形线圈",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 99,
+          "speechSha256": "07721bcb060cc7513a9928b38d3892383ddb8cb8238f0fcbf38b529ab12997ed"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "磁约束中的环形对称",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 211,
+          "speechSha256": "70d4d32a8096cf203bb3c68948bbd1051013e4f4c580dad7da0829fd0a294d80"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 171,
+          "speechSha256": "fe22a34e73f42b74581b7334d14effdd35b10d4df6eeb6d1217a076bc490b28e"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 122,
+          "speechSha256": "0c4008748350851b605ad0fc8df4f0b7713f9182360598c1ab24295ad92ba66b"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 205,
+          "speechSha256": "46122fafb42ded44677cdc12afcf9564dd2981d8694496bbad233b6c2dc2b748"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 212,
+          "speechSha256": "76534304a41e4787ae85fea35747b62fc035cab0196249c5c1e9176eec0d840f"
+        }
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 15,
+      "title": "电磁感应基本定律与动生电动势",
+      "folder": "15_电磁感应基本定律与动生电动势",
+      "sourceSha256": "04536e4344324f6c91919b0e195bcaf1978b141540b93df8a36ca035ad1dcfdc",
+      "sourcePages": 29,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "spokenHanCount": 5278,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\15_电磁感应基本定律与动生电动势\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\15_电磁感应基本定律与动生电动势\\逐字稿.md",
+      "pdfSha256": "04b3de29a595d0a55129498cba8c01524bb06295b11e73723087eda0d41352d2",
+      "markdownSha256": "b26e3538cbb4334da5d53443f53d67f4500dd8b5efcf321e52d122f45ec0bff9",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第15次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 195,
+          "speechSha256": "8b42c1786290b7c01fc0b81cffc4f9f99909ca589db0e876d5d626a644964c32"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 200,
+          "speechSha256": "8ed708ee8e0410e8d3c0ea7ab5f919436d9da63a01975590ef7c63dc8faa9d83"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "磁通量",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 187,
+          "speechSha256": "f3870b91131636e0795f472a377b716b8ff6e75bd9940eccf13e93153c4ff2c9"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "先规定回路正向和面法线",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 197,
+          "speechSha256": "42a687ca33f6560328d1f353574cbe24f6136d4ef9319afcb32564114edaf723"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "法拉第电磁感应定律",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 194,
+          "speechSha256": "25dc69c9c1d4250d6dc9581918dfd1513950ae5cd8ee6157661955ab3b9cc78c"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "楞次定律与能量守恒",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 197,
+          "speechSha256": "60e2800548595f998f0805a1cac28bff6ad08776cd6dad3ff07cf99058961edf"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "三种方式都能改变磁通",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 212,
+          "speechSha256": "71693f4e50d369afa9bf04133cbdfdc89cf34c3b27f260cf9ef45e35ca6bc2a7"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "楞次定律的方向算法",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 203,
+          "speechSha256": "b87d1609d353a1133b923d2e4b6c4f3660ae4d26c2fe0e541893eac7a27fc4aa"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴判断｜“反抗”什么",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 164,
+          "speechSha256": "0ea42fb32dac1dca09a52df752bd8cea1d90af94f4d5d7d302eb6983e1defcfd"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴判断｜“反抗”什么",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 149,
+          "speechSha256": "5ea4f274f8e66a0bef4d752a379f7d64cb9da69bef183439969aace15493a4fd"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "动生电动势方法",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 179,
+          "speechSha256": "7815607d4e1dbc55bb8ae6d369e3fa00f13fc9f5eb8c247d878bd09ea7dc5a13"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "动生电动势的微观图像",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 207,
+          "speechSha256": "1b20bcf302ecabf4e3e3db356ab8e7cf0f4f8f153c833ec4f68e3360c09b97ce"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "发电同时出现磁阻力",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 193,
+          "speechSha256": "42afb75cc195b1495488997f8dacf56c41d2d636b20e91ad48502ada51b81380"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "中场检查｜何时有感应电流",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 157,
+          "speechSha256": "40cf90d53e7292f73b326ac152076edb7d1cb572b18ccff85c0848ccf4d4d683"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜何时有感应电流",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 154,
+          "speechSha256": "b3bff32c0a731d56dddf4c840dc5fc07206a6a6a338d941c3dacca0b0586ac23"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "例题｜导体棒切割磁感线",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 175,
+          "speechSha256": "4039774ba0603ff1aa84fe708acdb00da51d7a3500909aabebe0eb5b853c5526"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "导体棒例题的建模链",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 188,
+          "speechSha256": "658ce6d91f646b2b7b8fcd090109a4101221e3c656858c7b03bc67c525b5b745"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 207,
+          "speechSha256": "ba14ace611280c9410cf13a7f4dbcd3e7524f4c1ba40a866b7709d2fe4e2de49"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "功率核验体现能量守恒",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 193,
+          "speechSha256": "0f04f00218e87b8c1d54c35abb7a68b528c115c81e26c9f518023b5ffdc486f8"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "拓展例题｜转动导体棒",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 164,
+          "speechSha256": "e16a8da3ed17dc0f953a2ddd124ed01cf83bcc6afd7476833c956f1482dfbc91"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜转动导体棒",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 140,
+          "speechSha256": "10b5e7e221d7f67eec0820b8bc65b9c55452c1d1bae189051631d7993a6e74fe"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展解答｜分割成小棒元",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 204,
+          "speechSha256": "68e3213771be53ce851e913c8a8feebf9fed97a070e45e7f825114804ed15f59"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "即时练习｜线圈转动",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 156,
+          "speechSha256": "a1f5f00bb3b55ff59eb38747ac6101f56d22120615f9907292563900ec6db93c"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜线圈转动",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 141,
+          "speechSha256": "77cb8a9ece9f954d0bc1a73a69b2e5c19ef655726357e68dea92819a25c142e0"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "涡流的利与弊",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 219,
+          "speechSha256": "7c58a477ed455f456264ceb48520b8bfb141b965e7ab0bb5eaff15cda62fa675"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 167,
+          "speechSha256": "a448d95d744f08e2ed90c9c2abcdf1479233bd2a978f3226fb58d1135d14a124"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 132,
+          "speechSha256": "d3d0600cf3e7ccdacf5830d9923e5c4b1421e1dd1ba287e48c1398f5a9e538de"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "三分钟知识图谱",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 195,
+          "speechSha256": "e417036673f23f0623450f988cff092109f13f846f862af700e7e71edaeac320"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 209,
+          "speechSha256": "56c93f064eb4fdf778b346accaaf02b4f7efc55508cdad6d1977f19be7a1a723"
+        }
+      ]
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 16,
+      "title": "感生电动势、自感与磁场能量",
+      "folder": "16_感生电动势、自感与磁场能量",
+      "sourceSha256": "7800b9d132f05b98ef63aadf47ffc7b77937c6bb3d830cf887bb89f638de4e33",
+      "sourcePages": 29,
+      "pdfPages": 15,
+      "durationMinutes": 90,
+      "spokenHanCount": 5468,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\16_感生电动势、自感与磁场能量\\逐字稿.pdf",
+      "markdown": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_逐字稿_20261003\\大学物理1\\16_感生电动势、自感与磁场能量\\逐字稿.md",
+      "pdfSha256": "17fbe92170ad6010edc802f32783f21f1b93b128eea8aae957e5cde6fdac5227",
+      "markdownSha256": "ee594fd81cb5a4c53d0633dfcdb783df52de727b1478ad9b9091457e512cb907",
+      "pages": [
+        {
+          "sourcePage": 1,
+          "sourceTitle": "大学物理1｜第16次课",
+          "role": "",
+          "minutes": 2,
+          "time": "00:00-02:00",
+          "spokenHanCount": 214,
+          "speechSha256": "dec52167d3ae6be968c3f4c926e09ecd36b80438dafefa2f1ec6134eb3192e0f"
+        },
+        {
+          "sourcePage": 2,
+          "sourceTitle": "目标与先行题",
+          "role": "",
+          "minutes": 4,
+          "time": "02:00-06:00",
+          "spokenHanCount": 203,
+          "speechSha256": "9366a87d433c64b871b09f5e471d6af7f5dbd57d055e1abd46165b0c00378ab3"
+        },
+        {
+          "sourcePage": 3,
+          "sourceTitle": "感生电场",
+          "role": "",
+          "minutes": 4,
+          "time": "06:00-10:00",
+          "spokenHanCount": 207,
+          "speechSha256": "cdb67fa2fb16f9a4d34d67fd20b36e528a2eabb9fbfedab10a50ce8abf8830f0"
+        },
+        {
+          "sourcePage": 4,
+          "sourceTitle": "感生电场不同于静电场",
+          "role": "",
+          "minutes": 4,
+          "time": "10:00-14:00",
+          "spokenHanCount": 219,
+          "speechSha256": "6dcc615d75df858b3553883bc3f6e8c438ded7174cb6af0a477eaa8a5e098493"
+        },
+        {
+          "sourcePage": 5,
+          "sourceTitle": "动生与感生的统一",
+          "role": "",
+          "minutes": 4,
+          "time": "14:00-18:00",
+          "spokenHanCount": 227,
+          "speechSha256": "80ac5f0df19ea9c2c6627473fc51b1a96359b3decfa22f06ffe78bab91ffd8bf"
+        },
+        {
+          "sourcePage": 6,
+          "sourceTitle": "自感现象",
+          "role": "",
+          "minutes": 4,
+          "time": "18:00-22:00",
+          "spokenHanCount": 199,
+          "speechSha256": "4a9678a1d2396d4c86bd1b9b3e8e52f43e8ff620d2650a5aba2e4276d7988a91"
+        },
+        {
+          "sourcePage": 7,
+          "sourceTitle": "麦克斯韦—法拉第方程",
+          "role": "",
+          "minutes": 4,
+          "time": "22:00-26:00",
+          "spokenHanCount": 215,
+          "speechSha256": "c217c8890983d5a1d045b7a8238df5f6f30991a3ab6761cfb27bb1e5b59d33e7"
+        },
+        {
+          "sourcePage": 8,
+          "sourceTitle": "动生与感生可同时出现",
+          "role": "",
+          "minutes": 5,
+          "time": "26:00-31:00",
+          "spokenHanCount": 219,
+          "speechSha256": "f46409ced1360d9325771593a3a8a5df512181bed512557cd5bd9a148420b2ce"
+        },
+        {
+          "sourcePage": 9,
+          "sourceTitle": "同伴分类｜三种情境",
+          "role": "题目",
+          "minutes": 2,
+          "time": "31:00-33:00",
+          "spokenHanCount": 168,
+          "speechSha256": "e5f4e605b7d6f79c07790c697c65e9faf257490621e4326bc5dd52d522fa00af"
+        },
+        {
+          "sourcePage": 10,
+          "sourceTitle": "同伴分类｜三种情境",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "33:00-34:00",
+          "spokenHanCount": 139,
+          "speechSha256": "aa2bf2fa379ff02c969aa9bbb0d6e5e441c3025d04c76b49f923f3582153ebb4"
+        },
+        {
+          "sourcePage": 11,
+          "sourceTitle": "磁场能量",
+          "role": "",
+          "minutes": 4,
+          "time": "34:00-38:00",
+          "spokenHanCount": 202,
+          "speechSha256": "6511974f3edc19cb3ee7f0573dd4b7ad821cc65d9b829ca880766f7d427aece8"
+        },
+        {
+          "sourcePage": 12,
+          "sourceTitle": "自感系数由什么决定",
+          "role": "",
+          "minutes": 4,
+          "time": "38:00-42:00",
+          "spokenHanCount": 206,
+          "speechSha256": "bc060fc05f04457fd63e347c498f32986e0ab4b43915fd14c535f6b0de574bc6"
+        },
+        {
+          "sourcePage": 13,
+          "sourceTitle": "RL电路的暂态图像",
+          "role": "",
+          "minutes": 4,
+          "time": "42:00-46:00",
+          "spokenHanCount": 207,
+          "speechSha256": "7741531bfb06d80855dd0a131528fd399a476ec0a1d01a6d97e64500d2c886d4"
+        },
+        {
+          "sourcePage": 14,
+          "sourceTitle": "中场检查｜自感反抗什么",
+          "role": "题目",
+          "minutes": 2,
+          "time": "46:00-48:00",
+          "spokenHanCount": 166,
+          "speechSha256": "f61ee0be48e429d01eee6e8871297a4770a3f7b2a0d68b9b79a009ee0a2487fc"
+        },
+        {
+          "sourcePage": 15,
+          "sourceTitle": "中场检查｜自感反抗什么",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "48:00-49:00",
+          "spokenHanCount": 134,
+          "speechSha256": "6d8cd40035eaf8a31f80fdf571d448cc97def998bb0125cdca0157ce4e2fc7cb"
+        },
+        {
+          "sourcePage": 16,
+          "sourceTitle": "例题｜线圈电流减小",
+          "role": "题目",
+          "minutes": 4,
+          "time": "49:00-53:00",
+          "spokenHanCount": 174,
+          "speechSha256": "707dec5529cdc4f71f803ae9de6b08132821117c258e64b8eb2d1a2c125f3775"
+        },
+        {
+          "sourcePage": 17,
+          "sourceTitle": "线圈减流例题的符号",
+          "role": "",
+          "minutes": 5,
+          "time": "53:00-58:00",
+          "spokenHanCount": 201,
+          "speechSha256": "8ca15be54014bcb84013082d1b461ac0dd1765d1d3851a2404710657194b29b6"
+        },
+        {
+          "sourcePage": 18,
+          "sourceTitle": "例题解答",
+          "role": "题目与参考答案",
+          "minutes": 4,
+          "time": "58:00-62:00",
+          "spokenHanCount": 198,
+          "speechSha256": "401a6b3862b6b7cc2fe9c79609f68ef74fe10ffcdb980dd3ec5dd8884ad59eda"
+        },
+        {
+          "sourcePage": 19,
+          "sourceTitle": "能量变化怎样核验",
+          "role": "",
+          "minutes": 4,
+          "time": "62:00-66:00",
+          "spokenHanCount": 203,
+          "speechSha256": "189778ac28c342004ae4948d4daa916e75d8d3b5235fc13019b94dc2a5a5bf39"
+        },
+        {
+          "sourcePage": 20,
+          "sourceTitle": "拓展例题｜长螺线管储能",
+          "role": "题目",
+          "minutes": 3,
+          "time": "66:00-69:00",
+          "spokenHanCount": 175,
+          "speechSha256": "0fc5b4802c7eb1e0b01b62c4f91d1c40bfeaa1fc5f7757224a67ad8cc4b8c6cd"
+        },
+        {
+          "sourcePage": 21,
+          "sourceTitle": "拓展例题｜长螺线管储能",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "69:00-70:00",
+          "spokenHanCount": 162,
+          "speechSha256": "4781507d718c618c60668eb158bc58027e0e85064ae7b0b3611201bb6440d1f3"
+        },
+        {
+          "sourcePage": 22,
+          "sourceTitle": "拓展解答｜能量密度乘体积",
+          "role": "",
+          "minutes": 4,
+          "time": "70:00-74:00",
+          "spokenHanCount": 191,
+          "speechSha256": "319a128216db7ce4022023f297938496119ea8f243c3b17983372730be6c463a"
+        },
+        {
+          "sourcePage": 23,
+          "sourceTitle": "即时练习｜电流加倍",
+          "role": "题目",
+          "minutes": 3,
+          "time": "74:00-77:00",
+          "spokenHanCount": 147,
+          "speechSha256": "be5ecd85a930063b0a0180c8c04debe4e5f44ac8f124d36e0f752cad89a24f06"
+        },
+        {
+          "sourcePage": 24,
+          "sourceTitle": "即时练习｜电流加倍",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "77:00-78:00",
+          "spokenHanCount": 144,
+          "speechSha256": "9aa8b95d149d46a0d25543ef63ce4e75ad3fdbafbbea4450287098ab910072bb"
+        },
+        {
+          "sourcePage": 25,
+          "sourceTitle": "开关电感为什么会打火",
+          "role": "",
+          "minutes": 4,
+          "time": "78:00-82:00",
+          "spokenHanCount": 222,
+          "speechSha256": "6191453c40a0e0e8dd4d8f4bd35b393169595a50fd740c115fc27912d55339d1"
+        },
+        {
+          "sourcePage": 26,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目",
+          "minutes": 2,
+          "time": "82:00-84:00",
+          "spokenHanCount": 158,
+          "speechSha256": "0b853e75c1a2da217d8b68883b8d7f1a6923adcaa6427c3ecaeadafb347898e0"
+        },
+        {
+          "sourcePage": 27,
+          "sourceTitle": "易错点与随堂检测",
+          "role": "题目与参考答案",
+          "minutes": 1,
+          "time": "84:00-85:00",
+          "spokenHanCount": 135,
+          "speechSha256": "52a790ccc21389c8d24725c082c2fb110bcc2231faf9360d147b73d77def12f5"
+        },
+        {
+          "sourcePage": 28,
+          "sourceTitle": "课程收束｜从力学到场",
+          "role": "",
+          "minutes": 3,
+          "time": "85:00-88:00",
+          "spokenHanCount": 216,
+          "speechSha256": "0adf506517d162b0cd12593f61165e3ddc2eb0173b1d5f78ce2f71a1aa5f0203"
+        },
+        {
+          "sourcePage": 29,
+          "sourceTitle": "小结与教材作业",
+          "role": "",
+          "minutes": 2,
+          "time": "88:00-90:00",
+          "spokenHanCount": 217,
+          "speechSha256": "e87c6c1b20e6fc60f58c69646d5e476b184b1e45980b12e40012d09473212f26"
+        }
+      ]
+    }
+  ]
+}

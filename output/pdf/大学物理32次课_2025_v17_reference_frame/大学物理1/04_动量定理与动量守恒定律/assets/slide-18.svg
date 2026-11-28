@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>拓展例题｜反冲</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">拓展例题｜反冲</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="75" y="220" width="660" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="405" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="405" dy="0">初态：系统静止</tspan></text>
+<rect x="845" y="220" width="680" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">跳下后的地面系速度</tspan></text>
+<rect x="225" y="714" width="350" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 263 714 L 290 671 L 510 671 L 540 714" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="267" cy="778" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="533" cy="778" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="400" cy="452" r="33.60" fill="none" stroke="#f7fbff" stroke-width="6"/>
+<line x1="400" y1="490.40" x2="400" y2="587.60" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="400" y1="587.60" x2="352" y2="680" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="400" y1="587.60" x2="448" y2="680" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="400" y1="521.60" x2="334" y2="563.60" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="400" y1="521.60" x2="466" y2="563.60" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<text x="400" y="440" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="400" dy="0">60 kg 人 + 120 kg 车</tspan></text>
+<rect x="945" y="714" width="310" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 983 714 L 1010 671 L 1190 671 L 1220 714" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="987" cy="778" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="1213" cy="778" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="1400" cy="509.50" r="26.60" fill="none" stroke="#f7fbff" stroke-width="6"/>
+<line x1="1400" y1="539.90" x2="1400" y2="616.85" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1400" y1="616.85" x2="1362" y2="690" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1400" y1="616.85" x2="1438" y2="690" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1400" y1="564.60" x2="1347.75" y2="597.85" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1400" y1="564.60" x2="1452.25" y2="597.85" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1170" y1="465" x2="900" y2="465" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M900,465 L922.70,454.07 L922.70,475.93 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1040" y="405" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1040" dy="0">车 −1.5 m/s</tspan></text>
+<line x1="1240" y1="385" x2="1490" y2="385" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1490,385 L1467.30,395.93 L1467.30,374.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1360" y="345" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1360" dy="0">人 +3.0 m/s</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">60 × 3.0 + 120 × (−1.5) = 0</tspan></text></svg>

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_历史背景_20261012\\_candidates\\大学物理2\\11_光的偏振\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_历史背景_20261012\\_candidates\\大学物理2\\11_光的偏振\\candidate-entityfix.pptx",
+  "inputSha256": "6b766246feb1dee182429a5f8161d30c0600629a3a967d61c167a4c8f3ce9f35",
+  "outputSha256": "6b766246feb1dee182429a5f8161d30c0600629a3a967d61c167a4c8f3ce9f35",
+  "sourceUnchanged": true
+}

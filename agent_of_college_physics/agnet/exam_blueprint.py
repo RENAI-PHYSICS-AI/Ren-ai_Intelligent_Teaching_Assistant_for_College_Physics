@@ -3,12 +3,14 @@ from __future__ import annotations
 import copy
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Final
+
+from exam_diagrams import DIAGRAM_SCHEMA, diagram_tikz, question_diagram, validate_diagram
 
 
 MAX_BLUEPRINT_BYTES: Final = 512 * 1024
-SCHEMA_VERSION: Final = 1
+SCHEMA_VERSION: Final = 2
 STANDARD_COUNTS: Final = {
     "single_choice": 10,
     "fill_blank": 5,
@@ -59,9 +61,11 @@ EXAM_BLUEPRINT_JSON_SCHEMA: Final = {
                 "additionalProperties": False,
                 "required": [
                     "number", "type", "score", "title", "stem", "options", "answer",
-                    "analysis", "rubric", "chapter", "difficulty",
+                    "analysis", "rubric", "chapter", "difficulty", "fill_units", "diagram",
                 ],
                 "properties": {
+                    "fill_units": {"type": "array", "maxItems": 2, "items": {"type": "string", "minLength": 1, "maxLength": 24}},
+                    "diagram": DIAGRAM_SCHEMA,
                     "number": {"type": "integer", "minimum": 1, "maximum": 20},
                     "type": {
                         "type": "string",
@@ -103,13 +107,17 @@ EXAM_BLUEPRINT_JSON_SCHEMA: Final = {
 }
 
 EXAM_BLUEPRINT_FALLBACK_INSTRUCTIONS: Final = """你正在执行教研考试的结构化安全回退。只返回一个普通 UTF-8 JSON 对象，不要使用 Markdown 代码块，不要输出解释性前后缀。
-顶层所有字段必须存在：schema_version=1；kind 为 exam 或 message；summary 为简短中文说明；以及 title、course、academic_year、term、exam_type、exam_date、duration_minutes、total_score、questions。
+顶层所有字段必须存在：schema_version=2；kind 为 exam 或 message；summary 为简短中文说明；以及 title、course、academic_year、term、exam_type、exam_date、duration_minutes、total_score、questions。
 如果本轮只是教研说明而不生成整卷：kind=message，其他元数据用空字符串或0，questions=[]。
-如果生成或修改整卷：kind=exam，严格采用“25262大物1补考”的三类题结构：questions 恰好20项且 number 全局连续1～20；第1～10题为 single_choice、每题3分、options恰好四项、answer只能是A/B/C/D；第11～15题为 fill_blank、每题4分且stem中恰有两个[[BLANK]]（每空2分）、options=[]；第16～20题为 calculation、每题10分、options=[]。总分严格100分。
+如果生成或修改整卷：kind=exam，严格采用“25262大物1补考”的三类题结构：questions 恰好20项且 number 全局连续1～20；第1～10题为 single_choice、每题3分、options恰好四项、answer只能是A/B/C/D；第11～15题为 fill_blank、每题4分且stem中恰有两个[[BLANK]]（每空2分）、options=[]；第16～20题为 calculation、每题10分、options=[]。总分严格100分。提交前逐题核对number、type、score，第16题开始必须切换为计算题，不得延续填空题结构；两个填空答案混用数字与字母不改变题型。
 每题都必须包含 title 字段：选择题和填空题的 title 必须为空字符串；五道计算题的 title 必须分别是完整、简明的大题栏目名，例如“电学计算题”或“质点动力学计算题”，不得包含“三、”等大题序号或“共10分”等分值文字。五道计算题的知识点顺序可根据组卷需要调整，服务器按 questions 中第16～20题的当前顺序依次排为大题三、四、五、六、七。
 题干必须简洁以保证三页试卷版面和编译安全：single_choice 每题最多160字，每个选项最多90字；fill_blank 每题最多180字；calculation 每题最多320字。十道选择题的题干与选项合计不得超过1400字，五道填空题题干合计不得超过650字；不要用冗长背景叙述挤占学生答题空间。
 元数据只能使用提问者明确提供的信息。未提供考试日期时 exam_date 必须为空字符串，严禁猜测或编造日期。exam_type 为补考时 title 必须含“补考”；exam_type 不是补考时 title 严禁含“补考”。大学物理1和大学物理A的试题、答案、解析与评分细则均不得涉及相对论主题。
-每题都必须包含普通文本 title、stem、answer、analysis、rubric、chapter、difficulty；rubric 是 points 与 criterion 对象数组，points 必须为整数且逐题合计等于score。为套用“25262大物1补考/answer.tex”的固定答案版式，选择题 answer 只能填写选项字母，填空题 answer 应按两空顺序给出简短答案，计算题 analysis 必须包含完整但精炼的推导，rubric 的每个 criterion 必须按解题顺序写成可直接显示的独立给分步骤且不得自行附加分值文字。每道选择题的四个选项在忽略大小写、空格、标点和选项序号后仍须互不相同，不得用仅修改标点、空白或序号的方式制造伪差异。选择题答案分布应尽量让A/B/C/D各出现2～3次，并避免连续多题使用同一答案；答案分布属于命题质量偏好，不得为了调整字母分布而改变题目物理语义。不得出现重复或仅替换数值的近重复题。
+每题都必须包含普通文本 title、stem、answer、analysis、rubric、chapter、difficulty；rubric 是 points 与 criterion 对象数组，points 必须为整数且逐题合计等于score。为套用“25262大物1补考/answer.tex”的固定答案版式，选择题 answer 只能填写选项字母，填空题 answer 应按两空顺序给出简短答案，计算题 analysis 必须包含完整但精炼的推导，rubric 的每个 criterion 必须按解题顺序写成可直接显示的独立给分步骤且不得自行附加分值文字。每道选择题的四个选项须在数学和物理含义上互不相同。检查重复时只能忽略空白、明确的选项序号与不影响含义的中文句读；必须保留大小写、正负号、运算符、小数点、分数、上下标、括号、希腊字母和向量符号，不得把数学符号差异视为普通标点。不得仅修改空白、选项序号或中文句读制造伪差异。选择题答案分布应尽量让A/B/C/D各出现2～3次，并避免连续多题使用同一答案；答案分布属于命题质量偏好，不得为了调整字母分布而改变题目物理语义。不得出现重复或仅替换数值的近重复题。
+填空题 answer 按两空顺序给出两个答案，以中文分号分隔；每个空独立允许数值、字母或字母构成的物理表达式，两空可以混用，不要求性质或形式相同，例如“2；a”、“v；0”、“1/2；qU”、“2；-3.5e-3”、“a；v”、“qU；mv^2/2”、“ω；2π/T”。允许正负小数、分数、科学记数法、希腊字母及上下标，不得为了统一两空形式把字母强制改成数字或把数字改成字母；不含单位、解释或空号。每题新增 fill_units 数组，填空题按两空各自物理量独立给出对应单位（如 m/s、J），两空单位可以不同，无量纲量写“无量纲”；其他题型填 []。stem 中仅写 [[BLANK]]，其后不得重复写单位，服务器自动在每个空后印出对应单位。
+选择题 options 只写选项内容，不要写 A.、(A)、选项A 等编号，服务器统一排印(A)～(D)。
+每题新增 diagram 数组，无图时为 []。至少两道选择题和至少两道计算题必须有物理上必要、与题意一致的示意图；选择题优先在第1～5题安排一图、第6～10题安排一至两图，图形简洁、标注清楚，使十道选择题能完整排在第一页；计算题优先安排在第17、20题以保证版面。不得用无关装饰图凑数。题干中的“如图”必须有对应题图。diagram 最多24个图元，图元字段为 shape（line/arrow/rectangle/circle/label）、x、y、x2、y2、label（最多24字符，无标注为""）；所有坐标在0.3～9.7之间。画布宽10高10，原点左下，横纵实际比例为4.8cm:2.8cm，选择题按同比例缩小绘制；line/arrow/rectangle 用两点，circle 以(x,y)为圆心、abs(x2-x)为半径且不能越界，label 用(x,y)定位；标注显示在该点上方，注意留白不要交叠。使用这些图元构造力学几何、方向、场线、光路等示意图，图中条件、符号、方向必须与题干一致，不在题图泄露所求答案。服务器会生成可编辑TikZ和SVG图件。
+题图须能识别物理装置：双缝图要明确两个缝口、屏和相关光路，不能仅用两条竖线代表；弹簧振子要有固定端、折线弹簧和质量块，不能把弹簧画成一条直线。图形应充分利用画布，标注分开放置，不要压在边线、箭头或其他文字上；除题干已给条件外，不得自行添加状态、方向或振幅数值。
 所有字符串只能是普通可打印文本；公式请用Unicode和线性写法表达。禁止任何LaTeX命令、Markdown围栏、HTML、PDF、Base64、ASCII85、PostScript、文件路径、压缩流或二进制数据。不要自行声称已编译文件；服务器会校验JSON并生成TeX与PDF。"""
 
 _CONTROL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
@@ -120,7 +128,11 @@ _BINARY_RE = re.compile(
 _JSON_FENCE_RE = re.compile(r"^```\s*json\s*\r?\n(?P<body>.*)\r?\n```\s*$", re.I | re.S)
 _DUPLICATE_NORMALIZE_RE = re.compile(r"[^0-9a-z\u3400-\u9fff]+", re.I)
 _OPTION_LABEL_PREFIX_RE = re.compile(
-    r"^\s*(?:选项\s*)?[A-DＡ-Ｄ]\s*[.．、:：)）]\s*",
+    r"^\s*(?:"
+    r"选项\s*[A-DＡ-Ｄ]\s*[.．、:：)）]\s*"
+    r"|[（(]\s*[A-DＡ-Ｄ]\s*[）)](?:\s+|(?=[\u3400-\u9fff]))"
+    r"|[A-DＡ-Ｄ]\s*(?:[．、：）]\s*|[.:)](?:\s+|(?=[\u3400-\u9fff])))"
+    r")",
     re.I,
 )
 _MAKEUP_RE = re.compile(r"补\s*考")
@@ -182,6 +194,8 @@ class ExamQuestion:
     rubric: tuple[RubricItem, ...]
     chapter: str = ""
     difficulty: str = ""
+    fill_units: tuple[str, ...] = ()
+    diagram: tuple[dict, ...] = ()
 
 
 @dataclass(frozen=True, slots=True)
@@ -197,6 +211,7 @@ class ExamBlueprint:
     duration_minutes: int = 0
     total_score: int = 0
     questions: tuple[ExamQuestion, ...] = ()
+    schema_version: int = 1
 
 
 @dataclass(frozen=True, slots=True)
@@ -223,6 +238,20 @@ class FillBlankStemRepairSpec:
     analysis: str
     chapter: str
     difficulty: str
+    fill_units: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True, slots=True)
+class QuestionTypeRepairSpec:
+    """One fixed exam slot that needs a complete, bounded replacement."""
+
+    number: int
+    original_question: ExamQuestion
+    expected_type: str
+    expected_score: int
+    expected_title: str
+    course: str
+    require_diagram: bool
 
 
 @dataclass(frozen=True, slots=True)
@@ -231,6 +260,9 @@ class TargetedExamRepairPlan:
 
     choice_repairs: tuple[ChoiceOptionRepairSpec, ...]
     fill_stem_repairs: tuple[FillBlankStemRepairSpec, ...]
+    diagram_repairs: tuple[ExamQuestion, ...] = ()
+    fill_answer_repairs: tuple[ExamQuestion, ...] = ()
+    question_type_repairs: tuple[QuestionTypeRepairSpec, ...] = ()
 
 
 def _reject_constant(value: str) -> None:
@@ -333,16 +365,46 @@ def _parse_rubric(value: object, score: int, number: int) -> tuple[RubricItem, .
     return tuple(result)
 
 
-def _option_key(value: str) -> str:
-    without_label = _OPTION_LABEL_PREFIX_RE.sub("", value, count=1)
-    return _DUPLICATE_NORMALIZE_RE.sub("", without_label.lower())
+def _option_key(value: str, *, strip_label: bool = True) -> str:
+    """Ignore safe presentation differences without erasing mathematical notation.
+
+    This is deliberately lexical, not an algebraic-equivalence test.  In
+    particular, case-folding and Unicode compatibility normalization would merge
+    distinct variables or collapse superscripts/subscripts into plain digits.
+    """
+    without_label = _OPTION_LABEL_PREFIX_RE.sub("", value, count=1) if strip_label else value
+    compact = re.sub(r"\s+", "", without_label)
+    # Chinese prose can contain incidental punctuation inside a phrase.  Apply
+    # that rule only to pure prose, never to formulas, numbers, or variable names.
+    if re.fullmatch(r"[\u3400-\u9fff，。！？、；：]+", compact):
+        return re.sub(r"[，。！？、；：]", "", compact)
+    # A Chinese full stop is unambiguous; ASCII periods, !/！, and all other
+    # mathematical punctuation must survive (decimal points, factorials, etc.).
+    return compact.rstrip("。")
 
 
 def _duplicate_option_groups(options: tuple[str, ...]) -> tuple[tuple[int, ...], ...]:
     groups: dict[str, list[int]] = {}
-    for index, option in enumerate(options):
-        groups.setdefault(_option_key(option), []).append(index)
+    for index, option in enumerate(_option_display_values(options)):
+        groups.setdefault(_option_key(option, strip_label=False), []).append(index)
     return tuple(tuple(indices) for indices in groups.values() if len(indices) > 1)
+
+
+def _option_display_values(options: tuple[str, ...]) -> tuple[str, ...]:
+    """Strip presentation labels, using all four peers for ambiguous A.2 forms."""
+    for pattern in (
+        r'^\s*([A-DＡ-Ｄ])\s*([.．、）)])\s*(.+)$',
+        r'^\s*[（(]\s*([A-DＡ-Ｄ])\s*([）)])\s*(.+)$',
+    ):
+        matches = [re.match(pattern, option) for option in options]
+        consensus = (len(options) == 4 and all(matches)
+                     and all(match[1] in (chr(65 + index), chr(0xFF21 + index))
+                             for index, match in enumerate(matches))
+                     and len({match[2] for match in matches}) == 1)
+        if consensus:
+            return tuple(match[3].strip() for match in matches)
+    return tuple(_OPTION_LABEL_PREFIX_RE.sub('', option, count=1).strip() or option
+                 for option in options)
 
 
 def _parse_options(
@@ -364,9 +426,117 @@ def _parse_options(
             )
         )
     parsed = tuple(options)
-    if _duplicate_option_groups(parsed) and not allow_duplicates:
-        raise ExamBlueprintError(f"第 {number} 题存在重复选项。")
+    duplicate_groups = _duplicate_option_groups(parsed)
+    if duplicate_groups and not allow_duplicates:
+        labels = "、".join(
+            "/".join(chr(ord("A") + index) for index in group)
+            for group in duplicate_groups
+        )
+        raise ExamBlueprintError(f"第 {number} 题存在重复选项。重复选项组：{labels}。")
     return parsed
+
+
+def _normalize_fill_answer(answer: str, number: int) -> str:
+    """Normalize unambiguous presentation only; ambiguous answers need repair."""
+    answer = answer.strip().replace("；", ";")
+    if ';' not in answer:
+        # Never split ASCII commas: they may be decimal/grouping marks or
+        # function arguments. Only top-level Chinese list separators are safe.
+        depth = 0
+        separators = []
+        for index, char in enumerate(answer):
+            if char in '([{':
+                depth += 1
+            elif char in ')]}':
+                depth -= 1
+            elif char in '，、' and depth == 0:
+                separators.append(index)
+        if len(separators) == 1:
+            pos = separators[0]
+            answer = answer[:pos] + ';' + answer[pos + 1:]
+    values = [part.strip() for part in answer.split(';')]
+    expression = r"[A-Za-z0-9α-ωΑ-Ω₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻+−*/^_().{}\[\]×÷±∞√·⋅\s-]+"
+    cleaned = []
+    for blank_number, val in enumerate(values, 1):
+        if val.startswith('$') and val.endswith('$') and val.count('$') == 2:
+            val = val[1:-1].strip()
+        if (not re.fullmatch(expression, val)
+                or not re.search(r"[A-Za-z0-9α-ωΑ-Ω∞]", val)
+                or re.search(r'[_^]\s*[_^]', val)
+                or len(val) > 120):
+            raise ExamBlueprintError(
+                f"第 {number} 题第 {blank_number} 空填空答案格式不规范：每空独立允许数值、字母或符号表达式，"
+                "两空可混用（如2；a）。请按两空顺序用分号分隔，单位放入fill_units。"
+            )
+        stack = []
+        for char in val:
+            if char in '([{':
+                stack.append(char)
+            elif char in ')]}':
+                if not stack or stack.pop() != {')': '(', ']': '[', '}': '{'}[char]:
+                    raise ExamBlueprintError(f"第 {number} 题填空答案括号不匹配。")
+        if stack:
+            raise ExamBlueprintError(f"第 {number} 题填空答案括号不匹配。")
+        if re.fullmatch(r"[+−-]?(?:\d+(?:\.\d*)?|\.\d+)/[+-]?0+(?:\.0+)?", val):
+            raise ExamBlueprintError(f"第 {number} 题填空答案分母不能为零。")
+        cleaned.append(val)
+    if len(cleaned) != 2:
+        raise ExamBlueprintError(f"第 {number} 题填空答案必须按两空顺序给出两个答案。")
+    return '；'.join(cleaned)
+
+
+def _unit_identity(unit: str) -> str:
+    """Compare notation only; never convert dimensions, prefixes or scales."""
+    unit = unit.replace('µ', 'μ').replace('−', '-').replace('⋅', '·').replace('*', '·')
+    unit = re.sub(r'[⁻⁺⁰¹²³⁴⁵⁶⁷⁸⁹]+',
+                  lambda m: '^' + m[0].translate(str.maketrans('⁻⁺⁰¹²³⁴⁵⁶⁷⁸⁹', '-+0123456789')), unit)
+    unit = re.sub(r'(?<=[A-Za-zμΩ°℃])\s+(?=[A-Za-zμΩ°℃])', '·', unit)
+    return re.sub(r'\s+', '', unit)
+
+
+def _normalize_blank_units(stem: str, units: tuple[str, ...], number: int) -> str:
+    """Remove identical inline units; refer ambiguous notation to stem repair."""
+    parts = stem.split('[[BLANK]]')
+    if len(parts) != 3:
+        return stem  # The existing placeholder repair handles marker count.
+    for index, unit in enumerate(units, 1):
+        suffix = parts[index]
+        # A parenthesized or dollar-wrapped unit is unambiguous only when the
+        # whole wrapper equals the fixed unit. No TeX commands are interpreted.
+        wrapped = re.match(r'\s*(?:\(([^()]*)\)|（([^（）]*)）|\$([^$]*)\$)', suffix)
+        if wrapped:
+            content = next(v for v in wrapped.groups() if v is not None)
+            tail = suffix[wrapped.end():].lstrip()
+            if (_unit_identity(content) == _unit_identity(unit)
+                    and (not tail or tail[0] in '，。；、！？：,;!?.')):
+                parts[index] = suffix[wrapped.end():]
+                continue
+        if unit == '无量纲' and re.match(r'\s*无量纲(?=[，。；、！？：,;!?]|$)', suffix):
+            parts[index] = re.sub(r'^\s*无量纲', '', suffix, count=1)
+            continue
+        # Match a complete token before punctuation/end. A prefix such as m
+        # must never match ms, m/s, or a following variable/word.
+        token = re.match(r'\s*([A-Za-zμµΩ°℃][A-Za-zμµΩ°℃·⋅*/^().\d+−⁻⁺⁰¹²³⁴⁵⁶⁷⁸⁹\s-]*?)(?=[，。；、！？：,;!?]|$)', suffix)
+        if token and _unit_identity(token[1]) == _unit_identity(unit):
+            parts[index] = suffix[token.end():]
+            continue
+        if token and token[1].rstrip().endswith('.') and _unit_identity(token[1].rstrip()[:-1]) == _unit_identity(unit):
+            parts[index] = '.' + suffix[token.end():]
+            continue
+        candidate = token[1] if token else (content if wrapped else '')
+        # Do not mistake variable names or English continuations for units.
+        # Known but inconsistent units still require a bounded, local review.
+        symbols = re.findall(r'[A-Za-zμµΩ°℃]+', candidate)
+        known = {'m', 's', 'kg', 'g', 'A', 'K', 'mol', 'cd', 'N', 'J', 'W', 'C',
+                 'V', 'F', 'H', 'Hz', 'Pa', 'T', 'S', 'Wb', 'Ω', 'rad', 'sr',
+                 'eV', 'L', 'lm', 'lx', 'Bq', 'Gy', 'Sv', '°', '℃'}
+        def known_unit(symbol: str) -> bool:
+            return symbol in known or any(symbol.startswith(prefix) and symbol[len(prefix):] in known
+                                          for prefix in ('p', 'n', 'μ', 'µ', 'm', 'c', 'd', 'k', 'M', 'G'))
+        if ((symbols and all(known_unit(symbol) for symbol in symbols))
+                or re.match(r'\s*(?:\$|\\)', suffix)):
+            raise ExamBlueprintError(f'第 {number} 题空后单位写法待核对，需按固定fill_units局部修复题干。')
+    return '[[BLANK]]'.join(parts)
 
 
 def _parse_question(
@@ -376,10 +546,14 @@ def _parse_question(
     *,
     allow_duplicate_options: bool = False,
     allow_invalid_fill_blank_markers: bool = False,
+    schema_version: int = 1,
+    allow_missing_diagrams: bool = False,
+    allow_invalid_fill_answers: bool = False,
 ) -> ExamQuestion:
     if not isinstance(value, dict):
         raise ExamBlueprintError(f"第 {expected_number} 题必须是 JSON 对象。")
-    _require_exact_keys(value, _QUESTION_KEYS, f"第 {expected_number} 题")
+    question_keys = _QUESTION_KEYS if schema_version == 2 else _QUESTION_KEYS - {"fill_units", "diagram"}
+    _require_exact_keys(value, question_keys, f"第 {expected_number} 题")
     number = _positive_integer(
         value.get("number"), f"第 {expected_number} 题 number", maximum=20
     )
@@ -414,6 +588,8 @@ def _parse_question(
         blank_count = stem.count("[[BLANK]]")
         if blank_count != 2 and not allow_invalid_fill_blank_markers:
             raise ExamBlueprintError(f"第 {number} 题必须且只能包含两个 [[BLANK]]。")
+    elif schema_version == 2 and "[[BLANK]]" in stem:
+        raise ExamBlueprintError(f"第 {number} 题不是填空题，题干不得保留 [[BLANK]]。")
     options = (
         _parse_options(
             value.get("options"),
@@ -432,6 +608,38 @@ def _parse_question(
             raise ExamBlueprintError(f"第 {number} 题 answer 必须是 A、B、C 或 D。")
     analysis = _plain_text(value.get("analysis"), f"第 {number} 题 analysis", maximum=4000)
     rubric = _parse_rubric(value.get("rubric"), score, number)
+    units = ()
+    diagram = ()
+    if schema_version == 2:
+        raw_units = value.get("fill_units")
+        if not isinstance(raw_units, list) or len(raw_units) > 2:
+            raise ExamBlueprintError(f"第 {number} 题 fill_units 必须是最多两项的单位数组。")
+        if question_type != "fill_blank":
+            # This field has no meaning outside fill questions. Validate its
+            # wire shape, then discard redundant metadata without changing any
+            # question content or making another model request.
+            for unit in raw_units:
+                _plain_text(unit, "非填空题冗余单位", maximum=24)
+            raw_units = []
+        elif len(raw_units) != 2:
+            raise ExamBlueprintError(f"第 {number} 题 fill_units 必须按两空给出两个单位。")
+        units = tuple(_plain_text(unit, "填空单位", maximum=24) for unit in raw_units)
+        if any(not re.fullmatch(r"[A-Za-zμµΩ°℃·⋅*/^().\d+−⁻²³\s-]+|无量纲", unit) for unit in units):
+            raise ExamBlueprintError(f"第 {number} 题单位须使用标准单位符号；无量纲量写“无量纲”。")
+        if question_type == "fill_blank":
+            try:
+                answer = _normalize_fill_answer(answer, number)
+            except ExamBlueprintError as exc:
+                if not allow_invalid_fill_answers or '分母不能为零' in str(exc):
+                    raise
+            try:
+                stem = _normalize_blank_units(stem, units, number)
+            except ExamBlueprintError:
+                if not allow_invalid_fill_blank_markers:
+                    raise
+        diagram = validate_diagram(value.get("diagram"), _plain_text, ExamBlueprintError)
+        if re.search(r"如图|图示|见图", stem) and not diagram and not allow_missing_diagrams:
+            raise ExamBlueprintError(f"第 {number} 题提及题图但未提供diagram。")
     return ExamQuestion(
         number=number,
         question_type=question_type,
@@ -444,6 +652,8 @@ def _parse_question(
         rubric=rubric,
         chapter=_optional_text(value.get("chapter"), f"第 {number} 题 chapter", maximum=100),
         difficulty=_optional_text(value.get("difficulty"), f"第 {number} 题 difficulty", maximum=30),
+        fill_units=units,
+        diagram=diagram,
     )
 
 
@@ -538,9 +748,12 @@ def _parse_exam_blueprint_data(
     *,
     allow_duplicate_options: bool = False,
     allow_invalid_fill_blank_markers: bool = False,
+    allow_missing_diagrams: bool = False,
+    allow_invalid_fill_answers: bool = False,
+    question_type_repairs: tuple[QuestionTypeRepairSpec, ...] = (),
 ) -> ExamBlueprint:
     _require_exact_keys(data, _TOP_LEVEL_KEYS, "结构化命题 JSON")
-    if data.get("schema_version") != SCHEMA_VERSION:
+    if data.get("schema_version") not in (1, SCHEMA_VERSION):
         raise ExamBlueprintError(f"schema_version 必须为 {SCHEMA_VERSION}。")
     kind = str(data.get("kind") or "").strip().lower()
     summary = _plain_text(data.get("summary"), "summary", maximum=800)
@@ -554,7 +767,7 @@ def _parse_exam_blueprint_data(
             or data.get("questions") != []
         ):
             raise ExamBlueprintError("message 类型不得携带试卷元数据、题目或分值。")
-        return ExamBlueprint(kind=kind, summary=summary)
+        return ExamBlueprint(kind=kind, summary=summary, schema_version=data["schema_version"])
     if kind != "exam":
         raise ExamBlueprintError("kind 必须是 exam 或 message。")
 
@@ -566,17 +779,31 @@ def _parse_exam_blueprint_data(
         + ["fill_blank"] * STANDARD_COUNTS["fill_blank"]
         + ["calculation"] * STANDARD_COUNTS["calculation"]
     )
+    type_specs = {spec.number: spec for spec in question_type_repairs}
     questions = tuple(
-        _parse_question(
+        # These projections are only for preflight validation of the fixed
+        # slots. They are never returned as a successfully repaired exam.
+        replace(type_specs[number].original_question,
+                question_type=type_specs[number].expected_type,
+                score=type_specs[number].expected_score,
+                title=type_specs[number].expected_title)
+        if number in type_specs else _parse_question(
             value,
             number,
             expected_types[number - 1],
             allow_duplicate_options=allow_duplicate_options,
             allow_invalid_fill_blank_markers=allow_invalid_fill_blank_markers,
+            schema_version=data["schema_version"],
+            allow_missing_diagrams=allow_missing_diagrams,
+            allow_invalid_fill_answers=allow_invalid_fill_answers,
         )
         for number, value in enumerate(raw_questions, 1)
     )
     _check_layout_budget(questions)
+    if not allow_missing_diagrams and data["schema_version"] == 2 and sum(bool(q.diagram) for q in questions if q.question_type == "calculation") < 2:
+        raise ExamBlueprintError("整卷至少两道计算题须提供与题意一致的diagram题图。")
+    if not allow_missing_diagrams and data['schema_version'] == 2 and sum(bool(q.diagram) for q in questions if q.question_type == 'single_choice') < 2:
+        raise ExamBlueprintError('至少两道选择题须提供与题意一致的diagram题图。')
     _check_duplicate_questions(questions)
     total_score = _positive_integer(data.get("total_score"), "total_score", maximum=300)
     if total_score != 100 or sum(question.score for question in questions) != total_score:
@@ -601,6 +828,7 @@ def _parse_exam_blueprint_data(
         duration_minutes=duration,
         total_score=total_score,
         questions=questions,
+        schema_version=data["schema_version"],
     )
 
 
@@ -661,24 +889,74 @@ def choice_option_repair_specs(raw: str) -> tuple[ChoiceOptionRepairSpec, ...]:
     return _choice_option_repair_specs_from_validated(data, blueprint)
 
 
+def _question_type_repair_specs(data: dict) -> tuple[QuestionTypeRepairSpec, ...]:
+    """Admit at most two known, otherwise well-formed schema-2 type errors."""
+    if data.get("schema_version") != 2 or data.get("kind") != "exam":
+        return ()
+    raw_questions = data.get("questions")
+    if not isinstance(raw_questions, list) or len(raw_questions) != 20:
+        return ()  # The ordinary parser reports the structural error.
+    specs = []
+    for number, value in enumerate(raw_questions, 1):
+        if not isinstance(value, dict):
+            continue
+        expected_type = "single_choice" if number <= 10 else "fill_blank" if number <= 15 else "calculation"
+        actual_type = str(value.get("type") or "").strip().lower()
+        if actual_type == expected_type:
+            continue
+        if actual_type not in QUESTION_TYPES:
+            raise ExamBlueprintError(f"第 {number} 题含有未知题型，不可局部替换。")
+        if len(specs) >= 2:
+            raise ExamBlueprintError("题型错位超过两题，不能进行定点局部修复。")
+        parse_options = dict(schema_version=2, allow_duplicate_options=True,
+                             allow_invalid_fill_blank_markers=True,
+                             allow_invalid_fill_answers=True, allow_missing_diagrams=True)
+        try:
+            original = _parse_question(value, number, actual_type, **parse_options)
+        except ExamBlueprintError:
+            # A type tag alone may be wrong while every field already follows
+            # its expected slot. Still request the same explicit replacement;
+            # never silently relabel a genuine fill question as a calculation.
+            candidate = {**value, "type": expected_type}
+            original = _parse_question(candidate, number, expected_type, **parse_options)
+            original = replace(original, question_type=actual_type)
+        expected_title = ""
+        if expected_type == "calculation":
+            expected_title = original.title or "计算题"
+        specs.append(QuestionTypeRepairSpec(
+            number=number, original_question=original, expected_type=expected_type,
+            expected_score=STANDARD_SCORES[expected_type], expected_title=expected_title,
+            course=_plain_text(data.get("course"), "course", maximum=60),
+            require_diagram=expected_type in ("single_choice", "calculation") or bool(original.diagram),
+        ))
+    return tuple(specs)
+
+
 def targeted_exam_repair_plan(raw: str) -> TargetedExamRepairPlan:
     """Authorize supported local repairs after all unrelated checks pass.
 
-    This deliberately permits only two defects while validating the source:
-    normalized duplicate choice options and a fill stem whose ``[[BLANK]]``
-    marker count is not exactly two. Any other defect fails before a repair
-    request can be constructed.
+    Duplicate options, blank markers, missing figures and fill-answer format
+    may be repaired; all unrelated validation stays strict.
     """
     data = _parse_json(raw)
+    type_repairs = _question_type_repair_specs(data)
+    if type_repairs:
+        _check_course_topic_policy(type_repairs[0].course, tuple(spec.original_question for spec in type_repairs))
     blueprint = _parse_exam_blueprint_data(
         data,
         allow_duplicate_options=True,
         allow_invalid_fill_blank_markers=True,
+        allow_missing_diagrams=True,
+        allow_invalid_fill_answers=True,
+        question_type_repairs=type_repairs,
     )
     if blueprint.kind != "exam":
         raise ExamBlueprintError("当前结构不是可局部修复的整卷试题。")
 
-    choice_repairs = _choice_option_repair_specs_from_validated(data, blueprint)
+    replacement_numbers = {spec.number for spec in type_repairs}
+    fixed_questions = tuple(q for q in blueprint.questions if q.number not in replacement_numbers)
+    fixed_blueprint = replace(blueprint, questions=fixed_questions)
+    choice_repairs = _choice_option_repair_specs_from_validated(data, fixed_blueprint)
     fill_stem_repairs = tuple(
         FillBlankStemRepairSpec(
             number=question.number,
@@ -687,17 +965,54 @@ def targeted_exam_repair_plan(raw: str) -> TargetedExamRepairPlan:
             analysis=question.analysis,
             chapter=question.chapter,
             difficulty=question.difficulty,
+            fill_units=question.fill_units,
         )
-        for question in blueprint.questions
+        for question in fixed_questions
         if question.question_type == "fill_blank"
-        and question.stem.count("[[BLANK]]") != 2
+        and _fill_stem_needs_repair(question)
     )
-    if not choice_repairs and not fill_stem_repairs:
+    diagrams = []
+    if blueprint.schema_version == 2:
+        diagrams = [q for q in fixed_questions if not q.diagram and re.search(r"如图|图示|见图", q.stem)]
+        calculation_count = sum(bool(q.diagram) or q in diagrams for q in fixed_questions if q.question_type == "calculation") + sum(spec.require_diagram for spec in type_repairs if spec.expected_type == "calculation")
+        candidates = sorted((q for q in fixed_questions if q.question_type == "calculation" and not q.diagram and q not in diagrams), key=lambda q: (q.number not in (17, 20), q.number))
+        diagrams.extend(candidates[:max(0, 2 - calculation_count)])
+        choice_count = sum(bool(q.diagram) or q in diagrams for q in fixed_questions if q.question_type == 'single_choice') + sum(spec.require_diagram for spec in type_repairs if spec.expected_type == 'single_choice')
+        geometry = re.compile(r'受力|振子|弹簧|光路|折射|双缝|极板|导线|线圈')
+        preferred = re.compile(r'受力|振子|弹簧|波|光路|折射|干涉|双缝|电荷|电场|磁场|导线|线圈|电容|热力|气体|位移')
+        choices = [q for q in fixed_questions if q.question_type == 'single_choice' and not q.diagram and q not in diagrams]
+        for _ in range(max(0, 2 - choice_count)):
+            occupied = {q.number <= 5 for q in blueprint.questions if q.question_type == 'single_choice' and (q.diagram or q in diagrams)}
+            choices.sort(key=lambda q: ((q.number <= 5) in occupied, not bool(geometry.search(q.stem)), not bool(preferred.search(q.stem)), q.number))
+            if choices:
+                diagrams.append(choices.pop(0))
+    answer_repairs = []
+    for question in fixed_questions:
+        if blueprint.schema_version == 2 and question.question_type == 'fill_blank':
+            try:
+                _normalize_fill_answer(question.answer, question.number)
+            except ExamBlueprintError:
+                answer_repairs.append(question)
+    if not choice_repairs and not fill_stem_repairs and not diagrams and not answer_repairs and not type_repairs:
         raise ExamBlueprintError("原始试卷不存在可局部修复的重复选项或填空题占位符错误。")
     return TargetedExamRepairPlan(
         choice_repairs=choice_repairs,
         fill_stem_repairs=fill_stem_repairs,
+        diagram_repairs=tuple(diagrams),
+        fill_answer_repairs=tuple(answer_repairs),
+        question_type_repairs=type_repairs,
     )
+
+
+def _fill_stem_needs_repair(question: ExamQuestion) -> bool:
+    if question.stem.count('[[BLANK]]') != 2:
+        return True
+    if question.fill_units:
+        try:
+            _normalize_blank_units(question.stem, question.fill_units, question.number)
+        except ExamBlueprintError:
+            return True
+    return False
 
 
 def apply_choice_option_repairs(raw: str, repair_json: str) -> ExamBlueprint:
@@ -765,7 +1080,12 @@ def apply_targeted_exam_repairs(raw: str, repair_json: str) -> ExamBlueprint:
     original_data = _parse_json(raw)
     plan = targeted_exam_repair_plan(raw)
     payload = _parse_json(repair_json)
-    _require_exact_keys(payload, _TARGETED_REPAIR_KEYS, "局部修复 JSON")
+    keys = _TARGETED_REPAIR_KEYS | ({"diagram_repairs"} if plan.diagram_repairs else set())
+    if plan.fill_answer_repairs:
+        keys = keys | {"fill_answer_repairs"}
+    if plan.question_type_repairs:
+        keys = keys | {"question_type_repairs"}
+    _require_exact_keys(payload, keys, "局部修复 JSON")
 
     raw_choice_repairs = payload.get("choice_repairs")
     raw_fill_repairs = payload.get("fill_stem_repairs")
@@ -847,6 +1167,78 @@ def apply_targeted_exam_repairs(raw: str, repair_json: str) -> ExamBlueprint:
         )
 
     repaired_data = copy.deepcopy(original_data)
+    if plan.question_type_repairs:
+        replacements = payload.get("question_type_repairs")
+        if not isinstance(replacements, list):
+            raise ExamBlueprintError("question_type_repairs 必须是数组。")
+        expected_types = {spec.number: spec for spec in plan.question_type_repairs}
+        submitted_types = set()
+        for item in replacements:
+            if not isinstance(item, dict):
+                raise ExamBlueprintError("题型修复项必须是完整题目对象。")
+            _require_exact_keys(item, _QUESTION_KEYS, "题型修复")
+            number = _positive_integer(item.get("number"), "题型修复题号", maximum=20)
+            if number not in expected_types or number in submitted_types:
+                raise ExamBlueprintError("题型修复包含未授权或重复题号。")
+            spec = expected_types[number]
+            for key, fixed in (("type", spec.expected_type), ("score", spec.expected_score),
+                               ("title", spec.expected_title),
+                               ("chapter", spec.original_question.chapter),
+                               ("difficulty", spec.original_question.difficulty)):
+                if item[key] != fixed:
+                    raise ExamBlueprintError(f"第 {number} 题题型修复不得改动固定字段 {key}。")
+            parsed = _parse_question(item, number, spec.expected_type, schema_version=2)
+            if spec.expected_type == "calculation" and len(parsed.rubric) < 2:
+                raise ExamBlueprintError(f"第 {number} 题计算题修复须至少给出两个独立评分步骤。")
+            if spec.require_diagram and not parsed.diagram:
+                raise ExamBlueprintError(f"第 {number} 题题型修复必须提供与题意一致的diagram。")
+            if spec.expected_type != "fill_blank" and item["fill_units"]:
+                raise ExamBlueprintError(f"第 {number} 题题型修复的非填空题 fill_units 必须为空。")
+            repaired_data["questions"][number - 1] = copy.deepcopy(item)
+            submitted_types.add(number)
+        if submitted_types != set(expected_types):
+            raise ExamBlueprintError("题型修复未覆盖全部指定题号。")
+    if plan.fill_answer_repairs:
+        raw_answers = payload.get('fill_answer_repairs')
+        if not isinstance(raw_answers, list):
+            raise ExamBlueprintError('fill_answer_repairs 必须是数组。')
+        expected_answers = {q.number for q in plan.fill_answer_repairs}
+        submitted_answers = set()
+        for item in raw_answers:
+            if not isinstance(item, dict):
+                raise ExamBlueprintError('填空答案修复项必须是对象。')
+            _require_exact_keys(item, frozenset({'number', 'answers'}), '填空答案修复')
+            number = _positive_integer(item['number'], '填空答案修复题号', maximum=20)
+            if number not in expected_answers or number in submitted_answers:
+                raise ExamBlueprintError('填空答案修复包含未授权或重复题号。')
+            answers = item['answers']
+            if not isinstance(answers, list) or len(answers) != 2:
+                raise ExamBlueprintError('填空答案修复必须给出两个答案。')
+            joined = '；'.join(_plain_text(a, '填空答案修复', maximum=120) for a in answers)
+            repaired_data['questions'][number - 1]['answer'] = _normalize_fill_answer(joined, number)
+            submitted_answers.add(number)
+        if submitted_answers != expected_answers:
+            raise ExamBlueprintError('填空答案修复未覆盖全部题号。')
+    if plan.diagram_repairs:
+        raw_diagrams = payload.get("diagram_repairs")
+        if not isinstance(raw_diagrams, list):
+            raise ExamBlueprintError("局部修复 diagram_repairs 必须是数组。")
+        expected_diagrams = {q.number for q in plan.diagram_repairs}
+        submitted_diagrams = set()
+        for item in raw_diagrams:
+            if not isinstance(item, dict):
+                raise ExamBlueprintError("题图修复项必须是对象。")
+            _require_exact_keys(item, frozenset({"number", "diagram"}), "题图修复")
+            number = _positive_integer(item['number'], "题图修复题号", maximum=20)
+            if number not in expected_diagrams or number in submitted_diagrams:
+                raise ExamBlueprintError("题图修复包含未授权或重复题号。")
+            diagram = validate_diagram(item['diagram'], _plain_text, ExamBlueprintError)
+            if not diagram:
+                raise ExamBlueprintError(f"第 {number} 题修复必须提供非空diagram。")
+            repaired_data['questions'][number - 1]['diagram'] = list(diagram)
+            submitted_diagrams.add(number)
+        if submitted_diagrams != expected_diagrams:
+            raise ExamBlueprintError("题图修复未覆盖全部缺图题。")
     for number, options in submitted_choices.items():
         spec = expected_choices[number]
         restored_options = list(spec.options)
@@ -864,7 +1256,7 @@ def apply_targeted_exam_repairs(raw: str, repair_json: str) -> ExamBlueprint:
 
 def blueprint_to_dict(blueprint: ExamBlueprint) -> dict:
     result = {
-        "schema_version": SCHEMA_VERSION,
+        "schema_version": blueprint.schema_version,
         "kind": blueprint.kind,
         "summary": blueprint.summary,
         "title": blueprint.title,
@@ -904,6 +1296,7 @@ def blueprint_to_dict(blueprint: ExamBlueprint) -> dict:
                 ],
                 "chapter": item.chapter,
                 "difficulty": item.difficulty,
+                **({"fill_units": list(item.fill_units), "diagram": list(item.diagram)} if blueprint.schema_version == 2 else {}),
             }
             for item in blueprint.questions
         ],
@@ -929,10 +1322,9 @@ _TEX_ESCAPE: Final = {
 }
 
 _INLINE_PHYSICS_FORMULA_RE: Final = re.compile(
-    r"(?<![A-Za-z])(?:\\(?:miu|mu|epsilon|varepsilon|lambda|theta|omega|alpha|beta|gamma|delta|eta|zeta|iota|kappa|nu|xi|pi|rho|sigma|tau|upsilon|phi|varphi|chi|psi|Omega)"
-    r"|[A-Za-zαβγδεζηθικλμνξοπρστυφχψωΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ])"
-    r"(?:[A-Za-z0-9αβγδεζηθικλμνξοπρστυφχψωΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹\\{}_^+\-*/().= ]{0,78})"
-    r"(?=[\u3400-\u9fff，。；：！？、（）]|$)"
+    r"(?<![A-Za-z0-9\\])(?:\\[A-Za-z]+|[A-Za-z0-9α-ωΑ-Ω√∞(+−-])"
+    r"[A-Za-z0-9α-ωΑ-Ω₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻\\{}\[\]_^+−\-*/().= ×÷±∞√·⋅]{0,239}"
+    r"(?=[^A-Za-z0-9α-ωΑ-Ω₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻\\{}\[\]_^+−\-*/().= ×÷±∞√·⋅]|$)"
 )
 _ALLOWED_PHYSICS_COMMANDS: Final = frozenset({
     "mu", "epsilon", "varepsilon", "lambda", "theta", "omega", "alpha",
@@ -956,30 +1348,122 @@ _UNICODE_SUBSCRIPT_DIGITS: Final = str.maketrans("₀₁₂₃₄₅₆₇₈₉
 _UNICODE_SUPERSCRIPT_DIGITS: Final = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
 
 
-def _safe_inline_physics_formula(value: str) -> str | None:
+def _balanced_formula_groups(value: str) -> bool:
+    stack: list[str] = []
+    for char in value:
+        if char in '([{':
+            stack.append(char)
+        elif char in ')]}':
+            if not stack or stack.pop() != {')': '(', ']': '[', '}': '{'}[char]:
+                return False
+    return not stack
+
+
+def _physics_roots_tex(value: str) -> str | None:
+    """Convert linear roots without guessing an unbalanced radicand."""
+    root = re.compile(r'(?<![A-Za-z\\])sqrt\s*(?=\()|√\s*')
+    while matches := list(root.finditer(value)):
+        match = matches[-1]
+        start = match.end()
+        if start >= len(value):
+            return None
+        if value[start] in '({[':
+            closing = {'(': ')', '{': '}', '[': ']'}[value[start]]
+            depth, end = 1, start + 1
+            while end < len(value) and depth:
+                depth += (value[end] == value[start]) - (value[end] == closing)
+                end += 1
+            if depth or end == start + 2:
+                return None
+            radicand = value[start + 1:end - 1]
+        else:
+            atom = re.match(r'(?:\d+(?:\.\d+)?|[A-Za-zα-ωΑ-Ω])(?:[_^](?:\{[^{}]+\}|[+-]?\d+|[A-Za-zα-ωΑ-Ω]))?', value[start:])
+            if atom is None:
+                return None
+            radicand, end = atom[0], start + atom.end()
+        value = value[:match.start()] + r'\sqrt{' + radicand + '}' + value[end:]
+    return value
+
+
+_PHYSICS_UNIT_SYMBOLS: Final = frozenset({
+    'm', 's', 'kg', 'g', 'A', 'K', 'mol', 'cd', 'rad', 'sr', 'Hz', 'N', 'Pa',
+    'J', 'W', 'C', 'V', 'F', 'Ω', 'S', 'Wb', 'T', 'H', 'eV', 'L',
+})
+_PHYSICS_UNIT_PREFIXES: Final = ('da', 'G', 'M', 'k', 'h', 'd', 'c', 'm', 'u', 'μ', 'n', 'p')
+_PHYSICS_QUANTITY_UNIT_RE: Final = re.compile(
+    r'(?P<number>(?<![A-Za-z0-9_])(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?)'
+    r'(?P<gap>\s*)(?P<unit>[A-Za-zμΩ]+(?:\^(?:\{[+-]?\d+\}|[+-]?\d+))?'
+    r'(?:[ /*·⋅()]+[A-Za-zμΩ]+(?:\^(?:\{[+-]?\d+\}|[+-]?\d+))?)*[)]*)'
+    r'(?=\s*$|[=+\-])'
+)
+
+
+def _physics_quantity_units_tex(value: str) -> str:
+    """Upright units only after a number, never in a symbolic ratio k/m."""
+    def render(match: re.Match[str]) -> str:
+        unit = match['unit'].strip()
+        suffix = ''
+        while unit.endswith(')') and not _balanced_formula_groups(unit):
+            unit, suffix = unit[:-1], ')' + suffix
+        symbols = re.findall(r'[A-Za-zμΩ]+', unit)
+        if not match['gap'] and len(symbols) == 1 and len(symbols[0]) == 1:
+            # A coefficient such as 2T may multiply a variable. Whitespace,
+            # a compound unit, or an explicit symbol such as kg removes that ambiguity.
+            return match[0]
+        if not symbols or not all(
+            symbol in _PHYSICS_UNIT_SYMBOLS or any(
+                symbol.startswith(prefix) and symbol[len(prefix):] in _PHYSICS_UNIT_SYMBOLS
+                for prefix in _PHYSICS_UNIT_PREFIXES
+            ) for symbol in symbols
+        ) or not _balanced_formula_groups(unit):
+            return match[0]
+        return match['number'] + r'\,\mathrm{' + unit + '}' + suffix
+    return _PHYSICS_QUANTITY_UNIT_RE.sub(render, value)
+
+
+def _safe_inline_physics_formula(value: str, *, force_math: bool = False) -> str | None:
     """Return a small, server-owned TeX math expression or ``None``.
 
     Blueprint fields are untrusted.  This deliberately accepts only ASCII
-    arithmetic plus a short Greek-letter allow-list; document-level TeX can
-    therefore never pass through this renderer.
+    arithmetic plus a short Greek-letter allow-list. Roots, functions and
+    upright units below are generated by this renderer, never raw TeX input.
     """
     normalized = value.strip()
+    if (not normalized or re.search(r'[^A-Za-z0-9α-ωΑ-Ω₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻\\{}\[\]_^+−\-*/().= ×÷±∞√·⋅]', normalized)
+            or not _balanced_formula_groups(normalized)
+            or re.search(r'[_^]\s*[_^]|[_^]\s*(?:$|[)}\]])', normalized)):
+        return None
+    # Validate every backslash before adding any server-owned commands.
+    commands = re.findall(r'\\([A-Za-z]+)', normalized)
+    if (any(command.lower() != 'miu' and command not in _ALLOWED_PHYSICS_COMMANDS for command in commands)
+            or '\\' in re.sub(r'\\[A-Za-z]+', '', normalized)):
+        return None
+    normalized = normalized.replace('−', '-')
+    normalized = re.sub(r'([_^])([+-]\d+|\d{2,})', r'\1{\2}', normalized)
     normalized = re.sub(
         r"(?<![A-Za-z])([A-Za-zαβγδεζηθικλμνξοπρστυφχψωΩ])([₀₁₂₃₄₅₆₇₈₉]+)",
         lambda match: f"{match.group(1)}_{{{match.group(2).translate(_UNICODE_SUBSCRIPT_DIGITS)}}}",
         normalized,
     )
     normalized = re.sub(
-        r"([A-Za-z0-9αβγδεζηθικλμνξοπρστυφχψωΩ})])([⁰¹²³⁴⁵⁶⁷⁸⁹]+)",
-        lambda match: f"{match.group(1)}^{{{match.group(2).translate(_UNICODE_SUPERSCRIPT_DIGITS)}}}",
+        r"([A-Za-z0-9αβγδεζηθικλμνξοπρστυφχψωΩ})])([⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]+)",
+        lambda match: f"{match.group(1)}^{{{match.group(2).translate(_UNICODE_SUPERSCRIPT_DIGITS).replace('⁺', '+').replace('⁻', '-')}}}",
         normalized,
     )
+    normalized = _physics_roots_tex(normalized)
+    if normalized is None:
+        return None
+    if not force_math:
+        normalized = _physics_quantity_units_tex(normalized)
     normalized = re.sub(
         r"([αβγδεζηθικλμνξοπρστυφχψωΩ])([0-9])",
         r"\1_{\2}",
         normalized,
     )
     normalized = normalized.translate(_GREEK_CHAR_TEX)
+    normalized = normalized.translate(str.maketrans({'ς': r'\varsigma ', 'Α': 'A', 'Β': 'B',
+        'Ε': 'E', 'Ζ': 'Z', 'Η': 'H', 'Ι': 'I', 'Κ': 'K', 'Μ': 'M', 'Ν': 'N',
+        'Ο': 'O', 'Ρ': 'P', 'Τ': 'T', 'Χ': 'X'}))
     normalized = re.sub(r"\\miu(?![A-Za-z])", r"\\mu", normalized, flags=re.I)
     normalized = re.sub(r"(\\[A-Za-z]+)([0-9])", r"\1_{\2}", normalized)
     normalized = re.sub(
@@ -990,16 +1474,16 @@ def _safe_inline_physics_formula(value: str) -> str | None:
     normalized = re.sub(r"(?<![A-Za-z])E([kp])(?![A-Za-z])", r"E_{\1}", normalized)
     normalized = re.sub(r"\s+(?=[_^])", "", normalized)
     normalized = re.sub(r"\\([A-Za-z]+)\s+(?=[_^])", r"\\\1", normalized)
+    for char, replacement in {'×': r'\times ', '÷': r'\div ', '±': r'\pm ',
+                              '∞': r'\infty ', '·': r'\cdot ', '⋅': r'\cdot '}.items():
+        normalized = normalized.replace(char, replacement)
+    normalized = re.sub(r'(?<!\\)(sin|cos|tan|ln|log|exp)(?=\s*\()', lambda m: '\\' + m[0], normalized)
+    normalized = re.sub(r'(?<![A-Za-z])([+-]?(?:\d+(?:\.\d*)?|\.\d+))[eE]([+-]?\d+)',
+                        lambda m: m[1] + r'\times 10^{' + m[2] + '}', normalized)
     has_math_marker = any(mark in normalized for mark in ("=", "/", "^", "\\"))
     has_simple_subscript = re.search(r"(?<![A-Za-z])[A-Za-z]_[A-Za-z0-9{}]+", normalized)
-    if not normalized or not (has_math_marker or has_simple_subscript):
-        return None
-    if re.search(r"[^A-Za-z0-9\\{}_^+\-*/().= ]", normalized):
-        return None
-    commands = re.findall(r"\\([A-Za-z]+)", normalized)
-    if any(command not in _ALLOWED_PHYSICS_COMMANDS for command in commands):
-        return None
-    if normalized.count("{") != normalized.count("}"):
+    has_function_argument = re.fullmatch(r'[A-Za-z]\([^()]+\)', normalized)
+    if not (force_math or has_math_marker or has_simple_subscript or has_function_argument):
         return None
     return normalized
 
@@ -1009,21 +1493,38 @@ def _tex_escape_text_with_physics(value: str) -> str:
     cursor = 0
     for match in _INLINE_PHYSICS_FORMULA_RE.finditer(value):
         raw_formula = match.group(0)
-        formula = _safe_inline_physics_formula(raw_formula)
+        formula_text = raw_formula.rstrip().rstrip('.')
+        formula = _safe_inline_physics_formula(formula_text)
         if formula is None:
             continue
         output.append("".join(_TEX_ESCAPE.get(char, char) for char in value[cursor:match.start()]))
         output.append(r"\(" + formula + r"\)")
-        output.append(raw_formula[len(raw_formula.rstrip()):])
+        output.append(raw_formula[len(formula_text):])
         cursor = match.end()
     output.append("".join(_TEX_ESCAPE.get(char, char) for char in value[cursor:]))
     return "".join(output)
 
 
 def tex_escape(value: str, *, allow_blank: bool = False) -> str:
+    if not allow_blank and ('；' in value or ';' in value):
+        try:
+            normalized = _normalize_fill_answer(value, 0)
+        except ExamBlueprintError:
+            pass
+        else:
+            return '；'.join(_fill_expression_tex(part) for part in normalized.split('；'))
     parts = value.split("[[BLANK]]") if allow_blank else [value]
     escaped = [_tex_escape_text_with_physics(part) for part in parts]
     return r"\underline{\hspace{3cm}}".join(escaped)
+
+
+def _fill_expression_tex(value: str) -> str:
+    """Render a validated numeric/symbolic answer entirely in math mode."""
+    rendered = _safe_inline_physics_formula(value, force_math=True)
+    if rendered is None:
+        return ''.join(_TEX_ESCAPE.get(char, char) for char in value)
+    rendered = re.sub(r'([_^])([+-]?\d+)', r'\1{\2}', rendered)
+    return r'\(' + rendered + r'\)'
 
 
 def _preamble(*, wide: bool) -> str:
@@ -1041,6 +1542,9 @@ def _preamble(*, wide: bool) -> str:
         "\\usepackage{tabularx}\n"
         "\\usepackage{multicol}\n"
         "\\usepackage{enumitem}\n"
+        "\\usepackage{tikz}\n"
+        "\\usepackage{graphicx}\n"
+        "\\newsavebox{\\exampagebox}\n"
         "\\pagestyle{empty}\n"
         "\\setlength{\\parindent}{0pt}\n"
         "\\setlength{\\columnsep}{1.6em}\n"
@@ -1112,20 +1616,40 @@ def _choice_column(
         lines.append(r"\textbf{一、单项选择题（每题 3 分，共 30 分）}")
     lines.append(
         rf"\begin{{enumerate}}[label=\arabic*.,start={start},leftmargin=2em,"
-        r"itemsep=0.2em,topsep=0.25em,parsep=0pt,partopsep=0pt]"
+        r"itemsep=0pt,topsep=0.25em,parsep=0pt,partopsep=0pt]"
     )
-    for question in questions:
+    for index, question in enumerate(questions):
+        if index:
+            lines.append(r"\par\vfill")
         lines.append(f"\\item {tex_escape(question.stem)} \\hfill（　　）")
+        lines.append(diagram_tikz(question_diagram(question.stem, question.diagram), tex_escape, compact=True))
+        options = _option_display_values(question.options)
         lines.append(r"\begin{tabularx}{\linewidth}{@{}X X@{}}")
         lines.append(
-            f"(A) {tex_escape(question.options[0])} & (B) {tex_escape(question.options[1])} \\\\"
+            f"(A) {tex_escape(options[0])} & (B) {tex_escape(options[1])} \\\\"
         )
         lines.append(
-            f"(C) {tex_escape(question.options[2])} & (D) {tex_escape(question.options[3])}"
+            f"(C) {tex_escape(options[2])} & (D) {tex_escape(options[3])}"
         )
         lines.append(r"\end{tabularx}")
     lines.append(r"\end{enumerate}")
     return "\n".join(lines) + "\n"
+
+
+def _choice_panel(content: str) -> str:
+    # Stretch short columns and fit unusually long columns within the same page.
+    # Measure actual TeX content, including figures and wrapped formulas.
+    return (
+        "\\begin{minipage}[t][19.2cm][s]{\\linewidth}\n"
+        "\\vspace{0pt}\n"
+        "\\setbox\\examchoicebox=\\vbox{\n"
+        + content
+        + "\\par}\n"
+        "\\ifdim\\dimexpr\\ht\\examchoicebox+\\dp\\examchoicebox\\relax>19.2cm\n"
+        "\\resizebox*{!}{19.2cm}{\\box\\examchoicebox}\n"
+        "\\else\\unvbox\\examchoicebox\\fi\n"
+        "\\end{minipage}\n"
+    )
 
 
 def _choice_section(
@@ -1134,20 +1658,20 @@ def _choice_section(
     first_column_prefix: str = "",
 ) -> str:
     midpoint = len(questions) // 2
-    layout_units = sum(
-        len(item.stem) + sum(len(option) for option in item.options)
-        for item in questions
-    )
-    bottom_space = max(3, 10 - max(0, layout_units - 1000 + 79) // 80)
     return (
-        "{\\footnotesize\\setlength{\\tabcolsep}{3pt}\n"
+        "{\\small\\setlength{\\tabcolsep}{3pt}\n"
+        "\\newsavebox{\\examchoicebox}\n"
         "\\begin{multicols}{2}\n"
-        + first_column_prefix
-        + _choice_column(questions[:midpoint], start=1, include_heading=True)
-        + f"\\vspace*{{{bottom_space}em}}\n"
+        + _choice_panel(
+            first_column_prefix
+            + "\\renewcommand{\\arraystretch}{1.05}\n"
+            + _choice_column(questions[:midpoint], start=1, include_heading=True)
+        )
         + "\\columnbreak\n"
-        + _choice_column(questions[midpoint:], start=midpoint + 1, include_heading=False)
-        + f"\\vspace*{{{bottom_space}em}}\n"
+        + _choice_panel(
+            "\\renewcommand{\\arraystretch}{1.05}\n"
+            + _choice_column(questions[midpoint:], start=midpoint + 1, include_heading=False)
+        )
         + "\\end{multicols}\n}\n"
     )
 
@@ -1155,14 +1679,37 @@ def _choice_section(
 def _fill_section(questions: tuple[ExamQuestion, ...]) -> str:
     lines = [
         r"\textbf{二、填空题（每空 2 分，共 20 分）}",
-        r"\begin{enumerate}[label=\arabic*.,leftmargin=2em,itemsep=0.85em]",
+        r"\begin{enumerate}[label=\arabic*.,leftmargin=2em,itemsep=0.6em]",
     ]
     lines.extend(
-        f"\\item {tex_escape(question.stem, allow_blank=True)}"
+        f"\\item {_fill_stem_tex(question)}" + diagram_tikz(question_diagram(question.stem, question.diagram), tex_escape)
         for question in questions
     )
     lines.append(r"\end{enumerate}")
     return "\n".join(lines) + "\n"
+
+
+def _fill_stem_tex(question: ExamQuestion) -> str:
+    if not question.fill_units:
+        return tex_escape(question.stem, allow_blank=True)
+    parts = question.stem.split("[[BLANK]]")
+    result = tex_escape(parts[0])
+    for unit, part in zip(question.fill_units, parts[1:], strict=True):
+        result += r"\mbox{" + tex_escape("[[BLANK]]", allow_blank=True) + r"\," + _unit_tex(unit) + "}" + tex_escape(part)
+    return result
+
+
+def _unit_tex(unit: str) -> str:
+    if unit == "无量纲":
+        return "（无量纲）"
+    unit = re.sub(r"[⁻²³]+", lambda m: '^' + m[0].translate(str.maketrans('⁻²³', '-23')), unit)
+    unit = unit.replace("−", "-")
+    unit = re.sub(r"\^([+-]?\d+)", r"^{\1}", unit)
+    for char, replacement in {"μ": r"\mu ", "µ": r"\mu ", "Ω": r"\Omega ",
+                              "°": r"{}^{\circ}", "℃": r"{}^{\circ}C",
+                              "·": r"\cdot ", "⋅": r"\cdot ", "*": r"\cdot "}.items():
+        unit = unit.replace(char, replacement)
+    return r"\(\mathrm{" + unit + r"}\)"
 
 
 _CALC_SECTION_NUMERALS: Final = ("三", "四", "五", "六", "七")
@@ -1179,6 +1726,8 @@ def _calculation_section(
         "\\noindent\\begin{minipage}[t]{\\linewidth}\n"
         f"\\textbf{{{_CALC_SECTION_NUMERALS[index]}、{title}（共 10 分）}}\n"
         f"\\par\\vspace*{{0.6em}}\\noindent {tex_escape(question.stem)}\n"
+        + diagram_tikz(question_diagram(question.stem, question.diagram), tex_escape)
+        +
         "\\end{minipage}\n"
         f"\\par\\vspace*{{{answer_space}}}\n"
     )
@@ -1192,10 +1741,21 @@ def _calculation_answer_space(
 ) -> str:
     extra = max(0, len(question.stem) - 120)
     reduction = 2 * ((extra + 39) // 40)
+    if question.diagram:
+        reduction += 7
     return f"{max(minimum, base - reduction)}em"
 
 
-def _page_frame(content: str) -> str:
+def _page_frame(content: str, *, extend_to_bottom: bool = True) -> str:
+    if extend_to_bottom:
+        content = (
+            "\\setbox\\exampagebox=\\vbox{\n"
+            f"{content}\\par}}\n"
+            "\\ifdim\\dimexpr\\ht\\exampagebox+\\dp\\exampagebox\\relax<20cm\n"
+            "\\vbox to 20cm{\\unvbox\\exampagebox\\vfil}\n"
+            "\\else\\hbox to \\linewidth{\\hfil"
+            "\\resizebox*{!}{20cm}{\\box\\exampagebox}\\hfil}\\fi\n"
+        )
     return (
         "\\begin{mdframed}[linewidth=2pt, linecolor=black, "
         "innerleftmargin=2pt,innerrightmargin=8pt,\n"
@@ -1217,7 +1777,8 @@ def render_main_tex(blueprint: ExamBlueprint) -> str:
             _choice_section(
                 choice,
                 first_column_prefix=_exam_title_block(blueprint) + _score_table(),
-            )
+            ),
+            extend_to_bottom=False,
         ),
         _page_header(blueprint, 2)
         + _page_frame(
@@ -1226,13 +1787,13 @@ def render_main_tex(blueprint: ExamBlueprint) -> str:
             + _calculation_section(
                 calculation[0],
                 0,
-                answer_space=_calculation_answer_space(calculation[0], base=12, minimum=8),
+                answer_space=_calculation_answer_space(calculation[0], base=8, minimum=8),
             )
             + "\\columnbreak\n"
             + _calculation_section(
                 calculation[1],
                 1,
-                answer_space=_calculation_answer_space(calculation[1], base=40, minimum=28),
+                answer_space=_calculation_answer_space(calculation[1], base=32, minimum=20),
             )
             + "\\end{multicols}\n"
         ),
@@ -1253,7 +1814,7 @@ def render_main_tex(blueprint: ExamBlueprint) -> str:
             + _calculation_section(
                 calculation[4],
                 4,
-                answer_space=_calculation_answer_space(calculation[4], base=40, minimum=28),
+                answer_space=_calculation_answer_space(calculation[4], base=32, minimum=20),
             )
             + "\\end{multicols}\n"
         ),

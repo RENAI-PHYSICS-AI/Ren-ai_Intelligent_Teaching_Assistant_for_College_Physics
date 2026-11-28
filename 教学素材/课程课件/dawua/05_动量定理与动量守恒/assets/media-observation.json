@@ -1,0 +1,17 @@
+{
+  "topic_id": "collision_classes",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\collision_classes\\encode\\collision_classes_r1_00001_.mp4",
+  "video_sha256": "2cb511d1bc83c2f9c0b0732ad919270ed4774d3258c1bb81d7561810a39c9989",
+  "poster_sha256": "4da3faccd919178e130ab02e690bd999bf83e5aa1bc3f398899a5677fc426f93",
+  "duration_seconds": 8,
+  "course": "大学物理A",
+  "lessonNo": 5,
+  "page": 30,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_mechanics.mjs",
+  "source_asset_sha256": "6401ae925ab084a0c79293171f71302c69d6d62b92dce14e1b4ee7e9ce2b7adc",
+  "prompt_id": "ad059a42-bb6a-4357-a4c3-cca5d055a4e9",
+  "boundary": "理想瞬时碰撞，忽略外冲量；e分别为1、0.5、0，耗散能量不等于消失的总能量。",
+  "disclosure": "公式驱动模型，非实拍"
+}

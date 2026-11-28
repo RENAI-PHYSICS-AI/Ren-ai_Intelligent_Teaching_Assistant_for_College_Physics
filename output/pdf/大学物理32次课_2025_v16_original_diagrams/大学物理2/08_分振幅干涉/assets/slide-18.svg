@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>相邻暗纹对应λ₀/2厚度差</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">相邻暗纹对应λ₀/2厚度差</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 260 450 L 1380 450 L 1380 680 Z" fill="#103454" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="260" y1="695" x2="1380" y2="695" stroke="#b8c9d9" stroke-width="9" stroke-linecap="round"/>
+<text x="1180" y="615" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">空气膜</tspan></text>
+<line x1="540" y1="210" x2="540" y2="450" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M540,450 L531.32,431.98 L548.68,431.98 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="760" y1="450" x2="760" y2="210" stroke="#ff8e83" stroke-width="5" stroke-linecap="round"/>
+<path d="M760,210 L768.68,228.02 L751.32,228.02 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="930" y1="587.59" x2="930" y2="210" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M930,210 L938.68,228.02 L921.32,228.02 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1280" y1="450" x2="1280" y2="659" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1280,659 L1271.32,640.98 L1288.68,640.98 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1280" y1="659" x2="1280" y2="450" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1280,450 L1288.68,468.02 L1271.32,468.02 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1280" y="530.50" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1280" dy="0">e</tspan></text>
+<text x="400" y="510" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="400" dy="0">θ</tspan></text>
+<text x="820" y="840" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="820" dy="0">λ₀=600 nm；θ=10⁻³ rad</tspan></text>
+<line x1="700" y1="960" x2="1050" y2="960" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1050,960 L1031.98,968.68 L1031.98,951.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1050" y1="960" x2="700" y2="960" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M700,960 L718.02,951.32 L718.02,968.68 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="875" y="934" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="875" dy="0">Δx=0.30 mm</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">厚度差300 nm；示意图角度经过放大</tspan></text></svg>

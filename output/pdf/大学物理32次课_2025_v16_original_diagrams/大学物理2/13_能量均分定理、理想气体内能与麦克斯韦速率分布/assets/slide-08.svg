@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>把各分子的平均能量相加</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">把各分子的平均能量相加</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="230" y="335" width="1080" height="435" rx="14" fill="#103454" stroke="#b8c9d9" stroke-width="5"/>
+<circle cx="393" cy="476" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="393" y1="476" x2="419.01" y2="476" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M419.01,476 L400.99,484.68 L400.99,467.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="566" cy="589" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="566" y1="589" x2="528.92" y2="622.97" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M528.92,622.97 L536.35,604.39 L548.07,617.19 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="739" cy="487" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="739" y1="487" x2="742.18" y2="450.73" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M742.18,450.73 L749.25,469.44 L731.96,467.92 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="912" cy="600" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="912" y1="600" x2="948.92" y2="648.16" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M948.92,648.16 L931.07,639.14 L944.85,628.58 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1085" cy="498" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1085" y1="498" x2="1038.90" y2="489.85" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1038.90,489.85 L1058.16,484.44 L1055.13,501.53 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="398" cy="611" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="398" y1="611" x2="425.80" y2="593.32" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M425.80,593.32 L415.25,610.31 L405.93,595.67 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="571" cy="509" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="571" y1="509" x2="556.15" y2="564.26" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M556.15,564.26 L552.44,544.60 L569.20,549.11 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="744" cy="622" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="744" y1="622" x2="724.02" y2="583.53" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M724.02,583.53 L740.03,595.52 L724.63,603.52 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="917" cy="520" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="917" y1="520" x2="944.69" y2="530.11" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M944.69,530.11 L924.78,532.08 L930.74,515.78 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1090" cy="633" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1090" y1="633" x2="1040.32" y2="653.51" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1040.32,653.51 L1053.66,638.61 L1060.28,654.65 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="403" cy="531" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="403" y1="531" x2="419.90" y2="494.88" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M419.90,494.88 L420.12,514.88 L404.41,507.52 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="576" cy="644" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="576" y1="644" x2="583.78" y2="668.82" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M583.78,668.82 L570.11,654.22 L586.67,649.03 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="749" cy="542" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="749" y1="542" x2="705.50" y2="516.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M705.50,516.79 L725.44,518.32 L716.73,533.33 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="922" cy="655" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="922" y1="655" x2="957.56" y2="647.18" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M957.56,647.18 L941.83,659.53 L938.10,642.58 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1095" cy="553" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1095" y1="553" x2="1060.10" y2="602.64" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1060.10,602.64 L1063.36,582.91 L1077.56,592.89 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="408" cy="451" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="408" y1="451" x2="401.98" y2="404.57" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M401.98,404.57 L412.91,421.33 L395.69,423.56 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="581" cy="564" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="581" y1="564" x2="606.19" y2="585.23" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M606.19,585.23 L586.82,580.25 L598,566.98 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="754" cy="462" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="754" y1="462" x2="696.83" y2="464.36" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M696.83,464.36 L714.48,454.95 L715.19,472.29 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="927" cy="575" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="927" y1="575" x2="957.73" y2="544.42" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M957.73,544.42 L951.07,563.29 L938.83,550.98 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1100" cy="473" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1100" y1="473" x2="1098.64" y2="502.44" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1098.64,502.44 L1090.80,484.04 L1108.14,484.84 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="770" y="295" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="770" dy="0">有效自由度 i</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">单分子ikT/2 × 分子数N = 总内能(i/2)νRT</tspan></text></svg>

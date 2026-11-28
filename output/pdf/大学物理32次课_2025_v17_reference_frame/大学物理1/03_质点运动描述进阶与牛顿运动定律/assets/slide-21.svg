@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>从平弯到倾斜弯道</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">从平弯到倾斜弯道</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 270 860 L 1240 615 L 1370 860 Z" fill="#103454" stroke="#b8c9d9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(850 670) rotate(-14)"><rect x="-120" y="-90" width="240" height="100" rx="18" fill="#103454" stroke="#20c9d8" stroke-width="6"/><circle cx="-75" cy="15" r="25" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/><circle cx="75" cy="15" r="25" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/></g>
+<line x1="850" y1="645" x2="750" y2="260" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M750,260 L766.29,279.23 L745.13,284.72 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="680" y="330" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="680" dy="0">N</tspan></text>
+<line x1="850" y1="645" x2="850" y2="955" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M850,955 L839.07,932.30 L860.93,932.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="955" y="890" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="955" dy="0">mg</tspan></text>
+<line x1="850" y1="260" x2="750" y2="260" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M750,260 L772.70,249.07 L772.70,270.93 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="940" y="235" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="940" dy="0">水平分量</tspan></text>
+<line x1="850" y1="645" x2="850" y2="260" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 10"/>
+<text x="430" y="535" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="430" dy="0">倾角 θ</tspan></text>
+<line x1="850" y1="720" x2="450" y2="720" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M450,720 L472.70,709.07 L472.70,730.93 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="565" y="680" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="565" dy="0">指向圆心</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">理想设计速度下，支持力的水平分量提供向心力</tspan></text></svg>

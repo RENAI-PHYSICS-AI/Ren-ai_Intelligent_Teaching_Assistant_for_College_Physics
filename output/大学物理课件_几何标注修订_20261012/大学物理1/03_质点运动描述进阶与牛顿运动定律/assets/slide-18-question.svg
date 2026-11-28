@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜斜面上的物块</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">m=2.0 kg，μₖ=0.20；g=9.8 m/s²</tspan></text>
+<path d="M 280 860 L 1260 860 L 1260 294.196736 Z" fill="#103454" stroke="#b8c9d9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(855 458.741563) rotate(-30)"><rect x="-90" y="-60" width="180" height="120" rx="9" fill="#103454" stroke="#20c9d8" stroke-width="5"/></g>
+<path d="M425 860 A145 145 0 0 0 404 788" fill="none" stroke="#f4c95d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="825" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="450" dy="0">30°</tspan></text>
+<text x="1000" y="345" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1000" dy="0">物块</tspan></text>
+<line x1="540" y1="580" x2="350" y2="690" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M350,690 L362.15,672.14 L371.54,688.36 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="370" y="550" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="370" dy="0">给定下滑方向</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

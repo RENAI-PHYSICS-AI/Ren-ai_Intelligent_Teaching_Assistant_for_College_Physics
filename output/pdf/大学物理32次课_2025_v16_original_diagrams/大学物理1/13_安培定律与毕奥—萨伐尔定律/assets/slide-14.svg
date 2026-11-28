@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>平行载流导线的数值模型</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">平行载流导线的数值模型</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="480" y1="300" x2="480" y2="840" stroke="#20c9d8" stroke-width="12" stroke-linecap="round"/>
+<line x1="1080" y1="300" x2="1080" y2="840" stroke="#20c9d8" stroke-width="12" stroke-linecap="round"/>
+<line x1="480" y1="730" x2="480" y2="440" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M480,440 L492.50,465.95 L467.50,465.95 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1080" y1="730" x2="1080" y2="440" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M1080,440 L1092.50,465.95 L1067.50,465.95 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="260" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="380" dy="0">I₁ = 5.0 A</tspan></text>
+<text x="970" y="260" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="970" dy="0">I₂ = 3.0 A</tspan></text>
+<line x1="496" y1="620" x2="675" y2="620" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M675,620 L649.05,632.50 L649.05,607.50 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1064" y1="620" x2="885" y2="620" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M885,620 L910.95,607.50 L910.95,632.50 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="550" y="575" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="550" dy="0">F₁</tspan></text>
+<text x="950" y="575" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="950" dy="0">F₂</tspan></text>
+<line x1="480" y1="900" x2="1080" y2="900" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="480" y1="887" x2="480" y2="913" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1080" y1="887" x2="1080" y2="913" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="780" y="878" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="780" dy="0">d = 0.10 m</tspan></text>
+<line x1="1330" y1="370" x2="1330" y2="820" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1343" y1="370" x2="1317" y2="370" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1343" y1="820" x2="1317" y2="820" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="1395" y="573" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1395" dy="0">L = 0.50 m</tspan></text></svg>

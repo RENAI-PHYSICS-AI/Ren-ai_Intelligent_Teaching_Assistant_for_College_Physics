@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>偶极矩从负电荷指向正电荷</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">偶极矩从负电荷指向正电荷</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="400" cy="580" r="64" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="400" y="595" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="400" dy="0">−</tspan></text>
+<text x="400" y="709" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="400" dy="0">−q</tspan></text>
+<circle cx="1200" cy="580" r="64" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="1200" y="595" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1200" dy="0">+</tspan></text>
+<text x="1200" y="709" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1200" dy="0">+q</tspan></text>
+<line x1="480" y1="380" x2="1120" y2="380" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<path d="M1120,380 L1087.57,395.62 L1087.57,364.38 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="300" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">偶极矩 p = qℓ →</tspan></text>
+<line x1="1120" y1="580" x2="480" y2="580" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M480,580 L502.70,569.07 L502.70,590.93 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="675" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">中间区域电场 E ←</tspan></text>
+<line x1="400" y1="820" x2="1200" y2="820" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="400" y1="807" x2="400" y2="833" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1200" y1="807" x2="1200" y2="833" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="798" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">电荷间距 ℓ</tspan></text>
+<text x="800" y="980" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">远场：偶极场按 1/r³ 衰减</tspan></text></svg>

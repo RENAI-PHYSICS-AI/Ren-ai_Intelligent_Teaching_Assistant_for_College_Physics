@@ -1,0 +1,349 @@
+{
+  "schemaVersion": "physics-pptx-fixed-linebreaks.v1",
+  "checkedPages": 4,
+  "matchedNativeBlocks": 30,
+  "changedSlides": 0,
+  "insertedBreaks": 0,
+  "textPreserved": true,
+  "runPropertiesPreserved": true,
+  "paragraphCountPreserved": true,
+  "otherPackagePartsByteIdentical": true,
+  "pages": [
+    {
+      "page": 1,
+      "slidePart": "ppt/slides/slide1.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-text-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-text-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "slidePart": "ppt/slides/slide2.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-bullet-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-text-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "slidePart": "ppt/slides/slide3.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "slidePart": "ppt/slides/slide4.xml",
+      "changed": false,
+      "blocks": [
+        {
+          "index": 0,
+          "name": "native-text-0",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 1,
+          "name": "native-text-1",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 2,
+          "name": "native-bullet-2",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 3,
+          "name": "native-bullet-3",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 4,
+          "name": "native-text-4",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 5,
+          "name": "native-text-5",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 6,
+          "name": "native-text-6",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 7,
+          "name": "native-text-7",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        },
+        {
+          "index": 8,
+          "name": "native-text-8",
+          "sourceLineCount": 1,
+          "lineBreakOffsets": [],
+          "existingBreakCount": 0,
+          "insertedBreaks": 0,
+          "textMatchesSource": true,
+          "runPropertiesPreserved": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\physics_ab_pipeline_smoke\\_candidates\\大学物理A\\01_位置与位移\\candidate-office.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\physics_ab_pipeline_smoke\\_candidates\\大学物理A\\01_位置与位移\\candidate-linebreaks.pptx",
+  "layout": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_ab_20261014\\smoke_build\\source_layout\\大学物理A\\01_位置与位移\\layout.json",
+  "inputSha256": "832688fae8cd11bfd498abf6d7dff41be6e12e04cce402df20ac30fc67bbfdc4",
+  "outputSha256": "832688fae8cd11bfd498abf6d7dff41be6e12e04cce402df20ac30fc67bbfdc4",
+  "layoutSha256": "086c0336cbca9d62b2e42ac308e130bfcbc4f5876fccce8c741b3ea2ddd69479",
+  "sourceUnchanged": true
+}

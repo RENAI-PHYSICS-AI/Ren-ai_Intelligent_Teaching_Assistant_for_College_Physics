@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>即时练习｜坐标变了会怎样</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">同一运动，比较原坐标系与平移后的坐标系</tspan></text>
+<line x1="200" y1="500" x2="1430" y2="500" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1430,500 L1410.54,509.37 L1410.54,490.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1430" y="465" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1430" dy="0">+x</tspan></text>
+<line x1="200" y1="790" x2="1430" y2="790" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1430,790 L1410.54,799.37 L1410.54,780.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1430" y="755" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1430" dy="0">+x</tspan></text>
+<circle cx="400" cy="500" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="421" y="481" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="421" dy="0">O</tspan></text>
+<circle cx="730" cy="790" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="751" y="771" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="751" dy="0">O′</tspan></text>
+<circle cx="950" cy="500" r="11" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="971" y="481" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="971" dy="0">A</tspan></text>
+<circle cx="950" cy="790" r="11" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="971" y="771" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="971" dy="0">A</tspan></text>
+<line x1="950" y1="470" x2="950" y2="825" stroke="#20c9d8" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 10"/>
+<circle cx="1240" cy="500" r="11" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1261" y="481" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1261" dy="0">B</tspan></text>
+<circle cx="1240" cy="790" r="11" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1261" y="771" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1261" dy="0">B</tspan></text>
+<line x1="1240" y1="470" x2="1240" y2="825" stroke="#20c9d8" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 10"/>
+<line x1="400" y1="935" x2="730" y2="935" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="400" y1="923" x2="400" y2="947" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="730" y1="923" x2="730" y2="947" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="565" y="994" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="565" dy="0">原点向右平移5 m</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

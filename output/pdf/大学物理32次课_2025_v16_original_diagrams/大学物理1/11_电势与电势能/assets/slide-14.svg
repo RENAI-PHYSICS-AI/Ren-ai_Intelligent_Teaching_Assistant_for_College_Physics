@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>零电势点的电荷位置</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">零电势点的电荷位置</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="230" cy="590" r="55" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="230" y="605" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="230" dy="0">+</tspan></text>
+<text x="230" y="710" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="230" dy="0">+2.0 μC</tspan></text>
+<circle cx="1370" cy="590" r="45" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1370" y="605" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1370" dy="0">−</tspan></text>
+<text x="1370" y="700" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1370" dy="0">−1.0 μC</tspan></text>
+<circle cx="990" cy="590" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="1013" y="570" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1013" dy="0">P</tspan></text>
+<line x1="230" y1="360" x2="990" y2="360" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="230" y1="347" x2="230" y2="373" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="990" y1="347" x2="990" y2="373" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="610" y="338" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="610" dy="0">0.20 m</tspan></text>
+<line x1="990" y1="820" x2="1370" y2="820" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="990" y1="807" x2="990" y2="833" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1370" y1="807" x2="1370" y2="833" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="1180" y="798" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">0.10 m</tspan></text>
+<line x1="990" y1="475" x2="1180" y2="475" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1180,475 L1157.30,485.93 L1157.30,464.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="990" y1="690" x2="1330" y2="690" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1330,690 L1307.30,700.93 L1307.30,679.07 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1150" y="405" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1150" dy="0">E₁ →</tspan></text>
+<text x="1160" y="955" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1160" dy="0">E₂ →</tspan></text>
+<text x="800" y="1050" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">V按代数相加；E按矢量相加</tspan></text></svg>

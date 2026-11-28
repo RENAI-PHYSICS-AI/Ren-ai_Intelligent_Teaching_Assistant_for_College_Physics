@@ -1,0 +1,17 @@
+{
+  "topic_id": "circle_acceleration",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\circle_acceleration\\encode\\circle_acceleration_r1_00001_.mp4",
+  "video_sha256": "df0e78b6ab77cdb7f0fd91e50a55f981e13d2c2ec48d7684c7b2c6ee63df9c48",
+  "poster_sha256": "8dfc7bfcef7a98cfd408be3fcfcdca342a0e639499e3bfdf7090003f77dad567",
+  "duration_seconds": 8,
+  "course": "大学物理A",
+  "lessonNo": 3,
+  "page": 26,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_mechanics.mjs",
+  "source_asset_sha256": "6401ae925ab084a0c79293171f71302c69d6d62b92dce14e1b4ee7e9ce2b7adc",
+  "prompt_id": "94a2a578-873d-4514-8dc3-b1037d22d130",
+  "boundary": "固定半径、切向匀加速；保持原例题R=20 m和v=2t条件。速度箭头平移到外侧，长度采用独立标度。",
+  "disclosure": "公式驱动模型，非实拍"
+}

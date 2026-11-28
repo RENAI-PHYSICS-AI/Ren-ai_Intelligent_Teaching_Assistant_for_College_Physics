@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜等边三角形顶点</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">底边两端各有+1.0 μC，求顶点P处场强</tspan></text>
+<path d="M500 870 L1100 870 L800 350.3847577293368 Z" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10"/>
+<circle cx="500" cy="870" r="47" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="500" y="887" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="500" dy="0">+</tspan></text>
+<text x="500" y="982" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="500" dy="0">+1.0 μC</tspan></text>
+<circle cx="1100" cy="870" r="47" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="1100" y="887" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1100" dy="0">+</tspan></text>
+<text x="1100" y="982" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1100" dy="0">+1.0 μC</tspan></text>
+<circle cx="800" cy="350.38" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="821" y="331.38" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="821" dy="0">P</tspan></text>
+<text x="800" y="780" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">等边三角形 a=0.30 m</tspan></text></svg>

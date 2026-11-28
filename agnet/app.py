@@ -36,8 +36,11 @@ from exam_artifacts import (
     validate_tex_document,
 )
 from experiment_hub import render_experiment_hub
+from experiment_processing import render_experiment_processing, render_processing_navigation
+from exam_form import render_exam_form
 from llm import ExamGenerationError, plan_visualization, stream_answer, visualization_requested
 from model_queue import FairSingleSlotQueue
+from model_broker_client import RemoteSingleSlotQueue
 from proxy_paths import with_public_prefix
 from rag import KnowledgeBase, context_text
 from storage import (
@@ -45,7 +48,8 @@ from storage import (
     UPLOAD_MAX_COUNT,
     UPLOAD_MAX_ITEM_BYTES,
     UPLOAD_MAX_TOTAL_BYTES,
-    authenticate,
+    authenticate_session,
+    change_password,
     clear_messages,
     create_user,
     delete_answer_turn,
@@ -83,6 +87,7 @@ from text_formatting import normalize_latex_markdown
 from uploaded_documents import prepare_uploaded_documents, raster_image_attachments
 from visualization import apply_requested_media_format, extract_visualizations, render_visualizations
 from voice_input import render_voice_input
+from video_courses import render_video_courses
 from web_search import append_web_sources, search_web, should_search_web, web_context_text
 
 st.set_page_config(page_title="大学物理智能助教", page_icon="⚛️", layout="wide", initial_sidebar_state="expanded")
@@ -251,7 +256,7 @@ _EXAM_ARTIFACT_ORDER = {
     "main.pdf": 1,
     "answer.tex": 2,
     "answer.pdf": 3,
-    "大学物理试卷完整包.zip": 4,
+    "大学物理试卷完整包.zip": -1,
 }
 _EXAM_ARTIFACT_TOTAL_BYTES = 16 * 1024**2
 
@@ -378,7 +383,13 @@ def _bounded_queue_setting(name: str, default: int, minimum: int, maximum: int) 
 
 @st.cache_resource(show_spinner=False)
 def exam_generation_queue():
-    """Match the dedicated DeepSeek service with a fair, bounded waiting room."""
+    """Hold a complete teacher task, including vision and all local repairs."""
+    broker_url = ("" if setting("PHYSICS_TEACHER_MODEL").strip()
+                  else setting("PHYSICS_MODEL_BROKER_URL").strip())
+    if broker_url:
+        return RemoteSingleSlotQueue(
+            broker_url, setting("PHYSICS_MODEL_BROKER_INTERNAL_KEY")
+        )
     return FairSingleSlotQueue(
         max_waiters=_bounded_queue_setting(
             "PHYSICS_MODEL_QUEUE_MAX_WAITERS", 16, 1, 128
@@ -501,6 +512,7 @@ def require_current_session(*, teacher: bool = False) -> dict:
     if (
         not account
         or not account.get("is_active")
+        or account.get("must_change_password")
         or not version_matches
         or (teacher and not is_verified_teacher(account))
     ):
@@ -510,8 +522,13 @@ def require_current_session(*, teacher: bool = False) -> dict:
     return account
 
 
+TEACHER_DISCUSSION_MODE = "teaching_discussion"
+
+
 def active_agent_mode() -> str:
     if st.session_state.get("teacher_portal") == PORTAL_TEACHING_EXAM:
+        if st.session_state.get("teacher_exam_section") == "discussion":
+            return TEACHER_DISCUSSION_MODE
         return PORTAL_TEACHING_EXAM
     return PORTAL_ASSISTANT
 
@@ -520,6 +537,19 @@ def select_teacher_portal(portal: str) -> None:
     st.session_state.teacher_portal = portal
     st.query_params["portal"] = portal_query_value(portal)
     st.session_state.pop("workspace_mode", None)
+    st.session_state.messages = []
+    st.session_state.pop("_quoted_message", None)
+    reset_history_view()
+
+
+def select_teacher_exam_section(section: str) -> None:
+    if st.session_state.get("teacher_portal") != PORTAL_TEACHING_EXAM:
+        raise ValueError("只有教研考试入口可以切换教师栏目。")
+    if section not in {"discussion", "exam"}:
+        raise ValueError("未知的教师栏目。")
+    st.session_state.teacher_exam_section = section
+    st.session_state.pop("workspace_mode", None)
+    st.session_state.pop("_quoted_message", None)
     st.session_state.messages = []
     reset_history_view()
 
@@ -540,7 +570,7 @@ def render_teacher_portal_picker() -> None:
             """
             <div class="auth-card">
               <h2>选择教师工作入口</h2>
-              <p>两个智能体使用同一大学物理知识库；教研考试另有教师专用命题资料层。</p>
+              <p>智能助教提供课程问答、可视化实验、视频课程与物理实验数据处理；教研考试包含教学研讨和考试命题两个栏目。</p>
             </div>
             """,
             unsafe_allow_html=True,
@@ -562,7 +592,7 @@ def render_teacher_portal_picker() -> None:
         with exam_col:
             st.markdown(
                 """<div class="teacher-portal-card"><h3>📝 教研考试</h3>
-                <p>依据知识库命题、组卷、生成参考答案与评分标准。</p></div>""",
+                <p>教学研讨交流，以及命题、组卷、审题、答案与评分标准。</p></div>""",
                 unsafe_allow_html=True,
             )
             if st.button(
@@ -606,10 +636,12 @@ def restore_persistent_login() -> bool:
     return True
 
 
-def user_session_target(action: str, username: str) -> str:
+def user_session_target(action: str, username: str, *, session_version: int = 1) -> str:
     if action == "login":
         internal_path = setting("USER_SESSION_LOGIN_URL", "/session-login")
-        ticket = user_session.issue_login_ticket(session_signing_secret(), username)
+        ticket = user_session.issue_login_ticket(
+            session_signing_secret(), username, session_version=session_version
+        )
     elif action == "logout":
         internal_path = setting("USER_SESSION_LOGOUT_URL", "/session-logout")
         ticket = user_session.issue_logout_ticket(session_signing_secret(), username)
@@ -1018,8 +1050,8 @@ def render_history_images(message: dict) -> None:
         st.caption(f"附件无法显示：{image.get('name', '未命名文件')}")
 
 
-def render_message_artifacts(message: dict) -> None:
-    """Render teacher artifacts, loading historical bytes only when requested."""
+def render_message_artifacts(message: dict, *, auto_load: bool = False) -> None:
+    """Show current downloads immediately; keep older artifact bytes lazy."""
     artifacts = list(message.get("artifacts") or [])
     stable_key = message_ui_key(message)
     cache_key = f"_history_artifacts_{stable_key}"
@@ -1030,6 +1062,19 @@ def render_message_artifacts(message: dict) -> None:
         and st.session_state.user_id is not None
     ):
         cached = st.session_state.get(cache_key)
+        attempt_key = f"_history_artifacts_autoload_{stable_key}"
+        if cached is None and auto_load and not st.session_state.get(attempt_key):
+            st.session_state[attempt_key] = True
+            try:
+                cached = load_message_artifacts(
+                    st.session_state.user_id,
+                    int(message["id"]),
+                    agent_mode=active_agent_mode(),
+                )
+            except Exception:
+                st.warning("教研文件暂时无法读取，请点击“加载教研文件”重试。")
+            else:
+                st.session_state[cache_key] = cached
         if cached is None:
             st.caption("此回答包含已生成的教研文件。")
             if st.button(
@@ -1037,11 +1082,15 @@ def render_message_artifacts(message: dict) -> None:
                 key=f"load_history_artifacts_{stable_key}",
                 help="仅在需要下载时读取 TeX 与 PDF，以保持历史页面流畅",
             ):
-                st.session_state[cache_key] = load_message_artifacts(
-                    st.session_state.user_id,
-                    int(message["id"]),
-                    agent_mode=active_agent_mode(),
-                )
+                try:
+                    st.session_state[cache_key] = load_message_artifacts(
+                        st.session_state.user_id,
+                        int(message["id"]),
+                        agent_mode=active_agent_mode(),
+                    )
+                except Exception:
+                    st.warning("教研文件暂时无法读取，请稍后重试。")
+                    return
                 st.rerun()
             return
         artifacts = list(cached or [])
@@ -1158,11 +1207,18 @@ def prepare_exam_response(
             "mime": bundle.pdf_mime,
             "data": bundle.pdf_bytes,
         } for bundle in bundles)
-        # Structured fallback does not reference external images, so this is
-        # normally None. Keeping the call here makes the delivery behavior
-        # consistent if a future validated renderer gains trusted diagrams.
         try:
-            archive = build_exam_download_archive(bundles)
+            from exam_diagrams import diagram_svg, question_diagram
+            archive = build_exam_download_archive(
+                bundles, minimum_graphics=0,
+                diagram_assets={
+                    f"fig/question_{question.number}.svg": diagram_svg(
+                        question_diagram(question.stem, question.diagram),
+                        compact=question.question_type == "single_choice",
+                    )
+                    for question in blueprint.questions if question.diagram
+                },
+            )
         except ExamArtifactError:
             archive = None
         _append_exam_download_archive(artifacts, archive)
@@ -1170,6 +1226,8 @@ def prepare_exam_response(
             normalize_latex(
                 f"{blueprint.summary}\n\n试卷与参考答案已经通过结构、分值和重复题检查，"
                 "并在服务器端生成 TeX 与 PDF。"
+                + ("完整 ZIP 包含试卷、答案及题图；题图已内嵌为可编辑 TikZ，解压后可直接编译 TeX。"
+                   if archive is not None else "ZIP 打包失败，本次仅提供单独文件。")
             ),
             artifacts,
             "",
@@ -1252,6 +1310,7 @@ def prepare_exam_response(
         archive = build_exam_download_archive(
             bundles,
             asset_root=asset_root if allow_graphics else None,
+            minimum_graphics=0,
         )
     except ExamArtifactError:
         # Individual validated TeX/PDF files remain usable even when an
@@ -1353,6 +1412,8 @@ def delete_history_turn(message_index: int, message: dict) -> None:
     for deleted_message in deleted_messages:
         stable_key = message_ui_key(deleted_message)
         st.session_state.pop(f"_history_images_{stable_key}", None)
+        st.session_state.pop(f"_history_artifacts_{stable_key}", None)
+        st.session_state.pop(f"_history_artifacts_autoload_{stable_key}", None)
         st.session_state.pop(f"_history_viz_open_{stable_key}", None)
     if message.get("role") == "user" and deleted_count == 1:
         st.session_state._history_notice = "已删除未回答的问题。"
@@ -1435,6 +1496,90 @@ def render_history_delete(message: dict, message_index: int) -> None:
         st.rerun()
 
 
+def latest_exam_turn_start(messages: list[dict]) -> int:
+    """Locate the latest answer's turn, including any trailing pending question."""
+    for answer_index in range(len(messages) - 1, -1, -1):
+        answer = messages[answer_index]
+        if answer.get("role") != "assistant":
+            continue
+        parent_id = answer.get("parent_message_id")
+        if parent_id is not None:
+            for question_index in range(answer_index - 1, -1, -1):
+                question = messages[question_index]
+                if question.get("role") == "user" and str(question.get("id")) == str(parent_id):
+                    return question_index
+            # A paged-out parent must not be replaced with an unrelated user turn.
+            return answer_index
+        if answer_index > 0 and messages[answer_index - 1].get("role") == "user":
+            return answer_index - 1
+        return answer_index
+    return max(0, len(messages) - 1)
+
+
+def render_chat_history(
+    agent_mode: str,
+    *,
+    start_index: int = 0,
+    end_index: int | None = None,
+    show_pagination: bool = True,
+    auto_load_artifacts: bool = False,
+) -> None:
+    """Render history without changing message indices or action ownership."""
+    if show_pagination and st.session_state.user_id is not None and st.session_state._history_has_more:
+        st.caption("为提升加载速度，默认显示最近 8 条消息；更早记录可按需加载。")
+        if st.button(
+            "↑ 加载更早记录",
+            key="load_earlier_history",
+            disabled=bool(st.session_state.get("_answer_in_progress")),
+        ):
+            load_earlier_history()
+            st.rerun()
+
+    for message_index, message in enumerate(st.session_state.messages):
+        if message_index < start_index or (end_index is not None and message_index >= end_index):
+            continue
+        with st.chat_message(message["role"]):
+            render_quoted_reference(message)
+            render_history_images(message)
+            st.markdown(normalize_latex(message["content"]))
+            if message["role"] == "assistant" and agent_mode == PORTAL_TEACHING_EXAM:
+                render_message_artifacts(message, auto_load=auto_load_artifacts)
+            render_history_visualizations(message)
+            if message["role"] == "assistant" or not question_has_answer(message_index, message):
+                render_history_delete(message, message_index)
+
+
+def render_workspace_history(agent_mode: str) -> None:
+    """Keep exam controls separate from the length of previous conversations."""
+    if agent_mode != PORTAL_TEACHING_EXAM:
+        render_chat_history(agent_mode)
+        return
+    latest_start = latest_exam_turn_start(st.session_state.messages)
+    if latest_start == 0 and not st.session_state._history_has_more:
+        return
+    with st.expander(
+        "历史对话与文件",
+        expanded=bool(st.session_state.get("_pending_delete_message")),
+        key="exam_history_panel",
+    ):
+        st.caption("这里仅收起更早的回答，可下载文件或引用回答；最新结果在命题表单下方直接显示。")
+        with st.container(height=480, key="exam_history_scroll"):
+            render_chat_history(agent_mode, end_index=latest_start)
+
+
+def render_latest_exam_turn(agent_mode: str) -> None:
+    """Keep the latest result and its downloads visible after generation reruns."""
+    if agent_mode != PORTAL_TEACHING_EXAM or not st.session_state.messages:
+        return
+    st.subheader("最新命题结果")
+    render_chat_history(
+        agent_mode,
+        start_index=latest_exam_turn_start(st.session_state.messages),
+        show_pagination=False,
+        auto_load_artifacts=True,
+    )
+
+
 def mark_answer_in_progress() -> None:
     st.session_state._answer_in_progress = True
 
@@ -1451,6 +1596,60 @@ def login_client_key() -> str:
     except (AttributeError, RuntimeError):
         pass
     return "unknown"
+
+
+def require_password_change(account: dict) -> None:
+    """Stop all authenticated features until a provisioned password is changed."""
+    if not account.get("must_change_password"):
+        return
+    _, password_column, _ = st.columns([1, 1.35, 1])
+    with password_column:
+        st.subheader("首次登录，请修改初始密码")
+        st.info("为保护你的账号，请先设置至少 8 位的新密码，完成后再开始学习。")
+        with st.form("mandatory_password_change", clear_on_submit=True):
+            current_password = st.text_input("当前密码", type="password")
+            new_password = st.text_input("新密码（至少 8 位）", type="password")
+            confirm_password = st.text_input("再次输入新密码", type="password")
+            submitted = st.form_submit_button("修改密码", use_container_width=True)
+        if submitted:
+            if new_password != confirm_password:
+                st.error("两次输入的新密码不一致。")
+            else:
+                try:
+                    changed, message = change_password(
+                        int(account["id"]), current_password, new_password,
+                        login_client_key(),
+                    )
+                except LoginRateLimited as exc:
+                    changed, message = False, str(exc)
+                if not changed:
+                    st.error(message)
+                else:
+                    target = user_session_target("logout", str(account["username"]))
+                    st.session_state.user_id = None
+                    st.session_state.username = "匿名用户"
+                    st.session_state.user_role = "anonymous"
+                    st.session_state.session_version = None
+                    st.session_state.access_granted = False
+                    st.session_state.messages = []
+                    st.session_state.pop("workspace_mode", None)
+                    st.session_state.pop("teacher_portal", None)
+                    reset_history_view()
+                    redirect_browser(target, message, "使用新密码登录")
+        if st.button("退出登录", key="password_change_logout", use_container_width=True):
+            target = user_session_target("logout", str(account["username"]))
+            st.session_state.access_granted = False
+            st.session_state.user_id = None
+            st.session_state.username = "匿名用户"
+            st.session_state.user_role = "anonymous"
+            st.session_state.session_version = None
+            st.session_state.messages = []
+            st.session_state.pop("workspace_mode", None)
+            st.session_state.pop("teacher_portal", None)
+            reset_history_view()
+            redirect_browser(target, "正在退出登录……", "返回登录")
+    st.stop()
+
 
 restore_persistent_login()
 
@@ -1481,7 +1680,7 @@ if not st.session_state.access_granted:
             if landing_login_submit:
                 landing_rate_limited = False
                 try:
-                    user_id, canonical_username = authenticate(
+                    user_id, canonical_username, login_version = authenticate_session(
                         landing_username,
                         landing_password,
                         login_client_key(),
@@ -1496,9 +1695,12 @@ if not st.session_state.access_granted:
                 else:
                     st.session_state.user_id = user_id
                     st.session_state.username = canonical_username
+                    st.session_state.session_version = login_version
                     st.session_state.access_granted = True
                     redirect_browser(
-                        user_session_target("login", canonical_username),
+                        user_session_target(
+                            "login", canonical_username, session_version=login_version
+                        ),
                         "登录成功，正在建立安全会话……",
                         "完成登录",
                     )
@@ -1532,6 +1734,7 @@ if not st.session_state.access_granted:
                         load_initial_history(user_id)
                         st.session_state.user_id = user_id
                         st.session_state.username = landing_register_username.strip()
+                        st.session_state.session_version = 1
                         st.session_state.access_granted = True
                         redirect_browser(
                             user_session_target(
@@ -1552,6 +1755,7 @@ if not st.session_state.access_granted:
 account_state = refresh_account_state()
 if not st.session_state.access_granted:
     st.rerun()
+require_password_change(account_state)
 redirect_admin_after_login()
 if is_verified_teacher(account_state):
     resolved_portal = resolve_teacher_portal(
@@ -1609,46 +1813,66 @@ except (TypeError, ValueError):
     history_message_limit = 4
 history_message_limit = max(2, min(history_message_limit, 200))
 with st.sidebar:
-    if agent_mode == PORTAL_TEACHING_EXAM:
+    if is_verified_teacher(account_state):
+        in_teacher_workspace = st.session_state.get("teacher_portal") == PORTAL_TEACHING_EXAM
         st.markdown(
-            '<div class="teacher-agent-badge">📝 当前入口：教研考试</div>',
+            '<div class="teacher-agent-badge">当前入口：'
+            + ("📝 教研考试" if in_teacher_workspace else "💬 智能助教")
+            + '</div>',
             unsafe_allow_html=True,
         )
         if st.button(
             "⇄ 切换教师工作入口",
             key="switch_teacher_portal_top",
             use_container_width=True,
+            disabled=bool(st.session_state.get("_answer_in_progress")),
         ):
             leave_teacher_portal()
             st.rerun()
-    st.markdown(
-        """
-        <div class="sidebar-mode-title">
-          <span class="sidebar-mode-icon">🎛️</span>
-          <span class="sidebar-mode-label">模式</span>
-          <span class="sidebar-mode-help" title="在课程问答与交互式物理实验之间切换">?</span>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-    workspace_options = (
-        ["教研考试"]
-        if agent_mode == PORTAL_TEACHING_EXAM
-        else ["智能助教", "可视化实验"]
-    )
+        if in_teacher_workspace:
+            st.subheader("教研考试栏目")
+            for section, label in (("discussion", "💬 教学研讨"), ("exam", "📝 考试命题")):
+                selected = st.session_state.get("teacher_exam_section", "exam") == section
+                if st.button(
+                    label,
+                    key=f"teacher_section_{section}",
+                    type="primary" if selected else "secondary",
+                    use_container_width=True,
+                    disabled=bool(st.session_state.get("_answer_in_progress")),
+                ) and not selected:
+                    select_teacher_exam_section(section)
+                    st.rerun()
     previous_workspace_mode = st.session_state.get("_previous_workspace_mode")
-    workspace_mode = st.radio(
-        "学习模式",
-        workspace_options,
-        format_func=lambda value: (
-            "💬  智能助教"
-            if value == "智能助教"
-            else ("📝  教研考试" if value == "教研考试" else "📊  可视化实验")
-        ),
-        key="workspace_mode",
-        label_visibility="collapsed",
-        width="stretch",
-    ) or workspace_options[0]
+    if agent_mode in {PORTAL_TEACHING_EXAM, TEACHER_DISCUSSION_MODE}:
+        # The teacher section buttons already select this workspace. Do not
+        # repeat a single-option radio or reuse a previous experiment mode.
+        workspace_mode = "教研考试"
+        st.session_state.workspace_mode = workspace_mode
+    else:
+        st.markdown(
+            """
+            <div class="sidebar-mode-title">
+              <span class="sidebar-mode-icon">🎛️</span>
+              <span class="sidebar-mode-label">模式</span>
+              <span class="sidebar-mode-help" title="切换课程问答、交互式物理实验、视频课程与物理实验数据处理">?</span>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+        workspace_options = ["智能助教", "可视化实验", "视频课程", "物理实验数据处理"]
+        workspace_mode = st.radio(
+            "学习模式",
+            workspace_options,
+            format_func=lambda value: {
+                "智能助教": "💬  智能助教",
+                "可视化实验": "📊  可视化实验",
+                "视频课程": "🎬  视频课程",
+                "物理实验数据处理": "🧮  物理实验数据处理",
+            }[value],
+            key="workspace_mode",
+            label_visibility="collapsed",
+            width="stretch",
+        ) or workspace_options[0]
     if (
         workspace_mode == "可视化实验"
         and previous_workspace_mode != "可视化实验"
@@ -1659,13 +1883,21 @@ with st.sidebar:
     st.divider()
 
     if workspace_mode in {"智能助教", "教研考试"}:
-        if workspace_mode == "教研考试":
-            st.subheader("⚡ 快速教研任务")
+        if workspace_mode == "教研考试" and agent_mode == PORTAL_TEACHING_EXAM:
+            st.subheader("⚡ 考试命题任务")
             st.markdown(
                 '<div class="sidebar-quick-note">可直接生成试题、组卷、答案或评分标准</div>',
                 unsafe_allow_html=True,
             )
             visible_quick_questions = EXAM_QUICK_TASKS
+        elif agent_mode == TEACHER_DISCUSSION_MODE:
+            st.subheader("⚡ 教学研讨任务")
+            visible_quick_questions = (
+                "请结合教材，为本章设计一份课堂教学方案，包含教学目标、重点难点与课堂活动。",
+                "请分析学生学习牛顿定律时的常见误区，并设计引导式提问。",
+                "请讨论如何将可视化物理实验融入课堂教学，并给出实施建议。",
+                "请为不同基础的学生设计分层教学与课后辅导方案。",
+            )
         else:
             st.subheader("⚡ 快速提问")
             st.markdown('<div class="sidebar-quick-note">点击问题即可直接开始，也可随时换一组</div>', unsafe_allow_html=True)
@@ -1677,7 +1909,15 @@ with st.sidebar:
             if st.button(quick, key=f"sidebar_quick_{index}", use_container_width=True):
                 st.session_state._answer_in_progress = True
                 quick_question = quick
-    else:
+    elif workspace_mode == "视频课程":
+        st.subheader("🎬 视频课程")
+        st.caption("在主页面切换课程，在下方选择课次播放。")
+        video_lesson_container = st.container()
+    elif workspace_mode == "物理实验数据处理":
+        st.subheader("🧮 数据处理实验")
+        render_processing_navigation()
+        st.caption("选择实验并填写测量数据，查看计算过程并导出处理记录。")
+    elif workspace_mode == "可视化实验":
         st.subheader("🧪 实验导航")
         st.markdown(
             '<div class="sidebar-quick-note">选择一个实验，在主区域调节参数并观察结果</div>',
@@ -1798,7 +2038,7 @@ with st.sidebar:
                 if login_submit:
                     sidebar_rate_limited = False
                     try:
-                        user_id, canonical_username = authenticate(
+                        user_id, canonical_username, login_version = authenticate_session(
                             login_username,
                             login_password,
                             login_client_key(),
@@ -1813,9 +2053,11 @@ with st.sidebar:
                     else:
                         st.session_state.user_id = user_id
                         st.session_state.username = canonical_username
-                        load_initial_history(user_id)
+                        st.session_state.session_version = login_version
                         redirect_browser(
-                            user_session_target("login", canonical_username),
+                            user_session_target(
+                                "login", canonical_username, session_version=login_version
+                            ),
                             "登录成功，正在建立安全会话……",
                             "完成登录",
                         )
@@ -1840,6 +2082,7 @@ with st.sidebar:
                             load_initial_history(user_id)
                             st.session_state.user_id = user_id
                             st.session_state.username = register_username.strip()
+                            st.session_state.session_version = 1
                             redirect_browser(
                                 user_session_target(
                                     "login", register_username.strip()
@@ -2004,6 +2247,14 @@ if workspace_mode == "可视化实验":
     render_experiment_hub()
     st.stop()
 
+if workspace_mode == "物理实验数据处理":
+    render_experiment_processing()
+    st.stop()
+
+if workspace_mode == "视频课程":
+    render_video_courses(lesson_container=video_lesson_container)
+    st.stop()
+
 if not KB_FILE.exists():
     with st.spinner("首次运行：正在生成本地知识库……"):
         build()
@@ -2014,31 +2265,24 @@ if agent_mode == PORTAL_TEACHING_EXAM and TEACHER_EXAM_KB_FILE.is_file():
         TEACHER_EXAM_KB_FILE.stat().st_mtime
     )
 
-if st.session_state.user_id is not None and st.session_state._history_has_more:
-    st.caption("为提升加载速度，默认显示最近 8 条消息；更早记录可按需加载。")
-    if st.button(
-        "↑ 加载更早记录",
-        key="load_earlier_history",
-        disabled=bool(st.session_state.get("_answer_in_progress")),
-    ):
-        load_earlier_history()
-        st.rerun()
+# Reserve the visual order, but mount the form before history actions can
+# st.rerun(). Otherwise Streamlit cleans up form values and uploaded files
+# when a teacher quotes, loads or deletes a previous answer.
+history_container = st.container()
+quote_container = st.container()
+exam_form_submission = (
+    render_exam_form(disabled=bool(st.session_state.get("_answer_in_progress")))
+    if agent_mode == PORTAL_TEACHING_EXAM
+    else None
+)
 
-for message_index, message in enumerate(st.session_state.messages):
-    with st.chat_message(message["role"]):
-        render_quoted_reference(message)
-        render_history_images(message)
-        st.markdown(normalize_latex(message["content"]))
-        if message["role"] == "assistant" and agent_mode == PORTAL_TEACHING_EXAM:
-            render_message_artifacts(message)
-        render_history_visualizations(message)
-        if message["role"] == "assistant" or not question_has_answer(message_index, message):
-            render_history_delete(message, message_index)
+with history_container:
+    render_workspace_history(agent_mode)
 
 if not st.session_state.messages and agent_mode == PORTAL_TEACHING_EXAM:
     st.markdown("""
     <div class="welcome">
-      <div class="welcome-line"><span class="bot-icon">📝</span><span>你好！我是面向教师的<b>大学物理教研考试智能体</b>。</span></div>
+      <div class="welcome-line"><span class="bot-icon">📝</span><span>欢迎进入<b>考试命题</b>栏目，可进行命题、组卷、审题和答案编写。</span></div>
       <ul>
         <li><b>依据知识库命题：</b>复用现有教材、课程资料和实验知识库</li>
         <li><b>教研与组卷：</b>可按章节、题型、难度、题量、时长和总分组织试卷</li>
@@ -2047,6 +2291,9 @@ if not st.session_state.messages and agent_mode == PORTAL_TEACHING_EXAM:
       <div class="tip">💡 后续加入教师专用题库、历年试卷或命题规范后，会在基础知识库之上自动参与教师端检索。</div>
     </div>
     """, unsafe_allow_html=True)
+elif not st.session_state.messages and agent_mode == TEACHER_DISCUSSION_MODE:
+    st.markdown("### 💬 教学研讨")
+    st.markdown("可讨论教学设计、知识讲解、教学方法与实验教学，支持图片识题和历史回答引用。需要组卷、审题或生成试卷答案时，请点击左侧 **考试命题**。")
 elif not st.session_state.messages:
     st.markdown("""
     <div class="welcome">
@@ -2062,22 +2309,25 @@ elif not st.session_state.messages:
     </div>
     """, unsafe_allow_html=True)
 
-selected_quote = st.session_state.get("_quoted_message")
-if isinstance(selected_quote, dict):
-    quote_col, cancel_quote_col = st.columns([8, 1.15])
-    with quote_col:
-        st.caption(
-            "↪ 下一条消息将引用此回答："
-            + reference_preview(selected_quote.get("preview") or selected_quote.get("content"))
-        )
-    if cancel_quote_col.button(
-        "取消引用",
-        key="cancel_history_reference",
-        use_container_width=True,
-        disabled=bool(st.session_state.get("_answer_in_progress")),
-    ):
-        st.session_state.pop("_quoted_message", None)
-        st.rerun()
+with quote_container:
+    selected_quote = st.session_state.get("_quoted_message")
+    if isinstance(selected_quote, dict):
+        quote_col, cancel_quote_col = st.columns([8, 1.15])
+        with quote_col:
+            st.caption(
+                "↪ 下一条消息将引用此回答："
+                + reference_preview(selected_quote.get("preview") or selected_quote.get("content"))
+            )
+        if cancel_quote_col.button(
+            "取消引用",
+            key="cancel_history_reference",
+            use_container_width=True,
+            disabled=bool(st.session_state.get("_answer_in_progress")),
+        ):
+            st.session_state.pop("_quoted_message", None)
+            st.rerun()
+
+render_latest_exam_turn(agent_mode)
 
 voice_commit = render_voice_input(
     disabled=bool(st.session_state.get("_answer_in_progress")),
@@ -2093,9 +2343,10 @@ if voice_commit:
         st.rerun()
 typed_input = st.chat_input(
     (
-        "输入命题或教研任务，也可上传试题、试卷图片或 PDF……"
+        "输入命题、审题或答案编写任务，也可上传试卷图片或 PDF……"
         if agent_mode == PORTAL_TEACHING_EXAM
-        else "输入问题，或将题目图片直接粘贴到这里……"
+        else ("输入教学研讨问题，也可上传图片或 PDF……" if agent_mode == TEACHER_DISCUSSION_MODE
+              else "输入问题，或将题目图片直接粘贴到这里……")
     ),
     key="physics_chat_input",
     accept_file="multiple",
@@ -2106,9 +2357,15 @@ typed_input = st.chat_input(
 )
 uploaded_images = []
 typed_question = ""
-if typed_input:
+uploaded_files = []
+if exam_form_submission is not None and not quick_question:
+    typed_question = exam_form_submission.question
+    uploaded_files = list(exam_form_submission.files)
+    mark_answer_in_progress()
+elif typed_input:
     typed_question = typed_input.text.strip()
     uploaded_files = list(typed_input.files)
+if uploaded_files:
     upload_error = ""
     if len(uploaded_files) > UPLOAD_MAX_COUNT:
         upload_error = f"一次最多上传 {UPLOAD_MAX_COUNT} 个附件。"
@@ -2149,21 +2406,29 @@ if question:
     request_error = None
     request_traceback = ""
     message_images = [] if quick_question else uploaded_images
-    teacher_exam_request_kind = (
-        classify_teacher_exam_request(
-            question,
-            st.session_state.messages,
-            has_attachments=bool(message_images),
+    if exam_form_submission is not None and not quick_question:
+        teacher_exam_request_kind = exam_form_submission.request_kind
+    else:
+        teacher_exam_request_kind = (
+            classify_teacher_exam_request(
+                question,
+                st.session_state.messages,
+                has_attachments=bool(message_images),
+            )
+            if agent_mode == PORTAL_TEACHING_EXAM
+            else ""
         )
-        if agent_mode == PORTAL_TEACHING_EXAM
-        else ""
-    )
     is_full_exam_generation = (
         teacher_exam_request_kind == EXAM_REQUEST_FULL_GENERATION
     )
-    uses_dedicated_exam_model = agent_mode == PORTAL_TEACHING_EXAM
+    teacher_model_identity = is_verified_teacher(account_state)
+    uses_dedicated_exam_model = (
+        agent_mode == PORTAL_TEACHING_EXAM
+        or (teacher_model_identity and bool(setting("PHYSICS_TEACHER_MODEL").strip()))
+    )
     artifact_file_requested = (
         agent_mode == PORTAL_TEACHING_EXAM
+        and (exam_form_submission is None or bool(quick_question))
         and teacher_exam_request_kind == EXAM_REQUEST_SOURCE_MATERIAL
         and source_material_artifact_requested(question)
     )
@@ -2181,11 +2446,15 @@ if question:
         quoted_reference = latest_assistant_reference(include_artifacts=True)
     st.session_state.pop("_quoted_message", None)
     source_answer_artifacts_requested = (
-        agent_mode == PORTAL_TEACHING_EXAM
-        and teacher_exam_request_kind == EXAM_REQUEST_SOURCE_MATERIAL
-        and (
-            source_material_answer_requested(question)
-            or artifact_revision_requested
+        exam_form_submission.task == "生成参考答案与评分标准"
+        if exam_form_submission is not None and not quick_question
+        else (
+            agent_mode == PORTAL_TEACHING_EXAM
+            and teacher_exam_request_kind == EXAM_REQUEST_SOURCE_MATERIAL
+            and (
+                source_material_answer_requested(question)
+                or artifact_revision_requested
+            )
         )
     )
     user_message = {
@@ -2402,8 +2671,9 @@ if question:
     search_started = time.monotonic()
     if agent_mode == PORTAL_TEACHING_EXAM:
         require_current_session(teacher=True)
-        scoped_exam_task = exam_retrieval_task(
-            question, st.session_state.messages[:-1]
+        scoped_exam_task = (
+            question if exam_form_submission is not None and not quick_question
+            else exam_retrieval_task(question, st.session_state.messages[:-1])
         )
         retrieval_query = exam_retrieval_query(scoped_exam_task, chapter=chapter)
         private_results = (
@@ -2667,9 +2937,21 @@ if question:
                 )
             if fill_question_numbers:
                 repair_fields.append(
-                    f"第 {'、'.join(fill_question_numbers)} 题的填空标记"
+                    f"第 {'、'.join(fill_question_numbers)} 题的填空标记或重复单位"
                 )
             repair_field_label = "；".join(repair_fields) or f"{question_label}的结构字段"
+            diagram_numbers = normalize_question_numbers(payload.get("diagram_question_numbers", ()))
+            if diagram_numbers:
+                repair_fields.append(f"第 {'、'.join(diagram_numbers)} 题的题图")
+                repair_field_label = "；".join(repair_fields)
+            answer_numbers = normalize_question_numbers(payload.get("fill_answer_question_numbers", ()))
+            if answer_numbers:
+                repair_fields.append(f"第 {'、'.join(answer_numbers)} 题的填空答案格式")
+                repair_field_label = "；".join(repair_fields)
+            type_numbers = normalize_question_numbers(payload.get("question_type_question_numbers", ()))
+            if type_numbers:
+                repair_fields.append(f"第 {'、'.join(type_numbers)} 题的题型及对应题目内容")
+                repair_field_label = "；".join(repair_fields)
 
             if event == "targeted_exam_repair_started":
                 exam_progress_status.update(
@@ -2679,8 +2961,12 @@ if question:
                 )
                 exam_progress_status.write(
                     f"🔧 正在局部修复：{repair_field_label}。"
-                    "仅修复以上列出的结构字段（重复选项 / 填空标记）；"
-                    "其他题目、答案和评分标准均不重新生成，修复后将重新校验完整试卷。"
+                    + (
+                        "仅将题型错位的指定题目重写为所需题型，同时修复列出的格式问题；"
+                        if type_numbers else
+                        "仅修复以上列出的字段（重复选项 / 填空标记 / 题图 / 填空答案格式）；"
+                    )
+                    + "其他题目、答案和评分标准均不重新生成，修复后将重新校验完整试卷。"
                 )
             elif event == "targeted_exam_repair_completed":
                 exam_progress_status.write(
@@ -2795,7 +3081,7 @@ if question:
                             )
                             if not queue_notice_written:
                                 exam_progress_status.write(
-                                    "专用 DeepSeek 当前一次处理一份试卷；"
+                                    "教师模型当前一次处理一项任务；"
                                     "前一份完成后本任务会自动开始，无需重复提交。"
                                 )
                                 queue_notice_written = True
@@ -2853,10 +3139,11 @@ if question:
                         else None
                     ),
                     generate_exam_artifacts=is_full_exam_generation,
+                    teacher_identity=teacher_model_identity,
                 ):
                     now = time.monotonic()
                     if (
-                        agent_mode == PORTAL_TEACHING_EXAM
+                        agent_mode in {PORTAL_TEACHING_EXAM, TEACHER_DISCUSSION_MODE}
                         and now - last_authorization_check >= 2.0
                     ):
                         require_current_session(teacher=True)
@@ -3021,7 +3308,7 @@ if question:
                 st.error(str(exc))
             else:
                 st.error(f"模型服务调用失败：{exc}")
-    if agent_mode == PORTAL_TEACHING_EXAM:
+    if agent_mode in {PORTAL_TEACHING_EXAM, TEACHER_DISCUSSION_MODE}:
         try:
             require_current_session(teacher=True)
         except AccountAuthorizationChanged as exc:
@@ -3047,7 +3334,10 @@ if question:
         response,
         detected_chapter,
         "openai-compatible",
-        setting("PHYSICS_MODEL", "未配置"),
+        (setting("PHYSICS_TEACHER_MODEL")
+         if uses_dedicated_exam_model and setting("PHYSICS_TEACHER_MODEL").strip()
+         else setting("PHYSICS_EXAM_MODEL", setting("PHYSICS_MODEL", "未配置"))
+         if agent_mode == PORTAL_TEACHING_EXAM else setting("PHYSICS_MODEL", "未配置")),
         approximate_input_tokens,
         approximate_output_tokens,
         int((time.monotonic() - request_started) * 1000),

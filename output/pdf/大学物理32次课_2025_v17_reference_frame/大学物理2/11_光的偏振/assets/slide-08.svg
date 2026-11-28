@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>电场向检偏轴投影</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">电场向检偏轴投影</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="650" y1="720" x2="650" y2="290" stroke="#20c9d8" stroke-width="8" stroke-linecap="round"/>
+<path d="M650,290 L662.50,315.95 L637.50,315.95 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="494.12" y1="810" x2="1117.65" y2="450" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M1117.65,450 L1106.39,466.52 L1097.71,451.49 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="650" y1="720" x2="836.20" y2="612.50" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M836.20,612.50 L819.97,636.30 L807.48,614.65 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="650" y1="290" x2="836.20" y2="612.50" stroke="#ff8e83" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 8"/>
+<text x="590" y="260" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="start"><tspan x="590" dy="0">E</tspan></text>
+<text x="1040" y="460" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1040" dy="0">检偏轴</tspan></text>
+<text x="1060" y="735" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1060" dy="0">E∥ = E cosα</tspan></text>
+<text x="800" y="950" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">光强正比于振幅平方：I=Ip cos²α</tspan></text></svg>

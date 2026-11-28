@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>即时练习｜电梯读数</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">即时练习｜电梯读数</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="360" y="240" width="620" height="650" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="5"/>
+<rect x="470" y="825" width="400" height="55" rx="10" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="670" cy="502" r="47.60" fill="none" stroke="#f7fbff" stroke-width="6"/>
+<line x1="670" y1="556.40" x2="670" y2="694.10" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="670" y1="694.10" x2="602" y2="825" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="670" y1="694.10" x2="738" y2="825" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="670" y1="600.60" x2="576.50" y2="660.10" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="670" y1="600.60" x2="763.50" y2="660.10" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="670" y1="630" x2="670" y2="340" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M670,340 L680.93,362.70 L659.07,362.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1020" y="425" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1020" dy="0">N = 708 N</tspan></text>
+<line x1="670" y1="640" x2="670" y2="850" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M670,850 L659.07,827.30 L680.93,827.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1080" y="790" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1080" dy="0">mg = 588 N</tspan></text>
+<line x1="1230" y1="700" x2="1230" y2="350" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1230,350 L1240.93,372.70 L1219.07,372.70 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1230" y="275" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1230" dy="0">a = 2.0 m/s²</tspan></text>
+<text x="670" y="965" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="670" dy="0">体重秤读数是支持力 N</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">向上加速时 N &gt; mg；向上减速时 a 向下</tspan></text></svg>

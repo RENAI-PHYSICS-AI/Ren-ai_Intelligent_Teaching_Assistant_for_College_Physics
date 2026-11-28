@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">与轨迹投影切向一致的速度分解</title>
+  <desc id="desc">以沿磁场的匀速运动和绕磁场的圆周运动合成螺旋线。黄色轨迹是侧向投影；起点速度箭头与投影曲线切向一致。平行分量向右，垂直分量向上。一周期沿磁场前进h等于平行速度乘周期。</desc>
+  <rect width="1600" height="1100" fill="#0a1f38"/>
+  <g fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42">
+    <text x="800" y="135" text-anchor="middle">螺旋线的侧向投影；瞬时速度沿轨迹切向</text>
+    <text x="355" y="335" fill="#ff8e83">v</text>
+    <text x="405" y="590" text-anchor="middle" fill="#f4c95d">平行分量</text>
+    <text x="500" y="420" fill="#20c9d8">垂直分量</text>
+    <text x="1410" y="770" text-anchor="end" fill="#20c9d8">B</text>
+    <text x="526.6667" y="915" text-anchor="middle" fill="#b8c9d9">h = 平行速度 × T</text>
+    <text x="1000" y="950" text-anchor="middle" font-size="36" fill="#b8c9d9">每转一周，沿 B 方向前进一个螺距</text>
+    <text x="800" y="1040" text-anchor="middle" font-size="36" fill="#b8c9d9">分量箭头按同一瞬时速度作矢量合成；轨迹为二维投影</text>
+  </g>
+  <path id="helix-projection" d="M360 530 C387.7778 467.1681 415.5556 410 443.3333 410 C471.1111 410 498.8889 467.1681 526.6667 530 C554.4444 592.8319 582.2222 650 610 650 C637.7778 650 665.5556 592.8319 693.3333 530 C721.1111 467.1681 748.8889 410 776.6667 410 C804.4444 410 832.2222 467.1681 860 530 C887.7778 592.8319 915.5556 650 943.3333 650 C971.1111 650 998.8889 592.8319 1026.6667 530 C1054.4444 467.1681 1082.2222 410 1110 410 C1137.7778 410 1165.5556 467.1681 1193.3333 530 C1221.1111 592.8319 1248.8889 650 1276.6667 650 C1304.4444 650 1332.2222 592.8319 1360 530" fill="none" stroke="#f4c95d" stroke-width="7" stroke-linecap="round" data-expression="cubic-Hermite approximation of y=530-120*sin(2*pi*(x-360)/(1000/3)); exact starting tangent slope=-2.2619467"/>
+  <path d="M360 530 H460 M460 530 V303.8053" fill="none" stroke="#20c9d8" stroke-width="6"/>
+  <path d="M360 530 H445" fill="none" stroke="#f4c95d" stroke-width="7"/>
+  <path d="M460 530 L435 518 L435 542 Z" fill="#f4c95d"/>
+  <path d="M460 303.8053 L448 331.8053 L472 331.8053 Z" fill="#20c9d8"/>
+  <path d="M360 530 L460 303.8053" fill="none" stroke="#ff8e83" stroke-width="8"/>
+  <path d="M460 303.8053 L461.32 344.06 L430.23 330.32 Z" fill="#ff8e83"/>
+  <circle cx="360" cy="530" r="11" fill="#ff8e83"/>
+  <path d="M280 720 H1400" fill="none" stroke="#20c9d8" stroke-width="7"/>
+  <path d="M1425 720 L1387 703 L1387 737 Z" fill="#20c9d8"/>
+  <path d="M360 870 H693.3333 M360 853 V887 M693.3333 853 V887" fill="none" stroke="#b8c9d9" stroke-width="4"/>
+</svg>

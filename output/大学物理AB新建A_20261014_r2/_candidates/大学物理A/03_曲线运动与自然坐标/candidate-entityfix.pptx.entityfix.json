@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\03_曲线运动与自然坐标\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\03_曲线运动与自然坐标\\candidate-entityfix.pptx",
+  "inputSha256": "7be475d3d99efe0ff474c079204ef6ff13ac14f17ddc252271fea25c7db36edd",
+  "outputSha256": "7be475d3d99efe0ff474c079204ef6ff13ac14f17ddc252271fea25c7db36edd",
+  "sourceUnchanged": true
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>电势曲线的负斜率给电场</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">电势曲线的负斜率给电场</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="220" y1="870" x2="1440" y2="870" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M1440,870 L1421.98,878.68 L1421.98,861.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="220" y1="870" x2="220" y2="260" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M220,260 L228.68,278.02 L211.32,278.02 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1430" y="932" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="1430" dy="0">x</tspan></text>
+<text x="195" y="280" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="195" dy="0">V</tspan></text>
+<text x="198" y="922" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="198" dy="0">0</tspan></text>
+<polyline points="290,360 302.75,381.23 315.50,401.93 328.25,422.08 341,441.70 353.75,460.78 366.50,479.33 379.25,497.33 392,514.80 404.75,531.73 417.50,548.13 430.25,563.98 443,579.30 455.75,594.08 468.50,608.33 481.25,622.03 494,635.20 506.75,647.83 519.50,659.93 532.25,671.48 545,682.50 557.75,692.98 570.50,702.93 583.25,712.33 596,721.20 608.75,729.53 621.50,737.33 634.25,744.58 647,751.30 659.75,757.48 672.50,763.13 685.25,768.23 698,772.80 710.75,776.83 723.50,780.33 736.25,783.28 749,785.70 761.75,787.58 774.50,788.93 787.25,789.73 800,790 812.75,789.73 825.50,788.92 838.25,787.58 851,785.70 863.75,783.28 876.50,780.32 889.25,776.83 902,772.80 914.75,768.23 927.50,763.12 940.25,757.48 953,751.30 965.75,744.58 978.50,737.32 991.25,729.53 1004,721.20 1016.75,712.33 1029.50,702.92 1042.25,692.98 1055,682.50 1067.75,671.48 1080.50,659.92 1093.25,647.83 1106,635.20 1118.75,622.03 1131.50,608.32 1144.25,594.08 1157,579.30 1169.75,563.98 1182.50,548.12 1195.25,531.73 1208,514.80 1220.75,497.33 1233.50,479.32 1246.25,460.78 1259,441.70 1271.75,422.08 1284.50,401.92 1297.25,381.23" fill="none" stroke="#f4c95d" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="800" cy="790" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="823" y="770" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="823" dy="0">dV/dx = 0</tspan></text>
+<line x1="1080" y1="680" x2="1300" y2="397" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<line x1="1290" y1="715" x2="1040" y2="715" stroke="#20c9d8" stroke-width="8" stroke-linecap="round"/>
+<path d="M1040,715 L1065.95,702.50 L1065.95,727.50 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1160" y="1000" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1160" dy="0">E ←（正斜率）</tspan></text>
+<line x1="360" y1="710" x2="590" y2="710" stroke="#20c9d8" stroke-width="8" stroke-linecap="round"/>
+<path d="M590,710 L564.05,722.50 L564.05,697.50 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="430" y="1000" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">E →（负斜率）</tspan></text></svg>

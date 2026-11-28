@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>中点分场：同向相加</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">中点分场：同向相加</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="250" cy="580" r="44" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="250" y="595" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="250" dy="0">+</tspan></text>
+<text x="250" y="689" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="250" dy="0">+2.0 μC</tspan></text>
+<circle cx="1400" cy="580" r="44" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1400" y="595" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1400" dy="0">−</tspan></text>
+<text x="1400" y="689" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1400" dy="0">−2.0 μC</tspan></text>
+<circle cx="610" cy="580" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="633" y="560" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="633" dy="0">O</tspan></text>
+<line x1="610" y1="450" x2="920" y2="450" stroke="#20c9d8" stroke-width="8" stroke-linecap="round"/>
+<path d="M920,450 L894.05,462.50 L894.05,437.50 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="785" y="380" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="785" dy="0">E₁ = 1.8×10⁶</tspan></text>
+<line x1="610" y1="700" x2="920" y2="700" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M920,700 L894.05,712.50 L894.05,687.50 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="785" y="790" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="785" dy="0">E₂ = 1.8×10⁶</tspan></text>
+<line x1="610" y1="580" x2="1230" y2="580" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<path d="M1230,580 L1197.57,595.62 L1197.57,564.38 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="950" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">E = 3.6 × 10⁶ N/C，方向 +x</tspan></text></svg>

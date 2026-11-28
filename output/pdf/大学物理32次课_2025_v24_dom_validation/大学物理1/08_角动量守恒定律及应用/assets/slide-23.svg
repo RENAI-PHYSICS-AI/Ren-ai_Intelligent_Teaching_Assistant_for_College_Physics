@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>三分钟知识图谱</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">三分钟知识图谱</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="60" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="295" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">条件：外力矩为零</tspan></text>
+<rect x="565" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="800" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">关系：Iω 不变</tspan></text>
+<rect x="1070" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1305" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1305" dy="0">能量：可由内部改变</tspan></text>
+<circle cx="295" cy="620" r="145" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="295" y1="620" x2="440" y2="620" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="620" x2="367.50" y2="745.57" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="620" x2="222.50" y2="745.57" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="620" x2="150" y2="620" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="620" x2="222.50" y2="494.43" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="620" x2="367.50" y2="494.43" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="295" cy="620" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<line x1="440" y1="620" x2="315" y2="620" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M315,620 L337.70,609.07 L337.70,630.93 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="560" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="340" dy="0">径向力</tspan></text>
+<text x="295" y="860" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">轴向力矩为零</tspan></text>
+<line x1="800" y1="410" x2="800" y2="805" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 10"/>
+<line x1="640" y1="610" x2="960" y2="610" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<circle cx="640" cy="610" r="25" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="960" cy="610" r="25" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="665" y1="730" x2="750" y2="730" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M750,730 L730.54,739.37 L730.54,720.63 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="935" y1="730" x2="850" y2="730" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M850,730 L869.46,720.63 L869.46,739.37 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="860" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">r 减小 → ω 增大</tspan></text>
+<circle cx="1305" cy="558" r="36.40" fill="none" stroke="#f7fbff" stroke-width="6"/>
+<line x1="1305" y1="599.60" x2="1305" y2="704.90" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1305" y1="704.90" x2="1253" y2="805" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1305" y1="704.90" x2="1357" y2="805" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<polyline points="1305,630.80 1249.10,654.20 1268.60,690.60" fill="none" stroke="#f7fbff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1305,630.80 1360.90,654.20 1341.40,690.60" fill="none" stroke="#f7fbff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1495 720 A 190 190 0 0 0 1288.440408877945 530.7230073625683" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1318.25" y1="530.46" x2="1288.44" y2="530.72" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1288.44,530.72 L1307.82,521.18 L1307.98,539.92 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1305" y="910" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1305" dy="0">内力做功 → K 增加</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">角动量守恒与动能守恒是不同的物理条件</tspan></text></svg>

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\19_电磁感应与动生电动势\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\19_电磁感应与动生电动势\\candidate-entityfix.pptx",
+  "inputSha256": "258f9c66300458b0555f0f645fbdc1f1b82bcf2b2ee7ba715d3213c232160bf2",
+  "outputSha256": "258f9c66300458b0555f0f645fbdc1f1b82bcf2b2ee7ba715d3213c232160bf2",
+  "sourceUnchanged": true
+}

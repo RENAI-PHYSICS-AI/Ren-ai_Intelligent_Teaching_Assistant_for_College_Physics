@@ -4,6 +4,22 @@ tmp/
 .codex-tmp/
 # 本地一次性部署归档
 rocky-*.tar.gz
+# 正式课程视频与课件使用 Git LFS 发布。
+# 构建依赖、候选缓存与 OneDrive 冲突副本保留在本地。
+**/node_modules/
+/output/.physics_complete_20261018_build/
+/设计报告/.build/
+/设计报告/.chart-data-*/
+/设计报告/*音频/
+/output/**/stage/
+/output/**/widget-fix-stage/
+/output/**/style-fix-stage/
+/output/**/_office_svg/
+/output/*rollout*/
+/output/model-tests/
+/output/**/server-*.before.py
+/output/**/*.diff
+*-AORUS-B550I.*
 # Python缓存
 __pycache__/
 *.pyc
@@ -21,6 +37,9 @@ __pycache__/
 **/agnet/runtime/
 # Rocky 本机配置与 TLS 私钥
 agent_of_college_physics/config/physics-assistant.env
+**/config/model-broker-clients.json
+**/config/model-broker.env
+**/config/model-broker-credentials/
 agent_of_college_physics/config/tls/*.key
 agent_of_college_physics/.runtime/
 # 本地申报材料包含联系人与内部截图，不进入公开源码仓库

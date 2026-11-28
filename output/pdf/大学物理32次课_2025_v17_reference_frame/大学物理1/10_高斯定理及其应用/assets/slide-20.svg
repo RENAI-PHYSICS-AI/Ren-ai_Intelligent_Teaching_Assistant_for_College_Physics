@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>无限大正电荷平面的双侧场</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">无限大正电荷平面的双侧场</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="300" y="560" width="1000" height="95" rx="0" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="360" y="625" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="360" dy="0">+</tspan></text>
+<text x="490" y="625" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="490" dy="0">+</tspan></text>
+<text x="620" y="625" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="620" dy="0">+</tspan></text>
+<text x="750" y="625" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="750" dy="0">+</tspan></text>
+<text x="880" y="625" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="880" dy="0">+</tspan></text>
+<text x="1010" y="625" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="1010" dy="0">+</tspan></text>
+<text x="1140" y="625" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="1140" dy="0">+</tspan></text>
+<line x1="400" y1="520" x2="400" y2="245" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M400,245 L410.93,267.70 L389.07,267.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="400" y1="690" x2="400" y2="965" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M400,965 L389.07,942.30 L410.93,942.30 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="600" y1="520" x2="600" y2="245" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M600,245 L610.93,267.70 L589.07,267.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="600" y1="690" x2="600" y2="965" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M600,965 L589.07,942.30 L610.93,942.30 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="520" x2="800" y2="245" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M800,245 L810.93,267.70 L789.07,267.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="690" x2="800" y2="965" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M800,965 L789.07,942.30 L810.93,942.30 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1000" y1="520" x2="1000" y2="245" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1000,245 L1010.93,267.70 L989.07,267.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1000" y1="690" x2="1000" y2="965" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1000,965 L989.07,942.30 L1010.93,942.30 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1200" y1="520" x2="1200" y2="245" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1200,245 L1210.93,267.70 L1189.07,267.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1200" y1="690" x2="1200" y2="965" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1200,965 L1189.07,942.30 L1210.93,942.30 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="630" y="405" width="340" height="410" rx="0" fill="none" stroke="#f4c95d" stroke-width="5"/>
+<text x="1080" y="435" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1080" dy="0">底面 A</tspan></text>
+<text x="1080" y="795" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1080" dy="0">底面 A</tspan></text>
+<text x="800" y="205" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">两侧 |E| = |σ|/(2ε₀)</tspan></text></svg>

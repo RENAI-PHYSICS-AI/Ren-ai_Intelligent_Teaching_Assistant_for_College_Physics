@@ -1,0 +1,42 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理B",
+      "lessonNo": 17,
+      "title": "循环过程、热机与制冷机",
+      "directory": "大学物理B/17_循环过程、热机与制冷机",
+      "pptx": "大学物理B/17_循环过程、热机与制冷机/lesson.pptx",
+      "slideCount": 22,
+      "pptxSha256": "babd9d1bed86623ae91c6129c52da25bdb6e32db3e1936581a8105b2d197129a",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB修订B_20261014_r3\\_candidates\\大学物理B\\17_循环过程、热机与制冷机\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB修订B_20261014_r3\\_candidates\\大学物理B\\17_循环过程、热机与制冷机\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB修订B_20261014_r3\\_candidates\\大学物理B\\17_循环过程、热机与制冷机\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "1044a97b23e080c8523c3ccdbf04af48d3a7b7c5709df495ddeec902f03f46c0",
+      "sourcePdfSha256": "0c8b407e147953bd26a5f8203340c6eb4733491afd264029aae137729b4a88b9",
+      "notesSourceSha256": "9b5506846f02f579258ec2b46ae52c3f7ba0c56db9bfe74ef1bf847d86e9f189",
+      "nativeTextObjects": 191,
+      "figureObjects": 15,
+      "equationObjects": 11
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 18,
+      "title": "卡诺循环与效率极限",
+      "directory": "大学物理B/18_卡诺循环与效率极限",
+      "pptx": "大学物理B/18_卡诺循环与效率极限/lesson.pptx",
+      "slideCount": 30,
+      "pptxSha256": "f20a0898e46991cb0411f93af5930b70398200b2a1a265d8dbd7bef8a4646023",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB修订B_20261014_r3\\_candidates\\大学物理B\\18_卡诺循环与效率极限\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB修订B_20261014_r3\\_candidates\\大学物理B\\18_卡诺循环与效率极限\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB修订B_20261014_r3\\_candidates\\大学物理B\\18_卡诺循环与效率极限\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "c5b8f492b088963ee570ba33bd1c9327b0d1feba0546410378bd16a5267623a6",
+      "sourcePdfSha256": "e74a840183d4eb3d3e2f6ffe9050825bd459d413d7a9e16d908ad0f460704c68",
+      "notesSourceSha256": "fcc517ca58ff6aff4cda525efb358bee79e9011e274899443921b2b7560d20b3",
+      "nativeTextObjects": 266,
+      "figureObjects": 18,
+      "equationObjects": 9
+    }
+  ]
+}

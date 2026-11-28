@@ -1,0 +1,17 @@
+{
+  "topic_id": "joule_stirring",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\joule_stirring\\encode\\joule_stirring_r1_00001_.mp4",
+  "video_sha256": "bd0f01d68cc39660fa8c59e80cef72f55339c683eb5682e752ca5bfbba861827",
+  "poster_sha256": "d4542ac601c9124cb141c538c56ee8f166576d81e0752d456e9958848fbfd5aa",
+  "duration_seconds": 8,
+  "course": "大学物理2",
+  "lessonNo": 14,
+  "page": 32,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_thermal.mjs",
+  "source_asset_sha256": "5774388b4ea176508feb31115a364f378e28accf6b42f54b6a68ab5941695b6e",
+  "prompt_id": "9d40b02c-2a0a-4044-9dc4-4777811f26d4",
+  "boundary": "M=2kg，g=9.8m/s²，下降1m，总热容100J/K；初末机械动能相同；无环境热损失；温升从能量平衡计算。",
+  "disclosure": "公式驱动模型，非实拍"
+}

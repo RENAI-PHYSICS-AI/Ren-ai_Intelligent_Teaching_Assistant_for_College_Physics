@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>远场路程差的几何</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">远场路程差的几何</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="570" x2="325" y2="570" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M325,570 L306.98,578.68 L306.98,561.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="425" y1="210" x2="425" y2="418" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="425" y1="462" x2="425" y2="678" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="425" y1="722" x2="425" y2="930" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="1330" y1="180" x2="1330" y2="950" stroke="#b8c9d9" stroke-width="9" stroke-linecap="round"/>
+<line x1="425" y1="440" x2="1330" y2="340" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<line x1="425" y1="700" x2="1330" y2="340" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<line x1="425" y1="570" x2="1330" y2="570" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8"/>
+<circle cx="1330" cy="340" r="13" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="345" y="440" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="345" dy="0">S₁</tspan></text>
+<text x="345" y="700" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="345" dy="0">S₂</tspan></text>
+<text x="1365" y="340" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1365" dy="0">P</tspan></text>
+<text x="1365" y="570" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1365" dy="0">O</tspan></text>
+<line x1="295" y1="440" x2="295" y2="700" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M295,700 L286.32,681.98 L303.68,681.98 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="295" y1="700" x2="295" y2="440" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M295,440 L303.68,458.02 L286.32,458.02 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="295" y="545" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">d</tspan></text>
+<line x1="425" y1="945" x2="1330" y2="945" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1330,945 L1311.98,953.68 L1311.98,936.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1330" y1="945" x2="425" y2="945" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M425,945 L443.02,936.32 L443.02,953.68 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="877.50" y="920" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="877.50" dy="0">D</tspan></text>
+<line x1="1420" y1="570" x2="1420" y2="340" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1420,340 L1428.68,358.02 L1411.32,358.02 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1420" y1="340" x2="1420" y2="570" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1420,570 L1411.32,551.98 L1428.68,551.98 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1420" y="435" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1420" dy="0">x</tspan></text>
+<path d="M 555 570 A 130 130 0 0 0 551 537" fill="none" stroke="#ff8e83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="608" y="560" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="608" dy="0">θ</tspan></text>
+<text x="850" y="210" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="850" dy="0">δ ≈ dx/D</tspan></text></svg>

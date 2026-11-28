@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>例题｜小车粘连碰撞</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">两小车碰撞后粘连，忽略水平外力</tspan></text>
+<line x1="170" y1="690" x2="1430" y2="690" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<rect x="390" y="575" width="215" height="115" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<text x="497.50" y="648.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="497.50" dy="0">0.50 kg</tspan></text>
+<rect x="1050" y="575" width="240" height="115" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<text x="1170" y="648.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">1.50 kg</tspan></text>
+<line x1="390" y1="480" x2="705" y2="480" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M705,480 L685.54,489.37 L685.54,470.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="547.50" y="450" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="547.50" dy="0">4.0 m/s</tspan></text>
+<text x="1170" y="505" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">静止</tspan></text>
+<text x="800" y="835" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="43" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">碰撞后两车粘连</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

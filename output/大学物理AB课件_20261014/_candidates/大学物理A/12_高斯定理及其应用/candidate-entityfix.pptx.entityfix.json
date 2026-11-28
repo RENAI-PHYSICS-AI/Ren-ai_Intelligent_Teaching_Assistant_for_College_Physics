@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\12_高斯定理及其应用\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\12_高斯定理及其应用\\candidate-entityfix.pptx",
+  "inputSha256": "da5008787ccea670bfb7675011004afab1fa6db5dde1c5fd66be852a877e431d",
+  "outputSha256": "da5008787ccea670bfb7675011004afab1fa6db5dde1c5fd66be852a877e431d",
+  "sourceUnchanged": true
+}

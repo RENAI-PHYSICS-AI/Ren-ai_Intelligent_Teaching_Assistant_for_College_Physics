@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>静电场中两条路径的功</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">静电场中两条路径的功</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="180" y1="350" x2="1450" y2="350" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1450,350 L1430.54,359.37 L1430.54,340.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="180" y1="500" x2="1450" y2="500" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1450,500 L1430.54,509.37 L1430.54,490.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="180" y1="650" x2="1450" y2="650" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1450,650 L1430.54,659.37 L1430.54,640.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="180" y1="800" x2="1450" y2="800" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1450,800 L1430.54,809.37 L1430.54,790.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="380" cy="580" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="403" y="560" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="403" dy="0">A</tspan></text>
+<circle cx="1210" cy="580" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="1233" y="560" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1233" dy="0">B</tspan></text>
+<path d="M 380 580 C 600 240 1020 250 1210 580" fill="none" stroke="#f4c95d" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 380 580 C 520 900 1030 860 1210 580" fill="none" stroke="#ff8e83" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="725" y1="325" x2="820" y2="325" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M820,325 L797.30,335.93 L797.30,314.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="725" y1="818" x2="820" y2="818" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M820,818 L797.30,828.93 L797.30,807.07 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="255" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">路径 1</tspan></text>
+<text x="800" y="975" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">W₁ = W₂ = q(VA − VB)</tspan></text></svg>

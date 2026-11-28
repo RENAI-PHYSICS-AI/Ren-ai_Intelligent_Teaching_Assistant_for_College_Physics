@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "generatedAt": "2026-10-14T02:24:19.531Z",
+  "courses": [
+    "大学物理A",
+    "大学物理B"
+  ],
+  "artifactCount": 1,
+  "totalSlides": 4,
+  "artifacts": [
+    {
+      "course": "大学物理A",
+      "lessonNo": 1,
+      "week": 3,
+      "chapter": "流水线私有测试",
+      "title": "位置与位移",
+      "directory": "大学物理A/01_位置与位移",
+      "markdown": "大学物理A/01_位置与位移/lesson.md",
+      "pdf": "大学物理A/01_位置与位移/lesson.pdf",
+      "slideCount": 4,
+      "slideTimings": [
+        10,
+        30,
+        20,
+        30
+      ],
+      "visuals": [
+        {
+          "slide": 2,
+          "file": "大学物理A/01_位置与位移/assets/page-02.svg",
+          "sha256": "37ecfcd18853e3dc94286cd8a40c6af0c290b12064c634463c61c3f5bfdebbf9",
+          "layout": "split-right",
+          "alt": "参考系示意图",
+          "caption": "选取原点和坐标轴"
+        }
+      ],
+      "markdownSha256": "a12131962657e0eac9ad03c889c72be0a8dc06fe050f82c3b677888b4f4132f6"
+    }
+  ]
+}

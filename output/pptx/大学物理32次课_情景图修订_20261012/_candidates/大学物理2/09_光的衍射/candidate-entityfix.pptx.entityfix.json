@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理2\\09_光的衍射\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理2\\09_光的衍射\\candidate-entityfix.pptx",
+  "inputSha256": "602aec76c56054ea52f6dd6e6e919e7c79b54ec6c1843bd4bf84e2737e910b54",
+  "outputSha256": "602aec76c56054ea52f6dd6e6e919e7c79b54ec6c1843bd4bf84e2737e910b54",
+  "sourceUnchanged": true
+}

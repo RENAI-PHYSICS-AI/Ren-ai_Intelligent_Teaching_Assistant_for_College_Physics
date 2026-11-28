@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理2\\02_简谐振动的合成\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理2\\02_简谐振动的合成\\candidate-entityfix.pptx",
+  "inputSha256": "e60c41ce9721034effff3225639f7bcfa9fe7f136341f4c5ff8e3caf7d48d7c7",
+  "outputSha256": "e60c41ce9721034effff3225639f7bcfa9fe7f136341f4c5ff8e3caf7d48d7c7",
+  "sourceUnchanged": true
+}

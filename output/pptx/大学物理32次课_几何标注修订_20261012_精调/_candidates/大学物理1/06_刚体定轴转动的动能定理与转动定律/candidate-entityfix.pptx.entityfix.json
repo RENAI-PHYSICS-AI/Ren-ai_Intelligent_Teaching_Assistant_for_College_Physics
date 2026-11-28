@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_精调\\_candidates\\大学物理1\\06_刚体定轴转动的动能定理与转动定律\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_精调\\_candidates\\大学物理1\\06_刚体定轴转动的动能定理与转动定律\\candidate-entityfix.pptx",
+  "inputSha256": "3a2fda1940e64f62db28e082da921c9ca1f973f4368b89cb334d04ada6e0d255",
+  "outputSha256": "3a2fda1940e64f62db28e082da921c9ca1f973f4368b89cb334d04ada6e0d255",
+  "sourceUnchanged": true
+}

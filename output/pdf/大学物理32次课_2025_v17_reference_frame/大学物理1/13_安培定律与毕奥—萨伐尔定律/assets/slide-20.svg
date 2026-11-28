@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>线圈电流反向：磁矩也反向</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">线圈电流反向：磁矩也反向</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="80" y="220" width="700" height="745" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="430" y="280" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">逆时针</tspan></text>
+<rect x="820" y="220" width="700" height="745" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="1170" y="280" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">顺时针</tspan></text>
+<circle cx="430" cy="610" r="240" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<polyline points="662.54,550.62 660.09,541.75 657.31,532.99 654.19,524.33 650.74,515.80 646.97,507.41 642.88,499.17 638.48,491.10 633.77,483.19 628.76,475.48 623.45,467.96 617.87,460.65 612.01,453.56 605.88,446.70 599.49,440.08 592.85,433.71 585.98,427.60 578.87,421.75 571.55,416.19 564.02,410.90 556.29,405.91 548.37,401.22 540.29,396.84 532.04,392.77 523.64,389.02 515.10,385.59 506.44,382.50 497.66,379.74 488.79,377.31 479.83,375.23 470.79,373.49" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="488.79" y1="377.31" x2="470.79" y2="373.49" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M470.79,373.49 L491.77,368.36 L487.88,386.70 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="197.46,669.38 199.91,678.25 202.69,687.01 205.81,695.67 209.26,704.20 213.03,712.59 217.12,720.83 221.52,728.90 226.23,736.81 231.24,744.52 236.55,752.04 242.13,759.35 247.99,766.44 254.12,773.30 260.51,779.92 267.15,786.29 274.02,792.40 281.13,798.25 288.45,803.81 295.98,809.10 303.71,814.09 311.63,818.78 319.71,823.16 327.96,827.23 336.36,830.98 344.90,834.41 353.56,837.50 362.34,840.26 371.21,842.69 380.17,844.77 389.21,846.51" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="371.21" y1="842.69" x2="389.21" y2="846.51" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M389.21,846.51 L368.23,851.64 L372.12,833.30 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1170" cy="610" r="240" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<polyline points="1402.54,550.62 1404.64,559.58 1406.40,568.61 1407.82,577.70 1408.88,586.84 1409.59,596.01 1409.95,605.20 1409.96,614.40 1409.61,623.59 1408.92,632.77 1407.87,641.91 1406.47,651 1404.73,660.03 1402.64,668.99 1400.21,677.86 1397.44,686.63 1394.33,695.29 1390.90,703.83 1387.14,712.23 1383.06,720.47 1378.67,728.56 1373.98,736.47 1368.98,744.19 1363.69,751.72 1358.12,759.04 1352.27,766.14 1346.15,773.01 1339.77,779.64 1333.15,786.02 1326.28,792.14 1319.19,798" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1333.15" y1="786.02" x2="1319.19" y2="798" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1319.19,798 L1327.85,778.21 L1340.06,792.44 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="937.46,669.38 935.36,660.42 933.60,651.39 932.18,642.30 931.12,633.16 930.41,623.99 930.05,614.80 930.04,605.60 930.39,596.41 931.08,587.23 932.13,578.09 933.53,569 935.27,559.97 937.36,551.01 939.79,542.14 942.56,533.37 945.67,524.71 949.10,516.17 952.86,507.77 956.94,499.53 961.33,491.44 966.02,483.53 971.02,475.81 976.31,468.28 981.88,460.96 987.73,453.86 993.85,446.99 1000.23,440.36 1006.85,433.98 1013.72,427.86 1020.81,422" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1006.85" y1="433.98" x2="1020.81" y2="422" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1020.81,422 L1012.15,441.79 L999.94,427.56 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="430" cy="610" r="70" fill="none" stroke="#20c9d8" stroke-width="3"/>
+<circle cx="430" cy="610" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1170" cy="610" r="70" fill="none" stroke="#20c9d8" stroke-width="3"/>
+<line x1="1158" y1="598" x2="1182" y2="622" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<line x1="1158" y1="622" x2="1182" y2="598" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<text x="430" y="915" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">B、m 向外</tspan></text>
+<text x="1170" y="915" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">B、m 向内</tspan></text></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>电通量与外法线</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">电通量与外法线</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="480" y="355" width="660" height="390" rx="0" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<line x1="130" y1="425" x2="1460" y2="425" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1460,425 L1437.30,435.93 L1437.30,414.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="130" y1="550" x2="1460" y2="550" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1460,550 L1437.30,560.93 L1437.30,539.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="130" y1="675" x2="1460" y2="675" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1460,675 L1437.30,685.93 L1437.30,664.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="480" y1="810" x2="285" y2="810" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M285,810 L307.70,799.07 L307.70,820.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1140" y1="810" x2="1335" y2="810" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1335,810 L1312.30,820.93 L1312.30,799.07 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="355" x2="800" y2="200" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M800,200 L810.93,222.70 L789.07,222.70 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="870" y="230" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="870" dy="0">外法线 n</tspan></text>
+<text x="330" y="930" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="330" dy="0">入：E·n &lt; 0</tspan></text>
+<text x="1250" y="930" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1250" dy="0">出：E·n &gt; 0</tspan></text>
+<text x="800" y="1020" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">上、下侧面：E·n = 0</tspan></text></svg>

@@ -1,0 +1,17 @@
+{
+  "topic_id": "torque_leverarm",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\torque_leverarm\\encode\\torque_leverarm_r1_00001_.mp4",
+  "video_sha256": "6736098a0df595275b5a053d0bceda7d28a36d49d2e5de6018a7931ca65b327b",
+  "poster_sha256": "3435408edb06e6d0a94dbe92fe30cd21a2dbe774c3e2625d82dfc1adf84745fd",
+  "duration_seconds": 8,
+  "course": "大学物理1",
+  "lessonNo": 7,
+  "page": 30,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_mechanics.mjs",
+  "source_asset_sha256": "6401ae925ab084a0c79293171f71302c69d6d62b92dce14e1b4ee7e9ce2b7adc",
+  "prompt_id": "1a7b9202-c1dd-4452-8b32-fc5d97c7db93",
+  "boundary": "水平面内理想固定轴；施力方向跟随门保持δ，不是假设实验室固定方向的力仍产生恒力矩。",
+  "disclosure": "公式驱动模型，非实拍"
+}

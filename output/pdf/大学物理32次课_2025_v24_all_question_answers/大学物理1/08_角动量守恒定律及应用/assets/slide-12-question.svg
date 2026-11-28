@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>微例题｜半径缩短</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">微例题｜半径缩短</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">小球视为质点，忽略关于孔的外力矩</tspan></text>
+<circle cx="470" cy="655" r="190" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="12 10"/>
+<circle cx="470" cy="655" r="11" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<text x="491" y="636" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="491" dy="0">孔</tspan></text>
+<line x1="470" y1="655" x2="660" y2="655" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="660" cy="655" r="25" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="470" y="935" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="470" dy="0">初态 r₁=0.60 m</tspan></text>
+<circle cx="1140" cy="655" r="100" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="12 10"/>
+<circle cx="1140" cy="655" r="11" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<text x="1161" y="636" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1161" dy="0">孔</tspan></text>
+<line x1="1140" y1="655" x2="1240" y2="655" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1240" cy="655" r="25" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1140" y="935" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="1140" dy="0">末态 r₂=0.30 m</tspan></text>
+<polyline points="708.80,631.04 707.61,621.23 706.02,611.48 704.03,601.80 701.64,592.21 698.86,582.73 695.69,573.37 692.14,564.15 688.21,555.08 683.91,546.18 679.25,537.47 674.24,528.95 668.87,520.65 663.18,512.58 657.15,504.75 650.81,497.17 644.16,489.86 637.21,482.83 629.98,476.10 622.48,469.66 614.72,463.54 606.72,457.75 598.48,452.29 590.03,447.17 581.37,442.41 572.53,438 563.51,433.96 554.33,430.30 545.01,427.02 535.56,424.13 526,421.62 516.35,419.52 506.61,417.81 496.82,416.50 486.98,415.60" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="506.61" y1="417.81" x2="486.98" y2="415.60" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M486.98,415.60 L505.85,408.99 L503.91,426.24 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="345" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="470" dy="0">ω₁=2.0 rad/s</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

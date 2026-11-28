@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜电子经电压加速</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">电子由静止通过200 V电势差，忽略相对论效应</tspan></text>
+<rect x="340" y="355" width="45" height="520" rx="0" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<rect x="1215" y="355" width="45" height="520" rx="0" fill="#103454" stroke="#ff8e83" stroke-width="4"/>
+<text x="360" y="955" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="360" dy="0">0 V</tspan></text>
+<text x="1235" y="955" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1235" dy="0">200 V</tspan></text>
+<circle cx="570" cy="665" r="47" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="570" y="682" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="570" dy="0">−</tspan></text>
+<text x="570" y="777" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="570" dy="0">电子初态：静止</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

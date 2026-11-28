@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>转动惯量</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<rect x="70" y="220" width="700" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="420" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">质量靠近轴</tspan></text>
+<rect x="835" y="220" width="700" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">相同质量远离轴</tspan></text>
+<line x1="420" y1="335" x2="420" y2="880" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 12"/>
+<line x1="165" y1="610" x2="675" y2="610" stroke="#20c9d8" stroke-width="8" stroke-linecap="round"/>
+<circle cx="335" cy="610" r="40" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="505" cy="610" r="40" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="420" y1="745" x2="505" y2="745" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M505,745 L482.30,755.93 L482.30,734.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="462.50" y="725" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="462.50" dy="0">r</tspan></text>
+<text x="420" y="865" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">I 较小</tspan></text>
+<line x1="1180" y1="335" x2="1180" y2="880" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 12"/>
+<line x1="925" y1="610" x2="1435" y2="610" stroke="#20c9d8" stroke-width="8" stroke-linecap="round"/>
+<circle cx="950" cy="610" r="40" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="1410" cy="610" r="40" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="1180" y1="745" x2="1410" y2="745" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1410,745 L1387.30,755.93 L1387.30,734.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1295" y="725" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1295" dy="0">r</tspan></text>
+<text x="1180" y="865" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">I 较大</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">每个质量元贡献 dm·r²，r 为到转轴的垂直距离</tspan></text></svg>

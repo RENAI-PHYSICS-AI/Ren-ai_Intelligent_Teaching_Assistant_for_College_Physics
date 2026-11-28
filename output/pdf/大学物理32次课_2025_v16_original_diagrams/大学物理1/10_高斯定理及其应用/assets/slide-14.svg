@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>均匀带电实心球：内外高斯面</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">均匀带电实心球：内外高斯面</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="80" y="215" width="700" height="710" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="430" y="275" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">球内 r &lt; R</tspan></text>
+<rect x="820" y="215" width="700" height="710" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="1170" y="275" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">球外 r &gt; R</tspan></text>
+<circle cx="430" cy="590" r="230" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="570" y="603" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="570" dy="0">+</tspan></text>
+<text x="517.29" y="712.46" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="517.29" dy="0">+</tspan></text>
+<text x="398.85" y="739.49" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="398.85" dy="0">+</tspan></text>
+<text x="303.86" y="663.74" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="303.86" dy="0">+</tspan></text>
+<text x="303.86" y="542.26" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="303.86" dy="0">+</tspan></text>
+<text x="398.85" y="466.51" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="398.85" dy="0">+</tspan></text>
+<text x="517.29" y="493.54" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="517.29" dy="0">+</tspan></text>
+<text x="430" y="605" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="45" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">+</tspan></text>
+<circle cx="1170" cy="590" r="230" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1310" y="603" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1310" dy="0">+</tspan></text>
+<text x="1257.29" y="712.46" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1257.29" dy="0">+</tspan></text>
+<text x="1138.85" y="739.49" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1138.85" dy="0">+</tspan></text>
+<text x="1043.86" y="663.74" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1043.86" dy="0">+</tspan></text>
+<text x="1043.86" y="542.26" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1043.86" dy="0">+</tspan></text>
+<text x="1138.85" y="466.51" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1138.85" dy="0">+</tspan></text>
+<text x="1257.29" y="493.54" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1257.29" dy="0">+</tspan></text>
+<text x="1170" y="605" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="45" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">+</tspan></text>
+<circle cx="430" cy="590" r="130" fill="none" stroke="#f4c95d" stroke-width="5" stroke-dasharray="14 10"/>
+<circle cx="1170" cy="590" r="290" fill="none" stroke="#f4c95d" stroke-width="5" stroke-dasharray="14 10"/>
+<line x1="430" y1="590" x2="555" y2="590" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M555,590 L536.98,598.68 L536.98,581.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="490" y="540" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="490" dy="0">r</tspan></text>
+<line x1="1170" y1="590" x2="1450" y2="590" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M1450,590 L1431.98,598.68 L1431.98,581.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1310" y="540" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1310" dy="0">r</tspan></text>
+<text x="430" y="875" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">Q内 = ρ·4πr³/3</tspan></text>
+<text x="1170" y="930" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">Q内 = ρ·4πR³/3</tspan></text></svg>

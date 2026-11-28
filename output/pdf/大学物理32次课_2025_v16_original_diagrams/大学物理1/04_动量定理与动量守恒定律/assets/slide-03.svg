@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>动量与冲量</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">动量与冲量</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="70" y="220" width="650" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="395" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="395" dy="0">动量：状态</tspan></text>
+<rect x="810" y="220" width="720" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1170" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">冲量：时间累积</tspan></text>
+<circle cx="280" cy="590" r="65" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<line x1="350" y1="590" x2="650" y2="590" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M650,590 L627.30,600.93 L627.30,579.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="570" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="500" dy="0">p = mv</tspan></text>
+<text x="290" y="760" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="290" dy="0">质量 m</tspan></text>
+<line x1="920" y1="830" x2="1405" y2="830" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1405,830 L1385.54,839.37 L1385.54,820.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="920" y1="830" x2="920" y2="405" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M920,405 L929.37,424.46 L910.63,424.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1405" y="935" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1405" dy="0">t</tspan></text>
+<text x="925" y="350" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="925" dy="0">F</tspan></text>
+<text x="905" y="880" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="905" dy="0">O</tspan></text>
+<polygon points="920,830 1162.5,405 1405,830" fill="#f4c95d" opacity="0.16"/>
+<polyline points="920,830 1162.50,405 1405,830" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1155" y="730" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1155" dy="0">面积 = J</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">力的冲量等于动量变化 Δp</tspan></text></svg>

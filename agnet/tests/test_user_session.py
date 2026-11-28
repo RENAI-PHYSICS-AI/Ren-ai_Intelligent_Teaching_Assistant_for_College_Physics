@@ -222,6 +222,37 @@ class UserSessionTests(unittest.TestCase):
                 )
         self.assertEqual(reused.exception.status_code, 401)
 
+    def test_password_change_revokes_unexchanged_login_ticket(self) -> None:
+        ticket = user_session.issue_login_ticket(self.secret, "student01", session_version=1)
+        changed = dict(self.account, session_version=2)
+        with (
+            patch.object(admin_api, "_load_admin_token", return_value=self.secret),
+            patch.object(admin_api.db, "get_user_by_username", return_value=changed),
+            self.assertRaises(HTTPException) as blocked,
+        ):
+            admin_api.user_login_session(request_for("/session-login"), ticket=ticket, mode="system")
+        self.assertEqual(blocked.exception.status_code, 401)
+
+    def test_changed_password_can_create_new_versioned_session(self) -> None:
+        ticket = user_session.issue_login_ticket(self.secret, "student01", session_version=2)
+        changed = dict(self.account, session_version=2)
+        with (
+            patch.object(admin_api, "_load_admin_token", return_value=self.secret),
+            patch.object(admin_api.db, "get_user_by_username", return_value=changed),
+        ):
+            response = admin_api.user_login_session(request_for("/session-login"), ticket=ticket, mode="system")
+        self.assertEqual(response.status_code, 303)
+
+    def test_legacy_login_ticket_is_rejected(self) -> None:
+        ticket = admin_auth.issue_token(self.secret, "student01", "user-login", 60)
+        with (
+            patch.object(admin_api, "_load_admin_token", return_value=self.secret),
+            patch.object(admin_api.db, "get_user_by_username", return_value=self.account),
+            self.assertRaises(HTTPException) as blocked,
+        ):
+            admin_api.user_login_session(request_for("/session-login"), ticket=ticket, mode="system")
+        self.assertEqual(blocked.exception.status_code, 401)
+
     def test_logout_requires_ticket_and_expires_cookie(self) -> None:
         ticket = user_session.issue_logout_ticket(self.secret, "student01")
         session = user_session.issue_session(self.secret, "student01", 3600)

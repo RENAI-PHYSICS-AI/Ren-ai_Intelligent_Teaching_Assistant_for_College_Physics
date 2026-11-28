@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>电子在200 V电压下加速</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">电子在200 V电压下加速</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="250" y1="290" x2="250" y2="850" stroke="#20c9d8" stroke-width="15" stroke-linecap="round"/>
+<line x1="1350" y1="290" x2="1350" y2="850" stroke="#ff8e83" stroke-width="15" stroke-linecap="round"/>
+<text x="250" y="245" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="250" dy="0">负极：0 V</tspan></text>
+<text x="1350" y="245" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1350" dy="0">正极：200 V</tspan></text>
+<line x1="1270" y1="405" x2="330" y2="405" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M330,405 L349.46,395.63 L349.46,414.37 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1270" y1="570" x2="330" y2="570" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M330,570 L349.46,560.63 L349.46,579.37 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1270" y1="735" x2="330" y2="735" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M330,735 L349.46,725.63 L349.46,744.37 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="620" cy="570" r="40" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="620" y="585" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="620" dy="0">−</tspan></text>
+<text x="620" y="675" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="620" dy="0">电子 e⁻</tspan></text>
+<line x1="690" y1="570" x2="1180" y2="570" stroke="#f4c95d" stroke-width="9" stroke-linecap="round"/>
+<path d="M1180,570 L1150.81,584.06 L1150.81,555.94 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="930" y="495" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="930" dy="0">F、v →</tspan></text>
+<text x="800" y="965" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">K = 200 eV；v ≈ 8.39×10⁶ m/s</tspan></text></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜人跳上转台</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">拓展例题｜人跳上转台</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">转台I=4.0 kg·m²，ω₀=2.0 rad/s</tspan></text>
+<text x="800" y="267" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">人60 kg，切向速度1.0 m/s，r=1.0 m</tspan></text>
+<circle cx="980" cy="610" r="210" fill="#103454" stroke="#20c9d8" stroke-width="6"/>
+<line x1="980" y1="610" x2="1190" y2="610" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="980" y1="610" x2="1085" y2="791.87" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="980" y1="610" x2="875" y2="791.87" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="980" y1="610" x2="770" y2="610" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="980" y1="610" x2="875" y2="428.13" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="980" y1="610" x2="1085" y2="428.13" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="980" cy="610" r="11" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="940" y="590" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="940" dy="0">O</tspan></text>
+<polyline points="1248.65,583.04 1247.64,574.37 1246.35,565.73 1244.77,557.14 1242.93,548.60 1240.80,540.13 1238.41,531.73 1235.74,523.41 1232.80,515.18 1229.60,507.06 1226.14,499.04 1222.43,491.13 1218.45,483.35 1214.23,475.70 1209.77,468.20 1205.06,460.84 1200.12,453.64 1194.94,446.60 1189.54,439.73 1183.93,433.04 1178.10,426.54 1172.06,420.23 1165.82,414.11 1159.39,408.21 1152.76,402.51 1145.96,397.03 1138.99,391.77 1131.84,386.74 1124.54,381.95 1117.09,377.39 1109.49,373.08 1101.76,369.01 1093.90,365.20 1085.93,361.65 1077.84,358.35" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1093.90" y1="365.20" x2="1077.84" y2="358.35" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M1077.84,358.35 L1097.82,357.44 L1091.01,373.40 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="930" y="365" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="930" dy="0">转台初始方向</tspan></text>
+<circle cx="410" cy="630" r="28" fill="none" stroke="#f7fbff" stroke-width="5"/>
+<line x1="410" y1="660" x2="410" y2="740" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="410" y1="740" x2="372" y2="820" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="410" y1="740" x2="448" y2="820" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="410" y1="690" x2="350" y2="720" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="410" y1="690" x2="470" y2="720" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="410" y1="910" x2="670" y2="910" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M670,910 L650.54,919.37 L650.54,900.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="540" y="970" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="540" dy="0">人的同向切向速度</tspan></text>
+<line x1="410" y1="820" x2="980" y2="820" stroke="#b8c9d9" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 10"/>
+<circle cx="980" cy="820" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="980" y="875" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="980" dy="0">跳入点</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

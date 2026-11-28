@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>任意高斯面：通量已知，场强未必已知</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">任意高斯面：通量已知，场强未必已知</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 290 335 C 620 180 1120 270 1300 520 C 1480 880 900 1030 500 865 C 190 765 105 520 290 335 Z" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="18 10"/>
+<circle cx="550" cy="550" r="52" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="550" y="565" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="550" dy="0">+</tspan></text>
+<text x="550" y="667" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="550" dy="0">偏心 +q</tspan></text>
+<line x1="635" y1="550" x2="915" y2="550" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M915,550 L896.98,558.68 L896.98,541.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="618.77" y1="599.96" x2="845.29" y2="764.54" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M845.29,764.54 L825.61,760.97 L835.81,746.93 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="576.27" y1="630.84" x2="662.79" y2="897.14" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M662.79,897.14 L648.97,882.68 L665.48,877.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="523.73" y1="630.84" x2="437.21" y2="897.14" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M437.21,897.14 L434.52,877.32 L451.03,882.68 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="481.23" y1="599.96" x2="254.71" y2="764.54" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M254.71,764.54 L264.19,746.93 L274.39,760.97 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="465" y1="550" x2="185" y2="550" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M185,550 L203.02,541.32 L203.02,558.68 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="481.23" y1="500.04" x2="254.71" y2="335.46" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M254.71,335.46 L274.39,339.03 L264.19,353.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="523.73" y1="469.16" x2="437.21" y2="202.86" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M437.21,202.86 L451.03,217.32 L434.52,222.68 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="576.27" y1="469.16" x2="662.79" y2="202.86" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M662.79,202.86 L665.48,222.68 L648.97,217.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="618.77" y1="500.04" x2="845.29" y2="335.46" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M845.29,335.46 L835.81,353.07 L825.61,339.03 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1160" cy="790" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="1183" y="770" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1183" dy="0">面元 1</tspan></text>
+<circle cx="310" cy="390" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="333" y="370" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="333" dy="0">面元 2</tspan></text>
+<text x="1110" y="925" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1110" dy="0">E₁ ≠ E₂</tspan></text>
+<text x="1060" y="265" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1060" dy="0">非对称闭合面</tspan></text></svg>

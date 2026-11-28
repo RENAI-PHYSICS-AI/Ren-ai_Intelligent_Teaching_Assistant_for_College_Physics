@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>即时练习｜反向跳入</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">即时练习｜反向跳入</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="70" y="220" width="700" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="420" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">反向跳上：初态</tspan></text>
+<rect x="835" y="220" width="700" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">共同末态：方向反转</tspan></text>
+<circle cx="420" cy="620" r="200" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="420" y1="620" x2="620" y2="620" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="620" x2="520" y2="793.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="620" x2="320" y2="793.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="620" x2="220" y2="620" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="620" x2="320" y2="446.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="620" x2="520" y2="446.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="420" cy="620" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<path d="M 654.9231551964771 705.5050358314172 A 250 250 0 0 0 463.4120444167326 373.798061746948" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="501.39" y1="383.62" x2="463.41" y2="373.80" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M463.41,373.80 L484.60,369.60 L479.91,387.74 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="620" cy="620" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="642" y="600" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="642" dy="0">人</tspan></text>
+<line x1="620" y1="620" x2="620" y2="850" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M620,850 L609.07,827.30 L630.93,827.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="535" y="830" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="535" dy="0">反向 v</tspan></text>
+<circle cx="1180" cy="620" r="200" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="1180" y1="620" x2="1380" y2="620" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1180" y1="620" x2="1280" y2="793.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1180" y1="620" x2="1080" y2="793.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1180" y1="620" x2="980" y2="620" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1180" y1="620" x2="1080" y2="446.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1180" y1="620" x2="1280" y2="446.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1180" cy="620" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<path d="M 1223.4120444167327 373.798061746948 A 250 250 0 0 1 1305 836.5063509461097" fill="none" stroke="#ff8e83" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1337.33" y1="814.29" x2="1305" y2="836.51" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M1305,836.51 L1315.73,817.76 L1326.35,833.21 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="325" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">L_i = 8 − 60 = −52</tspan></text>
+<text x="1180" y="895" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">ω_f = −0.8125 rad/s</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">总角动量为负，粘连后共同转动方向随之反转</tspan></text></svg>

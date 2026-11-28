@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>典型刚体的转动惯量</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">典型刚体的转动惯量</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="65" y="220" width="700" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="415" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="415" dy="0">圆环</tspan></text>
+<rect x="835" y="220" width="700" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">均匀圆盘</tspan></text>
+<circle cx="415" cy="585" r="200" fill="none" stroke="#20c9d8" stroke-width="32"/>
+<circle cx="415" cy="585" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="437" y="565" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="437" dy="0">O</tspan></text>
+<circle cx="1180" cy="585" r="200" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<circle cx="1180" cy="585" r="50" fill="none" stroke="#b8c9d9" stroke-width="2" stroke-dasharray="8 10"/>
+<circle cx="1180" cy="585" r="100" fill="none" stroke="#b8c9d9" stroke-width="2" stroke-dasharray="8 10"/>
+<circle cx="1180" cy="585" r="150" fill="none" stroke="#b8c9d9" stroke-width="2" stroke-dasharray="8 10"/>
+<circle cx="1180" cy="585" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="1202" y="565" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1202" dy="0">O</tspan></text>
+<line x1="415" y1="585" x2="615" y2="585" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M615,585 L592.30,595.93 L592.30,574.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="515" y="540" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="515" dy="0">R</tspan></text>
+<line x1="1180" y1="585" x2="1380" y2="585" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1380,585 L1357.30,595.93 L1357.30,574.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1280" y="540" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1280" dy="0">R</tspan></text>
+<text x="415" y="855" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="415" dy="0">I = MR²</tspan></text>
+<text x="1180" y="855" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">I = ½MR²</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">同质量同半径：圆环的质量更远离轴，I 更大</tspan></text></svg>

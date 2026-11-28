@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理2",
+      "lessonNo": 11,
+      "title": "光的偏振",
+      "directory": "大学物理2/11_光的偏振",
+      "pptx": "大学物理2/11_光的偏振/lesson.pptx",
+      "slideCount": 29,
+      "pptxSha256": "e5608e2ddffd1c842e64ec8ef235cc112742725ec0aad7885e890d8cbf1fa44a",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\11_光的偏振\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\11_光的偏振\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\11_光的偏振\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "06d26f947e3a2fb674a7c9c97edd577d14ccabe9519a20d47d5c626e25974715",
+      "sourcePdfSha256": "d59a74e8fefcf94657ef15c1d57621431ac00a5c0c71116e4cfe5b31bbbfbf4c",
+      "notesSourceSha256": "2a3c05a428a271c97b8c4c197811a42da7ea51c2828b19f2307eb6a4ac7b7c4f",
+      "nativeTextObjects": 251,
+      "figureObjects": 13,
+      "equationObjects": 8
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 12,
+      "title": "气体动理论的统计观点、理想气体压强与温度",
+      "directory": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度",
+      "pptx": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/lesson.pptx",
+      "slideCount": 29,
+      "pptxSha256": "95d67533d760223dce8d1fead784b892c6868ca3fbbb8bb76fbdce365723c147",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\12_气体动理论的统计观点、理想气体压强与温度\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\12_气体动理论的统计观点、理想气体压强与温度\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\12_气体动理论的统计观点、理想气体压强与温度\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "531f1dd615ce432a0b5c027255073ee4a60441129d85d3c1cf8c5d135913106e",
+      "sourcePdfSha256": "6474e755722de5893fc7c48e895698a9d7f3982ee6aa519d5c7106ebb4288f6e",
+      "notesSourceSha256": "0110050d269b6ecc298fa161e0993e723f84ad8c61aa2161f0213ee59a9c1cb6",
+      "nativeTextObjects": 251,
+      "figureObjects": 13,
+      "equationObjects": 11
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 15,
+      "title": "热力学第一定律及应用二",
+      "directory": "大学物理2/15_热力学第一定律及应用二",
+      "pptx": "大学物理2/15_热力学第一定律及应用二/lesson.pptx",
+      "slideCount": 29,
+      "pptxSha256": "375efb11f5aa5353abcb164ee74fbe2d90779020a64d495d1d6c42f7762978ee",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\15_热力学第一定律及应用二\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\15_热力学第一定律及应用二\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_d\\_candidates\\大学物理2\\15_热力学第一定律及应用二\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "afc0194de073415b6878530cd88e7bb8771f23ef27b1df2dd04336ca4a0e7f0b",
+      "sourcePdfSha256": "7f183e8f8168b0a4669f6f07dae7eb758dcc24113b51e3a8ce45f65d15a6352a",
+      "notesSourceSha256": "3e3bb71519c83acb672bc62594de826835cb22693eba30a2dd8d1cd8246b2d95",
+      "nativeTextObjects": 251,
+      "figureObjects": 13,
+      "equationObjects": 8
+    }
+  ]
+}

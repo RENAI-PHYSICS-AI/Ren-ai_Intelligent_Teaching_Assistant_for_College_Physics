@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>参考系与位置</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">参考系与位置</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="110" y1="850" x2="1500" y2="850" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<rect x="885" y="764" width="350" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 923 764 L 950 721 L 1170 721 L 1200 764" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="927" cy="828" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="1193" cy="828" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="1055" cy="611.50" r="18.20" fill="none" stroke="#f7fbff" stroke-width="6"/>
+<line x1="1055" y1="632.30" x2="1055" y2="684.95" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1055" y1="684.95" x2="1029" y2="735" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1055" y1="684.95" x2="1081" y2="735" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1055" y1="649.20" x2="1019.25" y2="671.95" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1055" y1="649.20" x2="1090.75" y2="671.95" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<circle cx="230" cy="850" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="252" y="830" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="252" dy="0">O：地面</tspan></text>
+<circle cx="920" cy="850" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="942" y="830" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="942" dy="0">O′：列车</tspan></text>
+<line x1="230" y1="680" x2="1055" y2="680" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1055,680 L1032.30,690.93 L1032.30,669.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="642.50" y="660" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="642.50" dy="0">r_A/O</tspan></text>
+<line x1="920" y1="490" x2="1055" y2="490" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1055,490 L1032.30,500.93 L1032.30,479.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1050" y="420" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1050" dy="0">r_A/O′</tspan></text>
+<line x1="900" y1="320" x2="1270" y2="320" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1270,320 L1247.30,330.93 L1247.30,309.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1085" y="300" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1085" dy="0">列车速度</tspan></text>
+<text x="340" y="520" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="340" dy="0">先选择观察者</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">地面系看乘客运动；列车系可看乘客静止</tspan></text></svg>

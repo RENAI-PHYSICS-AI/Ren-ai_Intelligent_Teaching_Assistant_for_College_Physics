@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>两路同时加入相同介质片</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">两路同时加入相同介质片</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="150" y1="790" x2="430" y2="790" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M430,790 L410.54,799.37 L410.54,780.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,790 430,330 1150,330" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,790 1150,790 1150,330" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="387" y1="833" x2="473" y2="747" stroke="#f7fbff" stroke-width="8" stroke-linecap="round"/>
+<line x1="1107" y1="373" x2="1193" y2="287" stroke="#f7fbff" stroke-width="8" stroke-linecap="round"/>
+<line x1="387" y1="373" x2="473" y2="287" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="1107" y1="833" x2="1193" y2="747" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="430" y1="600" x2="430" y2="470" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M430,470 L438.68,488.02 L421.32,488.02 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="570" y1="330" x2="700" y2="330" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M700,330 L681.98,338.68 L681.98,321.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="570" y1="790" x2="700" y2="790" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M700,790 L681.98,798.68 L681.98,781.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1150" y1="650" x2="1150" y2="510" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M1150,510 L1158.68,528.02 L1141.32,528.02 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1150" y1="330" x2="1420" y2="330" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<path d="M1420,330 L1397.30,340.93 L1397.30,319.07 Z" fill="#f7fbff" stroke="#f7fbff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1435" y="220" width="28" height="220" rx="0" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<rect x="790" y="250" width="70" height="160" rx="5" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="825" y="212" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="825" dy="0">玻璃片 n</tspan></text>
+<line x1="790" y1="440" x2="860" y2="440" stroke="#ff8e83" stroke-width="3" stroke-linecap="round"/>
+<path d="M860,440 L841.98,448.68 L841.98,431.32 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="860" y1="440" x2="790" y2="440" stroke="#ff8e83" stroke-width="3" stroke-linecap="round"/>
+<path d="M790,440 L808.02,431.32 L808.02,448.68 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="825" y="428" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="825" dy="0">d</tspan></text>
+<rect x="790" y="710" width="70" height="160" rx="5" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="825" y="950" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="825" dy="0">相同玻璃片</tspan></text>
+<text x="175" y="720" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="175" dy="0">同一光源</tspan></text>
+<text x="590" y="280" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="590" dy="0">光路1</tspan></text>
+<text x="590" y="745" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="590" dy="0">光路2</tspan></text>
+<text x="1460" y="535" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1460" dy="0">屏</tspan></text>
+<text x="335" y="925" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="335" dy="0">分束</tspan></text>
+<text x="1175" y="225" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1175" dy="0">合束</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">两路光程同时增加相同值，光程差保持不变</tspan></text></svg>

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理1\\11_电势与电势能\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理1\\11_电势与电势能\\candidate-entityfix.pptx",
+  "inputSha256": "26d9e48dc99885074744e17967a4c83ba3b3de5ba110cfd8fc6c1fd4db2dbb8e",
+  "outputSha256": "26d9e48dc99885074744e17967a4c83ba3b3de5ba110cfd8fc6c1fd4db2dbb8e",
+  "sourceUnchanged": true
+}

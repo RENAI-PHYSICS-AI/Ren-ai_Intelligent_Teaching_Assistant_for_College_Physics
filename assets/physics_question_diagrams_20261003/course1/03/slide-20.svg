@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>即时练习｜电梯读数</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">即时练习｜电梯读数</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">人的质量60 kg，电梯向上加速；g=9.8 m/s²</tspan></text>
+<rect x="490" y="350" width="620" height="535" rx="0" fill="none" stroke="#20c9d8" stroke-width="5"/>
+<rect x="625" y="792" width="350" height="40" rx="0" fill="#103454" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="800" cy="600" r="28" fill="none" stroke="#f7fbff" stroke-width="5"/>
+<line x1="800" y1="630" x2="800" y2="710" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="800" y1="710" x2="762" y2="790" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="800" y1="710" x2="838" y2="790" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="800" y1="660" x2="740" y2="690" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="800" y1="660" x2="860" y2="690" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="1300" y1="720" x2="1300" y2="430" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1300,430 L1309.37,449.46 L1290.63,449.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1300" y="385" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1300" dy="0">a=2.0 m/s²</tspan></text>
+<text x="800" y="945" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="41" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">体重秤读数待求</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

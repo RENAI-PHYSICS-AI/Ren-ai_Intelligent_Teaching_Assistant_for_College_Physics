@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import copy
 import base64
 import math
 import re
@@ -9,6 +10,7 @@ from collections.abc import Iterator
 
 import requests
 
+from model_broker_client import current_lease_headers
 from config import TEACHER_EXAM_TEMPLATE_FILE, resolve_app_path, setting
 from exam_artifacts import ExamArtifactError, extract_named_tex_documents, validate_tex_document
 from exam_blueprint import (
@@ -89,6 +91,15 @@ VISION_SYSTEM_PROMPT = """你是大学物理图像信息提取模块。你的输
 
 def _agent_profile(agent_mode: str) -> tuple[str, str]:
     """Return the allow-listed prompt and task label for one answer mode."""
+    if str(agent_mode or "").strip().lower() == "teaching_discussion":
+        return (
+            SYSTEM_PROMPT
+            + "\n当前为教研考试入口内的教学研讨栏目。面向教师讨论教学设计、知识讲解、"
+            "教学方法、学习难点与实验教学，给出可实施的建议。"
+            "需要整套试卷、审题或试卷答案文件时，请提示切换同一入口内的考试命题栏目。"
+            "一般教学讨论不要求提供学年、学期或考试名称，也不自动生成试卷文件。",
+            "教学研讨任务",
+        )
     if str(agent_mode or "").strip().lower() == "teaching_exam":
         return TEACHER_EXAM_SYSTEM_PROMPT, "教师命题任务"
     return SYSTEM_PROMPT, "学生问题"
@@ -284,6 +295,51 @@ class _ExamResponseProtocolError(RuntimeError):
     pass
 
 
+def _raise_model_api_error(data: object) -> None:
+    """Do not mistake HTTP-200 SSE errors for output (or echo private details)."""
+    if not isinstance(data, dict) or data.get("error") is None:
+        return
+    error = data["error"]
+    message = str(error.get("message") or "").lower() if isinstance(error, dict) else ""
+    code = error.get("code") if isinstance(error, dict) else None
+    status = f"（{code}）" if type(code) is int and 100 <= code <= 599 else ""
+    if "uniqueitems" in message and any(word in message for word in ("grammar", "unsupported", "unimplemented")):
+        detail = "结构化输出接口不支持 uniqueItems 约束。"
+    elif "context" in message and any(word in message for word in ("length", "exceed", "maximum")):
+        detail = "请求超过模型上下文限制。"
+    elif any(word in message for word in ("grammar", "json_schema", "response_format")):
+        detail = "后端无法处理请求的结构化输出格式。"
+    else:
+        detail = "后端未能完成请求，请检查模型服务日志。"
+    raise _ExamResponseProtocolError(f"模型接口返回错误{status}：{detail}")
+
+
+def _teacher_schema_payload(payload: dict) -> dict:
+    """Adapt only wire schemas for the teacher backend's grammar compiler.
+
+    vLLM can reject uniqueItems via an HTTP-200 SSE error before generating.
+    Local blueprint/repair validation still enforces normalized uniqueness;
+    keep the canonical schemas and every other wire constraint unchanged.
+    """
+    fmt = payload.get("response_format")
+    if not isinstance(fmt, dict) or fmt.get("type") != "json_schema":
+        return payload
+    spec = fmt.get("json_schema")
+    if not isinstance(spec, dict) or not isinstance(spec.get("schema"), dict):
+        return payload
+
+    def copy_schema(value):
+        if isinstance(value, dict):
+            return {key: copy_schema(child) for key, child in value.items() if key != "uniqueItems"}
+        if isinstance(value, list):
+            return [copy_schema(child) for child in value]
+        return value
+
+    return {**payload, "response_format": {**fmt, "json_schema": {
+        **spec, "schema": copy_schema(spec["schema"]),
+    }}}
+
+
 class ExamGenerationError(RuntimeError):
     """A safe, user-presentable failure of one complete exam generation."""
 
@@ -351,8 +407,11 @@ def _choice_option_repair_messages(
         "你是选择题重复选项局部修复器。只修复输入中 editable_labels 指定的选项；"
         "题干、正确答案、解析以及 locked_labels 对应选项必须逐字保持不变。"
         "新干扰项必须明确错误但具有合理迷惑性，不能成为第二个正确答案，也不能使用"
-        "‘以上都正确/错误’等依赖其他选项的表述。A、B、C、D 四项在忽略大小写、"
-        "空格、标点和开头选项标签后仍须互不相同。必须覆盖输入中的全部题号，"
+        "‘以上都正确/错误’等依赖其他选项的表述。A、B、C、D 四项不得仅以"
+        "开头选项标签、排版空白或无数学含义的中文句读区分。必须保留并区分"
+        "大小写、正负号、运算符、上下标、括号、希腊字母及其大小写的数学含义；"
+        "例如 F=ma 与 F=-ma、r^2 与 r_2 不能作为重复项合并。"
+        "必须覆盖输入中的全部题号，"
         "且只能返回协议要求的 JSON，不要解释、不要生成整卷。"
     )
     user = (
@@ -381,7 +440,7 @@ def _targeted_exam_repair_schema(plan: TargetedExamRepairPlan) -> dict:
             else {"type": "integer", "minimum": 1, "maximum": 20}
         )
 
-    return {
+    result = {
         "type": "object",
         "additionalProperties": False,
         "required": ["choice_repairs", "fill_stem_repairs"],
@@ -430,6 +489,54 @@ def _targeted_exam_repair_schema(plan: TargetedExamRepairPlan) -> dict:
             },
         },
     }
+    if plan.diagram_repairs:
+        from exam_diagrams import DIAGRAM_SCHEMA
+        result['required'].append('diagram_repairs')
+        result['properties']['diagram_repairs'] = {
+            'type': 'array', 'minItems': len(plan.diagram_repairs), 'maxItems': len(plan.diagram_repairs),
+            'items': {'type': 'object', 'additionalProperties': False,
+                      'required': ['number', 'diagram'],
+                      'properties': {'number': number_schema([q.number for q in plan.diagram_repairs]),
+                                     'diagram': {**DIAGRAM_SCHEMA, 'minItems': 1}}},
+        }
+    if plan.fill_answer_repairs:
+        result['required'].append('fill_answer_repairs')
+        result['properties']['fill_answer_repairs'] = {
+            'type': 'array', 'minItems': len(plan.fill_answer_repairs), 'maxItems': len(plan.fill_answer_repairs),
+            'items': {'type': 'object', 'additionalProperties': False,
+                      'required': ['number', 'answers'],
+                      'properties': {'number': number_schema([q.number for q in plan.fill_answer_repairs]),
+                                     'answers': {'type': 'array', 'minItems': 2, 'maxItems': 2,
+                                                 'items': {'type': 'string', 'minLength': 1, 'maxLength': 120}}}},
+        }
+    if plan.question_type_repairs:
+        result['required'].append('question_type_repairs')
+        schemas = []
+        for spec in plan.question_type_repairs:
+            item = copy.deepcopy(EXAM_BLUEPRINT_JSON_SCHEMA['properties']['questions']['items'])
+            properties = item['properties']
+            for key, fixed in (('number', spec.number), ('type', spec.expected_type),
+                               ('score', spec.expected_score), ('title', spec.expected_title),
+                               ('chapter', spec.original_question.chapter),
+                               ('difficulty', spec.original_question.difficulty)):
+                properties[key] = {'type': 'integer' if isinstance(fixed, int) else 'string', 'const': fixed}
+            properties['stem']['maxLength'] = {'single_choice': 160, 'fill_blank': 180, 'calculation': 320}[spec.expected_type]
+            count = 4 if spec.expected_type == 'single_choice' else 0
+            properties['options'].update(minItems=count, maxItems=count)
+            count = 2 if spec.expected_type == 'fill_blank' else 0
+            properties['fill_units'].update(minItems=count, maxItems=count)
+            if spec.expected_type == 'single_choice':
+                properties['answer'] = {'type': 'string', 'enum': ['A', 'B', 'C', 'D']}
+            if spec.expected_type == 'calculation':
+                properties['rubric']['minItems'] = 2
+            if spec.require_diagram:
+                properties['diagram']['minItems'] = 1
+            schemas.append(item)
+        result['properties']['question_type_repairs'] = {
+            'type': 'array', 'minItems': len(schemas), 'maxItems': len(schemas),
+            'items': schemas[0] if len(schemas) == 1 else {'anyOf': schemas},
+        }
+    return result
 
 
 def _targeted_exam_repair_messages(
@@ -458,15 +565,20 @@ def _targeted_exam_repair_messages(
             "analysis": spec.analysis,
             "chapter": spec.chapter,
             "difficulty": spec.difficulty,
+            **({"fixed_units": list(spec.fill_units)} if spec.fill_units else {}),
         }
         for spec in plan.fill_stem_repairs
     ]
     system = (
-        "你是大学物理试卷定点修复器。只允许修复输入列出的选择题重复选项"
-        "和填空题题干占位符；不得生成整卷。选择题只能修改 editable_labels，"
+        "你是大学物理试卷定点修复器。只允许修复输入列出的字段和指定题型错位槽位；"
+        "不得生成整卷。choice_repairs中的选择题只能修改 editable_labels，"
         "locked_labels必须逐字保持，正确答案和解析不变；新干扰项必须明确错误且"
-        "A、B、C、D在忽略大小写、空格、标点和开头标签后仍互不相同。"
-        "填空题只返回修复后的 stem，必须且只能包含两个字面量 [[BLANK]]，"
+        "A、B、C、D 不得仅以开头选项标签、排版空白或无数学含义的中文句读区分。"
+        "必须保留并区分大小写、正负号、运算符、上下标、括号、希腊字母及其"
+        "大小写的数学含义；例如 F=ma 与 F=-ma、r^2 与 r_2 不能作为重复项合并。"
+        "填空题只返回修复后的 stem，必须且只能包含两个字面量 [[BLANK]]。"
+        "若有fixed_units，服务器会依两空顺序在空后排单位，stem中不要再写这些单位；"
+        "仅移除与固定单位一致的重复标注或整理单位表达，不得变换单位倍率或改动题干数值。"
         "保持原知识点、条件、难度和固定答案/解析的物理含义，不得在题干或空格"
         "附近泄露答案。必须精确覆盖输入的全部题号，且只返回协议要求的 JSON，"
         "不要解释、不要附加字段。"
@@ -482,6 +594,65 @@ def _targeted_exam_repair_messages(
             separators=(",", ":"),
         )
     )
+    if plan.diagram_repairs:
+        system += (
+            "另需仅为diagram_repairs列出的题补充题图，不得修改题干、答案、选项或其他题。"
+            "根据固定题干的物理条件绘制有用的示意图，不得删除如图字样规避缺图，不得在图中泄露所求答案。"
+            "图形要清楚呈现装置：双缝须有两个缝口、屏和光路；弹簧须画折线弹簧、固定端和物块，不能用直线替代。"
+            "充分利用画布，标注与线条分开且互不重叠，不添加题干未给的方向、位置或数值。"
+            "diagram由最多24个图元组成，每个图元含shape(line/arrow/rectangle/circle/label)、x、y、x2、y2、label。"
+            "坐标范围0.3～9.7，原点左下，画布宽10高10，实际4.8cm×2.8cm。"
+            "line/arrow/rectangle用两点；circle圆心(x,y)、半径abs(x2-x)且不可越界；label在(x,y)上方。"
+            "label为最多24字普通文本，无标注写空字符串，不得给出LaTeX命令。"
+        )
+        user += '\n需要补图的固定题目：' + json.dumps([
+            {'number': q.number, 'stem': q.stem, 'options': q.options,
+             'fixed_answer': q.answer, 'analysis': q.analysis}
+            for q in plan.diagram_repairs
+        ], ensure_ascii=False)
+    if plan.fill_answer_repairs:
+        system += (
+            "另需规范化fill_answer_repairs列出的填空答案：每题仅返回number和answers数组，"
+            "answers恰含两个字符串，分别对应题干两空。只修改答案的表达格式，不得修改题干、"
+            "单位、解析、评分标准、数据、数值和正负号，不得添加新条件或猜测缺失答案。"
+            "参考原答案及固定解析、评分步骤识别两空；去除空号、说明文字、数学包装与重复单位。"
+            "保留数值或符号表达式，公式使用Unicode/线性写法，如1/2、qU、mv^2/2、ω、sqrt(2)。"
+            "两空独立，可以混用数字和字母，例如2；a或v；0，不得强制两空同类。"
+            "禁止LaTeX命令、等号左值、Markdown或解释文字；单位已由fill_units固定给出。"
+        )
+        user += '\n需要规范化答案的固定题目：' + json.dumps([
+            {'number': q.number, 'stem': q.stem, 'current_answer': q.answer,
+             'fixed_units': q.fill_units, 'fixed_analysis': q.analysis,
+             'fixed_rubric': [{'points': r.points, 'criterion': r.criterion} for r in q.rubric]}
+            for q in plan.fill_answer_repairs
+        ], ensure_ascii=False)
+    if plan.question_type_repairs:
+        system += (
+            "另有question_type_repairs列出的题型错位槽位：仅这些槽位允许返回完整替换题目，"
+            "其他题不得重写。严格使用指定number、type、score、title、chapter、difficulty。"
+            "保留原章节、知识点、难度以及能沿用的物理条件和数值，按指定题型补全题干、答案、"
+            "推导和评分细则，不能只改type把填空题伪装成计算题。计算题不得保留[[BLANK]]，"
+            "须有明确求解要求、完整推导和至少两个合计10分的独立评分步骤。非填空题fill_units=[]；"
+            "填空题恰好两空，答案允许数值、字母和表达式独立混合，以分号分隔，单位单列。"
+            "选择题四个选项互不重复，只写内容，答案A/B/C/D。仅使用普通文本和Unicode公式。"
+            "require_diagram=true时必须给出与题意一致且不泄露答案的题图，不得画装饰图。"
+            "diagram最多24个图元，含shape(line/arrow/rectangle/circle/label)、x、y、x2、y2、label；"
+            "坐标0.3～9.7，原点左下，横纵实际比例4.8:2.8，label最多24字符；标签不得重叠。"
+            "遵守指定课程范围：大学物理1/大学物理A不得涉及相对论。"
+        )
+        user += '\n需要按固定题型完整替换的槽位：' + json.dumps([
+            {'number': spec.number, 'type': spec.expected_type, 'score': spec.expected_score,
+             'title': spec.expected_title, 'chapter': spec.original_question.chapter,
+             'difficulty': spec.original_question.difficulty, 'course': spec.course,
+             'require_diagram': spec.require_diagram,
+             'original_question': {
+                 'type': spec.original_question.question_type,
+                 'stem': spec.original_question.stem, 'options': spec.original_question.options,
+                 'answer': spec.original_question.answer, 'analysis': spec.original_question.analysis,
+                 'fill_units': spec.original_question.fill_units, 'diagram': spec.original_question.diagram,
+                 'rubric': [{'points': r.points, 'criterion': r.criterion} for r in spec.original_question.rubric],
+             }} for spec in plan.question_type_repairs
+        ], ensure_ascii=False)
     return [
         {"role": "system", "content": system},
         {"role": "user", "content": user},
@@ -494,6 +665,8 @@ def _retryable_local_repair_error(error: ExamBlueprintError) -> bool:
     return (
         "存在重复选项" in message
         or "修复 stem 必须且只能包含两个 [[BLANK]]" in message
+        or "空后单位写法待核对" in message
+        or "填空答案" in message
     )
 
 
@@ -515,8 +688,9 @@ def _local_repair_retry_messages(
                 "上一次局部修复仍未通过服务器校验："
                 f"{str(error)[:300]} "
                 "上方 assistant 消息就是未通过的局部修复结果。"
-                "请重新返回完整的局部修复 JSON；必须为冲突位置构造与上次不同的"
-                "新物理干扰项，不能只改变标点、空格、序号或措辞顺序；"
+                "请重新返回完整的局部修复 JSON；如有重复选项，须构造与上次不同的"
+                "新物理干扰项，不能只改变标点、空格或序号；如有填空答案错误，须按两空"
+                "分别给出纯数值或符号表达式，保留原物理含义；"
                 "仍只能修改已授权字段，不要解释、不要生成整卷。"
             ),
         },
@@ -978,6 +1152,7 @@ def _collect_exam_completion(
                 data = response.json()
         except (ValueError, UnicodeDecodeError, json.JSONDecodeError) as exc:
             raise _ExamResponseProtocolError("模型响应不是合法 UTF-8 JSON。") from exc
+        _raise_model_api_error(data)
         choices = data.get("choices") if isinstance(data, dict) else None
         if not isinstance(choices, list) or not choices:
             raise _ExamResponseProtocolError("模型响应缺少 choices。")
@@ -1038,6 +1213,7 @@ def _collect_exam_completion(
             data = json.loads(line)
         except json.JSONDecodeError as exc:
             raise _ExamResponseProtocolError("模型流包含损坏的 SSE JSON。") from exc
+        _raise_model_api_error(data)
         choices = data.get("choices") if isinstance(data, dict) else None
         if choices == [] and isinstance(data, dict) and data.get("usage") is not None:
             continue
@@ -1055,9 +1231,11 @@ def _collect_exam_completion(
         # Never expose DeepSeek's reasoning text.  Its length is safe to report
         # as progress so a long teacher request does not look stalled.
         reasoning = delta.get("reasoning_content")
+        if reasoning is None:
+            reasoning = delta.get("reasoning")
         if reasoning is not None:
             if not isinstance(reasoning, str):
-                raise _ExamResponseProtocolError("模型流 reasoning_content 类型错误。")
+                raise _ExamResponseProtocolError("模型流 reasoning 类型错误。")
             reasoning_chars += len(reasoning)
         content = delta.get("content")
         if content is not None:
@@ -1095,7 +1273,7 @@ def _user_content(question: str, context: str, image_description: str = "",
 
 
 def _vision_content(question: str, images: list[dict],
-                    task_label: str = "学生问题") -> list[dict]:
+                    task_label: str = "学生问题", *, teacher_model: bool = False) -> list[dict]:
     content: list[dict] = [{
         "type": "text",
         "text": (
@@ -1112,7 +1290,10 @@ def _vision_content(question: str, images: list[dict],
         })
     # MiMo-VL only disables thinking reliably when /no_think is the final
     # text item after all image items in the OpenAI-compatible message.
-    suffix = setting("PHYSICS_VISION_NO_THINK_SUFFIX", "/no_think").strip()
+    suffix = setting(
+        "PHYSICS_TEACHER_NO_THINK_SUFFIX" if teacher_model else "PHYSICS_VISION_NO_THINK_SUFFIX",
+        "" if teacher_model else "/no_think",
+    ).strip()
     if suffix:
         content.append({"type": "text", "text": suffix})
     return content
@@ -1120,33 +1301,42 @@ def _vision_content(question: str, images: list[dict],
 
 def _recognize_images(question: str, images: list[dict], base_url: str,
                       headers: dict[str, str], verify: bool | str,
-                      task_label: str = "学生问题") -> str:
-    model = setting("PHYSICS_VISION_MODEL", "mimo-vl-local-prod").strip()
+                      task_label: str = "学生问题", *, teacher_model: bool = False) -> str:
+    model = (setting("PHYSICS_TEACHER_MODEL") if teacher_model
+             else setting("PHYSICS_VISION_MODEL", "mimo-vl-local-prod")).strip()
     if not model:
         raise RuntimeError("尚未配置图片识别模型 PHYSICS_VISION_MODEL")
     payload = {
         "model": model,
         "messages": [
             {"role": "system", "content": VISION_SYSTEM_PROMPT},
-            {"role": "user", "content": _vision_content(question, images, task_label)},
+            {"role": "user", "content": _vision_content(question, images, task_label, teacher_model=teacher_model)},
         ],
         "temperature": 0,
-        "max_tokens": _int_setting("PHYSICS_VISION_MAX_OUTPUT_TOKENS", 2048, 256, 4096),
+        "max_tokens": _int_setting(
+            "PHYSICS_TEACHER_VISION_MAX_OUTPUT_TOKENS" if teacher_model else "PHYSICS_VISION_MAX_OUTPUT_TOKENS",
+            4096 if teacher_model else 2048, 256, 8192 if teacher_model else 4096),
         "stream": False,
         "reasoning_effort": "none",
     }
     timeout_seconds = _int_setting("PHYSICS_VISION_TIMEOUT_SECONDS", 360, 30, 900)
-    response = requests.post(
-        f"{base_url}/chat/completions", headers=headers, json=payload,
-        timeout=(15, timeout_seconds), verify=verify,
-    )
+    def post_vision():
+        options = dict(headers=headers, json=payload, timeout=(15, timeout_seconds), verify=verify)
+        if teacher_model:
+            with requests.Session() as client:
+                client.trust_env = False
+                result = client.post(f"{base_url}/chat/completions", **options, allow_redirects=False)
+            if 300 <= result.status_code < 400:
+                result.close()
+                raise RuntimeError("教师识图接口返回了不允许的重定向。")
+            return result
+        return requests.post(f"{base_url}/chat/completions", **options)
+
+    response = post_vision()
     if response.status_code in {400, 404, 422}:
         response.close()
         payload.pop("reasoning_effort", None)
-        response = requests.post(
-            f"{base_url}/chat/completions", headers=headers, json=payload,
-            timeout=(15, timeout_seconds), verify=verify,
-        )
+        response = post_vision()
     with response:
         response.raise_for_status()
         message = response.json()["choices"][0]["message"]
@@ -1161,7 +1351,8 @@ def stream_answer(question: str, context: str, history: list[dict],
                   web_context: str = "", agent_mode: str = "assistant",
                   progress_callback=None,
                   exam_event_callback=None,
-                  generate_exam_artifacts: bool | None = None) -> Iterator[str]:
+                  generate_exam_artifacts: bool | None = None,
+                  teacher_identity: bool = False) -> Iterator[str]:
     system_prompt, task_label = _agent_profile(agent_mode)
     is_teacher_exam = str(agent_mode or "").strip().lower() == "teaching_exam"
     if generate_exam_artifacts is None:
@@ -1186,6 +1377,9 @@ def stream_answer(question: str, context: str, history: list[dict],
         must_be_makeup, exclude_relativity, exam_date_provided = exam_direct_output_policy(
             question, history
         )
+    use_teacher_model = bool(
+        (is_teacher_exam or teacher_identity) and setting("PHYSICS_TEACHER_MODEL").strip()
+    )
     default_api_key = setting("PHYSICS_API_KEY") or setting("DASHSCOPE_API_KEY")
     default_configured_base = setting("PHYSICS_BASE_URL")
     default_base_url = (
@@ -1202,12 +1396,26 @@ def stream_answer(question: str, context: str, history: list[dict],
         else default_configured_base
     )
     base_url = (configured_base or "https://dashscope.aliyuncs.com/compatible-mode/v1").rstrip("/")
+    broker_url = setting("PHYSICS_MODEL_BROKER_URL").strip() if is_teacher_exam and not use_teacher_model else ""
+    if broker_url:
+        # All calls in an exam, including repairs, use the same broker lease.
+        # Do not fall back to the raw model endpoint if the broker is unavailable.
+        base_url = broker_url.rstrip("/") + "/v1"
+        api_key = setting("PHYSICS_MODEL_BROKER_INTERNAL_KEY")
     default_model = setting("PHYSICS_MODEL", "mimo-vl-local-prod")
     model = (
         (setting("PHYSICS_EXAM_MODEL") or default_model)
         if is_teacher_exam
         else default_model
     )
+    if use_teacher_model:
+        # Teacher credentials never inherit the student or internal broker key.
+        configured_base = setting("PHYSICS_TEACHER_BASE_URL").strip()
+        if not configured_base:
+            raise RuntimeError("教师模型已启用，但尚未配置 PHYSICS_TEACHER_BASE_URL")
+        base_url = configured_base.rstrip("/")
+        model = setting("PHYSICS_TEACHER_MODEL").strip()
+        api_key = setting("PHYSICS_TEACHER_API_KEY").strip()
     # LAN OpenAI-compatible services may intentionally run without authentication.
     if not api_key and not configured_base:
         yield fallback_answer(question, context)
@@ -1215,14 +1423,18 @@ def stream_answer(question: str, context: str, history: list[dict],
     headers = {"Content-Type": "application/json"}
     if api_key:
         headers["Authorization"] = f"Bearer {api_key}"
+    if broker_url:
+        headers.update(current_lease_headers())
     verify = _request_verify()
     image_description = ""
     if images:
         vision_headers = {"Content-Type": "application/json"}
-        if default_api_key:
-            vision_headers["Authorization"] = f"Bearer {default_api_key}"
+        vision_key = api_key if use_teacher_model else default_api_key
+        if vision_key:
+            vision_headers["Authorization"] = f"Bearer {vision_key}"
         image_description = _recognize_images(
-            question, images, default_base_url, vision_headers, verify, task_label
+            question, images, base_url if use_teacher_model else default_base_url,
+            vision_headers, verify, task_label, teacher_model=use_teacher_model,
         )
     max_output_tokens = _int_setting(
         "PHYSICS_EXAM_MAX_OUTPUT_TOKENS" if is_teacher_exam
@@ -1238,10 +1450,11 @@ def stream_answer(question: str, context: str, history: list[dict],
         web_context,
         task_label,
         no_think_setting=(
+            "PHYSICS_TEACHER_NO_THINK_SUFFIX" if use_teacher_model else
             "PHYSICS_EXAM_NO_THINK_SUFFIX" if is_teacher_exam
             else "PHYSICS_CHAT_NO_THINK_SUFFIX"
         ),
-        no_think_default="" if is_teacher_exam else "/no_think",
+        no_think_default="" if is_teacher_exam or use_teacher_model else "/no_think",
     )
     messages = [{"role": "system", "content": system_prompt}]
     messages.extend(_history_for_context(
@@ -1250,6 +1463,7 @@ def stream_answer(question: str, context: str, history: list[dict],
         system_prompt,
         output_reserve=max_output_tokens,
         context_window_setting=(
+            "PHYSICS_TEACHER_CONTEXT_WINDOW" if use_teacher_model else
             "PHYSICS_EXAM_CONTEXT_WINDOW" if is_teacher_exam else "PHYSICS_CONTEXT_WINDOW"
         ),
     ))
@@ -1290,6 +1504,8 @@ def stream_answer(question: str, context: str, history: list[dict],
             if request_timeout_seconds is None
             else max(1, int(request_timeout_seconds))
         )
+        if json_compat and use_teacher_model:
+            request_payload = _teacher_schema_payload(request_payload)
         variants = [dict(request_payload)]
         without_reasoning = dict(request_payload)
         without_reasoning.pop("reasoning_effort", None)
@@ -1317,14 +1533,23 @@ def stream_answer(question: str, context: str, history: list[dict],
                     min(15.0, remaining_seconds),
                     remaining_seconds,
                 )
-            response = requests.post(
-                f"{base_url}/chat/completions",
-                headers=headers,
-                json=variant,
-                timeout=request_timeout,
-                stream=bool(variant.get("stream")),
-                verify=verify,
-            )
+            request_options = dict(headers=headers, json=variant, timeout=request_timeout,
+                                   stream=bool(variant.get("stream")), verify=verify)
+            if broker_url or use_teacher_model:
+                # Compatibility retries must also hold a healthy batch lease.
+                if broker_url:
+                    headers.update(current_lease_headers())
+                with requests.Session() as broker_session:
+                    broker_session.trust_env = False
+                    response = broker_session.post(
+                        f"{base_url}/chat/completions", **request_options,
+                        allow_redirects=False,
+                    )
+                if 300 <= response.status_code < 400:
+                    response.close()
+                    raise ExamGenerationError("共享模型接口返回了不允许的重定向。")
+            else:
+                response = requests.post(f"{base_url}/chat/completions", **request_options)
             if response.status_code not in {400, 422} or index == len(variants) - 1:
                 return response
             response.close()
@@ -1336,6 +1561,7 @@ def stream_answer(question: str, context: str, history: list[dict],
         content_type = response.headers.get("content-type", "").lower()
         if "text/event-stream" not in content_type:
             data = response.json()
+            _raise_model_api_error(data)
             choices = data.get("choices") or []
             if not choices:
                 return
@@ -1356,6 +1582,7 @@ def stream_answer(question: str, context: str, history: list[dict],
                     break
                 try:
                     data = json.loads(line)
+                    _raise_model_api_error(data)
                     choices = data.get("choices") or []
                     if choices:
                         choice = choices[0]
@@ -1394,7 +1621,8 @@ def stream_answer(question: str, context: str, history: list[dict],
             structured_current,
             structured_system_prompt,
             output_reserve=max_output_tokens,
-            context_window_setting="PHYSICS_EXAM_CONTEXT_WINDOW",
+            context_window_setting=("PHYSICS_TEACHER_CONTEXT_WINDOW" if use_teacher_model
+                                    else "PHYSICS_EXAM_CONTEXT_WINDOW"),
         ))
         structured_messages.append({"role": "user", "content": structured_current})
         generation_attempts = _int_setting(
@@ -1600,11 +1828,17 @@ def stream_answer(question: str, context: str, history: list[dict],
                         fill_numbers = [
                             spec.number for spec in repair_plan.fill_stem_repairs
                         ]
-                        question_numbers = sorted(set(choice_numbers + fill_numbers))
+                        diagram_numbers = [q.number for q in repair_plan.diagram_repairs]
+                        answer_numbers = [q.number for q in repair_plan.fill_answer_repairs]
+                        type_numbers = [spec.number for spec in repair_plan.question_type_repairs]
+                        question_numbers = sorted(set(choice_numbers + fill_numbers + diagram_numbers + answer_numbers + type_numbers))
                         event_details = {
                             "question_numbers": question_numbers,
                             "choice_question_numbers": choice_numbers,
                             "fill_question_numbers": fill_numbers,
+                            **({"diagram_question_numbers": diagram_numbers} if diagram_numbers else {}),
+                            **({"fill_answer_question_numbers": answer_numbers} if answer_numbers else {}),
+                            **({"question_type_question_numbers": type_numbers} if type_numbers else {}),
                         }
                         emit_exam_event("targeted_exam_repair_started", event_details)
                         try:

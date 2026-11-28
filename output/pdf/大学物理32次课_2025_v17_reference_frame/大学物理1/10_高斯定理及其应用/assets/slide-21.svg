@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>导体空腔的静电屏蔽</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">导体空腔的静电屏蔽</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="100" y1="330" x2="410" y2="330" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M410,330 L387.30,340.93 L387.30,319.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="100" y1="490" x2="410" y2="490" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M410,490 L387.30,500.93 L387.30,479.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="100" y1="650" x2="410" y2="650" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M410,650 L387.30,660.93 L387.30,639.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="100" y1="810" x2="410" y2="810" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M410,810 L387.30,820.93 L387.30,799.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="850" cy="585" rx="420" ry="340" fill="#103454" stroke="#20c9d8" stroke-width="20"/>
+<ellipse cx="850" cy="585" rx="330" ry="255" fill="#0a1f38" stroke="#b8c9d9" stroke-width="4"/>
+<text x="440" y="385" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="440" dy="0">−</tspan></text>
+<text x="1260" y="385" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="1260" dy="0">+</tspan></text>
+<line x1="1310" y1="385" x2="1490" y2="385" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1490,385 L1467.30,395.93 L1467.30,374.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="520" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="440" dy="0">−</tspan></text>
+<text x="1260" y="520" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="1260" dy="0">+</tspan></text>
+<line x1="1310" y1="520" x2="1490" y2="520" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1490,520 L1467.30,530.93 L1467.30,509.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="660" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="440" dy="0">−</tspan></text>
+<text x="1260" y="660" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="1260" dy="0">+</tspan></text>
+<line x1="1310" y1="660" x2="1490" y2="660" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1490,660 L1467.30,670.93 L1467.30,649.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="800" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="440" dy="0">−</tspan></text>
+<text x="1260" y="800" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="52" font-weight="400" text-anchor="middle"><tspan x="1260" dy="0">+</tspan></text>
+<line x1="1310" y1="800" x2="1490" y2="800" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1490,800 L1467.30,810.93 L1467.30,789.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="850" y="560" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="850" dy="0">封闭空腔</tspan></text>
+<text x="850" y="645" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="60" font-weight="400" text-anchor="middle"><tspan x="850" dy="0">E = 0</tspan></text>
+<text x="850" y="995" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="850" dy="0">条件：静电平衡、完整封闭、腔内无电荷</tspan></text></svg>

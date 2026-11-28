@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>三分钟知识图谱</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">三分钟知识图谱</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="60" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="295" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">状态：角动量</tspan></text>
+<rect x="565" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="800" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">原因：外力矩</tspan></text>
+<rect x="1070" y="220" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1305" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1305" dy="0">过程：角冲量</tspan></text>
+<circle cx="295" cy="600" r="145" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="295" y1="600" x2="440" y2="600" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="600" x2="367.50" y2="725.57" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="600" x2="222.50" y2="725.57" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="600" x2="150" y2="600" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="600" x2="222.50" y2="474.43" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="295" y1="600" x2="367.50" y2="474.43" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="295" cy="600" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<path d="M 475 600 A 180 180 0 0 0 310.68803369457845 420.6849543434858" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="338.55" y1="425.35" x2="310.69" y2="420.68" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M310.69,420.68 L331.43,414.65 L328.34,433.14 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="295" y="865" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">L = Iω</tspan></text>
+<circle cx="800" cy="600" r="145" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="800" y1="600" x2="945" y2="600" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="600" x2="872.50" y2="725.57" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="600" x2="727.50" y2="725.57" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="600" x2="655" y2="600" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="600" x2="727.50" y2="474.43" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="600" x2="872.50" y2="474.43" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="800" cy="600" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<line x1="945" y1="600" x2="945" y2="385" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M945,385 L955.93,407.70 L934.07,407.70 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="985" y="355" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="985" dy="0">F</tspan></text>
+<text x="800" y="865" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">M = dL/dt</tspan></text>
+<line x1="1160" y1="790" x2="1435" y2="790" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1435,790 L1415.54,799.37 L1415.54,780.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1160" y1="790" x2="1160" y2="470" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1160,470 L1169.37,489.46 L1150.63,489.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1435" y="895" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1435" dy="0">t</tspan></text>
+<text x="1165" y="415" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="1165" dy="0">M</tspan></text>
+<text x="1145" y="840" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="1145" dy="0">O</tspan></text>
+<polygon points="1160,790 1160,566 1435,566 1435,790" fill="#ff8e83" opacity="0.16"/>
+<polyline points="1160,566 1163.06,566 1166.11,566 1169.17,566 1172.22,566 1175.28,566 1178.33,566 1181.39,566 1184.44,566 1187.50,566 1190.56,566 1193.61,566 1196.67,566 1199.72,566 1202.78,566 1205.83,566 1208.89,566 1211.94,566 1215,566 1218.06,566 1221.11,566 1224.17,566 1227.22,566 1230.28,566 1233.33,566 1236.39,566 1239.44,566 1242.50,566 1245.56,566 1248.61,566 1251.67,566 1254.72,566 1257.78,566 1260.83,566 1263.89,566 1266.94,566 1270,566 1273.06,566 1276.11,566 1279.17,566 1282.22,566 1285.28,566 1288.33,566 1291.39,566 1294.44,566 1297.50,566 1300.56,566 1303.61,566 1306.67,566 1309.72,566 1312.78,566 1315.83,566 1318.89,566 1321.94,566 1325,566 1328.06,566 1331.11,566 1334.17,566 1337.22,566 1340.28,566 1343.33,566 1346.39,566 1349.44,566 1352.50,566 1355.56,566 1358.61,566 1361.67,566 1364.72,566 1367.78,566 1370.83,566 1373.89,566 1376.94,566 1380,566 1383.06,566 1386.11,566 1389.17,566 1392.22,566 1395.28,566 1398.33,566 1401.39,566 1404.44,566 1407.50,566 1410.56,566 1413.61,566 1416.67,566 1419.72,566 1422.78,566 1425.83,566 1428.89,566 1431.94,566 1435,566" fill="none" stroke="#ff8e83" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1305" y="885" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1305" dy="0">面积 = ΔL</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">同一转轴的状态、原因和过程量构成完整描述</tspan></text></svg>

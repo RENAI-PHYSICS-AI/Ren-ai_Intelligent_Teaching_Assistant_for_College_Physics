@@ -1,0 +1,969 @@
+{
+  "schemaVersion": 1,
+  "visualCount": 48,
+  "courseCounts": {
+    "大学物理1": 48
+  },
+  "visuals": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "slide": 3,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+      "sourcePage": 6,
+      "alt": "把太阳和地球按研究目的抽象为质点的理想模型示意图",
+      "caption": "理想模型保留与问题有关的运动特征，并忽略对结论影响很小的形状和大小。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.08,
+        0.08,
+        0.94,
+        0.95
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/01/slide-03.png",
+      "width": 1548,
+      "height": 1174,
+      "sha256": "e8c5b9e0deb9df67021088af41d0140f56d24b2bba42bb5e0897f01206817999"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "slide": 6,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+      "sourcePage": 8,
+      "alt": "直角坐标系与沿曲线轨迹建立的自然坐标系示意图",
+      "caption": "选定参考系后，还要选择合适的坐标系来表示质点的位置。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.02,
+        0.0,
+        0.98,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/01/slide-06.png",
+      "width": 1728,
+      "height": 1296,
+      "sha256": "dc60515dd31e3345fb36e793d6aa2c4f7a13f8abcf97f610084c9cafc0a84560"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "slide": 10,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+      "sourcePage": 12,
+      "alt": "直线与曲线运动中初末位置矢量、位移矢量的对比图",
+      "caption": "位移由终点位置矢量减去起点位置矢量得到，与实际轨迹长度不同。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.02,
+        0.0,
+        0.98,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/01/slide-10.png",
+      "width": 1728,
+      "height": 1296,
+      "sha256": "a7372629dce75f56de5dce6f07daa646e72ac6b7db82c3c4a9cac0118d2bd81c"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "slide": 14,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 120,
+      "alt": "位置随时间变化的折线图，横轴为时间、纵轴为位置",
+      "caption": "位置—时间图中，连接初末两点的割线斜率给出这段时间内的平均速度。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.12,
+        0.03,
+        0.88,
+        0.38
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/01/slide-14.png",
+      "width": 1162,
+      "height": 693,
+      "sha256": "033e7bf187f1e6000ce7dbffd14532e5a26d89e07e20ff8d4a67ad9ee3d6c351"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "slide": 18,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+      "sourcePage": 13,
+      "alt": "曲线轨迹上路程弧线与起点到终点位移矢量的对比图",
+      "caption": "往返运动的路程会累加，而位移只取决于起点和终点。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.02,
+        0.0,
+        0.98,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/01/slide-18.png",
+      "width": 1728,
+      "height": 1296,
+      "sha256": "c3655a9d4f16c884f10b52036b0ef335ed3f2dbf5459181e4ee28d77f7e35ddb"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "slide": 21,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+      "sourcePage": 24,
+      "alt": "位置函数、速度函数和加速度函数之间通过求导与积分连接的流程图",
+      "caption": "连续的位置数据经过求导得到速度，再求导得到加速度；反向可用积分恢复。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.02,
+        0.0,
+        0.98,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/01/slide-21.png",
+      "width": 1728,
+      "height": 1296,
+      "sha256": "5684df510c72257f27970a57ca358bd9ed23f02586e29d68d0995af88b05b624"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 2,
+      "slide": 3,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 121,
+      "alt": "位置—时间曲线上多条割线逐渐逼近瞬时切线的示意图",
+      "caption": "时间间隔趋近于零时，割线斜率趋近切线斜率，即瞬时速度。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.29,
+        0.57,
+        0.71,
+        0.9
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/02/slide-03.png",
+      "width": 921,
+      "height": 936,
+      "sha256": "d6487511119e1611a957b1e53da5f7edec00c00030965df63f6ab08b46d5fb1b"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 2,
+      "slide": 6,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 126,
+      "alt": "同一运动的位置—时间、速度—时间与速率—时间三幅对应曲线",
+      "caption": "位置图的切线斜率给出速度；速度的正负还决定运动方向。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.12,
+        0.01,
+        0.88,
+        0.32
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/02/slide-06.png",
+      "width": 1162,
+      "height": 614,
+      "sha256": "f5f51d86c2f784cd9ca163a2b01ce5aa4439f8a28b956b9649b0c3f45bcb1131"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 2,
+      "slide": 10,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+      "sourcePage": 40,
+      "alt": "匀加速直线运动的速度、位置和无时公式汇总页",
+      "caption": "先根据已知量选择含未知量最少的匀变速公式，再统一正方向和符号。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.02,
+        0.0,
+        0.98,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/02/slide-10.png",
+      "width": 1728,
+      "height": 1296,
+      "sha256": "89ee26f06aba687e654abc8319e32e94b080e21dfa84037f4c1f57c766515cf5"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 2,
+      "slide": 14,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 141,
+      "alt": "汽车从初速度减速到停车的位移草图，标出干燥与湿滑路面的加速度",
+      "caption": "制动问题可直接使用无时公式，把速度降为零与制动距离联系起来。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.12,
+        0.06,
+        0.88,
+        0.46
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/02/slide-14.png",
+      "width": 1162,
+      "height": 792,
+      "sha256": "abeb0eb4ca0e5a7f82b9e1d1eb30ed0fb0d11ccdea40ea0404407bae076a6e7a"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 2,
+      "slide": 18,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 149,
+      "alt": "棒球竖直上抛并在同一高度被接住的上升和下降阶段示意图",
+      "caption": "竖直上抛全过程都保持向下的重力加速度，最高点只是在瞬间速度为零。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.1,
+        0.48,
+        0.9,
+        0.94
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/02/slide-18.png",
+      "width": 1224,
+      "height": 911,
+      "sha256": "edd994768799ed004322254913b33ba6f927e2b39c12d76e6e74026ea6ef3aef"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 2,
+      "slide": 21,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 122,
+      "alt": "分段位置—时间折线图，显示前进、短暂停留和反向运动",
+      "caption": "对相邻位置数据作有限差分可以估计速度；采样间隔和数据误差会影响结果。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.28,
+        0.16,
+        0.72,
+        0.41
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/02/slide-21.png",
+      "width": 921,
+      "height": 676,
+      "sha256": "8555e529e1e9a5a3cec992ef9a58c95e98670ef3c966bcbb66f39d8a46a69a24"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 3,
+      "slide": 3,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/1质点运动学.pdf",
+      "sourcePage": 35,
+      "alt": "曲线轨迹上切向、法向、速度增量和加速度分量的几何分解图",
+      "caption": "曲线运动的加速度可分为改变速率的切向分量和改变方向的法向分量。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/03/slide-03.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "a0d2843f9c922efc151f22245f09ea7321781f05040b5742548060e1d2963ebc"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 3,
+      "slide": 6,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 258,
+      "alt": "雪橇情境图、隔离后的自由体图及沿坐标轴分解后的受力图",
+      "caption": "规范受力分析先隔离研究对象，再只画外力，并把斜向力分解到选定坐标轴。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.2,
+        0.055,
+        0.8,
+        0.24
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/03/slide-06.png",
+      "width": 1331,
+      "height": 531,
+      "sha256": "ad24cb2a7fd6ab47040e7e5c50fe5c583fed3afd00d29ebb18e7fd998c4778b5"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 3,
+      "slide": 10,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/2质点动力学.pdf",
+      "sourcePage": 11,
+      "alt": "选择研究对象、受力分析、运动状态分析和列分量方程的动力学流程页",
+      "caption": "规范的动力学建模顺序能把情境图转化为可检验的分量方程。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/03/slide-10.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "7b8c027cd829f1cdc2cc1ff383b677763851b80997c268bcd530b023cbc8887e"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 3,
+      "slide": 14,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 305,
+      "alt": "汽车在水平弯道转弯时的实物图与法向力、重力、摩擦力受力图",
+      "caption": "水平弯道上，静摩擦力提供指向圆心的向心力，竖直方向受力平衡。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.26,
+        0.06,
+        0.74,
+        0.33
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/03/slide-14.png",
+      "width": 923,
+      "height": 671,
+      "sha256": "028c29d2ce4112b9e04beb033ee3148c485fdbf030f50be0228737bfccd38bb4"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 3,
+      "slide": 18,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 302,
+      "alt": "单板滑雪者沿粗糙斜面下滑的场景图与重力、支持力、摩擦力自由体图",
+      "caption": "沿斜面与垂直斜面分解重力后，可直接写出含动摩擦力的牛顿第二定律。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.1,
+        0.39,
+        0.9,
+        0.82
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/03/slide-18.png",
+      "width": 1224,
+      "height": 852,
+      "sha256": "f5a6346af6b801037710d12be85701901fd575d285a8bc8ebf9924616811ff31"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 3,
+      "slide": 21,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 306,
+      "alt": "汽车在倾斜弯道上的法向力分解图，标出水平向心分量和竖直平衡分量",
+      "caption": "理想倾斜弯道利用支持力的水平分量提供向心力，不依赖摩擦即可转弯。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.28,
+        0.4,
+        0.72,
+        0.65
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/03/slide-21.png",
+      "width": 921,
+      "height": 677,
+      "sha256": "d6c2dd601a9839543724c450df630e53144baf9efff05c893ffd481784fc6d40"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "slide": 3,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 415,
+      "alt": "随时间变化的冲击力曲线与等面积平均力矩形对比图",
+      "caption": "力—时间曲线下的面积等于冲量，也等于物体动量的改变量。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.16,
+        0.06,
+        0.84,
+        0.4
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/04/slide-03.png",
+      "width": 1040,
+      "height": 673,
+      "sha256": "038a1f26709b2e68a2d22adb84e26eb52360ed6245a808bf8bfd2726cac2a9f5"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "slide": 6,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/2质点动力学.pdf",
+      "sourcePage": 33,
+      "alt": "质点系总动量守恒的条件、矢量和关系式及物理意义汇总页",
+      "caption": "系统合外力为零或外力冲量可忽略时，总动量保持不变。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/04/slide-06.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "6f1a65a25a280e790b4448467bf9cca1c3cdc086397d26caeafd0b1df02f1bc2"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "slide": 10,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 428,
+      "alt": "两辆实验小车在水平轨道上碰撞并粘连的装置图",
+      "caption": "碰撞建模先界定封闭系统，再分别写碰撞前后总动量并联立求解。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.14,
+        0.305,
+        0.86,
+        0.5
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/04/slide-10.png",
+      "width": 1518,
+      "height": 532,
+      "sha256": "0e44e7b2b93add418228762b169f752b6d89906d07b0885fe74b39aab0040043"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "slide": 14,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/20_OpenStax_AP_College_Physics.pdf",
+      "sourcePage": 348,
+      "alt": "两个等质量物块相向运动并在完全非弹性碰撞后粘在一起的前后对比图",
+      "caption": "完全非弹性碰撞中物体粘在一起，系统总动量守恒而机械动能减少。",
+      "credit": "OpenStax AP College Physics",
+      "cropBox": [
+        0.15,
+        0.5,
+        0.85,
+        0.68
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/04/slide-14.png",
+      "width": 1601,
+      "height": 532,
+      "sha256": "f41d3cf253f1c8a988ac2bfa014b3dd9f2e46ed25ca611741b204983a6cd9b08"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "slide": 18,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/2质点动力学.pdf",
+      "sourcePage": 28,
+      "alt": "两名滑冰者相互推开前后受力与速度方向的对比示意图",
+      "caption": "把两名滑冰者作为系统时，相互作用力是内力，分离后的反冲速度由总动量守恒决定。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.02,
+        0.0,
+        0.98,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/04/slide-18.png",
+      "width": 1728,
+      "height": 1296,
+      "sha256": "7f993780c0f76758d2e639832d111e282094b3b62a6841f3126e33a279ca6a89"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "slide": 21,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 416,
+      "alt": "汽车碰撞前后驾驶员被安全带和气囊缓冲的对比示意图",
+      "caption": "安全带和气囊延长动量变化所需的时间，从而显著降低驾驶员所受平均力。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.15,
+        0.055,
+        0.85,
+        0.34
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/04/slide-21.png",
+      "width": 1070,
+      "height": 564,
+      "sha256": "27fde699634111f92c72abd9b28cb2c73c8e373b8c00c00a7adde297a295409b"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 5,
+      "slide": 3,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/2质点动力学.pdf",
+      "sourcePage": 38,
+      "alt": "力与位移夹角、位移矢量和恒力做功关系的几何图",
+      "caption": "功只累积力在位移方向上的分量；功率则描述做功的快慢。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/05/slide-03.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "e05d6eb094a76f2a7c5dc4d68c6f03a4357e9b97d20a52dda0cc594981443c8f"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 5,
+      "slide": 6,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/2质点动力学.pdf",
+      "sourcePage": 49,
+      "alt": "引力功、重力功、弹力功与对应势能表达式的并列汇总图",
+      "caption": "保守力做功可以统一写成势能减少量，并与动能共同构成机械能。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.02,
+        0.0,
+        0.98,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/05/slide-06.png",
+      "width": 1728,
+      "height": 1296,
+      "sha256": "a334a71bdc57505bf44791998411a31134db1f26a3ec311a189527cf72956e74"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 5,
+      "slide": 10,
+      "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-功和能.pdf",
+      "sourcePage": 23,
+      "alt": "从力到冲量、动量、功、动能、势能和角动量的定理关系框图",
+      "caption": "功能法把外力功、非保守内力功和系统机械能变化组织在同一条求解链中。",
+      "credit": "湖南大学混合教学课件",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/05/slide-10.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "12f4ed93fa8901246f8372c157bb14a5d8eaf9eb44eea5e95f2a1aed18bb5360"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 5,
+      "slide": 14,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 297,
+      "alt": "滑雪者沿粗糙斜面下滑的场景图与重力、支持力、摩擦力自由体图",
+      "caption": "有摩擦的路径问题可用重力功与摩擦功之和等于动能增量来处理。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.13,
+        0.205,
+        0.87,
+        0.44
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/05/slide-14.png",
+      "width": 1295,
+      "height": 532,
+      "sha256": "f0699638a984bf3494f5d2dce15e24f3eafeb8b71640f10cb21ca569a8ce327f"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 5,
+      "slide": 18,
+      "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-功和能.pdf",
+      "sourcePage": 20,
+      "alt": "竖直弹簧释放后把物块向上弹起的初始与末态示意图",
+      "caption": "弹簧形变储存的弹性势能释放后可转化为物块的动能和重力势能。",
+      "credit": "湖南大学混合教学课件",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/05/slide-18.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "dac86c40bedc6c015e11d51e88b4f40f286720d5a9db0b2f14b4945bed74e8e6"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 5,
+      "slide": 21,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+      "sourcePage": 142,
+      "alt": "干燥与湿滑路面上汽车制动距离及驾驶员反应距离的同轴比较图",
+      "caption": "制动距离随初速度平方增长，湿滑路面和驾驶反应时间都会进一步拉长总停车距离。",
+      "credit": "OpenStax University Physics Volume 1",
+      "cropBox": [
+        0.14,
+        0.37,
+        0.86,
+        0.53
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/05/slide-21.png",
+      "width": 1854,
+      "height": 533,
+      "sha256": "f12d3e7dead580c1e572eaff2971b526facfe317377579ae9652c4d503d47137"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 6,
+      "slide": 3,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/3刚体的定轴转动.pdf",
+      "sourcePage": 11,
+      "alt": "定轴转动圆盘上质点的角速度、线速度、切向和法向加速度矢量图",
+      "caption": "同一刚体各点具有相同角速度，但线速度和加速度随到转轴的距离而变。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/06/slide-03.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "77e02330f6e2e7cc6d1b84e2413ee2c0f3b3bcd3ea016e5e647af68619d4c40b"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 6,
+      "slide": 6,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/3刚体的定轴转动.pdf",
+      "sourcePage": 24,
+      "alt": "单质点、多质点和连续刚体相对给定转轴的转动惯量示意图与定义",
+      "caption": "转动惯量由质量分布及其到转轴距离的平方共同决定。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/06/slide-06.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "d8ee3446de293d5510de66607f964b1869d30fd36ca8067f3535d84f91e7ab8d"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 6,
+      "slide": 10,
+      "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-刚体（1+1合并）.pdf",
+      "sourcePage": 26,
+      "alt": "外力在转动刚体上做功的力矩、角位移与弧长几何关系图",
+      "caption": "力矩对角位移的积分给出转动功，并连接转动动能的变化。",
+      "credit": "湖南大学混合教学课件",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/06/slide-10.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "e912400b5d9eeb66baed9866d15be695c7b363f433efe880434cba588dfebbd7"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 6,
+      "slide": 14,
+      "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-刚体（1+1合并）.pdf",
+      "sourcePage": 9,
+      "alt": "固定轴刚体的质元、位置矢量、受力及其作用线夹角示意图",
+      "caption": "把刚体分解为质元并对各质元的角动量求和，可得固定轴刚体的转动定律 Mz=dLz/dt。",
+      "credit": "湖南大学混合教学课件",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.79
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/06/slide-14.png",
+      "width": 1800,
+      "height": 1066,
+      "sha256": "70d91117ecc12070f1eb6fa809ac688fd643b18f9cdba63e78f93a6d62f42249"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 6,
+      "slide": 18,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/3刚体的定轴转动.pdf",
+      "sourcePage": 34,
+      "alt": "两个悬挂质量经绳连接有转动惯量滑轮的阿特伍德机受力图",
+      "caption": "滑轮具有转动惯量时，两侧张力不再相等，平动方程要与转动方程联立。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/06/slide-18.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "bb22d8286a3ace8a2c7c08e311ad894bd782b0be348a5c6630a2f34732df27ad"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 6,
+      "slide": 21,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/3刚体的定轴转动.pdf",
+      "sourcePage": 44,
+      "alt": "绕固定轴旋转的刚体质量元、线速度和转动动能关系图",
+      "caption": "飞轮通过较大的转动惯量和角速度储存转动动能。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/06/slide-21.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "ec31544ecb18e346e19d1337e87184a298b32f191bd49420bb385a37c8e4a9fc"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 7,
+      "slide": 3,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/3刚体的定轴转动.pdf",
+      "sourcePage": 50,
+      "alt": "质点位置矢量、动量矢量与角动量矢量的叉乘几何图",
+      "caption": "角动量的大小由动量、力臂和夹角决定，方向按右手定则确定。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/07/slide-03.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "bfa8f6586e9cb8939f6902d62db56a6d912cc32aabf3482eaecaa44ac5da0f54"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 7,
+      "slide": 6,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/3刚体的定轴转动.pdf",
+      "sourcePage": 54,
+      "alt": "合力矩对时间积分等于角动量增量的角冲量定理推导页",
+      "caption": "力矩—时间曲线下的面积就是角冲量，它决定角动量的变化。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/07/slide-06.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "09f876cc08da4e4919fa5a70b7aafe7c23dd7f2ecc4a4abc9e6e31c664e01a92"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 7,
+      "slide": 10,
+      "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-刚体（1+1合并）.pdf",
+      "sourcePage": 35,
+      "alt": "小球与水平放置细棒碰撞时的动量和角动量联立方程及装置图",
+      "caption": "短时碰撞先选取合适转轴，再判断线动量或角动量的守恒条件并写出初末状态。",
+      "credit": "湖南大学混合教学课件",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/07/slide-10.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "43809f167e7525ed8cc5261d650f226a4d96fb4473bf601355f662fcd20e1024"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 7,
+      "slide": 14,
+      "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-刚体（1+1合并）.pdf",
+      "sourcePage": 21,
+      "alt": "粗糙水平面上旋转圆盘受到摩擦阻力矩并逐渐停止的示意图与方程",
+      "caption": "制动过程中摩擦力矩与角速度方向相反，使飞轮角速度随时间降低。",
+      "credit": "湖南大学混合教学课件",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/07/slide-14.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "0daf67bf7851e3c5e0dfbca73f71af9ee16ea7c5e47672b988df731d59a827a1"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 7,
+      "slide": 18,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/20_OpenStax_AP_College_Physics.pdf",
+      "sourcePage": 432,
+      "alt": "手沿切向推动旋转托盘并产生力矩的示意图",
+      "caption": "短时恒力矩产生的角冲量等于角动量增量，作用时间越长，角动量改变越大。",
+      "credit": "OpenStax AP College Physics",
+      "cropBox": [
+        0.31,
+        0.375,
+        0.69,
+        0.51
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/07/slide-18.png",
+      "width": 1153,
+      "height": 530,
+      "sha256": "eed268450e498a90ce2533b27b175e8a0d40b9bea4fd0bde8a3f0d6e370debc5"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 7,
+      "slide": 21,
+      "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-刚体（1+1合并）.pdf",
+      "sourcePage": 43,
+      "alt": "机械陀螺的转子、万向框架结构图与实验装置照片",
+      "caption": "陀螺利用较大的角动量保持轴向稳定，是姿态控制与惯性测量的基础。",
+      "credit": "湖南大学混合教学课件",
+      "cropBox": [
+        0.08,
+        0.1,
+        0.94,
+        0.9
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/07/slide-21.png",
+      "width": 1548,
+      "height": 1080,
+      "sha256": "5eb6928d5179f8ed64a95ac342e01b58bba604be2feda0eaa0b3c1c15f6b59e0"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 8,
+      "slide": 3,
+      "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-刚体（1+1合并）.pdf",
+      "sourcePage": 33,
+      "alt": "花样滑冰运动员旋转照片与外力矩为零时角动量守恒关系",
+      "caption": "相对选定转轴的合外力矩为零时，系统角动量保持不变。",
+      "credit": "湖南大学混合教学课件",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/08/slide-03.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "a66472754352089e9efba71a629a7b90a989da4f3c52ab9ca5c9a6af56d142d9"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 8,
+      "slide": 6,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/3刚体的定轴转动.pdf",
+      "sourcePage": 65,
+      "alt": "花样滑冰运动员收拢肢体后转动惯量减小、角速度增大和转动动能变化的计算",
+      "caption": "收臂时外力矩近似为零，角动量守恒；运动员做功使转动动能增加。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/08/slide-06.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "1dc216c2fb09f7618b34bc332cedaa4fbc3cb2dff4803aa2c26025c6e89d170b"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 8,
+      "slide": 10,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/3刚体的定轴转动.pdf",
+      "sourcePage": 56,
+      "alt": "角动量守恒条件分支图，区分外力为零、合外力矩为零与内力矩",
+      "caption": "判断角动量守恒要先选系统和转轴，再检验相对该轴的合外力矩。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/08/slide-10.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "4d1db6d8a7a1555f99a3c5b1b854fbc07a0f9067d4ba3a132ebe7784d0376cf6"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 8,
+      "slide": 14,
+      "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/3刚体的定轴转动.pdf",
+      "sourcePage": 59,
+      "alt": "花样滑冰运动员张开和收拢手臂时不同转速的照片对比",
+      "caption": "收臂减小转动惯量，为保持角动量不变，角速度随之增大。",
+      "credit": "仁爱学院大学物理课件（袁泉）",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/08/slide-14.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "e4eafc740d2ffc4e16832ab90d976768e07ac99964e52befdeb1e5f6de2b6ce8"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 8,
+      "slide": 18,
+      "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-刚体（1+1合并）.pdf",
+      "sourcePage": 37,
+      "alt": "水平飞来的轮子撞击并粘连在绕端点转动细杆上的碰撞示意图",
+      "caption": "物体沿切向并入可转动系统时，可在碰撞瞬间对转轴使用角动量守恒。",
+      "credit": "湖南大学混合教学课件",
+      "cropBox": [
+        0.0,
+        0.0,
+        1.0,
+        0.96
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/08/slide-18.png",
+      "width": 1800,
+      "height": 1296,
+      "sha256": "4b6ae80fe056cf00c578b90fd4db83397575a5c07f9834d2c4ab3e966fc94865"
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 8,
+      "slide": 21,
+      "sourcePdf": "教学素材/经典教材/国际开放经典教材/20_OpenStax_AP_College_Physics.pdf",
+      "sourcePage": 447,
+      "alt": "儿童向内移动或从旋转木马不同方向跳离的四幅示意图",
+      "caption": "判断工程系统能否使用角动量守恒，必须明确转子与载体是否同属系统，并检查喷流、支承或摩擦产生的外力矩。",
+      "credit": "OpenStax AP College Physics",
+      "cropBox": [
+        0.28,
+        0.105,
+        0.72,
+        0.33
+      ],
+      "assetFile": "assets/physics_lesson_visuals_repair_c1_1_8/course1/08/slide-21.png",
+      "width": 921,
+      "height": 609,
+      "sha256": "0600b94811d87a9c58215b2f751e75aab0aa4e02cf07dbdb0719e4a8f3a1f2d8"
+    }
+  ]
+}

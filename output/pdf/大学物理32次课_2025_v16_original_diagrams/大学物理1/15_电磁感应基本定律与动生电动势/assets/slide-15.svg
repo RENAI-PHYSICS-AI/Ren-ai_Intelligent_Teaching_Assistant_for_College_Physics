@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>电流、阻力与功率核验</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">电流、阻力与功率核验</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="300" cy="330" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="288" y1="318" x2="312" y2="342" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="288" y1="342" x2="312" y2="318" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="300" cy="465" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="288" y1="453" x2="312" y2="477" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="288" y1="477" x2="312" y2="453" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="300" cy="735" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="288" y1="723" x2="312" y2="747" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="288" y1="747" x2="312" y2="723" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="435" cy="330" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="423" y1="318" x2="447" y2="342" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="423" y1="342" x2="447" y2="318" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="435" cy="465" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="423" y1="453" x2="447" y2="477" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="423" y1="477" x2="447" y2="453" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="435" cy="600" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="423" y1="588" x2="447" y2="612" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="423" y1="612" x2="447" y2="588" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="435" cy="735" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="423" y1="723" x2="447" y2="747" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="423" y1="747" x2="447" y2="723" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="570" cy="330" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="558" y1="318" x2="582" y2="342" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="558" y1="342" x2="582" y2="318" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="570" cy="465" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="558" y1="453" x2="582" y2="477" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="558" y1="477" x2="582" y2="453" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="570" cy="600" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="558" y1="588" x2="582" y2="612" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="558" y1="612" x2="582" y2="588" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="570" cy="735" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="558" y1="723" x2="582" y2="747" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="558" y1="747" x2="582" y2="723" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="705" cy="330" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="693" y1="318" x2="717" y2="342" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="693" y1="342" x2="717" y2="318" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="705" cy="600" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="693" y1="588" x2="717" y2="612" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="693" y1="612" x2="717" y2="588" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="705" cy="735" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="693" y1="723" x2="717" y2="747" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="693" y1="747" x2="717" y2="723" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="840" cy="330" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="828" y1="318" x2="852" y2="342" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="828" y1="342" x2="852" y2="318" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="840" cy="600" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="828" y1="588" x2="852" y2="612" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="828" y1="612" x2="852" y2="588" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="840" cy="735" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="828" y1="723" x2="852" y2="747" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="828" y1="747" x2="852" y2="723" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="975" cy="330" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="963" y1="318" x2="987" y2="342" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="963" y1="342" x2="987" y2="318" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="975" cy="465" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="963" y1="453" x2="987" y2="477" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="963" y1="477" x2="987" y2="453" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="975" cy="600" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="963" y1="588" x2="987" y2="612" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="963" y1="612" x2="987" y2="588" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="975" cy="735" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="963" y1="723" x2="987" y2="747" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="963" y1="747" x2="987" y2="723" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1110" cy="330" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="1098" y1="318" x2="1122" y2="342" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1098" y1="342" x2="1122" y2="318" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1110" cy="600" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="1098" y1="588" x2="1122" y2="612" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1098" y1="612" x2="1122" y2="588" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1110" cy="735" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="1098" y1="723" x2="1122" y2="747" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1098" y1="747" x2="1122" y2="723" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1245" cy="330" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="1233" y1="318" x2="1257" y2="342" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1233" y1="342" x2="1257" y2="318" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1245" cy="600" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="1233" y1="588" x2="1257" y2="612" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1233" y1="612" x2="1257" y2="588" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1245" cy="735" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="1233" y1="723" x2="1257" y2="747" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1233" y1="747" x2="1257" y2="723" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="320" y1="380" x2="1230" y2="380" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="320" y1="770" x2="1230" y2="770" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="320" y1="380" x2="320" y2="520" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="320" y1="635" x2="320" y2="770" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<polyline points="320,520 295,532.78 345,545.56 295,558.33 345,571.11 295,583.89 345,596.67 295,609.44 345,622.22 320,635" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="635" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="160" dy="0">2.0 Ω</tspan></text>
+<line x1="960" y1="380" x2="960" y2="770" stroke="#f4c95d" stroke-width="17" stroke-linecap="round"/>
+<line x1="1000" y1="580" x2="1400" y2="580" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M1400,580 L1374.05,592.50 L1374.05,567.50 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1190" y="525" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">v = 4.0 m/s</tspan></text>
+<text x="760" y="260" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="760" dy="0">B = 0.80 T：× 指向纸内</tspan></text>
+<line x1="960" y1="660" x2="960" y2="480" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M960,480 L972.50,505.95 L947.50,505.95 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="890" y="535" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="890" dy="0">I = 0.80 A</tspan></text>
+<line x1="740" y1="380" x2="540" y2="380" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M540,380 L559.46,370.63 L559.46,389.37 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="540" y1="770" x2="740" y2="770" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M740,770 L720.54,779.37 L720.54,760.63 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1070" y="845" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1070" dy="0">l = 0.50 m</tspan></text>
+<line x1="890" y1="640" x2="620" y2="640" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M620,640 L645.95,627.50 L645.95,652.50 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="760" y="690" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="760" dy="0">F磁 = 0.32 N</tspan></text>
+<text x="800" y="990" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">P外 = 0.32×4.0 = 1.28 W = I²R</tspan></text></svg>

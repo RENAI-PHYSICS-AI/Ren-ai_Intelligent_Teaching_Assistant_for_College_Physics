@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜有惯量的滑轮</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">R=0.20 m，I=0.10 kg·m²，绳不滑</tspan></text>
+<text x="800" y="267" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">m₁=3 kg，m₂=2 kg；g=9.8 m/s²</tspan></text>
+<circle cx="790" cy="500" r="130" fill="#103454" stroke="#20c9d8" stroke-width="6"/>
+<line x1="790" y1="500" x2="920" y2="500" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="790" y1="500" x2="855" y2="612.58" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="790" y1="500" x2="725" y2="612.58" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="790" y1="500" x2="660" y2="500" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="790" y1="500" x2="725" y2="387.42" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="790" y1="500" x2="855" y2="387.42" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="790" cy="500" r="11" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="750" y="480" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="750" dy="0">O</tspan></text>
+<line x1="790" y1="290" x2="790" y2="370" stroke="#b8c9d9" stroke-width="8" stroke-linecap="round"/>
+<line x1="660" y1="500" x2="660" y2="785" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<line x1="920" y1="500" x2="920" y2="700" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<rect x="580" y="785" width="160" height="110" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<text x="660" y="856" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="660" dy="0">3 kg</tspan></text>
+<rect x="840" y="700" width="160" height="110" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<text x="920" y="771" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="920" dy="0">2 kg</tspan></text>
+<text x="1100" y="530" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="1100" dy="0">I=0.10 kg·m²</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

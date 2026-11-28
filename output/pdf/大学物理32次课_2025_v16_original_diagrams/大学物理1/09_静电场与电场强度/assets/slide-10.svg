@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>非共线电荷的场强分解</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">非共线电荷的场强分解</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="250" cy="750" r="44" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="250" y="765" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="250" dy="0">+</tspan></text>
+<text x="250" y="859" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="250" dy="0">+q₁</tspan></text>
+<circle cx="1350" cy="820" r="44" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1350" y="835" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1350" dy="0">−</tspan></text>
+<text x="1350" y="929" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1350" dy="0">−q₂</tspan></text>
+<circle cx="750" cy="540" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="773" y="520" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="773" dy="0">P</tspan></text>
+<line x1="750" y1="540" x2="1170" y2="540" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M1170,540 L1151.98,548.68 L1151.98,531.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="750" y1="540" x2="750" y2="210" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M750,210 L758.68,228.02 L741.32,228.02 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1160" y="602" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="1160" dy="0">x</tspan></text>
+<text x="725" y="230" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="725" dy="0">y</tspan></text>
+<text x="728" y="592" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="728" dy="0">0</tspan></text>
+<line x1="250" y1="750" x2="750" y2="540" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 10"/>
+<line x1="750" y1="540" x2="1350" y2="820" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 10"/>
+<line x1="750" y1="540" x2="1050" y2="414" stroke="#20c9d8" stroke-width="8" stroke-linecap="round"/>
+<path d="M1050,414 L1030.92,435.57 L1021.24,412.53 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="750" y1="540" x2="1040" y2="675" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M1040,675 L1011.20,675.38 L1021.75,652.72 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="750" y1="540" x2="1315" y2="549" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<path d="M1315,549 L1282.32,564.10 L1282.82,532.87 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1110" y="398" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1110" dy="0">E₁</tspan></text>
+<text x="1090" y="730" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1090" dy="0">E₂</tspan></text>
+<text x="1360" y="550" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1360" dy="0">E</tspan></text>
+<line x1="1050" y1="414" x2="1050" y2="540" stroke="#20c9d8" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 8"/>
+<line x1="1040" y1="675" x2="1040" y2="540" stroke="#ff8e83" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 8"/>
+<text x="800" y="1010" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">同一坐标系内分别相加 Ex 与 Ey</tspan></text></svg>

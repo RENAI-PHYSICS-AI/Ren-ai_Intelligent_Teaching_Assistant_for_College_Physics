@@ -1,0 +1,797 @@
+{
+  "schema_version": 1,
+  "courses": [
+    {
+      "id": "dawu1",
+      "title": "大学物理1",
+      "lessons": [
+        {
+          "id": "lesson01",
+          "title": "绪论与质点运动描述基础",
+          "duration_seconds": 1373.5,
+          "path": "dawu1/lesson01.mp4",
+          "size_bytes": 45870807,
+          "sha256": "f84b9ff077aeb9db93d4e9abf7ed06b4af90fadcbadd25a96c8e2d810d62cd9a",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson01-90min.mp4",
+            "size_bytes": 162419627,
+            "sha256": "8fb6a677cfe0db9ec9f1ffa2528b4ae3b86ef9a13526b8235ed4f51386c9827d"
+          }
+        },
+        {
+          "id": "lesson02",
+          "title": "位移、速度、加速度与质点运动描述",
+          "duration_seconds": 1479.417,
+          "path": "dawu1/lesson02.mp4",
+          "size_bytes": 50322451,
+          "sha256": "5cfeb9715eed36e38f71ce895c56ec5a2cfeb2584fe6f3bcf5167e9a42c7197d",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson02-90min.mp4",
+            "size_bytes": 170489284,
+            "sha256": "a048575982674d052f3e2402ef79f103db7df74f08cb61509a618c08a167ebb9"
+          }
+        },
+        {
+          "id": "lesson03",
+          "title": "质点运动描述进阶与牛顿运动定律",
+          "duration_seconds": 1381.125,
+          "path": "dawu1/lesson03.mp4",
+          "size_bytes": 46758526,
+          "sha256": "71c61321658141ecaeec32e470e0f819bd7bba329394b11242547a22f306430e",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson03-90min.mp4",
+            "size_bytes": 169097270,
+            "sha256": "da21000d4db18678c2b9a0655d2f3fa04aa099a5fe4ed4c629bf88d9753c9acb"
+          }
+        },
+        {
+          "id": "lesson04",
+          "title": "动量定理与动量守恒定律",
+          "duration_seconds": 1326.417,
+          "path": "dawu1/lesson04.mp4",
+          "size_bytes": 45644690,
+          "sha256": "087fe482f8780d8ea34140c08c8c2cfcb99bcda4987e7dd8f46c797942a39ac6",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson04-90min.mp4",
+            "size_bytes": 171718247,
+            "sha256": "dafd196aab769b1fcee6456ae1d0cde7c352e4c4a4621d14c995612caa27e124"
+          }
+        },
+        {
+          "id": "lesson05",
+          "title": "功、动能定理、功能原理与机械能守恒",
+          "duration_seconds": 1343.583,
+          "path": "dawu1/lesson05.mp4",
+          "size_bytes": 45467357,
+          "sha256": "c6f0626e31ebeaad9e637bd019021f9a0d2741adb8cd02e9099b7ea66256ba15",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson05-90min.mp4",
+            "size_bytes": 169216612,
+            "sha256": "386b8d32566738468bac2541f46a9553f6083066cbf46a7af8d1f20b64023f58"
+          }
+        },
+        {
+          "id": "lesson06",
+          "title": "刚体定轴转动的动能定理与转动定律",
+          "duration_seconds": 1415.625,
+          "path": "dawu1/lesson06.mp4",
+          "size_bytes": 47371131,
+          "sha256": "2d07d369287fa7580a9b3f295f904d124ca4d848054378ce1b5d36c77603c85a",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson06-90min.mp4",
+            "size_bytes": 170107451,
+            "sha256": "2e56901f41e8f1e5e911f06c73730568c2776fa9ed32d597671583d725788089"
+          }
+        },
+        {
+          "id": "lesson07",
+          "title": "定轴转动的角动量定理",
+          "duration_seconds": 1313.75,
+          "path": "dawu1/lesson07.mp4",
+          "size_bytes": 42765995,
+          "sha256": "8d08e09e14a6aac417500289c0d2d8523c078f44234a90595da102c064497561",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson07-90min.mp4",
+            "size_bytes": 166907141,
+            "sha256": "2906ebf1135db442f3aa4a96d80c0c465b1efa7bbb3c3c37020bd65fa29d99e9"
+          }
+        },
+        {
+          "id": "lesson08",
+          "title": "角动量守恒定律及应用",
+          "duration_seconds": 1384.417,
+          "path": "dawu1/lesson08.mp4",
+          "size_bytes": 47161335,
+          "sha256": "240be4c9489895d4f5845e5c21e7fbaac0928ca16b92b2840e644286bbca54fe",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson08-90min.mp4",
+            "size_bytes": 168365542,
+            "sha256": "ac4781b261c8774f785fa4262f9ed8a8e80fe353464b0ec90288fbd94adf308d"
+          }
+        },
+        {
+          "id": "lesson09",
+          "title": "静电场与电场强度",
+          "duration_seconds": 1528.333,
+          "path": "dawu1/lesson09.mp4",
+          "size_bytes": 51366372,
+          "sha256": "823dd59f191443fda5bcd55d5e517a80eb34a74177d5a87a13912c612e6e4535",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson09-90min.mp4",
+            "size_bytes": 167377067,
+            "sha256": "8e1594858d9146d1ca58ca79a1a9b6228570d0d4d1f42fea5fe4fe04ebd3306d"
+          }
+        },
+        {
+          "id": "lesson10",
+          "title": "高斯定理及其应用",
+          "duration_seconds": 1438.167,
+          "path": "dawu1/lesson10.mp4",
+          "size_bytes": 48465419,
+          "sha256": "3f14a97b442e7fe0dca29f8db2e41c8a956af254e264d7c7cbbfb16694229b24",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson10-90min.mp4",
+            "size_bytes": 171339222,
+            "sha256": "d37c147109c42dc99acfd6a1de1c5dc74e99e39a741d4c6831546929830fa050"
+          }
+        },
+        {
+          "id": "lesson11",
+          "title": "电势与电势能",
+          "duration_seconds": 1392.125,
+          "path": "dawu1/lesson11.mp4",
+          "size_bytes": 45303823,
+          "sha256": "1d2da5ab6f67aef8b2cb45e03e01c2b64403ecab96e2cbcaaec821616a4a7c64",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson11-90min.mp4",
+            "size_bytes": 158913118,
+            "sha256": "460a9f0b7c4de4131f9b7f7bf8e0f819a4653c9fd2bb8ce18158b704916665b0"
+          }
+        },
+        {
+          "id": "lesson12",
+          "title": "磁感应强度与磁场的高斯定理",
+          "duration_seconds": 1618.292,
+          "path": "dawu1/lesson12.mp4",
+          "size_bytes": 55774107,
+          "sha256": "37f500e0e25fba169813c0833feacd5a7f2c4e045c3048604aef1005720c98d1",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson12-90min.mp4",
+            "size_bytes": 162017566,
+            "sha256": "fe059bcb10fbee07eed2b5088c9adb13328df350fcc44d2d52be62fa9254e41d"
+          }
+        },
+        {
+          "id": "lesson13",
+          "title": "安培定律与毕奥—萨伐尔定律",
+          "duration_seconds": 1520,
+          "path": "dawu1/lesson13.mp4",
+          "size_bytes": 50179364,
+          "sha256": "0e1a16272e07ad3c2c8f632eb4debf347b4af5dc6ac5da3a677913e8497e3ed0",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson13-90min.mp4",
+            "size_bytes": 164007605,
+            "sha256": "8a6487fab852055f4c71ee7144cf8a4e623cedbe894a28eb9949f692ab811209"
+          }
+        },
+        {
+          "id": "lesson14",
+          "title": "安培环路定理及其应用",
+          "duration_seconds": 1489.792,
+          "path": "dawu1/lesson14.mp4",
+          "size_bytes": 51444803,
+          "sha256": "add9e016d90d6a2409733dbe0664d76f523503e44518db3586406eef3bb98b31",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson14-90min.mp4",
+            "size_bytes": 165808249,
+            "sha256": "5dbf987840379266011b1b05b6ba96afd1d3698ab9321ee884b04d506bf1c328"
+          }
+        },
+        {
+          "id": "lesson15",
+          "title": "电磁感应基本定律与动生电动势",
+          "duration_seconds": 1651.042,
+          "path": "dawu1/lesson15.mp4",
+          "size_bytes": 58231428,
+          "sha256": "9be399931d14577419f68eed1c6df990ecf9699a500c554bfd101f39baec1c92",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson15-90min.mp4",
+            "size_bytes": 166304703,
+            "sha256": "29e431b0233dfdfeab99ac1af5816a85841e1c04a37c265cac35d473c25c8678"
+          }
+        },
+        {
+          "id": "lesson16",
+          "title": "感生电动势、自感与磁场能量",
+          "duration_seconds": 1513.375,
+          "path": "dawu1/lesson16.mp4",
+          "size_bytes": 53153564,
+          "sha256": "93cc4fa8592ecfe96e17f8b40ab23348dc68f6744eff2c2ef10812a6f45d7511",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu1/lesson16-90min.mp4",
+            "size_bytes": 164328913,
+            "sha256": "221db4326d8a7d16176a59c99e9857d7c6c6710fc99328740af0216ec24a03cf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dawu2",
+      "title": "大学物理2",
+      "lessons": [
+        {
+          "id": "lesson01",
+          "title": "简谐振动的规律与描述",
+          "duration_seconds": 1926.958,
+          "path": "dawu2/lesson01.mp4",
+          "size_bytes": 68749664,
+          "sha256": "9742f607601b1965d849a8f6de354427c368bf5afb9ae0f7f648067d45fa98b4",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson01-90min.mp4",
+            "size_bytes": 158351705,
+            "sha256": "a3bb86eeb0ac41e62ca15a5ce684d8590ab7799d5c95449dac6809b9c85ab3a9"
+          }
+        },
+        {
+          "id": "lesson02",
+          "title": "简谐振动的合成",
+          "duration_seconds": 1583.875,
+          "path": "dawu2/lesson02.mp4",
+          "size_bytes": 52392875,
+          "sha256": "b5191cdad958b85bd489dff1bf493fc1034c06bd05da42d222b7cfa4756a398f",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson02-90min.mp4",
+            "size_bytes": 153952804,
+            "sha256": "7541b97e0edd3345dcb5cd45cd42cf3f0735eb9abfdd02656d469b5aa9d19877"
+          }
+        },
+        {
+          "id": "lesson03",
+          "title": "波动的基本概念与平面简谐波波函数",
+          "duration_seconds": 1532.25,
+          "path": "dawu2/lesson03.mp4",
+          "size_bytes": 52699744,
+          "sha256": "ec9901c9ae878589f9a2833ed53612be86d306c5e120e24fc6e0693f0264b36b",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson03-90min.mp4",
+            "size_bytes": 159967145,
+            "sha256": "9cf473de3f154c6c81198f9b12f87eec1c265bb97cfe8fc264ac1b001c5b7ee4"
+          }
+        },
+        {
+          "id": "lesson04",
+          "title": "波的能量与波函数应用",
+          "duration_seconds": 1527.833,
+          "path": "dawu2/lesson04.mp4",
+          "size_bytes": 53039093,
+          "sha256": "a2ce127b8f732fb7c67a8be13c9890d5a2ebd1b51b0eff405a9438e6f9ea7666",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson04-90min.mp4",
+            "size_bytes": 166234485,
+            "sha256": "2eceb8a493aa656e6468b43d4f70fefb358022751d9cf6a0e6048ac437741fd5"
+          }
+        },
+        {
+          "id": "lesson05",
+          "title": "波的叠加、干涉与驻波",
+          "duration_seconds": 1555.25,
+          "path": "dawu2/lesson05.mp4",
+          "size_bytes": 52820031,
+          "sha256": "affbe4bf6bb32255b903ba8735c5ccb29441221d23994c10f543795d1feb3f16",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson05-90min.mp4",
+            "size_bytes": 161245620,
+            "sha256": "d7a76ca5665cf206d85911e6c0c6120cb924c86c7268c2754177392f87a62986"
+          }
+        },
+        {
+          "id": "lesson06",
+          "title": "光的相干性与光程",
+          "duration_seconds": 1559.917,
+          "path": "dawu2/lesson06.mp4",
+          "size_bytes": 53961374,
+          "sha256": "3b4c73aa57f98b76063e3f960152d3a28e2f8084acbc16c859fc2fbe7af071ae",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson06-90min.mp4",
+            "size_bytes": 171439779,
+            "sha256": "0cde18468030bc24ad0d2f3c66f9513216e56b7d1cf7ed97b56024b050b2a0fe"
+          }
+        },
+        {
+          "id": "lesson07",
+          "title": "分波面干涉",
+          "duration_seconds": 1715.625,
+          "path": "dawu2/lesson07.mp4",
+          "size_bytes": 57176014,
+          "sha256": "3cb67b508b95f3dfda31221e1123e5b8ee3139b6e88f8871a865092cb1ffb9ea",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson07-90min.mp4",
+            "size_bytes": 165339967,
+            "sha256": "b65cd1b842c983018736f29556769adba4e13ed89f4c93d04f98e47010e8f567"
+          }
+        },
+        {
+          "id": "lesson08",
+          "title": "分振幅干涉",
+          "duration_seconds": 1577,
+          "path": "dawu2/lesson08.mp4",
+          "size_bytes": 55067231,
+          "sha256": "faa30528ca6c47bf53e06ccf938ef417e71e77d9434fe80f2a08c4c472592f81",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson08-90min.mp4",
+            "size_bytes": 163289024,
+            "sha256": "bba3ec858dd99b24970e234eecd0fa46b8cda7fcf744a9281fb7e60ca5c72034"
+          }
+        },
+        {
+          "id": "lesson09",
+          "title": "光的衍射",
+          "duration_seconds": 1510.833,
+          "path": "dawu2/lesson09.mp4",
+          "size_bytes": 50973005,
+          "sha256": "59307a959f3b28572d6bbbafb78bd6b2a73b0ad0e5eeca23b53bf814ed52a56b",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson09-90min.mp4",
+            "size_bytes": 160947647,
+            "sha256": "281ed3327a2052c774f2a6b1370ea3ab9f8cd33855e22acaa446d7642863317f"
+          }
+        },
+        {
+          "id": "lesson10",
+          "title": "衍射光栅",
+          "duration_seconds": 1477.625,
+          "path": "dawu2/lesson10.mp4",
+          "size_bytes": 49549004,
+          "sha256": "a68c04feb02998f9f9b33b831648ad29aef4340b5fb41e451031a9a560c8d382",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson10-90min.mp4",
+            "size_bytes": 170232086,
+            "sha256": "135d38efd98827b19532030434736925a7b6ff8c8894806480348a42f3761741"
+          }
+        },
+        {
+          "id": "lesson11",
+          "title": "光的偏振",
+          "duration_seconds": 1474.667,
+          "path": "dawu2/lesson11.mp4",
+          "size_bytes": 49763447,
+          "sha256": "36d9456ee2f4de94adb15340237f537ff46663876a9118112a51db81b4c4d4ff",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson11-90min.mp4",
+            "size_bytes": 166481282,
+            "sha256": "8bc986a0e098ca1b9026565b6667b29d2cc7117c93f3f6a40cf15ce158754d02"
+          }
+        },
+        {
+          "id": "lesson12",
+          "title": "气体动理论的统计观点、理想气体压强与温度",
+          "duration_seconds": 1423.75,
+          "path": "dawu2/lesson12.mp4",
+          "size_bytes": 49007967,
+          "sha256": "3a9b68d939229cf37d5c6fdee1ae1855437284020072a18da9f0a023f57e421f",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson12-90min.mp4",
+            "size_bytes": 165896856,
+            "sha256": "c0610022d2451ef329730f76deb551e4e45d4b71b8669a07739180b33dc118ed"
+          }
+        },
+        {
+          "id": "lesson13",
+          "title": "能量均分定理、理想气体内能与麦克斯韦速率分布",
+          "duration_seconds": 1417.5,
+          "path": "dawu2/lesson13.mp4",
+          "size_bytes": 48718455,
+          "sha256": "7d125db96d62b7741215ddd932038218d7fe2e779ec3ada67f1a8f2c7ee95137",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson13-90min.mp4",
+            "size_bytes": 162995813,
+            "sha256": "1a313967f7b78be4e23b6e6ff18d2011655355f17049fce082df3bfdb7dbe2ac"
+          }
+        },
+        {
+          "id": "lesson14",
+          "title": "热力学第一定律及应用一",
+          "duration_seconds": 1561.375,
+          "path": "dawu2/lesson14.mp4",
+          "size_bytes": 53606488,
+          "sha256": "95a4eced1069bb0f2b7246c45041e6aff0da1a8da474c487c0aed6ef2effaf4e",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson14-90min.mp4",
+            "size_bytes": 170901124,
+            "sha256": "5ac2c76fb3329751434e28bc41c134527efffe6f253b6a56435fa700d84d5329"
+          }
+        },
+        {
+          "id": "lesson15",
+          "title": "热力学第一定律及应用二",
+          "duration_seconds": 1371.292,
+          "path": "dawu2/lesson15.mp4",
+          "size_bytes": 46956679,
+          "sha256": "e42a56099a99a5f7dbb3959c9e9895e7f5e4b2c99bedfdf0b56b7a25bc342178",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson15-90min.mp4",
+            "size_bytes": 165311776,
+            "sha256": "532338b5824178f30ee5104ae2479fc18e0c7a83206ad1aedc1e3ddcade810d2"
+          }
+        },
+        {
+          "id": "lesson16",
+          "title": "循环过程与卡诺循环",
+          "duration_seconds": 1501.667,
+          "path": "dawu2/lesson16.mp4",
+          "size_bytes": 52315074,
+          "sha256": "f3965304da75d74115281082f130abe87933127d44e777a4bb52daf256c2cb92",
+          "long_video": {
+            "duration_seconds": 5400,
+            "path": "dawu2/lesson16-90min.mp4",
+            "size_bytes": 165299598,
+            "sha256": "e6f7303478407c13a0e1a0071db03e88cf207904ec77c694f2f6739d9b3d01b5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dawua",
+      "title": "大学物理A",
+      "lessons": [
+        {
+          "id": "lesson01",
+          "title": "绪论与质点运动描述基础",
+          "duration_seconds": 1308.958,
+          "path": "dawua/lesson01.mp4",
+          "size_bytes": 43162722,
+          "sha256": "805a75013e9db4cf4bee831c1ac5ec7ac08f96822c1e348732b99857ee1488c3"
+        },
+        {
+          "id": "lesson02",
+          "title": "位移、速度与加速度",
+          "duration_seconds": 1456.917,
+          "path": "dawua/lesson02.mp4",
+          "size_bytes": 48702878,
+          "sha256": "3a0210c8fb14bbb05172b1cba8ca1e35d9b5d4ff39a303cfdf08f4d3a3c55d04"
+        },
+        {
+          "id": "lesson03",
+          "title": "曲线运动与自然坐标",
+          "duration_seconds": 1002.25,
+          "path": "dawua/lesson03.mp4",
+          "size_bytes": 33102484,
+          "sha256": "28dce8c7ee955efd95a31aaa887ebb4ae961be47fbc8391742538b3d948cc4b5"
+        },
+        {
+          "id": "lesson04",
+          "title": "牛顿运动定律与受力分析",
+          "duration_seconds": 1358.875,
+          "path": "dawua/lesson04.mp4",
+          "size_bytes": 46470829,
+          "sha256": "00b16d315af2d6daf68cade0c61f03cbec1ec4ef43c80b71d785f2ffb1728345"
+        },
+        {
+          "id": "lesson05",
+          "title": "动量定理与动量守恒",
+          "duration_seconds": 1305.833,
+          "path": "dawua/lesson05.mp4",
+          "size_bytes": 44061260,
+          "sha256": "9c2f0096b7a45647c2627a4c6e1dadfda07bec6bdff4b76362cdd45a73169c35"
+        },
+        {
+          "id": "lesson06",
+          "title": "功、动能与机械能守恒",
+          "duration_seconds": 1291.667,
+          "path": "dawua/lesson06.mp4",
+          "size_bytes": 42921418,
+          "sha256": "117a3840b86eef3309829ddc72475a25c63ba43bac5634d1db8fb3ee80d7a4ff"
+        },
+        {
+          "id": "lesson07",
+          "title": "刚体角运动与力矩",
+          "duration_seconds": 904.542,
+          "path": "dawua/lesson07.mp4",
+          "size_bytes": 30068013,
+          "sha256": "207915e1f330e1af205b2ca29f4d886f8f58bdd1b77e4a74024c9eedfaef28da"
+        },
+        {
+          "id": "lesson08",
+          "title": "转动惯量与转动动能定理",
+          "duration_seconds": 1043,
+          "path": "dawua/lesson08.mp4",
+          "size_bytes": 34742031,
+          "sha256": "e4ecbd883b6da6acdabc2be61b8e03f065b0c7f697f237e8f918d666c352f99d"
+        },
+        {
+          "id": "lesson09",
+          "title": "转动定律及其应用",
+          "duration_seconds": 1153.125,
+          "path": "dawua/lesson09.mp4",
+          "size_bytes": 39107389,
+          "sha256": "f0af21b3bb1ecbb61f265aa64bb3238a07ec9a6efedaf65e928aacba722aad59"
+        },
+        {
+          "id": "lesson10",
+          "title": "角动量定理与角动量守恒",
+          "duration_seconds": 1356.125,
+          "path": "dawua/lesson10.mp4",
+          "size_bytes": 45485159,
+          "sha256": "99ab7d97c129221d7a5b1c7e90fa7c17caac730785e0bb9f9b9f9e9a184b66b4"
+        },
+        {
+          "id": "lesson11",
+          "title": "静电场与电场强度",
+          "duration_seconds": 1546.25,
+          "path": "dawua/lesson11.mp4",
+          "size_bytes": 51405144,
+          "sha256": "c911d2e564d434ffc3abcbd38bf1a818d29dee276ff5271501fbfc1b2f099b3e"
+        },
+        {
+          "id": "lesson12",
+          "title": "高斯定理及其应用",
+          "duration_seconds": 1436.667,
+          "path": "dawua/lesson12.mp4",
+          "size_bytes": 48009611,
+          "sha256": "fda6c2a2aa146e728dd0c58b50154a64e0a057c67229705ecb4cc65e7a7bfc61"
+        },
+        {
+          "id": "lesson13",
+          "title": "电势与电势能",
+          "duration_seconds": 1404.417,
+          "path": "dawua/lesson13.mp4",
+          "size_bytes": 45232242,
+          "sha256": "76dfe18183f8aa64e01b9c116c8754403cf9e540a1ebb762fc264911c9d6d875"
+        },
+        {
+          "id": "lesson14",
+          "title": "静电场中的导体和电介质",
+          "duration_seconds": 1113.875,
+          "path": "dawua/lesson14.mp4",
+          "size_bytes": 40621536,
+          "sha256": "a7ed03110b83d5c04cbbe948999150c95580ccb7e9b5672c5bf46704f99c1e68"
+        },
+        {
+          "id": "lesson15",
+          "title": "磁感应强度与磁通量",
+          "duration_seconds": 1632.958,
+          "path": "dawua/lesson15.mp4",
+          "size_bytes": 55458472,
+          "sha256": "d0cb0bd34a86a3a0b332e26124727f923e8dce4ae9f9f9e2b610025c6f7cf88b"
+        },
+        {
+          "id": "lesson16",
+          "title": "毕奥–萨伐尔定律与磁场计算",
+          "duration_seconds": 1012.667,
+          "path": "dawua/lesson16.mp4",
+          "size_bytes": 33729341,
+          "sha256": "75620777cd3e093fa663417e7d78376de23b00e0dad551a2b3ce9d709bdf2338"
+        },
+        {
+          "id": "lesson17",
+          "title": "安培力与载流导线受力",
+          "duration_seconds": 1208.833,
+          "path": "dawua/lesson17.mp4",
+          "size_bytes": 40435718,
+          "sha256": "93db8fbbb0d31e0fd234c1adbe38b326389a053eef04a7725623947b50d1952e"
+        },
+        {
+          "id": "lesson18",
+          "title": "安培环路定理",
+          "duration_seconds": 1502.542,
+          "path": "dawua/lesson18.mp4",
+          "size_bytes": 51433728,
+          "sha256": "bb4ede67eb676e5bb8904c2fcf6c8273dcc0dc1af668987f03df21639002750a"
+        },
+        {
+          "id": "lesson19",
+          "title": "电磁感应与动生电动势",
+          "duration_seconds": 1662.958,
+          "path": "dawua/lesson19.mp4",
+          "size_bytes": 57732720,
+          "sha256": "b3551d34365ff9aa6dfc8fce9e41b3bb3387e3679a29af2aa436951a411cb149"
+        },
+        {
+          "id": "lesson20",
+          "title": "感生电场、自感与磁场能量",
+          "duration_seconds": 1527.625,
+          "path": "dawua/lesson20.mp4",
+          "size_bytes": 52920837,
+          "sha256": "ee4509727544a8a709719207cb0bc106e88e5872cfe829a3910a1ae58807d409"
+        }
+      ]
+    },
+    {
+      "id": "dawub",
+      "title": "大学物理B",
+      "lessons": [
+        {
+          "id": "lesson01",
+          "title": "简谐振动的规律与动力学",
+          "duration_seconds": 1108.042,
+          "path": "dawub/lesson01.mp4",
+          "size_bytes": 38433535,
+          "sha256": "8572671e5a3a0cfdbc31f76e24e59def1035a07f2d5be4a2ba110a237a5e8901"
+        },
+        {
+          "id": "lesson02",
+          "title": "简谐振动的相位与描述",
+          "duration_seconds": 1544,
+          "path": "dawub/lesson02.mp4",
+          "size_bytes": 55371982,
+          "sha256": "e599fa6b03f138cb3c02932c28a4331e590e846c484eb7ba1bb91abfa5fc009b"
+        },
+        {
+          "id": "lesson03",
+          "title": "简谐振动的合成",
+          "duration_seconds": 1550,
+          "path": "dawub/lesson03.mp4",
+          "size_bytes": 51258325,
+          "sha256": "fb6afba25991045775678d10a1327ec40f80718823672213924d79897fe0cf34"
+        },
+        {
+          "id": "lesson04",
+          "title": "波动概念与平面简谐波",
+          "duration_seconds": 1492.75,
+          "path": "dawub/lesson04.mp4",
+          "size_bytes": 51037391,
+          "sha256": "889237a89e4a6a496e8e886a74644cdc1832f5ba29acdff80040f82ac8c0291c"
+        },
+        {
+          "id": "lesson05",
+          "title": "波的能量与波函数应用",
+          "duration_seconds": 1497.5,
+          "path": "dawub/lesson05.mp4",
+          "size_bytes": 52132012,
+          "sha256": "ad028a34d47015bd1ba97cf30b44d4d78307cc28d1c69484fcd99658c7c50e47"
+        },
+        {
+          "id": "lesson06",
+          "title": "波的叠加与驻波",
+          "duration_seconds": 1539.708,
+          "path": "dawub/lesson06.mp4",
+          "size_bytes": 51943717,
+          "sha256": "830c52f3ff85cad06d76a537e6dbb28501c3153c418dfe51e5e1282af3aaf853"
+        },
+        {
+          "id": "lesson07",
+          "title": "光的相干与光程",
+          "duration_seconds": 1544.167,
+          "path": "dawub/lesson07.mp4",
+          "size_bytes": 53774268,
+          "sha256": "5c1c52a913a5580dc261e8c5663e467db8bd303b76200621cbbdfd578127ffd3"
+        },
+        {
+          "id": "lesson08",
+          "title": "分波面干涉与双缝",
+          "duration_seconds": 1702.875,
+          "path": "dawub/lesson08.mp4",
+          "size_bytes": 56927765,
+          "sha256": "dd383b24dccd54d26f0c6420694cf9b6bcec2159bc4b9e1673ef8292d02b8346"
+        },
+        {
+          "id": "lesson09",
+          "title": "分振幅干涉与薄膜",
+          "duration_seconds": 1556.042,
+          "path": "dawub/lesson09.mp4",
+          "size_bytes": 54428128,
+          "sha256": "9ef40280e2afcb67a731ff2830fe19e33c03f2d92e10ae5b5c6fb493f8c330a8"
+        },
+        {
+          "id": "lesson10",
+          "title": "光的衍射与单缝",
+          "duration_seconds": 1476.417,
+          "path": "dawub/lesson10.mp4",
+          "size_bytes": 50282626,
+          "sha256": "33b4ad52bfef7d715b8a54bc33a158fb8e9c4e2f75113ca303b3d6b56fc93060"
+        },
+        {
+          "id": "lesson11",
+          "title": "光栅衍射与光谱",
+          "duration_seconds": 1454.25,
+          "path": "dawub/lesson11.mp4",
+          "size_bytes": 49036652,
+          "sha256": "af6a0565176c147d056eb6a36241baa1b7ca7c820905781bb101694aa21b63a9"
+        },
+        {
+          "id": "lesson12",
+          "title": "光的偏振",
+          "duration_seconds": 1460.625,
+          "path": "dawub/lesson12.mp4",
+          "size_bytes": 49419863,
+          "sha256": "0f680d97af4083951b30ff80d8e38f786e0788d23820eb5f4485e37fd4611751"
+        },
+        {
+          "id": "lesson13",
+          "title": "气体动理论与压强温度",
+          "duration_seconds": 1411.917,
+          "path": "dawub/lesson13.mp4",
+          "size_bytes": 48101416,
+          "sha256": "de544d7557a0f70c28bd169032a840f4edd79d068cbc28ee3f5cabe434faac7a"
+        },
+        {
+          "id": "lesson14",
+          "title": "能量均分与理想气体内能",
+          "duration_seconds": 1005.417,
+          "path": "dawub/lesson14.mp4",
+          "size_bytes": 35237327,
+          "sha256": "23a81f2627a3d569ee73935f266f11417543b3c717608474aa0cb9bccd152cfe"
+        },
+        {
+          "id": "lesson15",
+          "title": "麦克斯韦速率分布",
+          "duration_seconds": 1072.125,
+          "path": "dawub/lesson15.mp4",
+          "size_bytes": 37067349,
+          "sha256": "da6c45de0312cdc2cf7896086fb750742b32d7381b70d121a13d714a7b38b654"
+        },
+        {
+          "id": "lesson16",
+          "title": "热力学第一定律及其应用",
+          "duration_seconds": 1615.917,
+          "path": "dawub/lesson16.mp4",
+          "size_bytes": 55993017,
+          "sha256": "8bfbb6c8d787f0f292a3b8e1147312a96eab52dadcab4223b982bceafc2dd63a"
+        },
+        {
+          "id": "lesson17",
+          "title": "循环过程、热机与制冷机",
+          "duration_seconds": 967.333,
+          "path": "dawub/lesson17.mp4",
+          "size_bytes": 33508496,
+          "sha256": "fa04c78085febc0eca41b75ba38fe1e24ce179167493fe455053cb9896af5e95"
+        },
+        {
+          "id": "lesson18",
+          "title": "卡诺循环与效率极限",
+          "duration_seconds": 1302.625,
+          "path": "dawub/lesson18.mp4",
+          "size_bytes": 46211088,
+          "sha256": "1ae244b3fcdb4ba36766a985670e2225fcdc8f61b5bba40cf46f4ac46378ad28"
+        },
+        {
+          "id": "lesson19",
+          "title": "黑体辐射与光电效应",
+          "duration_seconds": 1126.833,
+          "path": "dawub/lesson19.mp4",
+          "size_bytes": 40950189,
+          "sha256": "594d5060db1b54a6f740ee5cfcb50af3398fe1725af6cee44dde15e317716f2f"
+        },
+        {
+          "id": "lesson20",
+          "title": "康普顿效应与玻尔氢原子",
+          "duration_seconds": 1140.083,
+          "path": "dawub/lesson20.mp4",
+          "size_bytes": 42007509,
+          "sha256": "890bc5f160a460714f46a861cfd277b18bda71a2c05260bede588db618061113"
+        }
+      ]
+    }
+  ]
+}

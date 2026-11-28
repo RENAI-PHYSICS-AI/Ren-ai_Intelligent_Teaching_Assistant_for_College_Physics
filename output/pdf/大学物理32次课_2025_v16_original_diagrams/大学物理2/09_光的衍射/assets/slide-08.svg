@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>成对半波带两两抵消</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">成对半波带两两抵消</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="350" y1="200" x2="350" y2="315" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="350" y1="815" x2="350" y2="940" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<circle cx="350" cy="346.25" r="10" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="350" y1="346.25" x2="1390" y2="166.25" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1390,166.25 L1373.72,177.87 L1370.76,160.77 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="350" cy="408.75" r="10" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="350" y1="408.75" x2="1390" y2="228.75" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1390,228.75 L1373.72,240.37 L1370.76,223.27 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="350" cy="471.25" r="10" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="350" y1="471.25" x2="1390" y2="291.25" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1390,291.25 L1373.72,302.87 L1370.76,285.77 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="350" cy="533.75" r="10" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="350" y1="533.75" x2="1390" y2="353.75" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1390,353.75 L1373.72,365.37 L1370.76,348.27 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="350" cy="596.25" r="10" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="350" y1="596.25" x2="1390" y2="416.25" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1390,416.25 L1373.72,427.87 L1370.76,410.77 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="350" cy="658.75" r="10" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="350" y1="658.75" x2="1390" y2="478.75" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1390,478.75 L1373.72,490.37 L1370.76,473.27 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="350" cy="721.25" r="10" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="350" y1="721.25" x2="1390" y2="541.25" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1390,541.25 L1373.72,552.87 L1370.76,535.77 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="350" cy="783.75" r="10" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="350" y1="783.75" x2="1390" y2="603.75" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1390,603.75 L1373.72,615.37 L1370.76,598.27 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="220" y1="315" x2="220" y2="815" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M220,815 L211.32,796.98 L228.68,796.98 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="220" y1="815" x2="220" y2="315" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M220,315 L228.68,333.02 L211.32,333.02 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="220" y="545" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="220" dy="0">a</tspan></text>
+<line x1="350" y1="565" x2="420" y2="565" stroke="#ff8e83" stroke-width="4" stroke-linecap="round"/>
+<text x="850" y="925" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="850" dy="0">上下对应点相差λ/2：成对抵消</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">第一暗纹：缝两端光程差a sinθ=λ</tspan></text></svg>

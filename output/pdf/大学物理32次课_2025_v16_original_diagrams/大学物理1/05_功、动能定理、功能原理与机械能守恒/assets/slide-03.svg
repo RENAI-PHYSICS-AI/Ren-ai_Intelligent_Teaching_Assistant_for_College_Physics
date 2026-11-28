@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>功与功率</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">功与功率</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="160" y1="835" x2="1450" y2="835" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<rect x="530" y="640" width="210" height="150" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="635" y="730" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="635" dy="0">m</tspan></text>
+<line x1="635" y1="715" x2="1140" y2="390" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1140,390 L1126.82,411.48 L1114.99,393.09 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1110" y="350" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1110" dy="0">F</tspan></text>
+<line x1="635" y1="715" x2="1270" y2="715" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1270,715 L1247.30,725.93 L1247.30,704.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1090" y="785" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1090" dy="0">位移 Δr</tspan></text>
+<path d="M 835 715 A 200 200 0 0 0 808 610" fill="none" stroke="#b8c9d9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="875" y="630" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="875" dy="0">θ</tspan></text>
+<line x1="1140" y1="390" x2="1140" y2="715" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 10"/>
+<text x="920" y="940" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="920" dy="0">做功分量 F cosθ</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">恒力功由力与位移的点积决定</tspan></text></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>拓展例题｜弹簧发射</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">拓展例题｜弹簧发射</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="65" y="215" width="700" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="415" y="275" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="415" dy="0">压缩弹簧：储存势能</tspan></text>
+<rect x="835" y="215" width="700" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="275" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">恢复原长：获得动能</tspan></text>
+<line x1="160" y1="440" x2="160" y2="820" stroke="#b8c9d9" stroke-width="8" stroke-linecap="round"/>
+<line x1="160" y1="820" x2="710" y2="820" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<line x1="930" y1="440" x2="930" y2="820" stroke="#b8c9d9" stroke-width="8" stroke-linecap="round"/>
+<line x1="930" y1="820" x2="1480" y2="820" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<polyline points="160,660 182,660 182,635 192.05,685 202.10,635 212.15,685 222.20,635 232.25,685 242.30,635 252.35,685 262.40,635 272.45,685 282.50,635 292.55,685 302.60,635 312.65,685 322.70,635 332.75,685 342.80,635 352.85,685 362.90,635 372.95,685 383,635 383,660 405,660" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="405" y="590" width="175" height="145" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="492.50" y="677.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="492.50" dy="0">0.50 kg</tspan></text>
+<polyline points="930,660 952,660 952,635 963.30,685 974.60,635 985.90,685 997.20,635 1008.50,685 1019.80,635 1031.10,685 1042.40,635 1053.70,685 1065,635 1076.30,685 1087.60,635 1098.90,685 1110.20,635 1121.50,685 1132.80,635 1144.10,685 1155.40,635 1166.70,685 1178,635 1178,660 1200,660" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1350" y="590" width="150" height="145" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1425" y="677.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1425" dy="0">m</tspan></text>
+<line x1="1310" y1="450" x2="1505" y2="450" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1505,450 L1482.30,460.93 L1482.30,439.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1405" y="385" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1405" dy="0">2.0 m/s</tspan></text>
+<text x="420" y="375" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">k = 200 N/m</tspan></text>
+<text x="420" y="910" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">压缩量 0.10 m</tspan></text>
+<text x="1180" y="910" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">弹性势能 1.0 J → 动能</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">水平面光滑，弹簧的势能全部转化为物块动能</tspan></text></svg>

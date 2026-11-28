@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>例题｜水平弯道</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">例题｜水平弯道</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="70" y="220" width="730" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="435" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="435" dy="0">俯视：水平弯道</tspan></text>
+<rect x="850" y="220" width="680" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1190" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">侧视：竖直方向平衡</tspan></text>
+<circle cx="420" cy="600" r="235" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="16 10"/>
+<rect x="575" y="524" width="160" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 613 524 L 640 481 L 670 481 L 700 524" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="617" cy="588" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="693" cy="588" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<line x1="655" y1="480" x2="655" y2="320" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M655,320 L665.93,342.70 L644.07,342.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="355" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="450" dy="0">v = 10 m/s</tspan></text>
+<line x1="655" y1="605" x2="420" y2="605" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M420,605 L442.70,594.07 L442.70,615.93 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="535" y="550" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="535" dy="0">fₛ</tspan></text>
+<circle cx="420" cy="600" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="430" y="825" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">R = 50 m</tspan></text>
+<rect x="1080" y="634" width="220" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 1118 634 L 1145 591 L 1235 591 L 1265 634" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1122" cy="698" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="1258" cy="698" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<line x1="1190" y1="630" x2="1190" y2="380" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1190,380 L1200.93,402.70 L1179.07,402.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1280" y="430" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1280" dy="0">N</tspan></text>
+<line x1="1190" y1="720" x2="1190" y2="900" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1190,900 L1179.07,877.30 L1200.93,877.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1275" y="860" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1275" dy="0">mg</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">静摩擦提供向心力：μₛ,min = v²/(Rg) ≈ 0.204</tspan></text></svg>

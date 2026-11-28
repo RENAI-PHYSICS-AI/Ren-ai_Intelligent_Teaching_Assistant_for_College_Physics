@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>斜面例题的能量账本</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">斜面例题的能量账本</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="75" y="220" width="700" height="710" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="425" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="425" dy="0">沿粗糙斜面下降</tspan></text>
+<rect x="845" y="220" width="680" height="710" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">能量分配</tspan></text>
+<path d="M 180 815 L 675 815 L 675 410 Z" fill="#103454" stroke="#b8c9d9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630" cy="440" r="30" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="265" cy="748" r="30" fill="#103454" stroke="#f4c95d" stroke-width="4"/>
+<line x1="605" y1="490" x2="305" y2="730" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M305,730 L315.90,707.28 L329.56,724.35 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="330" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="440" dy="0">重力势能 49 J</tspan></text>
+<rect x="975" y="350" width="120" height="490" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<rect x="1170" y="550" width="120" height="290" rx="0" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<rect x="1365" y="640" width="120" height="200" rx="0" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<text x="1035" y="920" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1035" dy="0">势能</tspan></text>
+<text x="1230" y="920" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1230" dy="0">动能</tspan></text>
+<text x="1425" y="920" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1425" dy="0">内能</tspan></text>
+<text x="1035" y="310" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1035" dy="0">49 J</tspan></text>
+<text x="1230" y="515" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1230" dy="0">29 J</tspan></text>
+<text x="1425" y="605" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1425" dy="0">20 J</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">机械能减少 20 J，与克服摩擦所做的功相同</tspan></text></svg>

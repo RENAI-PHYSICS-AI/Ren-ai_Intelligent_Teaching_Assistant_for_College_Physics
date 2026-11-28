@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>等边三角形顶点场强</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">等边三角形顶点场强</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="890" x2="1060" y2="890" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="540" y1="890" x2="800" y2="440" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1060" y1="890" x2="800" y2="440" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="540" cy="890" r="44" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="540" y="905" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="540" dy="0">+</tspan></text>
+<text x="540" y="999" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="540" dy="0">+1.0 μC</tspan></text>
+<circle cx="1060" cy="890" r="44" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="1060" y="905" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1060" dy="0">+</tspan></text>
+<text x="1060" y="999" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1060" dy="0">+1.0 μC</tspan></text>
+<circle cx="800" cy="440" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="823" y="420" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="823" dy="0">P</tspan></text>
+<line x1="800" y1="440" x2="905" y2="258" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M905,258 L903.12,283.13 L884.18,272.20 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="440" x2="695" y2="258" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M695,258 L715.82,272.20 L696.88,283.13 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="440" x2="800" y2="175" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+<path d="M800,175 L815.62,207.43 L784.38,207.43 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="945" y="265" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="945" dy="0">E₁</tspan></text>
+<text x="645" y="265" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="645" dy="0">E₂</tspan></text>
+<line x1="540" y1="1050" x2="1060" y2="1050" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="1037" x2="540" y2="1063" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1060" y1="1037" x2="1060" y2="1063" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="1028" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">a = 0.30 m</tspan></text>
+<text x="1180" y="490" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="1180" dy="0">E = 1.73×10⁵</tspan></text>
+<text x="1200" y="555" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="1200" dy="0">N/C，向上</tspan></text></svg>

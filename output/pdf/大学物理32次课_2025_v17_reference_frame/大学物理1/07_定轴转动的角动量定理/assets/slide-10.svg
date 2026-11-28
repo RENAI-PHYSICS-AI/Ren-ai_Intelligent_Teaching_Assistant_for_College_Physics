@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>解题步骤</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">解题步骤</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="70" y="220" width="710" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="425" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="425" dy="0">选轴、系统和正方向</tspan></text>
+<rect x="835" y="220" width="700" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">由角冲量确定末态</tspan></text>
+<circle cx="420" cy="610" r="200" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="420" y1="610" x2="620" y2="610" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="610" x2="520" y2="783.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="610" x2="320" y2="783.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="610" x2="220" y2="610" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="610" x2="320" y2="436.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="420" y1="610" x2="520" y2="436.79" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="420" cy="610" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<path d="M 670 610 A 250 250 0 0 0 441.78893568691456 360.9513254770636" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="480.48" y1="367.43" x2="441.79" y2="360.95" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M441.79,360.95 L462.53,354.92 L459.44,373.41 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="855" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">逆时针为正</tspan></text>
+<line x1="945" y1="810" x2="1425" y2="810" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1425,810 L1405.54,819.37 L1405.54,800.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="945" y1="810" x2="945" y2="410" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M945,410 L954.37,429.46 L935.63,429.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1425" y="915" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1425" dy="0">t</tspan></text>
+<text x="950" y="355" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="950" dy="0">M</tspan></text>
+<text x="930" y="860" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="930" dy="0">O</tspan></text>
+<polygon points="945,810 945,543.3333333333334 1425,543.3333333333334 1425,810" fill="#f4c95d" opacity="0.16"/>
+<polyline points="945,543.33 950.33,543.33 955.67,543.33 961,543.33 966.33,543.33 971.67,543.33 977,543.33 982.33,543.33 987.67,543.33 993,543.33 998.33,543.33 1003.67,543.33 1009,543.33 1014.33,543.33 1019.67,543.33 1025,543.33 1030.33,543.33 1035.67,543.33 1041,543.33 1046.33,543.33 1051.67,543.33 1057,543.33 1062.33,543.33 1067.67,543.33 1073,543.33 1078.33,543.33 1083.67,543.33 1089,543.33 1094.33,543.33 1099.67,543.33 1105,543.33 1110.33,543.33 1115.67,543.33 1121,543.33 1126.33,543.33 1131.67,543.33 1137,543.33 1142.33,543.33 1147.67,543.33 1153,543.33 1158.33,543.33 1163.67,543.33 1169,543.33 1174.33,543.33 1179.67,543.33 1185,543.33 1190.33,543.33 1195.67,543.33 1201,543.33 1206.33,543.33 1211.67,543.33 1217,543.33 1222.33,543.33 1227.67,543.33 1233,543.33 1238.33,543.33 1243.67,543.33 1249,543.33 1254.33,543.33 1259.67,543.33 1265,543.33 1270.33,543.33 1275.67,543.33 1281,543.33 1286.33,543.33 1291.67,543.33 1297,543.33 1302.33,543.33 1307.67,543.33 1313,543.33 1318.33,543.33 1323.67,543.33 1329,543.33 1334.33,543.33 1339.67,543.33 1345,543.33 1350.33,543.33 1355.67,543.33 1361,543.33 1366.33,543.33 1371.67,543.33 1377,543.33 1382.33,543.33 1387.67,543.33 1393,543.33 1398.33,543.33 1403.67,543.33 1409,543.33 1414.33,543.33 1419.67,543.33 1425,543.33" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1190" y="730" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">ΔL</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">先求 L_f = L_i + ∫M dt，再由 L_f/I 求角速度</tspan></text></svg>

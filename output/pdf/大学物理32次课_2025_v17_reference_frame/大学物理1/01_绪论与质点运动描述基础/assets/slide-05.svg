@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>质点模型</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">质点模型</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="90" y="230" width="665" height="695" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="422.50" y="290" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="422.50" dy="0">公转问题：可采用质点</tspan></text>
+<rect x="835" y="230" width="675" height="695" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1172.50" y="290" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1172.50" dy="0">车轮转动：必须保留形状</tspan></text>
+<ellipse cx="420" cy="565" rx="245" ry="175" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="14 12"/>
+<circle cx="420" cy="565" r="45" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="665" cy="565" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="687" y="545" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="687" dy="0">地球</tspan></text>
+<path d="M 649.566374143321 687.0626063243316 A 260 260 0 0 1 252.87522148149978 764.1715552109342" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="286.09" y1="787.86" x2="252.88" y2="764.17" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M252.88,764.17 L274.16,767.84 L263.28,783.10 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1170" cy="575" r="210" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="1170" y1="575" x2="1380" y2="575" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1170" y1="575" x2="1275" y2="756.87" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1170" y1="575" x2="1065" y2="756.87" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1170" y1="575" x2="960" y2="575" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1170" y1="575" x2="1065" y2="393.13" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="1170" y1="575" x2="1275" y2="393.13" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1170" cy="575" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<circle cx="1380" cy="575" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="1402" y="555" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1402" dy="0">A</tspan></text>
+<circle cx="1170" cy="480" r="12" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<text x="1192" y="460" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1192" dy="0">B</tspan></text>
+<line x1="1380" y1="575" x2="1380" y2="385" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1380,385 L1390.93,407.70 L1369.07,407.70 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1440" y="455" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1440" dy="0">vₐ</tspan></text>
+<line x1="1170" y1="480" x2="1070" y2="480" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1070,480 L1092.70,469.07 L1092.70,490.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1080" y="420" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1080" dy="0">vᵦ</tspan></text>
+<text x="1170" y="865" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">各点线速度不同</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">同一物体在不同问题中，模型可能不同</tspan></text></svg>

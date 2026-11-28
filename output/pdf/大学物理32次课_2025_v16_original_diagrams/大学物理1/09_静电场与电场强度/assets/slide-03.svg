@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>两点电荷的相互作用</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">两点电荷的相互作用</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="100" y="210" width="660" height="710" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="430" y="270" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">同号：相斥</tspan></text>
+<rect x="840" y="210" width="660" height="710" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="1170" y="270" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">异号：相吸</tspan></text>
+<circle cx="270" cy="565" r="44" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="270" y="580" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="270" dy="0">+</tspan></text>
+<text x="270" y="674" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="270" dy="0">q₁</tspan></text>
+<circle cx="580" cy="565" r="44" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="580" y="580" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="580" dy="0">+</tspan></text>
+<text x="580" y="674" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="580" dy="0">q₂</tspan></text>
+<line x1="215" y1="565" x2="120" y2="565" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M120,565 L145.95,552.50 L145.95,577.50 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="635" y1="565" x2="735" y2="565" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M735,565 L709.05,577.50 L709.05,552.50 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1010" cy="565" r="44" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="1010" y="580" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1010" dy="0">+</tspan></text>
+<text x="1010" y="674" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1010" dy="0">q₁</tspan></text>
+<circle cx="1320" cy="565" r="44" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1320" y="580" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1320" dy="0">−</tspan></text>
+<text x="1320" y="674" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1320" dy="0">q₂</tspan></text>
+<line x1="1065" y1="565" x2="1160" y2="565" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M1160,565 L1134.05,577.50 L1134.05,552.50 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1265" y1="565" x2="1170" y2="565" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M1170,565 L1195.95,552.50 L1195.95,577.50 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="270" y1="760" x2="580" y2="760" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="270" y1="747" x2="270" y2="773" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="580" y1="747" x2="580" y2="773" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="425" y="738" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="425" dy="0">R</tspan></text>
+<line x1="1010" y1="760" x2="1320" y2="760" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1010" y1="747" x2="1010" y2="773" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1320" y1="747" x2="1320" y2="773" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="1165" y="738" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1165" dy="0">R</tspan></text>
+<text x="800" y="1010" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">R：从电荷1指向电荷2；力是矢量</tspan></text></svg>

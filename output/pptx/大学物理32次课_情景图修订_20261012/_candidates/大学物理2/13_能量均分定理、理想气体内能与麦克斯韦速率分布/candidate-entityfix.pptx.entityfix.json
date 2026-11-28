@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理2\\13_能量均分定理、理想气体内能与麦克斯韦速率分布\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理2\\13_能量均分定理、理想气体内能与麦克斯韦速率分布\\candidate-entityfix.pptx",
+  "inputSha256": "ea4ac98a40368f447ccfb77c49bf95ba48b32cd841ecef4ca5a4f87355977cb9",
+  "outputSha256": "ea4ac98a40368f447ccfb77c49bf95ba48b32cd841ecef4ca5a4f87355977cb9",
+  "sourceUnchanged": true
+}

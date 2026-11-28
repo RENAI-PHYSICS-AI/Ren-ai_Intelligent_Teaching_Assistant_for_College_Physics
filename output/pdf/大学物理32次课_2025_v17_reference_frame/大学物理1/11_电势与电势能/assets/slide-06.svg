@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>正点电荷的等势面与场线</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">正点电荷的等势面与场线</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="740" cy="600" r="52" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="740" y="615" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="740" dy="0">+</tspan></text>
+<text x="740" y="717" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="740" dy="0">+Q</tspan></text>
+<circle cx="740" cy="600" r="145" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="15 10"/>
+<circle cx="740" cy="600" r="260" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="15 10"/>
+<circle cx="740" cy="600" r="375" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="15 10"/>
+<line x1="818" y1="600" x2="1145" y2="600" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M1145,600 L1126.98,608.68 L1126.98,591.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="795.15" y1="655.15" x2="1026.38" y2="886.38" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M1026.38,886.38 L1007.50,879.77 L1019.77,867.50 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="740" y1="678" x2="740" y2="970" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M740,970 L731.32,951.98 L748.68,951.98 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="684.85" y1="655.15" x2="453.62" y2="886.38" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M453.62,886.38 L460.23,867.50 L472.50,879.77 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="662" y1="600" x2="335" y2="600" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M335,600 L353.02,591.32 L353.02,608.68 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="684.85" y1="544.85" x2="453.62" y2="313.62" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M453.62,313.62 L472.50,320.23 L460.23,332.50 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="740" y1="522" x2="740" y2="195" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M740,195 L748.68,213.02 L731.32,213.02 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="795.15" y1="544.85" x2="1026.38" y2="313.62" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M1026.38,313.62 L1019.77,332.50 L1007.50,320.23 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1150" y="385" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1150" dy="0">V₁</tspan></text>
+<text x="1045" y="500" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1045" dy="0">V₂</tspan></text>
+<text x="935" y="620" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="935" dy="0">V₃</tspan></text>
+<text x="1320" y="725" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1320" dy="0">V随r减小</tspan></text>
+<text x="800" y="1040" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">V = kQ/r；径向向外时 V 降低</tspan></text></svg>

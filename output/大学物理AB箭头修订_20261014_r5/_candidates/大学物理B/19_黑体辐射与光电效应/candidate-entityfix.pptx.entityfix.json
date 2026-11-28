@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB箭头修订_20261014_r5\\_candidates\\大学物理B\\19_黑体辐射与光电效应\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB箭头修订_20261014_r5\\_candidates\\大学物理B\\19_黑体辐射与光电效应\\candidate-entityfix.pptx",
+  "inputSha256": "9c99cf38eb736dafe4085cfe1ce26c9d84044ad0b2c549bc209c6b01e322964d",
+  "outputSha256": "9c99cf38eb736dafe4085cfe1ce26c9d84044ad0b2c549bc209c6b01e322964d",
+  "sourceUnchanged": true
+}

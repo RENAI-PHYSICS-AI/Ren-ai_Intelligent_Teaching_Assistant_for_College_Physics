@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>弯道例题的方程组</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">弯道例题的方程组</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="330" y1="835" x2="1310" y2="835" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1310,835 L1290.54,844.37 L1290.54,825.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="330" y1="835" x2="330" y2="295" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M330,295 L339.37,314.46 L320.63,314.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1310" y="940" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1310" dy="0">指向圆心</tspan></text>
+<text x="335" y="240" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="335" dy="0">竖直</tspan></text>
+<text x="315" y="885" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="315" dy="0">O</tspan></text>
+<rect x="730" y="560" width="180" height="140" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="820" y="645" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="820" dy="0">汽车</tspan></text>
+<line x1="820" y1="560" x2="820" y2="300" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M820,300 L830.93,322.70 L809.07,322.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="915" y="390" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="915" dy="0">N</tspan></text>
+<line x1="820" y1="700" x2="820" y2="940" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M820,940 L809.07,917.30 L830.93,917.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="925" y="855" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="925" dy="0">mg</tspan></text>
+<line x1="910" y1="630" x2="1300" y2="630" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1300,630 L1277.30,640.93 L1277.30,619.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1140" y="570" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1140" dy="0">fₛ = mv²/R</tspan></text>
+<text x="550" y="250" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="550" dy="0">N − mg = 0</tspan></text>
+<text x="460" y="910" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="460" dy="0">临界：fₛ,max = μₛN</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">向心力是合外力的径向作用，不另画一种力</tspan></text></svg>

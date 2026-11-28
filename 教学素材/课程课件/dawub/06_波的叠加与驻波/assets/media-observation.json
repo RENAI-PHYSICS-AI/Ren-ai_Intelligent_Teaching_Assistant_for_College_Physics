@@ -1,0 +1,17 @@
+{
+  "topic_id": "standing_wave_nodes",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r2\\standing_wave_nodes\\encode\\standing_wave_nodes_r2_00001_.mp4",
+  "video_sha256": "a2f2bb66e38a9cb624407daff2361e3c5d2213e4d046a31603f77d3b00d2c057",
+  "poster_sha256": "972129ff0ea52bcd67856f69d374382b49013f035a77f8719631cb0f0e95100d",
+  "duration_seconds": 8,
+  "course": "大学物理B",
+  "lessonNo": 6,
+  "page": 29,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_waves_optics.mjs",
+  "source_asset_sha256": "83c7ae3adfaf45bd82390528f5c4b3656641cbd09fa3e25a0abd0a0ab4f15577",
+  "prompt_id": "35e01d16-b757-472c-bf7b-8dfdac3baf1c",
+  "boundary": "均匀理想弦、两端固定、小振幅、无阻尼的单一正常模。仅瞬时位移为零不足以判定波节。",
+  "disclosure": "公式驱动模型，非实拍"
+}

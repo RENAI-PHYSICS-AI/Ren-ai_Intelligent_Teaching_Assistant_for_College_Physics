@@ -1,0 +1,20 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "title": "绪论与质点运动描述基础",
+      "directory": "大学物理1/01_绪论与质点运动描述基础",
+      "pptx": "大学物理1/01_绪论与质点运动描述基础/lesson.pptx",
+      "slideCount": 30,
+      "pptxSha256": "e650db1c43f27dfe02d7d5e9d4f5796c5475611c9b34ed203c33cfce611dfcf4",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_smoke2\\_candidates\\大学物理1\\01_绪论与质点运动描述基础\\validation.json",
+      "sourceMarkdownSha256": "1016f4e56197ca2fc2c457b0ee10d495dcb2f5cd1319b38578ce6258362d06f8",
+      "sourcePdfSha256": "125a10aadd7d993c96e32d04c95ec2e26f8296bcf44118e0324c472e8bae2913",
+      "notesSourceSha256": "aeb1361afda818e0233ef72b72e115a63112237d02f5b3e565d447901926c603",
+      "nativeTextObjects": 261,
+      "figureObjects": 15,
+      "equationObjects": 8
+    }
+  ]
+}

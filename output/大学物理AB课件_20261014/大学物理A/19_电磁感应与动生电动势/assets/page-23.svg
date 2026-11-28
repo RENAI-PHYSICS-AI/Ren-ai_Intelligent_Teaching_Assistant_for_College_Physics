@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc" data-question-scene="true">
+  <title id="title">向里匀强磁场中的逆时针转动导体棒</title>
+  <desc id="desc">长L导体棒绕端点O在纸面内以角速度ω逆时针转动；匀强磁场B垂直纸面向里。转动题与答案使用相同的向里磁场，不给出待求电动势或端点电荷极性。</desc>
+  <defs><g id="bin" stroke="#7892a8" stroke-width="3"><path d="M-11 -11 L11 11 M-11 11 L11 -11"/></g></defs>
+  <rect width="1600" height="1100" fill="#0a1f38"/>
+  <g>
+    <use href="#bin" x="350" y="300"/><use href="#bin" x="530" y="300"/><use href="#bin" x="710" y="300"/><use href="#bin" x="890" y="300"/><use href="#bin" x="1070" y="300"/><use href="#bin" x="1250" y="300"/>
+    <use href="#bin" x="350" y="480"/><use href="#bin" x="530" y="480"/><use href="#bin" x="1070" y="480"/><use href="#bin" x="1250" y="480"/>
+    <use href="#bin" x="350" y="660"/><use href="#bin" x="530" y="660"/><use href="#bin" x="710" y="660"/><use href="#bin" x="890" y="660"/><use href="#bin" x="1070" y="660"/><use href="#bin" x="1250" y="660"/>
+    <use href="#bin" x="350" y="840"/><use href="#bin" x="530" y="840"/><use href="#bin" x="710" y="840"/><use href="#bin" x="890" y="840"/><use href="#bin" x="1070" y="840"/><use href="#bin" x="1250" y="840"/>
+  </g>
+  <g fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42">
+    <text x="800" y="135" text-anchor="middle">匀强磁场 B 垂直棒的转动平面、指向纸内（×）</text>
+    <text x="600" y="930" text-anchor="middle">转轴 O</text>
+    <text x="930" y="660" fill="#f4c95d">L</text>
+    <text x="700" y="480" fill="#20c9d8">ω：逆时针</text>
+    <text x="800" y="1020" text-anchor="middle" font-size="36" fill="#b8c9d9">绕一端转动；图中只标已知条件</text>
+  </g>
+  <path d="M600 780 L1080 420" fill="none" stroke="#f4c95d" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="600" cy="780" r="13" fill="#f7fbff"/>
+  <path d="M870 780 A270 270 0 0 0 646.89 514.10" fill="none" stroke="#20c9d8" stroke-width="7"/>
+  <path d="M646.89 514.10 L682.22 502.67 L676.65 534.17 Z" fill="#20c9d8"/>
+</svg>

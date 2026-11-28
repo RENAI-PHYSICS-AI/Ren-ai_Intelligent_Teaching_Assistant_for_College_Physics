@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>单匝圆线圈的中心磁场</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">单匝圆线圈的中心磁场</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="600" r="310" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<polyline points="1060.36,523.30 1057.20,511.85 1053.61,500.52 1049.58,489.35 1045.12,478.33 1040.25,467.49 1034.97,456.85 1029.28,446.42 1023.20,436.21 1016.73,426.24 1009.88,416.53 1002.66,407.09 995.09,397.93 987.18,389.07 978.92,380.52 970.35,372.29 961.47,364.40 952.29,356.85 942.83,349.66 933.11,342.83 923.12,336.39 912.90,330.33 902.45,324.67 891.80,319.41 880.95,314.57 869.92,310.14 858.73,306.14 847.40,302.57 835.93,299.44 824.36,296.75 812.69,294.51" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="835.93" y1="299.44" x2="812.69" y2="294.51" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M812.69,294.51 L833.67,289.38 L829.78,307.72 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="459.64,676.70 462.80,688.15 466.39,699.48 470.42,710.65 474.88,721.67 479.75,732.51 485.03,743.15 490.72,753.58 496.80,763.79 503.27,773.76 510.12,783.47 517.34,792.91 524.91,802.07 532.82,810.93 541.08,819.48 549.65,827.71 558.53,835.60 567.71,843.15 577.17,850.34 586.89,857.17 596.88,863.61 607.10,869.67 617.55,875.33 628.20,880.59 639.05,885.43 650.08,889.86 661.27,893.86 672.60,897.43 684.07,900.56 695.64,903.25 707.31,905.49" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="684.07" y1="900.56" x2="707.31" y2="905.49" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M707.31,905.49 L686.33,910.62 L690.22,892.28 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="760" cy="600" r="75" fill="none" stroke="#20c9d8" stroke-width="3"/>
+<circle cx="760" cy="600" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="760" y1="600" x2="1060" y2="600" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<path d="M1060,600 L1041.98,608.68 L1041.98,591.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="920" y="690" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="920" dy="0">R = 0.10 m</tspan></text>
+<text x="430" y="280" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="start"><tspan x="430" dy="0">I = 2.0 A</tspan></text>
+<text x="1220" y="560" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1220" dy="0">B 向外</tspan></text>
+<text x="800" y="1030" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">B = 1.26 × 10⁻⁵ T</tspan></text></svg>

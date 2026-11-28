@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>平均速度与瞬时速度</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">平均速度与瞬时速度</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="200" y1="900" x2="1400" y2="900" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1400,900 L1380.54,909.37 L1380.54,890.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="200" y1="900" x2="200" y2="280" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M200,280 L209.37,299.46 L190.63,299.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1400" y="1005" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1400" dy="0">x</tspan></text>
+<text x="205" y="225" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="205" dy="0">y</tspan></text>
+<text x="185" y="950" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="185" dy="0">O</tspan></text>
+<path d="M 280 830 Q 420 640 600 650 C 760 660 850 725 990 585 Q 1140 435 1300 310" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="650" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="622" y="630" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="622" dy="0">A</tspan></text>
+<circle cx="990" cy="585" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1012" y="565" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1012" dy="0">B</tspan></text>
+<line x1="600" y1="650" x2="990" y2="585" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M990,585 L969.40,599.52 L965.81,577.95 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="820" y="575" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="820" dy="0">Δr / Δt</tspan></text>
+<line x1="990" y1="585" x2="1190" y2="385" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1190,385 L1181.68,408.79 L1166.21,393.32 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1270" y="455" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1270" dy="0">瞬时 v</tspan></text>
+<text x="400" y="360" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="400" dy="0">区间变化与局部切线</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">平均速度沿位移；瞬时速度沿轨迹切线</tspan></text></svg>

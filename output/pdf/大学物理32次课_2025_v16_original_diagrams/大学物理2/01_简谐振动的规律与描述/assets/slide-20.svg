@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>从平衡位置向右出发</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">从平衡位置向右出发</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="170" y1="375" x2="170" y2="670" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="146" y1="413" x2="170" y2="390" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="443" x2="170" y2="420" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="473" x2="170" y2="450" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="503" x2="170" y2="480" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="533" x2="170" y2="510" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="563" x2="170" y2="540" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="593" x2="170" y2="570" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="623" x2="170" y2="600" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="653" x2="170" y2="630" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="683" x2="170" y2="660" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="170" y1="625" x2="1330" y2="625" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<polyline points="170,520 202.86,520 219.29,547 252.14,493 285,547 317.86,493 350.71,547 383.57,493 416.43,547 449.29,493 482.14,547 515,493 547.86,547 580.71,493 613.57,520 630,520" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="630" y="456" width="140" height="164" rx="9" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="700" y="542" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="700" dy="0">0.50 kg</tspan></text>
+<line x1="700" y1="652" x2="700" y2="715" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 8"/>
+<text x="700" y="763" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="700" dy="0">0</tspan></text>
+<text x="400" y="435" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="400" dy="0">k=200 N/m</tspan></text>
+<line x1="170" y1="710" x2="1340" y2="710" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M1340,710 L1321.98,718.68 L1321.98,701.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1360" y="721" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1360" dy="0">x</tspan></text>
+<line x1="700" y1="325" x2="920" y2="325" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M920,325 L897.30,335.93 L897.30,314.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="820" y="296" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="820" dy="0">v</tspan></text>
+<text x="1100" y="440" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1100" dy="0">F=0</tspan></text>
+<text x="800" y="865" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">x₀=0，v₀=+0.60 m/s</tspan></text>
+<text x="800" y="980" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">A=0.030 m；φ=−π/2</tspan></text></svg>

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_c\\_candidates\\大学物理1\\16_感生电动势、自感与磁场能量\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_c\\_candidates\\大学物理1\\16_感生电动势、自感与磁场能量\\candidate-entityfix.pptx",
+  "inputSha256": "656fa77e3e9de55b6490735b3025e564d7112764f366c268776267275a77176b",
+  "outputSha256": "656fa77e3e9de55b6490735b3025e564d7112764f366c268776267275a77176b",
+  "sourceUnchanged": true
+}

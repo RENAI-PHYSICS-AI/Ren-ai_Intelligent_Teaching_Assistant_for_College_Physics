@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>力矩与转动定律</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">力矩与转动定律</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="365" cy="780" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="387" y="760" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="387" dy="0">转轴 O</tspan></text>
+<line x1="365" y1="780" x2="1220" y2="480" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="900" y1="593" x2="900" y2="300" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M900,300 L910.93,322.70 L889.07,322.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="975" y="350" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="975" dy="0">F</tspan></text>
+<line x1="365" y1="780" x2="900" y2="593" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M900,593 L882.17,610.81 L874.96,590.17 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="665" y="610" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="665" dy="0">r</tspan></text>
+<line x1="900" y1="300" x2="900" y2="875" stroke="#20c9d8" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 12"/>
+<line x1="365" y1="780" x2="900" y2="780" stroke="#ff8e83" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 12"/>
+<text x="650" y="865" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="650" dy="0">垂直力臂</tspan></text>
+<path d="M 505.95389311788625 728.6969785011497 A 150 150 0 0 0 365 630" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="388.47" y1="631.85" x2="365" y2="630" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M365,630 L385.14,622.18 L383.67,640.87 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 900 503 A 90 90 0 0 1 985 563" fill="none" stroke="#f4c95d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1010" y="485" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1010" dy="0">θ</tspan></text>
+<text x="1150" y="960" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="1150" dy="0">M = rF sinθ</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">力臂是转轴到力的作用线的垂直距离</tspan></text></svg>

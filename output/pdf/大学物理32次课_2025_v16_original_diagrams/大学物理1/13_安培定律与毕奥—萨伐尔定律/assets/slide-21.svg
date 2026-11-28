@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>电动机中的线圈磁力矩</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">电动机中的线圈磁力矩</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="300" y1="350" x2="1320" y2="350" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1320,350 L1300.54,359.37 L1300.54,340.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="300" y1="620" x2="1320" y2="620" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1320,620 L1300.54,629.37 L1300.54,610.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="300" y1="860" x2="1320" y2="860" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1320,860 L1300.54,869.37 L1300.54,850.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1340" y="340" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1340" dy="0">B →</tspan></text>
+<rect x="520" y="455" width="560" height="330" rx="0" fill="none" stroke="#f4c95d" stroke-width="8"/>
+<line x1="520" y1="705" x2="520" y2="510" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M520,510 L532.50,535.95 L507.50,535.95 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1080" y1="510" x2="1080" y2="705" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M1080,705 L1067.50,679.05 L1092.50,679.05 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="620" r="45" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<line x1="508" y1="608" x2="532" y2="632" stroke="#ff8e83" stroke-width="4" stroke-linecap="round"/>
+<line x1="508" y1="632" x2="532" y2="608" stroke="#ff8e83" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1080" cy="620" r="45" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="1080" cy="620" r="7" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<text x="390" y="740" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="390" dy="0">F向内</tspan></text>
+<text x="1200" y="740" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1200" dy="0">F向外</tspan></text>
+<line x1="800" y1="290" x2="800" y2="900" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 9"/>
+<polyline points="1005.81,568.28 1003.64,558.72 1001.03,549.28 997.98,539.97 994.50,530.81 990.59,521.82 986.27,513.03 981.54,504.44 976.42,496.09 970.91,487.98 965.04,480.14 958.80,472.58 952.22,465.33 945.30,458.38 938.07,451.77 930.54,445.50 922.72,439.59 914.64,434.05 906.31,428.90 897.74,424.13 888.96,419.78 879.99,415.83 870.85,412.31 861.55,409.22 852.12,406.57 842.57,404.36 832.93,402.60 823.22,401.29 813.46,400.43 803.67,400.03 793.87,400.09" fill="none" stroke="#ff8e83" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="813.46" y1="400.43" x2="793.87" y2="400.09" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M793.87,400.09 L816.76,389.55 L816.38,411.42 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="1000" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">力偶使线圈转动；换向器维持同向转矩</tspan></text></svg>

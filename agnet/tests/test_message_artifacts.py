@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import ast
 import io
 import sqlite3
 import sys
@@ -7,7 +8,8 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
-from unittest.mock import patch
+from contextlib import nullcontext
+from unittest.mock import Mock, patch
 
 
 APP_DIR = Path(__file__).resolve().parents[1]
@@ -15,6 +17,153 @@ if str(APP_DIR) not in sys.path:
     sys.path.insert(0, str(APP_DIR))
 
 import storage
+
+
+class ArtifactSession(dict):
+    def __getattr__(self, key):
+        return self[key]
+
+
+def artifact_renderer(*, user_id=7, mode="teaching_exam", loader=None):
+    """Run only the artifact UI; importing app would start the full web service."""
+    source = APP_DIR / "app.py"
+    tree = ast.parse(source.read_text(encoding="utf-8"))
+    render_function = next(
+        node for node in tree.body
+        if isinstance(node, ast.FunctionDef) and node.name == "render_message_artifacts"
+    )
+    ui = Mock()
+    ui.session_state = ArtifactSession(user_id=user_id)
+    ui.button.return_value = False
+    ui.columns.side_effect = lambda count: [nullcontext() for _ in range(count)]
+    loader = loader if loader is not None else Mock(return_value=[])
+    namespace = {
+        "st": ui,
+        "message_ui_key": lambda message: f"db_{message.get('id', 'unsaved')}",
+        "active_agent_mode": lambda: mode,
+        "load_message_artifacts": loader,
+        "_EXAM_ARTIFACT_ORDER": {
+            "main.tex": 0, "main.pdf": 1, "answer.tex": 2, "answer.pdf": 3,
+        },
+    }
+    exec(compile(ast.Module(body=[render_function], type_ignores=[]), str(source), "exec"), namespace)
+    return namespace["render_message_artifacts"], ui, loader
+
+
+def four_exam_artifacts():
+    return [
+        {"name": name, "mime": mime, "data": payload}
+        for name, mime, payload in (
+            ("main.tex", "text/x-tex", b"\\documentclass{article}\nPaper"),
+            ("main.pdf", "application/pdf", b"%PDF-1.7\nPaper\n%%EOF\n"),
+            ("answer.tex", "text/x-tex", b"\\documentclass{article}\nAnswer"),
+            ("answer.pdf", "application/pdf", b"%PDF-1.7\nAnswer\n%%EOF\n"),
+        )
+    ]
+
+
+class ArtifactRendererTests(unittest.TestCase):
+    def test_latest_artifacts_load_automatically_and_download_on_first_render(self):
+        expected = four_exam_artifacts()
+        render, ui, loader = artifact_renderer(loader=Mock(return_value=expected))
+        message = {"id": 41, "artifacts": [], "_has_artifacts": True}
+
+        render(message, auto_load=True)
+
+        loader.assert_called_once_with(7, 41, agent_mode="teaching_exam")
+        self.assertEqual(ui.download_button.call_count, 4)
+        self.assertEqual(
+            [call.kwargs["file_name"] for call in ui.download_button.call_args_list],
+            [item["name"] for item in expected],
+        )
+        for call, artifact in zip(ui.download_button.call_args_list, expected):
+            self.assertEqual(call.kwargs["data"], artifact["data"])
+            self.assertEqual(call.kwargs["on_click"], "ignore")
+        ui.button.assert_not_called()
+        ui.rerun.assert_not_called()
+
+        # A Streamlit rerun and a later history render reuse the same bytes.
+        render(message, auto_load=True)
+        render(message)
+        loader.assert_called_once()
+        self.assertEqual(ui.download_button.call_count, 12)
+
+    def test_current_session_bytes_are_rendered_without_a_storage_read(self):
+        render, ui, loader = artifact_renderer()
+        render({"artifacts": four_exam_artifacts()}, auto_load=True)
+        loader.assert_not_called()
+        self.assertEqual(ui.download_button.call_count, 4)
+
+    def test_messages_without_artifacts_or_load_identity_never_query_storage(self):
+        cases = (
+            (7, {"id": 41, "artifacts": []}),
+            (7, {"id": 41, "artifacts": [], "_has_artifacts": False}),
+            (7, {"artifacts": [], "_has_artifacts": True}),
+            (None, {"id": 41, "artifacts": [], "_has_artifacts": True}),
+        )
+        for owner, message in cases:
+            with self.subTest(owner=owner, message=message):
+                render, ui, loader = artifact_renderer(user_id=owner)
+                render(message, auto_load=True)
+                loader.assert_not_called()
+                ui.download_button.assert_not_called()
+
+    def test_old_history_stays_lazy_until_its_load_button_is_clicked(self):
+        render, ui, loader = artifact_renderer(loader=Mock(return_value=four_exam_artifacts()))
+        message = {"id": 41, "artifacts": [], "_has_artifacts": True}
+        render(message)
+        loader.assert_not_called()
+        ui.download_button.assert_not_called()
+        self.assertIn("加载教研文件", ui.button.call_args.args[0])
+
+        ui.button.return_value = True
+        render(message)
+        loader.assert_called_once_with(7, 41, agent_mode="teaching_exam")
+        render(message)
+        loader.assert_called_once()
+        self.assertGreaterEqual(ui.download_button.call_count, 4)
+
+    def test_failed_autoload_preserves_manual_retry_without_crashing(self):
+        private_error = "storage-private-secret-error"
+        expected = four_exam_artifacts()
+        render, ui, loader = artifact_renderer(
+            loader=Mock(side_effect=[RuntimeError(private_error), expected]),
+        )
+        message = {"id": 41, "artifacts": [], "_has_artifacts": True}
+        render(message, auto_load=True)
+        loader.assert_called_once_with(7, 41, agent_mode="teaching_exam")
+        ui.download_button.assert_not_called()
+        self.assertIn("加载教研文件", ui.button.call_args.args[0])
+        self.assertNotIn(private_error, str(ui.mock_calls))
+
+        render(message, auto_load=True)
+        loader.assert_called_once()
+        ui.download_button.assert_not_called()
+
+        ui.button.return_value = True
+        render(message)
+        render(message)
+        self.assertEqual(loader.call_count, 2)
+        self.assertGreaterEqual(ui.download_button.call_count, 4)
+
+
+    def test_manual_file_load_error_is_safe_and_can_be_retried(self):
+        private_error = "storage-private-manual-error"
+        render, ui, loader = artifact_renderer(loader=Mock(side_effect=RuntimeError(private_error)))
+        ui.button.return_value = True
+        message = {"id": 41, "artifacts": [], "_has_artifacts": True}
+        render(message)
+        loader.assert_called_once_with(7, 41, agent_mode="teaching_exam")
+        ui.download_button.assert_not_called()
+        ui.rerun.assert_not_called()
+        self.assertNotIn(private_error, str(ui.mock_calls))
+
+        loader.side_effect = None
+        loader.return_value = four_exam_artifacts()
+        render(message)
+        render(message)
+        self.assertEqual(loader.call_count, 2)
+        self.assertGreaterEqual(ui.download_button.call_count, 4)
 
 
 class MessageArtifactTests(unittest.TestCase):
@@ -130,6 +279,31 @@ class MessageArtifactTests(unittest.TestCase):
             storage.load_message_artifacts(self.user_id, message_id),
             [],
         )
+
+    def test_automatic_renderer_load_is_authorized_by_current_owner_and_mode(self) -> None:
+        message_id = storage.save_message(
+            self.user_id,
+            {"role": "assistant", "content": "试卷已生成。", "artifacts": four_exam_artifacts()},
+            agent_mode="teaching_exam",
+        )
+        message = {"id": message_id, "artifacts": [], "_has_artifacts": True}
+        cases = (
+            (self.user_id, "teaching_exam", 4),
+            (self.other_user_id, "teaching_exam", 0),
+            (self.user_id, "teaching_discussion", 0),
+            (self.user_id, "assistant", 0),
+        )
+        for owner, mode, expected_downloads in cases:
+            with self.subTest(owner=owner, mode=mode):
+                render, ui, loader = artifact_renderer(
+                    user_id=owner, mode=mode, loader=Mock(wraps=storage.load_message_artifacts),
+                )
+                render(message, auto_load=True)
+                self.assertEqual(ui.download_button.call_count, expected_downloads)
+                loader.assert_called_once_with(owner, message_id, agent_mode=mode)
+                # An empty authorized result is cached too, rather than queried on every rerun.
+                render(message, auto_load=True)
+                loader.assert_called_once()
 
     def test_context_injects_only_assistant_tex_when_explicitly_enabled(self) -> None:
         storage.save_message(

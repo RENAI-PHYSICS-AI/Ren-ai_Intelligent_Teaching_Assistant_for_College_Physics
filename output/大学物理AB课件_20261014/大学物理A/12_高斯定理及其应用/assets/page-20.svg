@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜无限长线电荷</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">无限长线电荷，线电荷密度λ</tspan></text>
+<line x1="800" y1="315" x2="800" y2="915" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="800" cy="415" rx="230" ry="65" fill="none" stroke="#20c9d8" stroke-width="4" stroke-dasharray="12 10"/>
+<ellipse cx="800" cy="820" rx="230" ry="65" fill="none" stroke="#20c9d8" stroke-width="4" stroke-dasharray="12 10"/>
+<line x1="570" y1="415" x2="570" y2="820" stroke="#20c9d8" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 10"/>
+<line x1="1030" y1="415" x2="1030" y2="820" stroke="#20c9d8" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 10"/>
+<line x1="800" y1="620" x2="1030" y2="620" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="608" x2="800" y2="632" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1030" y1="608" x2="1030" y2="632" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="915" y="679" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="915" dy="0">r</tspan></text>
+<text x="1130" y="615" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1130" dy="0">长度L</tspan></text>
+<text x="740" y="340" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="740" dy="0">λ</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

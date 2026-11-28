@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>同一级长波长角度更大</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">同一级长波长角度更大</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="430" y1="245" x2="430" y2="275" stroke="#f7fbff" stroke-width="9" stroke-linecap="round"/>
+<line x1="430" y1="310" x2="430" y2="340" stroke="#f7fbff" stroke-width="9" stroke-linecap="round"/>
+<line x1="430" y1="375" x2="430" y2="405" stroke="#f7fbff" stroke-width="9" stroke-linecap="round"/>
+<line x1="430" y1="440" x2="430" y2="470" stroke="#f7fbff" stroke-width="9" stroke-linecap="round"/>
+<line x1="430" y1="505" x2="430" y2="535" stroke="#f7fbff" stroke-width="9" stroke-linecap="round"/>
+<line x1="430" y1="570" x2="430" y2="600" stroke="#f7fbff" stroke-width="9" stroke-linecap="round"/>
+<line x1="430" y1="635" x2="430" y2="665" stroke="#f7fbff" stroke-width="9" stroke-linecap="round"/>
+<line x1="430" y1="700" x2="430" y2="730" stroke="#f7fbff" stroke-width="9" stroke-linecap="round"/>
+<line x1="430" y1="765" x2="430" y2="795" stroke="#f7fbff" stroke-width="9" stroke-linecap="round"/>
+<line x1="430" y1="830" x2="430" y2="860" stroke="#f7fbff" stroke-width="9" stroke-linecap="round"/>
+<line x1="150" y1="585" x2="430" y2="585" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M430,585 L410.54,594.37 L410.54,575.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="430" y1="585" x2="1470" y2="585" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M1470,585 L1451.98,593.68 L1451.98,576.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1370" y="655" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1370" dy="0">零级 θ=0</tspan></text>
+<line x1="430" y1="585" x2="1433.59" y2="816.75" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1433.59,816.75 L1412.52,821.50 L1416.74,803.24 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="430" y1="585" x2="1433.59" y2="353.25" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1433.59,353.25 L1416.74,366.76 L1412.52,348.50 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="430" y1="585" x2="1404.09" y2="919.75" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M1404.09,919.75 L1382.64,922.29 L1388.73,904.56 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="430" y1="585" x2="1404.09" y2="250.25" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M1404.09,250.25 L1388.73,265.44 L1382.64,247.71 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1130" y="250" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1130" dy="0">红：650 nm，m=+1</tspan></text>
+<text x="1120" y="530" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1120" dy="0">蓝：450 nm，m=+1</tspan></text>
+<text x="780" y="965" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="780" dy="0">蓝：450 nm，m=−1</tspan></text>
+<text x="1210" y="965" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1210" dy="0">红：650 nm，m=−1</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">同一级比较：红光角度更大；正负级次关于零级对称</tspan></text></svg>

@@ -1,0 +1,21 @@
+{
+  "topic_id": "traveling_wave_energy",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\OneDrive\\桌面\\仁爱学院\\2_自己的教学文档\\00_长期教学资源\\大学物理与实验\\01_大学物理\\05_个人维护课件\\new\\大学物理1和2\\大学物理2\\04_波的能量与波函数应用\\assets\\media-observation.mp4",
+  "video_sha256": "351b03fd1ac1465711211a310d1bbdb561363503433db15948971653c2e6ab7c",
+  "poster_sha256": "80cfb19aecd89e9774f3ad2039ae96483e0138bdc90886748e963e63cc69ae78",
+  "duration_seconds": 8,
+  "course": "大学物理2",
+  "lessonNo": 4,
+  "page": 29,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_waves_optics.mjs",
+  "source_asset_sha256": "83c7ae3adfaf45bd82390528f5c4b3656641cbd09fa3e25a0abd0a0ab4f15577",
+  "prompt_id": "5045a719-c4cb-403f-b87b-2c2ef7c945a4",
+  "boundary": "均匀理想弦、小振幅近似；uK=μyₜ²/2，uP=Fyₓ²/2。势能密度公式不适用于任意大形变弦。",
+  "disclosure": "公式驱动模型，非实拍",
+  "notation_revision": "2026-10-18: 标签采用真实下标，模型状态、几何和时长保持。",
+  "notation_physics_data_unchanged": true,
+  "notation_generation_evidence": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_notation_20261018\\media_labels\\media_repair_report.json",
+  "notation_prompt_id": "5ecf175d-bfce-4c01-9584-ebd872ea5bbf"
+}

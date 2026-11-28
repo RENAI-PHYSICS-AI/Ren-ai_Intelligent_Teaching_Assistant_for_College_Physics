@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\06_功、动能与机械能守恒\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\06_功、动能与机械能守恒\\candidate-entityfix.pptx",
+  "inputSha256": "7cde9885bbcf86d1b51310120ed54d74bd7523916c9ac8b7d6851badd74e9286",
+  "outputSha256": "7cde9885bbcf86d1b51310120ed54d74bd7523916c9ac8b7d6851badd74e9286",
+  "sourceUnchanged": true
+}

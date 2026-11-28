@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜反冲</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">学生60 kg，小车120 kg；初态静止</tspan></text>
+<line x1="180" y1="890" x2="1450" y2="890" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<rect x="580" y="745" width="470" height="55" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="680" cy="840" r="37" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="945" cy="840" r="37" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="790" cy="552" r="28" fill="none" stroke="#f7fbff" stroke-width="5"/>
+<line x1="790" y1="582" x2="790" y2="662" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="790" y1="662" x2="752" y2="742" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="790" y1="662" x2="828" y2="742" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="790" y1="612" x2="730" y2="642" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="790" y1="612" x2="850" y2="642" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="900" y1="510" x2="1240" y2="510" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1240,510 L1220.54,519.37 L1220.54,500.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1010" y="440" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1010" dy="0">学生向右：3.0 m/s（地面系）</tspan></text>
+<text x="790" y="965" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="790" dy="0">小车速度待求</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

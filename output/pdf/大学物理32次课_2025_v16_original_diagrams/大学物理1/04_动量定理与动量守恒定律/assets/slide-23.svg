@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>三分钟知识图谱</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">三分钟知识图谱</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="60" y="215" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="295" y="275" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">单体：冲量</tspan></text>
+<rect x="565" y="215" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="800" y="275" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">系统：内力抵消</tspan></text>
+<rect x="1070" y="215" width="470" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1305" y="275" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1305" dy="0">碰撞：初末状态</tspan></text>
+<circle cx="200" cy="650" r="50" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<line x1="255" y1="650" x2="455" y2="650" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M455,650 L432.30,660.93 L432.30,639.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="355" y="630" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="355" dy="0">J</tspan></text>
+<line x1="150" y1="440" x2="390" y2="440" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M390,440 L367.30,450.93 L367.30,429.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="420" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="270" dy="0">Δp</tspan></text>
+<rect x="635" y="570" width="130" height="115" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="700" y="642.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="700" dy="0">A</tspan></text>
+<rect x="850" y="570" width="130" height="115" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="915" y="642.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="915" dy="0">B</tspan></text>
+<line x1="765" y1="615" x2="845" y2="615" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M845,615 L822.30,625.93 L822.30,604.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="845" y1="725" x2="765" y2="725" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M765,725 L787.70,714.07 L787.70,735.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="840" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">成对的内力冲量</tspan></text>
+<rect x="1150" y="570" width="125" height="115" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1212.50" y="642.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1212.50" dy="0">m₁</tspan></text>
+<rect x="1275" y="570" width="145" height="115" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1347.50" y="642.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1347.50" dy="0">m₂</tspan></text>
+<line x1="1190" y1="435" x2="1475" y2="435" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1475,435 L1452.30,445.93 L1452.30,424.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1332.50" y="415" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1332.50" dy="0">共同 v</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">冲量改变状态；完整系统总动量由合外冲量决定</tspan></text></svg>

@@ -192,9 +192,10 @@ class ExamBlueprintTests(unittest.TestCase):
         self.assertEqual(options_schema["maxItems"], 4)
         self.assertNotIn("minItems", options_schema)
         self.assertIn(
-            "忽略大小写、空格、标点和选项序号后仍须互不相同",
+            "必须保留大小写、正负号、运算符、小数点、分数、上下标、括号、希腊字母和向量符号",
             EXAM_BLUEPRINT_FALLBACK_INSTRUCTIONS,
         )
+        self.assertNotIn("忽略大小写", EXAM_BLUEPRINT_FALLBACK_INSTRUCTIONS)
 
         blueprint = parse_exam_blueprint(valid_blueprint_json())
         self.assertTrue(all(not item.options for item in blueprint.questions[10:]))
@@ -210,7 +211,8 @@ class ExamBlueprintTests(unittest.TestCase):
         validate_tex_document(answer_tex)
         self.assertEqual(main_tex.count("\\newpage"), 2)
         self.assertEqual(main_tex.count(r"\begin{mdframed}["), 3)
-        self.assertNotIn(r"\begin{minipage}[t][", main_tex)
+        self.assertEqual(main_tex.split(r"\newpage")[0].count(r"\begin{minipage}[t]["), 2)
+        self.assertNotIn(r"\begin{minipage}[t][", main_tex.split(r"\newpage", 1)[1])
         self.assertEqual(main_tex.count(r"\begin{minipage}[t]{\linewidth}"), 5)
         self.assertIn("每空 2 分，共 20 分", main_tex)
         expected_main_calculation_titles = (
@@ -277,6 +279,7 @@ class ExamBlueprintTests(unittest.TestCase):
 
         first_page = pages[0]
         self.assertEqual(first_page.count(r"\begin{multicols}{2}"), 1)
+        self.assertEqual(first_page.count(r"\begin{minipage}[t]["), 2)
         self.assertLess(first_page.index(r"\begin{mdframed}["), first_page.index("《大学物理1》"))
         self.assertLess(first_page.index(r"\begin{multicols}{2}"), first_page.index("《大学物理1》"))
         self.assertLess(first_page.index("《大学物理1》"), first_page.index("题号 & 一 & 二"))
@@ -287,9 +290,9 @@ class ExamBlueprintTests(unittest.TestCase):
         self.assertNotIn("《大学物理1》（共 3 页）", pages[1])
         self.assertNotIn("《大学物理1》（共 3 页）", pages[2])
 
-        for answer_space in ("12em", "40em", "11em", "10em"):
+        for answer_space in ("8em", "32em", "11em", "10em"):
             self.assertIn(f"\\vspace*{{{answer_space}}}", main_tex)
-        self.assertGreaterEqual(main_tex.count(r"\vspace*{40em}"), 2)
+        self.assertGreaterEqual(main_tex.count(r"\vspace*{32em}"), 2)
         self.assertNotIn(r"\par\medskip", main_tex)
         self.assertEqual(main_tex.count(r"\vspace*{0.6em}\noindent"), 5)
 
@@ -322,7 +325,7 @@ class ExamBlueprintTests(unittest.TestCase):
         data["questions"][15]["stem"] = prefix + "甲" * (320 - len(prefix))
         blueprint = parse_exam_blueprint(json.dumps(data, ensure_ascii=False))
         main_tex, _ = render_exam_tex(blueprint)
-        self.assertNotIn(r"\begin{minipage}[t][", main_tex)
+        self.assertNotIn(r"\begin{minipage}[t][", main_tex.split(r"\newpage", 1)[1])
         self.assertIn(r"\vspace*{8em}", main_tex)
         self.assertEqual(main_tex.count("\\newpage"), 2)
 

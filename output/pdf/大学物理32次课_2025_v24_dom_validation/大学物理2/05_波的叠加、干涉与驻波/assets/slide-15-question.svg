@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>例题：固定弦的驻波</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">例题：固定弦的驻波</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">弦长0.80 m，波速64 m/s</tspan></text>
+<text x="800" y="267" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">求基频、第三谐波频率和相邻节点间距</tspan></text>
+<line x1="280" y1="340" x2="280" y2="840" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="1300" y1="340" x2="1300" y2="840" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="280" y1="645" x2="1300" y2="645" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="280" y1="855" x2="1300" y2="855" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="280" y1="843" x2="280" y2="867" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1300" y1="843" x2="1300" y2="867" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="790" y="914" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="790" dy="0">L=0.80 m</tspan></text>
+<text x="800" y="490" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">两端固定，驻波形态待判断</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

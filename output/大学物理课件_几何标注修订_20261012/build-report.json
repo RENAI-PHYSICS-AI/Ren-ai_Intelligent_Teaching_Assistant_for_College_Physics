@@ -1,0 +1,9705 @@
+{
+  "schemaVersion": 1,
+  "status": "success",
+  "startedAt": "2026-10-03T11:48:53.099Z",
+  "finishedAt": "2026-10-03T11:57:02.979Z",
+  "inputs": {
+    "course1": "tmp/lesson_data/course1_full_question_answers.json",
+    "course2": "tmp/lesson_data/course2_full_question_answers.json",
+    "visuals": "tmp/lesson_data/visuals_original_diagrams_20261003.json",
+    "questionVisuals": "tmp/lesson_data/question_scene_manifest.json"
+  },
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pdf\\大学物理32次课_2025_v26_title_roles_complete",
+  "qaDir": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\qa_大学物理32次课_2025_v26_title_roles_complete",
+  "runtime": {
+    "node": "v24.19.0",
+    "nodeExecutable": "C:\\Users\\junmo\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "edgeExecutable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "networkPolicy": "offline; http/https requests aborted",
+    "packages": {
+      "marked": "17.0.5",
+      "playwright": "1.62.1",
+      "pdfLib": "1.17.1",
+      "moduleRoot": "C:\\Users\\junmo\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\node_modules"
+    }
+  },
+  "teachingPlan": {
+    "slidesPerLesson": null,
+    "teachingHoursPerLesson": 2,
+    "durationMinutes": 90,
+    "visualsPerLesson": 12,
+    "visualSlides": [
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      14,
+      15,
+      18,
+      20,
+      21,
+      23
+    ],
+    "baseSlidesPerLesson": 24
+  },
+  "formulas": {
+    "available": true,
+    "latex": "C:\\texlive\\2026\\bin\\windows\\latex.exe",
+    "dvisvgm": "C:\\texlive\\2026\\bin\\windows\\dvisvgm.exe",
+    "fallbackReason": null,
+    "references": 341,
+    "unique": 317,
+    "cacheHits": 317,
+    "compiled": 0,
+    "fallbacks": 0,
+    "cacheDir": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\.physics-equation-cache",
+    "failures": []
+  },
+  "summary": {
+    "courses": 2,
+    "lessons": 32,
+    "markdownFiles": 32,
+    "pdfFiles": 32,
+    "pdfPages": 935,
+    "slidesPerLesson": null,
+    "slideCountRange": {
+      "min": 29,
+      "max": 30
+    },
+    "teachingHoursPerLesson": 2,
+    "classDurationMinutes": 90,
+    "visualsPerLesson": 12,
+    "visualSlides": [
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      14,
+      15,
+      18,
+      20,
+      21,
+      23
+    ],
+    "visualFiles": 439,
+    "uniqueVisuals": 439,
+    "questionPages": 199,
+    "insertedQuestionPages": 167,
+    "qaPngFiles": 935
+  },
+  "lessons": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "title": "绪论与质点运动描述基础",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 3
+        },
+        {
+          "slide": 14,
+          "minutes": 1
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 3
+        },
+        {
+          "slide": 22,
+          "minutes": 1
+        },
+        {
+          "slide": 23,
+          "minutes": 4
+        },
+        {
+          "slide": 24,
+          "minutes": 3
+        },
+        {
+          "slide": 25,
+          "minutes": 1
+        },
+        {
+          "slide": 26,
+          "minutes": 4
+        },
+        {
+          "slide": 27,
+          "minutes": 2
+        },
+        {
+          "slide": 28,
+          "minutes": 1
+        },
+        {
+          "slide": 29,
+          "minutes": 3
+        },
+        {
+          "slide": 30,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 30,
+        "visualCount": 15,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 30,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 2,
+      "title": "位移、速度、加速度与质点运动描述",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 3
+        },
+        {
+          "slide": 14,
+          "minutes": 1
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 3
+        },
+        {
+          "slide": 22,
+          "minutes": 1
+        },
+        {
+          "slide": 23,
+          "minutes": 4
+        },
+        {
+          "slide": 24,
+          "minutes": 3
+        },
+        {
+          "slide": 25,
+          "minutes": 1
+        },
+        {
+          "slide": 26,
+          "minutes": 4
+        },
+        {
+          "slide": 27,
+          "minutes": 2
+        },
+        {
+          "slide": 28,
+          "minutes": 1
+        },
+        {
+          "slide": 29,
+          "minutes": 3
+        },
+        {
+          "slide": 30,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 30,
+        "visualCount": 15,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 30,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 3,
+      "title": "质点运动描述进阶与牛顿运动定律",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 3
+        },
+        {
+          "slide": 14,
+          "minutes": 1
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 3
+        },
+        {
+          "slide": 22,
+          "minutes": 1
+        },
+        {
+          "slide": 23,
+          "minutes": 4
+        },
+        {
+          "slide": 24,
+          "minutes": 3
+        },
+        {
+          "slide": 25,
+          "minutes": 1
+        },
+        {
+          "slide": 26,
+          "minutes": 4
+        },
+        {
+          "slide": 27,
+          "minutes": 2
+        },
+        {
+          "slide": 28,
+          "minutes": 1
+        },
+        {
+          "slide": 29,
+          "minutes": 3
+        },
+        {
+          "slide": 30,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 30,
+        "visualCount": 15,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 30,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "title": "动量定理与动量守恒定律",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 3
+        },
+        {
+          "slide": 14,
+          "minutes": 1
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 3
+        },
+        {
+          "slide": 22,
+          "minutes": 1
+        },
+        {
+          "slide": 23,
+          "minutes": 4
+        },
+        {
+          "slide": 24,
+          "minutes": 3
+        },
+        {
+          "slide": 25,
+          "minutes": 1
+        },
+        {
+          "slide": 26,
+          "minutes": 4
+        },
+        {
+          "slide": 27,
+          "minutes": 2
+        },
+        {
+          "slide": 28,
+          "minutes": 1
+        },
+        {
+          "slide": 29,
+          "minutes": 3
+        },
+        {
+          "slide": 30,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 30,
+        "visualCount": 15,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": [
+          {
+            "page": 25,
+            "scope": "slide__text",
+            "fontSizesPx": [
+              22.6667,
+              22.6667,
+              22.6667,
+              22.6667
+            ]
+          }
+        ]
+      },
+      "pdf": {
+        "pageCount": 30,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 5,
+      "title": "功、动能定理、功能原理与机械能守恒",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 2
+        },
+        {
+          "slide": 15,
+          "minutes": 1
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 5
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 3
+        },
+        {
+          "slide": 21,
+          "minutes": 1
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 14,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 6,
+      "title": "刚体定轴转动的动能定理与转动定律",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 3
+        },
+        {
+          "slide": 14,
+          "minutes": 1
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 3
+        },
+        {
+          "slide": 22,
+          "minutes": 1
+        },
+        {
+          "slide": 23,
+          "minutes": 4
+        },
+        {
+          "slide": 24,
+          "minutes": 3
+        },
+        {
+          "slide": 25,
+          "minutes": 1
+        },
+        {
+          "slide": 26,
+          "minutes": 4
+        },
+        {
+          "slide": 27,
+          "minutes": 2
+        },
+        {
+          "slide": 28,
+          "minutes": 1
+        },
+        {
+          "slide": 29,
+          "minutes": 3
+        },
+        {
+          "slide": 30,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 30,
+        "visualCount": 15,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 30,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 7,
+      "title": "定轴转动的角动量定理",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 3
+        },
+        {
+          "slide": 14,
+          "minutes": 1
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 3
+        },
+        {
+          "slide": 22,
+          "minutes": 1
+        },
+        {
+          "slide": 23,
+          "minutes": 4
+        },
+        {
+          "slide": 24,
+          "minutes": 3
+        },
+        {
+          "slide": 25,
+          "minutes": 1
+        },
+        {
+          "slide": 26,
+          "minutes": 4
+        },
+        {
+          "slide": 27,
+          "minutes": 2
+        },
+        {
+          "slide": 28,
+          "minutes": 1
+        },
+        {
+          "slide": 29,
+          "minutes": 3
+        },
+        {
+          "slide": 30,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 30,
+        "visualCount": 15,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 30,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 8,
+      "title": "角动量守恒定律及应用",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 3
+        },
+        {
+          "slide": 14,
+          "minutes": 1
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 3
+        },
+        {
+          "slide": 22,
+          "minutes": 1
+        },
+        {
+          "slide": 23,
+          "minutes": 4
+        },
+        {
+          "slide": 24,
+          "minutes": 3
+        },
+        {
+          "slide": 25,
+          "minutes": 1
+        },
+        {
+          "slide": 26,
+          "minutes": 4
+        },
+        {
+          "slide": 27,
+          "minutes": 2
+        },
+        {
+          "slide": 28,
+          "minutes": 1
+        },
+        {
+          "slide": 29,
+          "minutes": 3
+        },
+        {
+          "slide": 30,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 30,
+        "visualCount": 15,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 30,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 9,
+      "title": "静电场与电场强度",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 2
+        },
+        {
+          "slide": 15,
+          "minutes": 1
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 5
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 3
+        },
+        {
+          "slide": 21,
+          "minutes": 1
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 14,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 10,
+      "title": "高斯定理及其应用",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 2
+        },
+        {
+          "slide": 15,
+          "minutes": 1
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 5
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 3
+        },
+        {
+          "slide": 21,
+          "minutes": 1
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 14,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 11,
+      "title": "电势与电势能",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 2
+        },
+        {
+          "slide": 15,
+          "minutes": 1
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 5
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 3
+        },
+        {
+          "slide": 21,
+          "minutes": 1
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 14,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 12,
+      "title": "磁感应强度与磁场的高斯定理",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 2
+        },
+        {
+          "slide": 15,
+          "minutes": 1
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 5
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 3
+        },
+        {
+          "slide": 21,
+          "minutes": 1
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 14,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 13,
+      "title": "安培定律与毕奥—萨伐尔定律",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 2
+        },
+        {
+          "slide": 15,
+          "minutes": 1
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 5
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 3
+        },
+        {
+          "slide": 21,
+          "minutes": 1
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 14,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 14,
+      "title": "安培环路定理及其应用",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 2
+        },
+        {
+          "slide": 15,
+          "minutes": 1
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 5
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 3
+        },
+        {
+          "slide": 21,
+          "minutes": 1
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 14,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 15,
+      "title": "电磁感应基本定律与动生电动势",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 2
+        },
+        {
+          "slide": 15,
+          "minutes": 1
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 5
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 3
+        },
+        {
+          "slide": 21,
+          "minutes": 1
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 14,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 16,
+      "title": "感生电动势、自感与磁场能量",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 2
+        },
+        {
+          "slide": 15,
+          "minutes": 1
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 5
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 3
+        },
+        {
+          "slide": 21,
+          "minutes": 1
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 14,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 1,
+      "title": "简谐振动的规律与描述",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 2,
+      "title": "简谐振动的合成",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 3,
+      "title": "波动的基本概念与平面简谐波波函数",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 4,
+      "title": "波的能量与波函数应用",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 5,
+      "title": "波的叠加、干涉与驻波",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 6,
+      "title": "光的相干性与光程",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 7,
+      "title": "分波面干涉",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 8,
+      "title": "分振幅干涉",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 9,
+      "title": "光的衍射",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 10,
+      "title": "衍射光栅",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 11,
+      "title": "光的偏振",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 12,
+      "title": "气体动理论的统计观点、理想气体压强与温度",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 13,
+      "title": "能量均分定理、理想气体内能与麦克斯韦速率分布",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 14,
+      "title": "热力学第一定律及应用一",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 15,
+      "title": "热力学第一定律及应用二",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    },
+    {
+      "course": "大学物理2",
+      "lessonNo": 16,
+      "title": "循环过程与卡诺循环",
+      "status": "ok",
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 3
+        },
+        {
+          "slide": 8,
+          "minutes": 1
+        },
+        {
+          "slide": 9,
+          "minutes": 5
+        },
+        {
+          "slide": 10,
+          "minutes": 2
+        },
+        {
+          "slide": 11,
+          "minutes": 1
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 4
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 4
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 1
+        },
+        {
+          "slide": 25,
+          "minutes": 4
+        },
+        {
+          "slide": 26,
+          "minutes": 2
+        },
+        {
+          "slide": 27,
+          "minutes": 1
+        },
+        {
+          "slide": 28,
+          "minutes": 3
+        },
+        {
+          "slide": 29,
+          "minutes": 2
+        }
+      ],
+      "dom": {
+        "slideCount": 29,
+        "visualCount": 13,
+        "overflowCount": 0,
+        "outOfBoundsCount": 0,
+        "brokenImageCount": 0,
+        "badSvgCount": 0,
+        "badVisualCount": 0,
+        "minBodyFontPx": 22.6667,
+        "fonts": {
+          "notoSansSC": true,
+          "microsoftYaHei": true,
+          "bodyFamily": "\"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "status": "loaded"
+        },
+        "fittedText": []
+      },
+      "pdf": {
+        "pageCount": 29,
+        "pageSizePt": {
+          "width": 960,
+          "height": 540
+        }
+      }
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "lessonPatch": {
+    "beforeManifestSha256": "b464108e93df40ea9b027c87fb949fee476c1396ee70e21fb70487c238cb1004",
+    "patchManifestSha256": "684bb61d0db9065bef5b8830e978020c764864b40d665c49f0f37274c4ac47f8",
+    "reason": "Only C2 lesson 10 page 5 wavelength legend coordinates adjusted to prevent overlap.",
+    "unchangedTeachingPlan": true,
+    "appliedAt": "2026-10-03T11:57:30.073Z"
+  },
+  "historyRevision": {
+    "version": "physics-history-20261012",
+    "synchronizedAt": "2026-10-12T10:47:32.797Z",
+    "recordKind": "metadata-synchronization",
+    "legacyReportScope": "All original build and QA records outside historyRevision remain unchanged and describe the earlier package.",
+    "currentMetadataSource": "manifest.json",
+    "summary": {
+      "courses": 2,
+      "lessons": 32,
+      "markdownFiles": 32,
+      "pdfFiles": 32,
+      "powerpointFiles": 32,
+      "pdfPages": 967,
+      "totalSlides": 967,
+      "slideCountRange": {
+        "min": 29,
+        "max": 33
+      },
+      "teachingHoursPerLesson": 2,
+      "classDurationMinutes": 90,
+      "visualFiles": 455,
+      "uniqueVisuals": 455,
+      "historyModules": 16,
+      "mainModules": 8,
+      "briefModules": 8,
+      "addedSlides": 32,
+      "addedPngs": 16
+    },
+    "lessons": [
+      {
+        "course": "大学物理1",
+        "lessonNo": 1,
+        "title": "绪论与质点运动描述基础",
+        "directory": "大学物理1/01_绪论与质点运动描述基础",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 5
+          },
+          {
+            "slide": 9,
+            "minutes": 2
+          },
+          {
+            "slide": 10,
+            "minutes": 1
+          },
+          {
+            "slide": 11,
+            "minutes": 4
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 3
+          },
+          {
+            "slide": 14,
+            "minutes": 1
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 3
+          },
+          {
+            "slide": 22,
+            "minutes": 1
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 15,
+        "history": null
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 2,
+        "title": "位移、速度、加速度与质点运动描述",
+        "directory": "大学物理1/02_位移、速度、加速度与质点运动描述",
+        "slideCount": 33,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 1
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 3
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 2
+          },
+          {
+            "slide": 6,
+            "minutes": 1
+          },
+          {
+            "slide": 7,
+            "minutes": 1
+          },
+          {
+            "slide": 8,
+            "minutes": 3
+          },
+          {
+            "slide": 9,
+            "minutes": 4
+          },
+          {
+            "slide": 10,
+            "minutes": 4
+          },
+          {
+            "slide": 11,
+            "minutes": 5
+          },
+          {
+            "slide": 12,
+            "minutes": 2
+          },
+          {
+            "slide": 13,
+            "minutes": 1
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 3
+          },
+          {
+            "slide": 17,
+            "minutes": 1
+          },
+          {
+            "slide": 18,
+            "minutes": 2
+          },
+          {
+            "slide": 19,
+            "minutes": 1
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 5
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 3
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 4
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          },
+          {
+            "slide": 31,
+            "minutes": 1
+          },
+          {
+            "slide": 32,
+            "minutes": 3
+          },
+          {
+            "slide": 33,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 16,
+        "history": {
+          "id": "c1_l02_galileo",
+          "title": "伽利略的斜面实验",
+          "level": "main",
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "目标与先行题",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 1,
+              "title": "大学物理1｜第2次课",
+              "from": 2,
+              "to": 1
+            },
+            {
+              "oldPage": 5,
+              "title": "加速度的含义",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 3,
+              "title": "平均速度与瞬时速度",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 3,
+        "title": "质点运动描述进阶与牛顿运动定律",
+        "directory": "大学物理1/03_质点运动描述进阶与牛顿运动定律",
+        "slideCount": 31,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 1
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 4
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 3
+          },
+          {
+            "slide": 15,
+            "minutes": 1
+          },
+          {
+            "slide": 16,
+            "minutes": 2
+          },
+          {
+            "slide": 17,
+            "minutes": 1
+          },
+          {
+            "slide": 18,
+            "minutes": 4
+          },
+          {
+            "slide": 19,
+            "minutes": 5
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 3
+          },
+          {
+            "slide": 23,
+            "minutes": 1
+          },
+          {
+            "slide": 24,
+            "minutes": 4
+          },
+          {
+            "slide": 25,
+            "minutes": 3
+          },
+          {
+            "slide": 26,
+            "minutes": 1
+          },
+          {
+            "slide": 27,
+            "minutes": 4
+          },
+          {
+            "slide": 28,
+            "minutes": 2
+          },
+          {
+            "slide": 29,
+            "minutes": 1
+          },
+          {
+            "slide": 30,
+            "minutes": 3
+          },
+          {
+            "slide": 31,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 16,
+        "history": {
+          "id": "c1_l03_newton",
+          "title": "牛顿《自然哲学的数学原理》",
+          "level": "brief",
+          "pages": [
+            5
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "目标与先行题",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 4,
+        "title": "动量定理与动量守恒定律",
+        "directory": "大学物理1/04_动量定理与动量守恒定律",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 5
+          },
+          {
+            "slide": 9,
+            "minutes": 2
+          },
+          {
+            "slide": 10,
+            "minutes": 1
+          },
+          {
+            "slide": 11,
+            "minutes": 4
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 3
+          },
+          {
+            "slide": 14,
+            "minutes": 1
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 3
+          },
+          {
+            "slide": 22,
+            "minutes": 1
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 15,
+        "history": null
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 5,
+        "title": "功、动能定理、功能原理与机械能守恒",
+        "directory": "大学物理1/05_功、动能定理、功能原理与机械能守恒",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 5
+          },
+          {
+            "slide": 9,
+            "minutes": 2
+          },
+          {
+            "slide": 10,
+            "minutes": 1
+          },
+          {
+            "slide": 11,
+            "minutes": 4
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 2
+          },
+          {
+            "slide": 15,
+            "minutes": 1
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 5
+          },
+          {
+            "slide": 18,
+            "minutes": 4
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 3
+          },
+          {
+            "slide": 21,
+            "minutes": 1
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": null
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 6,
+        "title": "刚体定轴转动的动能定理与转动定律",
+        "directory": "大学物理1/06_刚体定轴转动的动能定理与转动定律",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 5
+          },
+          {
+            "slide": 9,
+            "minutes": 2
+          },
+          {
+            "slide": 10,
+            "minutes": 1
+          },
+          {
+            "slide": 11,
+            "minutes": 4
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 3
+          },
+          {
+            "slide": 14,
+            "minutes": 1
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 3
+          },
+          {
+            "slide": 22,
+            "minutes": 1
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 15,
+        "history": null
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 7,
+        "title": "定轴转动的角动量定理",
+        "directory": "大学物理1/07_定轴转动的角动量定理",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 5
+          },
+          {
+            "slide": 9,
+            "minutes": 2
+          },
+          {
+            "slide": 10,
+            "minutes": 1
+          },
+          {
+            "slide": 11,
+            "minutes": 4
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 3
+          },
+          {
+            "slide": 14,
+            "minutes": 1
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 3
+          },
+          {
+            "slide": 22,
+            "minutes": 1
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 15,
+        "history": null
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 8,
+        "title": "角动量守恒定律及应用",
+        "directory": "大学物理1/08_角动量守恒定律及应用",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 5
+          },
+          {
+            "slide": 9,
+            "minutes": 2
+          },
+          {
+            "slide": 10,
+            "minutes": 1
+          },
+          {
+            "slide": 11,
+            "minutes": 4
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 3
+          },
+          {
+            "slide": 14,
+            "minutes": 1
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 3
+          },
+          {
+            "slide": 22,
+            "minutes": 1
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 15,
+        "history": null
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 9,
+        "title": "静电场与电场强度",
+        "directory": "大学物理1/09_静电场与电场强度",
+        "slideCount": 32,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 2
+          },
+          {
+            "slide": 4,
+            "minutes": 1
+          },
+          {
+            "slide": 5,
+            "minutes": 1
+          },
+          {
+            "slide": 6,
+            "minutes": 3
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 3
+          },
+          {
+            "slide": 9,
+            "minutes": 4
+          },
+          {
+            "slide": 10,
+            "minutes": 4
+          },
+          {
+            "slide": 11,
+            "minutes": 5
+          },
+          {
+            "slide": 12,
+            "minutes": 2
+          },
+          {
+            "slide": 13,
+            "minutes": 1
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 2
+          },
+          {
+            "slide": 18,
+            "minutes": 1
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 5
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 3
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 4
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          },
+          {
+            "slide": 30,
+            "minutes": 1
+          },
+          {
+            "slide": 31,
+            "minutes": 3
+          },
+          {
+            "slide": 32,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 15,
+        "history": {
+          "id": "c1_l09_coulomb",
+          "title": "库仑扭秤与微弱电力的测量",
+          "level": "main",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "目标与先行题",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 3,
+              "title": "电荷与库仑定律",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 4,
+              "title": "电荷的三个基本事实",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 5,
+              "title": "电场强度",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 10,
+        "title": "高斯定理及其应用",
+        "directory": "大学物理1/10_高斯定理及其应用",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 5
+          },
+          {
+            "slide": 9,
+            "minutes": 2
+          },
+          {
+            "slide": 10,
+            "minutes": 1
+          },
+          {
+            "slide": 11,
+            "minutes": 4
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 2
+          },
+          {
+            "slide": 15,
+            "minutes": 1
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 5
+          },
+          {
+            "slide": 18,
+            "minutes": 4
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 3
+          },
+          {
+            "slide": 21,
+            "minutes": 1
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": null
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 11,
+        "title": "电势与电势能",
+        "directory": "大学物理1/11_电势与电势能",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 5
+          },
+          {
+            "slide": 9,
+            "minutes": 2
+          },
+          {
+            "slide": 10,
+            "minutes": 1
+          },
+          {
+            "slide": 11,
+            "minutes": 4
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 2
+          },
+          {
+            "slide": 15,
+            "minutes": 1
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 5
+          },
+          {
+            "slide": 18,
+            "minutes": 4
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 3
+          },
+          {
+            "slide": 21,
+            "minutes": 1
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": null
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 12,
+        "title": "磁感应强度与磁场的高斯定理",
+        "directory": "大学物理1/12_磁感应强度与磁场的高斯定理",
+        "slideCount": 32,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 2
+          },
+          {
+            "slide": 4,
+            "minutes": 1
+          },
+          {
+            "slide": 5,
+            "minutes": 1
+          },
+          {
+            "slide": 6,
+            "minutes": 3
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 3
+          },
+          {
+            "slide": 9,
+            "minutes": 4
+          },
+          {
+            "slide": 10,
+            "minutes": 4
+          },
+          {
+            "slide": 11,
+            "minutes": 5
+          },
+          {
+            "slide": 12,
+            "minutes": 2
+          },
+          {
+            "slide": 13,
+            "minutes": 1
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 2
+          },
+          {
+            "slide": 18,
+            "minutes": 1
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 5
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 3
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 4
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          },
+          {
+            "slide": 30,
+            "minutes": 1
+          },
+          {
+            "slide": 31,
+            "minutes": 3
+          },
+          {
+            "slide": 32,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 15,
+        "history": {
+          "id": "c1_l12_oersted",
+          "title": "奥斯特实验与电流的磁效应",
+          "level": "main",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "目标与先行题",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 3,
+              "title": "磁感应强度与洛伦兹力",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 4,
+              "title": "磁场从运动电荷而来",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 5,
+              "title": "磁场中的粒子轨迹",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 13,
+        "title": "安培定律与毕奥—萨伐尔定律",
+        "directory": "大学物理1/13_安培定律与毕奥—萨伐尔定律",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 1
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 4
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 3
+          },
+          {
+            "slide": 22,
+            "minutes": 1
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 15,
+        "history": {
+          "id": "c1_l13_ampere",
+          "title": "安培与两电流的相互作用",
+          "level": "brief",
+          "pages": [
+            3
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "目标与先行题",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 14,
+        "title": "安培环路定理及其应用",
+        "directory": "大学物理1/14_安培环路定理及其应用",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 5
+          },
+          {
+            "slide": 9,
+            "minutes": 2
+          },
+          {
+            "slide": 10,
+            "minutes": 1
+          },
+          {
+            "slide": 11,
+            "minutes": 4
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 2
+          },
+          {
+            "slide": 15,
+            "minutes": 1
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 5
+          },
+          {
+            "slide": 18,
+            "minutes": 4
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 3
+          },
+          {
+            "slide": 21,
+            "minutes": 1
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": null
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 15,
+        "title": "电磁感应基本定律与动生电动势",
+        "directory": "大学物理1/15_电磁感应基本定律与动生电动势",
+        "slideCount": 32,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 3
+          },
+          {
+            "slide": 4,
+            "minutes": 3
+          },
+          {
+            "slide": 5,
+            "minutes": 2
+          },
+          {
+            "slide": 6,
+            "minutes": 1
+          },
+          {
+            "slide": 7,
+            "minutes": 1
+          },
+          {
+            "slide": 8,
+            "minutes": 3
+          },
+          {
+            "slide": 9,
+            "minutes": 4
+          },
+          {
+            "slide": 10,
+            "minutes": 4
+          },
+          {
+            "slide": 11,
+            "minutes": 5
+          },
+          {
+            "slide": 12,
+            "minutes": 2
+          },
+          {
+            "slide": 13,
+            "minutes": 1
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 2
+          },
+          {
+            "slide": 18,
+            "minutes": 1
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 5
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 3
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 4
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          },
+          {
+            "slide": 30,
+            "minutes": 1
+          },
+          {
+            "slide": 31,
+            "minutes": 3
+          },
+          {
+            "slide": 32,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 15,
+        "history": {
+          "id": "c1_l15_faraday",
+          "title": "法拉第的感应环实验",
+          "level": "main",
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "目标与先行题",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 5,
+              "title": "法拉第电磁感应定律",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 3,
+              "title": "磁通量",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 4,
+              "title": "先规定回路正向和面法线",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理1",
+        "lessonNo": 16,
+        "title": "感生电动势、自感与磁场能量",
+        "directory": "大学物理1/16_感生电动势、自感与磁场能量",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 1
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 4
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 3
+          },
+          {
+            "slide": 22,
+            "minutes": 1
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 15,
+        "history": {
+          "id": "c1_l16_field",
+          "title": "法拉第与麦克斯韦的电磁场思想",
+          "level": "brief",
+          "pages": [
+            3
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "目标与先行题",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 1,
+        "title": "简谐振动的规律与描述",
+        "directory": "大学物理2/01_简谐振动的规律与描述",
+        "slideCount": 32,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 3
+          },
+          {
+            "slide": 4,
+            "minutes": 2
+          },
+          {
+            "slide": 5,
+            "minutes": 1
+          },
+          {
+            "slide": 6,
+            "minutes": 1
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 3
+          },
+          {
+            "slide": 9,
+            "minutes": 4
+          },
+          {
+            "slide": 10,
+            "minutes": 3
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 5
+          },
+          {
+            "slide": 13,
+            "minutes": 2
+          },
+          {
+            "slide": 14,
+            "minutes": 1
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 2
+          },
+          {
+            "slide": 19,
+            "minutes": 1
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 5
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 4
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 3
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 4
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          },
+          {
+            "slide": 30,
+            "minutes": 1
+          },
+          {
+            "slide": 31,
+            "minutes": 3
+          },
+          {
+            "slide": 32,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": {
+          "id": "c2_huygens",
+          "title": "惠更斯摆钟与计时精度",
+          "level": "main",
+          "pages": [
+            4,
+            5,
+            6
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "学习目标与先行题",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 4,
+              "title": "简谐振动的动力学条件",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 3,
+              "title": "简谐振动的规律与描述的整体图景",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 5,
+              "title": "振动方程中的三个参数",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 2,
+        "title": "简谐振动的合成",
+        "directory": "大学物理2/02_简谐振动的合成",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 1
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 13,
+        "history": null
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 3,
+        "title": "波动的基本概念与平面简谐波波函数",
+        "directory": "大学物理2/03_波动的基本概念与平面简谐波波函数",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 1
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 13,
+        "history": null
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 4,
+        "title": "波的能量与波函数应用",
+        "directory": "大学物理2/04_波的能量与波函数应用",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 1
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 13,
+        "history": null
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 5,
+        "title": "波的叠加、干涉与驻波",
+        "directory": "大学物理2/05_波的叠加、干涉与驻波",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 1
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 13,
+        "history": null
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 6,
+        "title": "光的相干性与光程",
+        "directory": "大学物理2/06_光的相干性与光程",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 1
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 13,
+        "history": null
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 7,
+        "title": "分波面干涉",
+        "directory": "大学物理2/07_分波面干涉",
+        "slideCount": 32,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 3
+          },
+          {
+            "slide": 4,
+            "minutes": 2
+          },
+          {
+            "slide": 5,
+            "minutes": 1
+          },
+          {
+            "slide": 6,
+            "minutes": 1
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 3
+          },
+          {
+            "slide": 9,
+            "minutes": 4
+          },
+          {
+            "slide": 10,
+            "minutes": 3
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 5
+          },
+          {
+            "slide": 13,
+            "minutes": 2
+          },
+          {
+            "slide": 14,
+            "minutes": 1
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 2
+          },
+          {
+            "slide": 19,
+            "minutes": 1
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 5
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 4
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 3
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 4
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          },
+          {
+            "slide": 30,
+            "minutes": 1
+          },
+          {
+            "slide": 31,
+            "minutes": 3
+          },
+          {
+            "slide": 32,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": {
+          "id": "c2_young",
+          "title": "杨氏干涉与光的波动证据",
+          "level": "main",
+          "pages": [
+            4,
+            5,
+            6
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "学习目标与先行题",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 4,
+              "title": "杨氏双缝实验",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 3,
+              "title": "分波面干涉的整体图景",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 5,
+              "title": "双缝光程差",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 8,
+        "title": "分振幅干涉",
+        "directory": "大学物理2/08_分振幅干涉",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 1
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 13,
+        "history": null
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 9,
+        "title": "光的衍射",
+        "directory": "大学物理2/09_光的衍射",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 1
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 3
+          },
+          {
+            "slide": 9,
+            "minutes": 1
+          },
+          {
+            "slide": 10,
+            "minutes": 5
+          },
+          {
+            "slide": 11,
+            "minutes": 2
+          },
+          {
+            "slide": 12,
+            "minutes": 1
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 2
+          },
+          {
+            "slide": 17,
+            "minutes": 1
+          },
+          {
+            "slide": 18,
+            "minutes": 4
+          },
+          {
+            "slide": 19,
+            "minutes": 5
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": {
+          "id": "c2_fresnel",
+          "title": "菲涅耳衍射与泊松亮斑",
+          "level": "brief",
+          "pages": [
+            4
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "学习目标与先行题",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 10,
+        "title": "衍射光栅",
+        "directory": "大学物理2/10_衍射光栅",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 1
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 3
+          },
+          {
+            "slide": 9,
+            "minutes": 1
+          },
+          {
+            "slide": 10,
+            "minutes": 5
+          },
+          {
+            "slide": 11,
+            "minutes": 2
+          },
+          {
+            "slide": 12,
+            "minutes": 1
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 2
+          },
+          {
+            "slide": 17,
+            "minutes": 1
+          },
+          {
+            "slide": 18,
+            "minutes": 4
+          },
+          {
+            "slide": 19,
+            "minutes": 5
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": {
+          "id": "c2_fraunhofer",
+          "title": "夫琅禾费的光谱测量",
+          "level": "brief",
+          "pages": [
+            4
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "学习目标与先行题",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 11,
+        "title": "光的偏振",
+        "directory": "大学物理2/11_光的偏振",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 1
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 1
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 2
+          },
+          {
+            "slide": 17,
+            "minutes": 1
+          },
+          {
+            "slide": 18,
+            "minutes": 4
+          },
+          {
+            "slide": 19,
+            "minutes": 5
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": {
+          "id": "c2_brewster",
+          "title": "布儒斯特的反射偏振研究",
+          "level": "brief",
+          "pages": [
+            12
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "学习目标与先行题",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 12,
+        "title": "气体动理论的统计观点、理想气体压强与温度",
+        "directory": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 1
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 4
+          },
+          {
+            "slide": 8,
+            "minutes": 3
+          },
+          {
+            "slide": 9,
+            "minutes": 1
+          },
+          {
+            "slide": 10,
+            "minutes": 5
+          },
+          {
+            "slide": 11,
+            "minutes": 2
+          },
+          {
+            "slide": 12,
+            "minutes": 1
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 2
+          },
+          {
+            "slide": 17,
+            "minutes": 1
+          },
+          {
+            "slide": 18,
+            "minutes": 4
+          },
+          {
+            "slide": 19,
+            "minutes": 5
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": {
+          "id": "c2_perrin",
+          "title": "布朗运动与分子存在的证据",
+          "level": "brief",
+          "pages": [
+            4
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "学习目标与先行题",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 13,
+        "title": "能量均分定理、理想气体内能与麦克斯韦速率分布",
+        "directory": "大学物理2/13_能量均分定理、理想气体内能与麦克斯韦速率分布",
+        "slideCount": 30,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 1
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 1
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 2
+          },
+          {
+            "slide": 17,
+            "minutes": 1
+          },
+          {
+            "slide": 18,
+            "minutes": 4
+          },
+          {
+            "slide": 19,
+            "minutes": 5
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 3
+          },
+          {
+            "slide": 25,
+            "minutes": 1
+          },
+          {
+            "slide": 26,
+            "minutes": 4
+          },
+          {
+            "slide": 27,
+            "minutes": 2
+          },
+          {
+            "slide": 28,
+            "minutes": 1
+          },
+          {
+            "slide": 29,
+            "minutes": 3
+          },
+          {
+            "slide": 30,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": {
+          "id": "c2_maxwell_boltzmann",
+          "title": "麦克斯韦与气体的统计描述",
+          "level": "brief",
+          "pages": [
+            12
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "学习目标与先行题",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 14,
+        "title": "热力学第一定律及应用一",
+        "directory": "大学物理2/14_热力学第一定律及应用一",
+        "slideCount": 32,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 3
+          },
+          {
+            "slide": 4,
+            "minutes": 3
+          },
+          {
+            "slide": 5,
+            "minutes": 2
+          },
+          {
+            "slide": 6,
+            "minutes": 1
+          },
+          {
+            "slide": 7,
+            "minutes": 1
+          },
+          {
+            "slide": 8,
+            "minutes": 3
+          },
+          {
+            "slide": 9,
+            "minutes": 4
+          },
+          {
+            "slide": 10,
+            "minutes": 3
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 5
+          },
+          {
+            "slide": 13,
+            "minutes": 2
+          },
+          {
+            "slide": 14,
+            "minutes": 1
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 2
+          },
+          {
+            "slide": 19,
+            "minutes": 1
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 5
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 4
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 3
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 4
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          },
+          {
+            "slide": 30,
+            "minutes": 1
+          },
+          {
+            "slide": 31,
+            "minutes": 3
+          },
+          {
+            "slide": 32,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": {
+          "id": "c2_joule",
+          "title": "焦耳搅拌实验与功热关系",
+          "level": "main",
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "学习目标与先行题",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 5,
+              "title": "热力学第一定律",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 3,
+              "title": "热力学第一定律及应用一的整体图景",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 4,
+              "title": "状态量与过程量",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 15,
+        "title": "热力学第一定律及应用二",
+        "directory": "大学物理2/15_热力学第一定律及应用二",
+        "slideCount": 29,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 4
+          },
+          {
+            "slide": 3,
+            "minutes": 4
+          },
+          {
+            "slide": 4,
+            "minutes": 4
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 1
+          },
+          {
+            "slide": 9,
+            "minutes": 5
+          },
+          {
+            "slide": 10,
+            "minutes": 2
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 4
+          },
+          {
+            "slide": 14,
+            "minutes": 4
+          },
+          {
+            "slide": 15,
+            "minutes": 2
+          },
+          {
+            "slide": 16,
+            "minutes": 1
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 5
+          },
+          {
+            "slide": 19,
+            "minutes": 4
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 4
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 3
+          },
+          {
+            "slide": 24,
+            "minutes": 1
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 2
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 3
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 13,
+        "history": null
+      },
+      {
+        "course": "大学物理2",
+        "lessonNo": 16,
+        "title": "循环过程与卡诺循环",
+        "directory": "大学物理2/16_循环过程与卡诺循环",
+        "slideCount": 32,
+        "durationMinutes": 90,
+        "timingSumMinutes": 90,
+        "slideTimings": [
+          {
+            "slide": 1,
+            "minutes": 2
+          },
+          {
+            "slide": 2,
+            "minutes": 3
+          },
+          {
+            "slide": 3,
+            "minutes": 3
+          },
+          {
+            "slide": 4,
+            "minutes": 3
+          },
+          {
+            "slide": 5,
+            "minutes": 4
+          },
+          {
+            "slide": 6,
+            "minutes": 4
+          },
+          {
+            "slide": 7,
+            "minutes": 3
+          },
+          {
+            "slide": 8,
+            "minutes": 1
+          },
+          {
+            "slide": 9,
+            "minutes": 2
+          },
+          {
+            "slide": 10,
+            "minutes": 1
+          },
+          {
+            "slide": 11,
+            "minutes": 1
+          },
+          {
+            "slide": 12,
+            "minutes": 4
+          },
+          {
+            "slide": 13,
+            "minutes": 2
+          },
+          {
+            "slide": 14,
+            "minutes": 1
+          },
+          {
+            "slide": 15,
+            "minutes": 4
+          },
+          {
+            "slide": 16,
+            "minutes": 4
+          },
+          {
+            "slide": 17,
+            "minutes": 4
+          },
+          {
+            "slide": 18,
+            "minutes": 2
+          },
+          {
+            "slide": 19,
+            "minutes": 1
+          },
+          {
+            "slide": 20,
+            "minutes": 4
+          },
+          {
+            "slide": 21,
+            "minutes": 5
+          },
+          {
+            "slide": 22,
+            "minutes": 4
+          },
+          {
+            "slide": 23,
+            "minutes": 4
+          },
+          {
+            "slide": 24,
+            "minutes": 4
+          },
+          {
+            "slide": 25,
+            "minutes": 4
+          },
+          {
+            "slide": 26,
+            "minutes": 3
+          },
+          {
+            "slide": 27,
+            "minutes": 1
+          },
+          {
+            "slide": 28,
+            "minutes": 4
+          },
+          {
+            "slide": 29,
+            "minutes": 2
+          },
+          {
+            "slide": 30,
+            "minutes": 1
+          },
+          {
+            "slide": 31,
+            "minutes": 3
+          },
+          {
+            "slide": 32,
+            "minutes": 2
+          }
+        ],
+        "visualCount": 14,
+        "history": {
+          "id": "c2_carnot",
+          "title": "卡诺的热机效率问题",
+          "level": "main",
+          "pages": [
+            9,
+            10,
+            11
+          ],
+          "retimed": [
+            {
+              "oldPage": 2,
+              "title": "学习目标与先行题",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 9,
+              "title": "卡诺效率只由温度决定",
+              "from": 5,
+              "to": 4
+            },
+            {
+              "oldPage": 3,
+              "title": "循环过程与卡诺循环的整体图景",
+              "from": 4,
+              "to": 3
+            },
+            {
+              "oldPage": 4,
+              "title": "循环过程的能量关系",
+              "from": 4,
+              "to": 3
+            }
+          ]
+        }
+      }
+    ],
+    "validationScope": {
+      "packageAudit": "passed; see 课件检查报告.json",
+      "finalPptxRender": "498 changed final pages rendered; all 32 inserted pages visually checked",
+      "pdf": "32 lesson PDFs and 32 transcript PDFs independently checked; inserted pages and historical transcript sections rendered and visually reviewed",
+      "nativePowerPoint": "Not executed; package integrity, final importer, font and layout checks passed"
+    }
+  },
+  "sceneRevision": {
+    "status": "success",
+    "finishedAt": "2026-10-12T13:35:58.873Z",
+    "lessons": 32,
+    "slides": 967,
+    "changedPages": 259,
+    "additionalTypographyPages": 14,
+    "addedAssets": 95,
+    "visualPlacements": 712,
+    "uniqueVisualFiles": 550,
+    "questionPagesWithScenes": 180,
+    "questions": 207,
+    "answers": 207,
+    "durationMinutesPerLesson": 90,
+    "checks": {
+      "lessons": 32,
+      "slides": 967,
+      "questions": 207,
+      "answers": 207,
+      "questionPagesWithScenes": 180,
+      "questionPagesWithoutScenes": 27,
+      "requiredSceneQuestionPages": 180,
+      "requiredSceneQuestionPagesWithScenes": 180,
+      "requiredSceneLessonsChecked": 32,
+      "visualPlacements": 712,
+      "changedPages": 259,
+      "addedAssets": 95,
+      "displayMathLessonsChecked": 32,
+      "displayMathBlocksPreserved": 341,
+      "baselineFilesChecked": 656,
+      "originalAssetsPreserved": 487,
+      "svgSourceXmlFilesChecked": 523,
+      "isolatedAnswerPdfRepairsVerified": 32,
+      "pdfRepairUnchangedStreamsVerified": 935,
+      "pdfRepairReplacedStreamsVerified": 32,
+      "slidePdfsChecked": 32,
+      "slidePdfPages": 967,
+      "transcriptPdfsChecked": 32,
+      "pptxDecksChecked": 32,
+      "exactSpeakerNotesChecked": 967,
+      "finalizersChecked": 32,
+      "svgPicturesWithRealPngFallback": 1002,
+      "bitmapPlacementsVerified": 51,
+      "renderedPptxDecks": 32,
+      "renderedPptxSlides": 967,
+      "finalVisualCoursesChecked": 2,
+      "finalVisualPagesReviewed": 259,
+      "pixelRegressionPassed": true,
+      "rawPixelRegressionPassed": false,
+      "rawPixelFindings": 14,
+      "unchangedPptxPagesCompared": 708,
+      "pixelExactPages": 694,
+      "typographyExplicitlyReviewed": 14,
+      "unexpectedPixelFindings": 0,
+      "isolatedAnswerPdfPagesVisuallyReviewed": 32,
+      "visuallyReviewedTranscriptPdfs": 32,
+      "visuallyReviewedTranscriptPdfPages": 64
+    },
+    "originalBuildRecordPreserved": true
+  },
+  "geometryRevision": {
+    "date": "2026-10-12",
+    "lessonsChecked": 32,
+    "slidesPreserved": 967,
+    "uniqueVisualFilesChecked": 550,
+    "labelCandidatesReviewed": 133,
+    "changedAssets": 101,
+    "changedPages": 110,
+    "changedLessons": 23,
+    "contentAndSpeakerNotesPreserved": true,
+    "method": "Existing diagram coordinate corrections; exact surface contact and label clearance; same page order and 90-minute timing; PDF and PPTX synchronized."
+  }
+}

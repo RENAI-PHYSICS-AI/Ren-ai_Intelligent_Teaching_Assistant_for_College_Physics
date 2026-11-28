@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建B_20261014_r2\\_candidates\\大学物理B\\10_光的衍射与单缝\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建B_20261014_r2\\_candidates\\大学物理B\\10_光的衍射与单缝\\candidate-entityfix.pptx",
+  "inputSha256": "006406cac40d8c59c8e7ecb57144a36df4aa44fe656ffc8a2e25824ff4b9572a",
+  "outputSha256": "006406cac40d8c59c8e7ecb57144a36df4aa44fe656ffc8a2e25824ff4b9572a",
+  "sourceUnchanged": true
+}

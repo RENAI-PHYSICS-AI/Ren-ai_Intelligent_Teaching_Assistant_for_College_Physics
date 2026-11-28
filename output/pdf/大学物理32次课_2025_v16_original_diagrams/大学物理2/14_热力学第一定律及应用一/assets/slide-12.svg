@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>等体和等压的区别</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">等体和等压的区别</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 660 415 L 150 415 L 150 705 L 660 705" fill="none" stroke="#b8c9d9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="155" y="420" width="326.50" height="280" rx="0" fill="#103454" stroke="none" stroke-width="0"/>
+<rect x="469.50" y="398" width="24" height="324" rx="0" fill="#f7fbff" stroke="#f7fbff" stroke-width="3"/>
+<line x1="493.50" y1="560" x2="835" y2="560" stroke="#f7fbff" stroke-width="14" stroke-linecap="round"/>
+<circle cx="195" cy="473" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="278" cy="534" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="361" cy="595" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="198" cy="476" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="281" cy="537" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="364" cy="598" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="201" cy="479" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="284" cy="540" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="367" cy="601" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="204" cy="482" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="287" cy="543" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="370" cy="604" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="315.75" y="580" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="315.75" dy="0">等体</tspan></text>
+<line x1="501.50" y1="373" x2="501.50" y2="445" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<line x1="501.50" y1="675" x2="501.50" y2="747" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<text x="536.50" y="359" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="536.50" dy="0">锁定</tspan></text>
+<path d="M 1350 415 L 900 415 L 900 705 L 1350 705" fill="none" stroke="#b8c9d9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="905" y="420" width="319" height="280" rx="0" fill="#103454" stroke="none" stroke-width="0"/>
+<rect x="1212" y="398" width="24" height="324" rx="0" fill="#f7fbff" stroke="#f7fbff" stroke-width="3"/>
+<line x1="1236" y1="560" x2="1525" y2="560" stroke="#f7fbff" stroke-width="14" stroke-linecap="round"/>
+<circle cx="945" cy="473" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1028" cy="534" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1111" cy="595" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="955" cy="476" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1038" cy="537" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1121" cy="598" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="965" cy="479" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1048" cy="540" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1131" cy="601" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="975" cy="482" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1058" cy="543" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1141" cy="604" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1062" y="580" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1062" dy="0">等压</tspan></text>
+<text x="460" y="855" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="460" dy="0">V不变：A=0</tspan></text>
+<text x="1180" y="855" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">p不变：A=pΔV</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">相同ΔT下，等压吸热多出膨胀做功部分</tspan></text></svg>

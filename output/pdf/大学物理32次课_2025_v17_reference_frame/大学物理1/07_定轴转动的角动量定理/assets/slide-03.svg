@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>角动量的含义</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">角动量的含义</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="350" y1="850" x2="1350" y2="850" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1350,850 L1330.54,859.37 L1330.54,840.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="350" y1="850" x2="350" y2="300" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M350,300 L359.37,319.46 L340.63,319.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1350" y="955" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1350" dy="0">x</tspan></text>
+<text x="355" y="245" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="355" dy="0">y</tspan></text>
+<text x="335" y="900" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="335" dy="0">O</tspan></text>
+<circle cx="350" cy="850" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="372" y="830" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="372" dy="0">O</tspan></text>
+<circle cx="1010" cy="575" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1032" y="555" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1032" dy="0">m</tspan></text>
+<line x1="350" y1="850" x2="1010" y2="575" stroke="#b8c9d9" stroke-width="7" stroke-linecap="round"/>
+<path d="M1010,575 L993.25,593.83 L984.84,573.64 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650" y="735" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="650" dy="0">r</tspan></text>
+<line x1="1010" y1="575" x2="1210" y2="290" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1210,290 L1205.91,314.87 L1188.01,302.30 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1250" y="315" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1250" dy="0">p = mv</tspan></text>
+<circle cx="590" cy="365" r="55" fill="none" stroke="#f4c95d" stroke-width="5"/>
+<circle cx="590" cy="365" r="10" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="690" y="385" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="690" dy="0">L = r × p：垂直纸面向外</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">俯视平面运动；⊙ 表示矢量指向观察者</tspan></text></svg>

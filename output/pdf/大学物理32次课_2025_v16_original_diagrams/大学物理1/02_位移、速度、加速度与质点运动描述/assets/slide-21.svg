@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>运动传感器怎样测速度</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">运动传感器怎样测速度</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="250" y1="850" x2="1330" y2="850" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1330,850 L1310.54,859.37 L1310.54,840.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="250" y1="850" x2="250" y2="330" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M250,330 L259.37,349.46 L240.63,349.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1330" y="955" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1330" dy="0">采样时刻 t</tspan></text>
+<text x="255" y="275" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="255" dy="0">位置 x</tspan></text>
+<text x="235" y="900" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="235" dy="0">O</tspan></text>
+<polyline points="250,850 262,849.51 274,848.90 286,848.18 298,847.34 310,846.39 322,845.32 334,844.14 346,842.84 358,841.42 370,839.89 382,838.24 394,836.48 406,834.60 418,832.61 430,830.50 442,828.28 454,825.94 466,823.48 478,820.91 490,818.22 502,815.42 514,812.50 526,809.47 538,806.32 550,803.06 562,799.68 574,796.18 586,792.57 598,788.84 610,785 622,781.04 634,776.97 646,772.78 658,768.48 670,764.06 682,759.52 694,754.87 706,750.10 718,745.22 730,740.22 742,735.11 754,729.88 766,724.54 778,719.08 790,713.50 802,707.81 814,702 826,696.08 838,690.04 850,683.89 862,677.62 874,671.24 886,664.74 898,658.12 910,651.39 922,644.54 934,637.58 946,630.50 958,623.31 970,616 982,608.58 994,601.04 1006,593.38 1018,585.61 1030,577.72 1042,569.72 1054,561.60 1066,553.37 1078,545.02 1090,536.56 1102,527.98 1114,519.28 1126,510.47 1138,501.54 1150,492.50 1162,483.34 1174,474.07 1186,464.68 1198,455.18 1210,445.56 1222,435.82 1234,425.97 1246,416 1258,405.92 1270,395.72 1282,385.41 1294,374.98 1306,364.44 1318,353.78 1330,343" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="830.50" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="430" cy="772" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="610" cy="733" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="790" cy="629" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="970" cy="590" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="1150" cy="453.50" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="1330" cy="395" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<rect x="582" y="565" width="235" height="235" rx="0" fill="none" stroke="#f4c95d" stroke-width="4"/>
+<line x1="610" y1="733" x2="790" y2="629" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M790,629 L775.81,649.83 L764.87,630.89 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="835" y="550" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="835" dy="0">Δx</tspan></text>
+<text x="650" y="260" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="650" dy="0">离散点 → 相邻差分</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">采样越密，局部平均速度越接近瞬时速度</tspan></text></svg>

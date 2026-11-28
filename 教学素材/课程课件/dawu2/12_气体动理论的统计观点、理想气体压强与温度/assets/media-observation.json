@@ -1,0 +1,21 @@
+{
+  "topic_id": "gas_temperature_mass",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\OneDrive\\桌面\\仁爱学院\\2_自己的教学文档\\00_长期教学资源\\大学物理与实验\\01_大学物理\\05_个人维护课件\\new\\大学物理1和2\\大学物理2\\12_气体动理论的统计观点、理想气体压强与温度\\assets\\media-observation.mp4",
+  "video_sha256": "ce1c2a044185e2056cec070be9c7b492c599106c9a9ff764e618dbe42f673cce",
+  "poster_sha256": "5bfc0efd9fe68ded91dfc6c0c7320f98e96d48f261f4091e8f2498f6a4a50353",
+  "duration_seconds": 8,
+  "course": "大学物理2",
+  "lessonNo": 12,
+  "page": 30,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_thermal.mjs",
+  "source_asset_sha256": "5774388b4ea176508feb31115a364f378e28accf6b42f54b6a68ab5941695b6e",
+  "prompt_id": "1e58983c-79d4-4c30-aa80-c1b6794610c4",
+  "boundary": "固定温度与体积；无粒间碰撞的投影示意；速度样本三维二阶矩归一化；墙面反射只控制画面边界。",
+  "disclosure": "公式驱动模型，非实拍",
+  "notation_revision": "2026-10-18: 标签采用真实下标，模型状态、几何和时长保持。",
+  "notation_physics_data_unchanged": true,
+  "notation_generation_evidence": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_notation_20261018\\media_labels\\media_repair_report.json",
+  "notation_prompt_id": "9e4c3a73-0c45-4643-be26-976415ce16e0"
+}

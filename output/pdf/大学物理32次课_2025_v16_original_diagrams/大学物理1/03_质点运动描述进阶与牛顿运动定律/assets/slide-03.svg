@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>曲线运动的加速度</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">曲线运动的加速度</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="650" r="290" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="12 10"/>
+<circle cx="1050" cy="650" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1050" y1="650" x2="1050" y2="325" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1050,325 L1060.93,347.70 L1039.07,347.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1120" y="380" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1120" dy="0">v</tspan></text>
+<line x1="1050" y1="650" x2="1050" y2="470" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1050,470 L1060.93,492.70 L1039.07,492.70 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="982" y="510" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="982" dy="0">aₜ</tspan></text>
+<line x1="1050" y1="650" x2="760" y2="650" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M760,650 L782.70,639.07 L782.70,660.93 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="870" y="600" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="870" dy="0">aₙ</tspan></text>
+<line x1="1050" y1="650" x2="760" y2="470" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<path d="M760,470 L785.06,472.68 L773.52,491.26 Z" fill="#f7fbff" stroke="#f7fbff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="815" y="435" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="815" dy="0">a</tspan></text>
+<text x="500" y="675" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="500" dy="0">曲率中心</tspan></text>
+<text x="420" y="270" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="420" dy="0">切向改速率，法向改方向</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">加速度是切向分量与法向分量的矢量和</tspan></text></svg>

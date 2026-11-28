@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>条纹弯曲反映局部厚度变化</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">条纹弯曲反映局部厚度变化</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="200" y="250" width="1200" height="640" rx="0" fill="#103454" stroke="#b8c9d9" stroke-width="4"/>
+<path d="M 280 265 C 280 420 345 485 345 575 C 345 690 280 735 280 875" fill="none" stroke="#20c9d8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 400 265 C 400 420 465 485 465 575 C 465 690 400 735 400 875" fill="none" stroke="#20c9d8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 520 265 C 520 420 585 485 585 575 C 585 690 520 735 520 875" fill="none" stroke="#20c9d8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 640 265 C 640 420 705 485 705 575 C 705 690 640 735 640 875" fill="none" stroke="#20c9d8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 760 265 C 760 420 825 485 825 575 C 825 690 760 735 760 875" fill="none" stroke="#20c9d8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 880 265 C 880 420 945 485 945 575 C 945 690 880 735 880 875" fill="none" stroke="#20c9d8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1000 265 C 1000 420 1065 485 1065 575 C 1065 690 1000 735 1000 875" fill="none" stroke="#20c9d8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1120 265 C 1120 420 1185 485 1185 575 C 1185 690 1120 735 1120 875" fill="none" stroke="#20c9d8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1240 265 C 1240 420 1305 485 1305 575 C 1305 690 1240 735 1240 875" fill="none" stroke="#20c9d8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="970" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">偏离直线的条纹揭示表面高度变化</tspan></text></svg>

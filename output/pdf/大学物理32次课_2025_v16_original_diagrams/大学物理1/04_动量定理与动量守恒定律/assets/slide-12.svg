@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>读图微例题｜三角形冲量</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">读图微例题｜三角形冲量</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="260" y1="850" x2="1320" y2="850" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1320,850 L1300.54,859.37 L1300.54,840.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="260" y1="850" x2="260" y2="330" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M260,330 L269.37,349.46 L250.63,349.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1320" y="955" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1320" dy="0">t / s</tspan></text>
+<text x="265" y="275" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="265" dy="0">F / N</tspan></text>
+<text x="245" y="900" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="245" dy="0">O</tspan></text>
+<polygon points="260,850 790,330 1320,850" fill="#f4c95d" opacity="0.16"/>
+<polyline points="260,850 790,330 1320,850" fill="none" stroke="#f4c95d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1320" y1="841" x2="1320" y2="859" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="1320" y="905" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1320" dy="0">0.020</tspan></text>
+<line x1="790" y1="841" x2="790" y2="859" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="790" y="905" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="790" dy="0">0.010</tspan></text>
+<line x1="251" y1="330" x2="269" y2="330" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="240" y="342" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="240" dy="0">600</tspan></text>
+<text x="795" y="720" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="795" dy="0">J = 6.0 N·s</tspan></text>
+<text x="760" y="260" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="760" dy="0">0.15 kg 球：Δv = 40 m/s</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">冲量是三角形面积，与速度改变量同向</tspan></text></svg>

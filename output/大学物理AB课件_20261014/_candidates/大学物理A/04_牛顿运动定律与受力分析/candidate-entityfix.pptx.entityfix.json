@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\04_牛顿运动定律与受力分析\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\04_牛顿运动定律与受力分析\\candidate-entityfix.pptx",
+  "inputSha256": "13a4880cd0af29cf760aca55fbe9391ac4db40b7c93244756255efce022121b4",
+  "outputSha256": "13a4880cd0af29cf760aca55fbe9391ac4db40b7c93244756255efce022121b4",
+  "sourceUnchanged": true
+}

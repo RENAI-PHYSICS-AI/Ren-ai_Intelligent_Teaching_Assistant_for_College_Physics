@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>拓展例题｜竖直上抛</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">拓展例题｜竖直上抛</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="240" y1="900" x2="830" y2="900" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<line x1="380" y1="950" x2="380" y2="280" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M380,280 L389.37,299.46 L370.63,299.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="335" y="300" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="335" dy="0">+y</tspan></text>
+<circle cx="570" cy="835" r="27" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="570" cy="310" r="27" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="570" y1="780" x2="570" y2="530" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M570,530 L580.93,552.70 L559.07,552.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="860" y="645" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="860" dy="0">v₀ = 19.6 m/s</tspan></text>
+<line x1="570" y1="355" x2="570" y2="500" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M570,500 L559.07,477.30 L580.93,477.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="910" y="415" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="910" dy="0">a = −9.8 m/s²</tspan></text>
+<text x="700" y="315" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="700" dy="0">v = 0；t = 2.0 s</tspan></text>
+<line x1="1060" y1="850" x2="1060" y2="320" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 10"/>
+<text x="1170" y="625" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">h = 19.6 m</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">上升阶段速度减小，加速度始终向下</tspan></text></svg>

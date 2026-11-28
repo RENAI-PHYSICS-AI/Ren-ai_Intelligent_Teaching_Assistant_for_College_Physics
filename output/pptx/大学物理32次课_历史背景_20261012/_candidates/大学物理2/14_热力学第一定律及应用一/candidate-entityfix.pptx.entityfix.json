@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_历史背景_20261012\\_candidates\\大学物理2\\14_热力学第一定律及应用一\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_历史背景_20261012\\_candidates\\大学物理2\\14_热力学第一定律及应用一\\candidate-entityfix.pptx",
+  "inputSha256": "ce5224db4f50f475dbd28361657d43b1637780f2bf8e17f4d0115864b3d944d1",
+  "outputSha256": "ce5224db4f50f475dbd28361657d43b1637780f2bf8e17f4d0115864b3d944d1",
+  "sourceUnchanged": true
+}

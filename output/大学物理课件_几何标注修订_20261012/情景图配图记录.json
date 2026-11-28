@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-12T13:35:58.873Z",
+  "scope": "本次新增PNG配图的教学要求与使用位置；SVG为既有矢量图的安全编辑/复用，详见视觉素材来源。",
+  "generatedImages": [
+    {
+      "file": "大学物理1/01_绪论与质点运动描述基础/assets/scene-semicircle.png",
+      "sha256": "c5d71bc70accbb486deefb2eb00fa773a8927fcc0475591c31ebc8e37193dabc",
+      "course": "大学物理1",
+      "lessonNo": 1,
+      "pages": [
+        9,
+        10
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "两条路径比较",
+      "drawingRequirements": "同一A、B间的半圆弧与直径，统一深蓝/青/金配色；只画已知路径，不标路程值或位移结论。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    },
+    {
+      "file": "大学物理1/04_动量定理与动量守恒定律/assets/scene-skaters.png",
+      "sha256": "ee3130b710d1ec3e56726094bb720f60b773bf3ebd7c592484a2361df43ddfa7",
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "pages": [
+        15,
+        16
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "滑冰者相互推开",
+      "drawingRequirements": "俯视示意推开前后两名滑冰者，以虚线圈示整体系统；不预设质量或速度相等，不写守恒结论。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    },
+    {
+      "file": "大学物理1/04_动量定理与动量守恒定律/assets/scene-explosion.png",
+      "sha256": "c24423b346420ea89323f97863042db93f225c8524f0e78e410a598c54ca0097",
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "pages": [
+        27,
+        28
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "运动物体爆炸",
+      "drawingRequirements": "完整运动物体与爆炸后碎片，以虚线圈示完整系统；不画碎片速度结果，不假设总动量为零。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    },
+    {
+      "file": "大学物理1/05_功、动能定理、功能原理与机械能守恒/assets/scene-friction-scenes.png",
+      "sha256": "63d4485724f5f5e5ec3cfcbaeded875d8833a3055f47a0952a8385ae66faa22c",
+      "course": "大学物理1",
+      "lessonNo": 5,
+      "pages": [
+        9,
+        10
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "传送带与纯滚动",
+      "drawingRequirements": "上下两幅：运动传送带上的物块、向右纯滚动的轮子；仅给已知运动方向，不画摩擦力及功的结论。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    },
+    {
+      "file": "大学物理1/06_刚体定轴转动的动能定理与转动定律/assets/scene-door.png",
+      "sha256": "666a6de7d1781f5010ad502e2357bbba104950883d6515ca951a78a89c4f692d",
+      "course": "大学物理1",
+      "lessonNo": 6,
+      "pages": [
+        2
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "开门的力臂",
+      "drawingRequirements": "俯视门扇、固定铰链、两个备选施力点与等大力；不画力矩大小结论。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    },
+    {
+      "file": "大学物理2/01_简谐振动的规律与描述/assets/scene-equal-length-pendulums.png",
+      "sha256": "3f5e26a03aff3094d8b3fc956b0faefdeb31a1331c857e0bbe43e5a57b700c2f",
+      "course": "大学物理2",
+      "lessonNo": 1,
+      "pages": [
+        5,
+        6
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "单摆的小角度条件",
+      "drawingRequirements": "两根等长单摆，分别标5°与40°、L；悬点/竖直线/摆线符合几何关系，不标简谐近似结论。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    },
+    {
+      "file": "大学物理2/06_光的相干性与光程/assets/scene-independent-sources.png",
+      "sha256": "06805315c07f119579f0e027f3e3642448bb78203d2eba5ac0e61c574e69734c",
+      "course": "大学物理2",
+      "lessonNo": 6,
+      "pages": [
+        7,
+        8
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "独立光源",
+      "drawingRequirements": "两个独立光源同频率，光束通往公共空白屏；不预绘稳定干涉图样或相干性结论。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    },
+    {
+      "file": "大学物理2/07_分波面干涉/assets/scene-one-slit-covered.png",
+      "sha256": "d97743ea229a809b2bf51d152a3811d0a9743a912622ee5e8214ba4e20d3d9e7",
+      "course": "大学物理2",
+      "lessonNo": 7,
+      "pages": [
+        5,
+        6
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "双缝遮挡",
+      "drawingRequirements": "双缝装置中仅一缝被遮挡，另一缝开放，观察屏留空；不预绘图样或强度结论。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    },
+    {
+      "file": "大学物理2/07_分波面干涉/assets/scene-eleven-fringes.png",
+      "sha256": "07a6d26a370d9ba779469136d38472070ba9e60b44d19e12533b8fb6b62a666e",
+      "course": "大学物理2",
+      "lessonNo": 7,
+      "pages": [
+        13,
+        14
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "条纹间距计数",
+      "drawingRequirements": "严格11条等间隔线，编号1至11，第1至2条间距2.0mm，全跨度记L=?；不标10个间隔或20mm答案。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    },
+    {
+      "file": "大学物理2/08_分振幅干涉/assets/scene-newton-wedge-apparatus.png",
+      "sha256": "cd723c4cc58962b53369d96b0cbf8d381bbba0574d167006428c3d99e6a198f5",
+      "course": "大学物理2",
+      "lessonNo": 8,
+      "pages": [
+        7,
+        8,
+        15,
+        16,
+        26,
+        27
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "牛顿环和劈尖装置",
+      "drawingRequirements": "平凸透镜凸面接触平板与空气劈尖的截面，仅装置、接触和膜厚几何；不画中心明暗或半波损失结论。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    },
+    {
+      "file": "大学物理2/14_热力学第一定律及应用一/assets/scene-same-endpoint-pv-paths.png",
+      "sha256": "02ff6c25e0e01b5bcb0743a75c91847b5df3d38fef2d7fdfbc02444950230c18",
+      "course": "大学物理2",
+      "lessonNo": 14,
+      "pages": [
+        18,
+        19
+      ],
+      "declaration": "AI生成教学示意图，非参考PPT截图、非实物照片；几何比例不可用于定量测量。",
+      "topic": "同起终态的不同过程",
+      "drawingRequirements": "p-V坐标中同A、B两个过程路径，仅方向和条件；不填面积、功热数值或结论。",
+      "generationMethod": "Built-in image generation; selection checked visually and then embedded as an independent image."
+    }
+  ],
+  "definitions": [
+    {
+      "prefix": "scene-semicircle",
+      "topic": "两条路径比较",
+      "drawingRequirements": "同一A、B间的半圆弧与直径，统一深蓝/青/金配色；只画已知路径，不标路程值或位移结论。"
+    },
+    {
+      "prefix": "scene-friction-scenes",
+      "topic": "传送带与纯滚动",
+      "drawingRequirements": "上下两幅：运动传送带上的物块、向右纯滚动的轮子；仅给已知运动方向，不画摩擦力及功的结论。"
+    },
+    {
+      "prefix": "scene-skaters",
+      "topic": "滑冰者相互推开",
+      "drawingRequirements": "俯视示意推开前后两名滑冰者，以虚线圈示整体系统；不预设质量或速度相等，不写守恒结论。"
+    },
+    {
+      "prefix": "scene-explosion",
+      "topic": "运动物体爆炸",
+      "drawingRequirements": "完整运动物体与爆炸后碎片，以虚线圈示完整系统；不画碎片速度结果，不假设总动量为零。"
+    },
+    {
+      "prefix": "scene-door",
+      "topic": "开门的力臂",
+      "drawingRequirements": "俯视门扇、固定铰链、两个备选施力点与等大力；不画力矩大小结论。"
+    },
+    {
+      "prefix": "scene-equal-length-pendulums",
+      "topic": "单摆的小角度条件",
+      "drawingRequirements": "两根等长单摆，分别标5°与40°、L；悬点/竖直线/摆线符合几何关系，不标简谐近似结论。"
+    },
+    {
+      "prefix": "scene-independent",
+      "topic": "独立光源",
+      "drawingRequirements": "两个独立光源同频率，光束通往公共空白屏；不预绘稳定干涉图样或相干性结论。"
+    },
+    {
+      "prefix": "scene-one-slit-covered",
+      "topic": "双缝遮挡",
+      "drawingRequirements": "双缝装置中仅一缝被遮挡，另一缝开放，观察屏留空；不预绘图样或强度结论。"
+    },
+    {
+      "prefix": "scene-eleven-fringes",
+      "topic": "条纹间距计数",
+      "drawingRequirements": "严格11条等间隔线，编号1至11，第1至2条间距2.0mm，全跨度记L=?；不标10个间隔或20mm答案。"
+    },
+    {
+      "prefix": "scene-newton",
+      "topic": "牛顿环和劈尖装置",
+      "drawingRequirements": "平凸透镜凸面接触平板与空气劈尖的截面，仅装置、接触和膜厚几何；不画中心明暗或半波损失结论。"
+    },
+    {
+      "prefix": "scene-same-endpoint-pv",
+      "topic": "同起终态的不同过程",
+      "drawingRequirements": "p-V坐标中同A、B两个过程路径，仅方向和条件；不填面积、功热数值或结论。"
+    }
+  ]
+}

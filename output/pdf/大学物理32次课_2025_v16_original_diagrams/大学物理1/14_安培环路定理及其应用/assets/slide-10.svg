@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>圆环路的有效长度为2πr</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">圆环路的有效长度为2πr</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="585" r="65" fill="none" stroke="#f4c95d" stroke-width="3"/>
+<circle cx="760" cy="585" r="7" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="760" cy="585" r="300" fill="none" stroke="#20c9d8" stroke-width="6"/>
+<polyline points="1050.67,510.78 1047.62,499.69 1044.14,488.73 1040.24,477.92 1035.93,467.25 1031.21,456.77 1026.10,446.47 1020.59,436.37 1014.71,426.49 1008.44,416.85 1001.82,407.45 994.84,398.31 987.51,389.45 979.85,380.87 971.86,372.60 963.57,364.64 954.97,357 946.09,349.69 936.94,342.73 927.52,336.13 917.86,329.89 907.97,324.03 897.86,318.55 887.55,313.46 877.05,308.77 866.37,304.49 855.55,300.62 844.58,297.17 833.48,294.14 822.28,291.54 810.99,289.37" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="833.48" y1="294.14" x2="810.99" y2="289.37" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M810.99,289.37 L831.97,284.24 L828.08,302.57 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="469.33,659.22 472.38,670.31 475.86,681.27 479.76,692.08 484.07,702.75 488.79,713.23 493.90,723.53 499.41,733.63 505.29,743.51 511.56,753.15 518.18,762.55 525.16,771.69 532.49,780.55 540.15,789.13 548.14,797.40 556.43,805.36 565.03,813 573.91,820.31 583.06,827.27 592.48,833.87 602.14,840.11 612.03,845.97 622.14,851.45 632.45,856.54 642.95,861.23 653.63,865.51 664.45,869.38 675.42,872.83 686.52,875.86 697.72,878.46 709.01,880.63" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="686.52" y1="875.86" x2="709.01" y2="880.63" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M709.01,880.63 L688.03,885.76 L691.92,867.43 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1060" y1="585" x2="1060" y2="475" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1060,475 L1070.93,497.70 L1049.07,497.70 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="760" y1="285" x2="650" y2="285" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M650,285 L672.70,274.07 L672.70,295.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="460" y1="585" x2="460" y2="695" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M460,695 L449.07,672.30 L470.93,672.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="760" y1="885" x2="870" y2="885" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M870,885 L847.30,895.93 L847.30,874.07 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="760" y1="585" x2="1045" y2="585" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<path d="M1045,585 L1026.98,593.68 L1026.98,576.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="900" y="665" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="900" dy="0">r</tspan></text>
+<text x="1230" y="420" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1230" dy="0">B ∥ dℓ</tspan></text>
+<text x="800" y="1010" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">有效长度：2πr；B = μ₀I/(2πr)</tspan></text></svg>

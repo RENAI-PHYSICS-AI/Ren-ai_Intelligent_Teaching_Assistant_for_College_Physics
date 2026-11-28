@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>制动距离为何随速度平方增长</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<rect x="70" y="225" width="1460" height="690" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="800" y="285" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">同样平均制动力的两次制动</tspan></text>
+<rect x="195" y="449" width="230" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 233 449 L 260 406 L 360 406 L 390 449" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="237" cy="513" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="383" cy="513" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<rect x="195" y="734" width="230" height="59" rx="15" fill="#103454" stroke="#f4c95d" stroke-width="4"/>
+<path d="M 233 734 L 260 691 L 360 691 L 390 734" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="237" cy="798" r="24" fill="#0a1f38" stroke="#f4c95d" stroke-width="5"/>
+<circle cx="383" cy="798" r="24" fill="#0a1f38" stroke="#f4c95d" stroke-width="5"/>
+<line x1="440" y1="460" x2="720" y2="460" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M720,460 L697.30,470.93 L697.30,449.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="580" y="440" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="580" dy="0">初速 v</tspan></text>
+<line x1="440" y1="745" x2="990" y2="745" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M990,745 L967.30,755.93 L967.30,734.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="715" y="725" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="715" dy="0">初速 2v</tspan></text>
+<line x1="500" y1="620" x2="730" y2="620" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M730,620 L707.30,630.93 L707.30,609.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="615" y="600" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="615" dy="0">s</tspan></text>
+<line x1="500" y1="900" x2="1420" y2="900" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1420,900 L1397.30,910.93 L1397.30,889.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<g data-math-label="4s" data-math-tex="4s" data-font-size="44.00000000000001"><svg x="938.024981" y="850.981989" width="43.950038000000006" height="29.680486000000005" viewBox="61.61836437858033 56.194269363636366 9.951327521793276 6.720363636363637" fill="#f4c95d" role="img" aria-label="4s">
+<defs>
+<path id="math-0-g2-115" d='M3.895392-3.726027C3.616438-3.716065 3.417186-3.496887 3.417186-3.277709C3.417186-3.138232 3.506849-2.988792 3.726027-2.988792S4.184309-3.158157 4.184309-3.5467C4.184309-3.995019 3.755915-4.403487 2.998755-4.403487C1.683686-4.403487 1.315068-3.387298 1.315068-2.948941C1.315068-2.171856 2.052304-2.022416 2.34122-1.96264C2.859278-1.863014 3.377335-1.753425 3.377335-1.205479C3.377335-.946451 3.148194-.109589 1.952677-.109589C1.8132-.109589 1.046077-.109589 .816936-.637609C1.195517-.587796 1.444583-.886675 1.444583-1.165629C1.444583-1.39477 1.285181-1.514321 1.075965-1.514321C.816936-1.514321 .518057-1.305106 .518057-.856787C.518057-.288917 1.085928 .109589 1.942715 .109589C3.556663 .109589 3.945205-1.09589 3.945205-1.544209C3.945205-1.902864 3.755915-2.15193 3.636364-2.271482C3.367372-2.550436 3.078456-2.600249 2.6401-2.689913C2.281445-2.769614 1.882939-2.839352 1.882939-3.287671C1.882939-3.576588 2.122042-4.184309 2.998755-4.184309C3.247821-4.184309 3.745953-4.11457 3.895392-3.726027Z'/>
+<path id="math-0-g4-52" d='M2.929016-1.643836V-.777086C2.929016-.418431 2.909091-.308842 2.171856-.308842H1.96264V0C2.371108-.029888 2.889166-.029888 3.307597-.029888S4.254047-.029888 4.662516 0V-.308842H4.4533C3.716065-.308842 3.696139-.418431 3.696139-.777086V-1.643836H4.692403V-1.952677H3.696139V-6.485679C3.696139-6.684932 3.696139-6.744707 3.536737-6.744707C3.447073-6.744707 3.417186-6.744707 3.337484-6.625156L.278954-1.952677V-1.643836H2.929016ZM2.988792-1.952677H.557908L2.988792-5.668742V-1.952677Z'/>
+<path id="math-0-g4-88" d='M4.004981-3.845579L5.369863-5.84807C5.589041-6.166874 5.927771-6.485679 6.814446-6.495641V-6.804483C6.425903-6.794521 5.957659-6.774595 5.708593-6.774595C5.310087-6.774595 4.83188-6.774595 4.433375-6.804483V-6.495641C4.83188-6.485679 5.051059-6.266501 5.051059-6.03736C5.051059-5.937733 5.031133-5.917808 4.961395-5.808219L3.825654-4.124533L2.540473-6.047323C2.520548-6.07721 2.470735-6.156912 2.470735-6.196762C2.470735-6.316314 2.689913-6.485679 3.118306-6.495641V-6.804483C2.769614-6.774595 2.042341-6.774595 1.663761-6.774595C1.354919-6.774595 .737235-6.784558 .368618-6.804483V-6.495641H.557908C1.105853-6.495641 1.295143-6.425903 1.484433-6.146949L3.317559-3.377335L1.683686-.966376C1.544209-.767123 1.24533-.308842 .239103-.308842V0C.597758-.009963 1.016189-.029888 1.344956-.029888C1.713574-.029888 2.261519-.029888 2.620174 0V-.308842C2.161893-.318804 1.992528-.587796 1.992528-.767123C1.992528-.856787 2.022416-.896638 2.092154-1.006227L3.506849-3.098381L5.080946-.71731C5.100872-.67746 5.13076-.637609 5.13076-.607721C5.13076-.488169 4.911582-.318804 4.483188-.308842V0C4.83188-.029888 5.559153-.029888 5.937733-.029888C6.356164-.029888 6.814446-.019925 7.232877 0V-.308842H7.043587C6.525529-.308842 6.316314-.358655 6.107098-.667497L4.004981-3.845579Z'/>
+</defs>
+<g id="math-0-page24">
+<use x='61.768369' y='62.764633' href="#math-0-g4-52"/>
+<use x='66.749708' y='62.764633' href="#math-0-g2-115"/>
+
+</g>
+</svg></g>
+<line x1="735" y1="515" x2="735" y2="650" stroke="#20c9d8" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 10"/>
+<line x1="1420" y1="775" x2="1420" y2="950" stroke="#f4c95d" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 10"/>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">速度加倍 → 初动能变为 4 倍 → 制动距离变为 4 倍</tspan></text></svg>

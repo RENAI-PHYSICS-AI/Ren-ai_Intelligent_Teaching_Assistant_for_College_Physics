@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 1,
+  "changedOccurrences": 1,
+  "noOp": false,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [
+    "ppt/slides/slide21.xml"
+  ],
+  "changes": [
+    {
+      "slidePart": "ppt/slides/slide21.xml",
+      "shape": "native-text-7",
+      "occurrences": 1,
+      "before": "r&lt;R时只包围I·r²/R²；在r=1.0 cm处B=2.0×10⁻⁵ T。",
+      "after": "r<R时只包围I·r²/R²；在r=1.0 cm处B=2.0×10⁻⁵ T。"
+    }
+  ],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_v2\\_candidates\\大学物理1\\14_安培环路定理及其应用\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_v2\\_candidates\\大学物理1\\14_安培环路定理及其应用\\candidate-entityfix.pptx",
+  "inputSha256": "2c765cd252f6c1c829294a3606943a2125580cadf3f427fd4e21a854232b5380",
+  "outputSha256": "1843fe20225cfe73d966c5f77bb9fea87c994357a304d5ecb4a0880821eec79d",
+  "sourceUnchanged": true
+}

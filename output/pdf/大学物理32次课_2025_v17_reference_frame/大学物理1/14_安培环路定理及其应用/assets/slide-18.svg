@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>均匀载流圆柱的内部环路</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">均匀载流圆柱的内部环路</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="620" cy="610" r="310" fill="#103454" stroke="#20c9d8" stroke-width="6"/>
+<circle cx="620" cy="610" r="155" fill="none" stroke="#f4c95d" stroke-width="5" stroke-dasharray="14 10"/>
+<circle cx="850" cy="610" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="850" cy="610" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="819.19" cy="725" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="819.19" cy="725" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="735" cy="809.19" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="735" cy="809.19" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="620" cy="840" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="620" cy="840" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="505" cy="809.19" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="505" cy="809.19" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="420.81" cy="725" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="420.81" cy="725" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="390" cy="610" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="390" cy="610" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="420.81" cy="495" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="420.81" cy="495" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="505" cy="410.81" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="505" cy="410.81" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="620" cy="380" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="620" cy="380" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="735" cy="410.81" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="735" cy="410.81" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="819.19" cy="495" r="19" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<circle cx="819.19" cy="495" r="7" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="620" cy="610" r="38" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="620" cy="610" r="7" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<circle cx="620" cy="610" r="155" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<polyline points="770.18,571.65 768.60,565.93 766.80,560.26 764.79,554.67 762.56,549.16 760.13,543.75 757.48,538.42 754.64,533.21 751.60,528.10 748.36,523.12 744.94,518.27 741.33,513.54 737.55,508.97 733.59,504.54 729.46,500.26 725.18,496.15 720.74,492.20 716.15,488.42 711.42,484.83 706.55,481.42 701.56,478.19 696.45,475.17 691.23,472.33 685.90,469.71 680.47,467.28 674.96,465.07 669.37,463.07 663.70,461.29 657.97,459.72 652.18,458.38 646.34,457.26" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="657.97" y1="459.72" x2="646.34" y2="457.26" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M646.34,457.26 L667.33,452.13 L663.44,470.46 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="469.82,648.35 471.40,654.07 473.20,659.74 475.21,665.33 477.44,670.84 479.87,676.25 482.52,681.58 485.36,686.79 488.40,691.90 491.64,696.88 495.06,701.73 498.67,706.46 502.45,711.03 506.41,715.46 510.54,719.74 514.82,723.85 519.26,727.80 523.85,731.58 528.58,735.17 533.45,738.58 538.44,741.81 543.55,744.83 548.77,747.67 554.10,750.29 559.53,752.72 565.04,754.93 570.63,756.93 576.30,758.71 582.03,760.28 587.82,761.62 593.66,762.74" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="582.03" y1="760.28" x2="593.66" y2="762.74" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M593.66,762.74 L572.67,767.87 L576.56,749.54 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="620" y1="970" x2="930" y2="970" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="620" y1="957" x2="620" y2="983" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="930" y1="957" x2="930" y2="983" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="775" y="948" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="775" dy="0">R = 2.0 cm</tspan></text>
+<line x1="620" y1="610" x2="775" y2="610" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M775,610 L755.54,619.37 L755.54,600.63 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="680" y="550" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="680" dy="0">r = 1.0 cm</tspan></text>
+<text x="1200" y="440" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1200" dy="0">I = 4.0 A</tspan></text>
+<text x="1200" y="560" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1200" dy="0">I包围 = 1.0 A</tspan></text>
+<text x="1200" y="745" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1200" dy="0">B = 2.0×10⁻⁵ T</tspan></text></svg>

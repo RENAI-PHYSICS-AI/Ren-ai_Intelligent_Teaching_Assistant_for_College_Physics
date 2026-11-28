@@ -1,0 +1,17 @@
+{
+  "topic_id": "wave_direction",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r2\\wave_direction\\encode\\wave_direction_r2_00001_.mp4",
+  "video_sha256": "8dec13619dfa2d38c8d27ddde68223f5ef46c7875d4a920c04e6bae8c1d87aab",
+  "poster_sha256": "d43f15d0e175f9e1732042b242510794d1ecf94144f02b3d1093578342338068",
+  "duration_seconds": 8,
+  "course": "大学物理2",
+  "lessonNo": 3,
+  "page": 29,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_waves_optics.mjs",
+  "source_asset_sha256": "83c7ae3adfaf45bd82390528f5c4b3656641cbd09fa3e25a0abd0a0ab4f15577",
+  "prompt_id": "370fed22-3c62-4b19-80bd-fd2af8c45a5d",
+  "boundary": "无限均匀理想弦的一段，小振幅横波，忽略阻尼。演示的空间和时间尺度由所给方程定义，波形不是介质流动。",
+  "disclosure": "公式驱动模型，非实拍"
+}

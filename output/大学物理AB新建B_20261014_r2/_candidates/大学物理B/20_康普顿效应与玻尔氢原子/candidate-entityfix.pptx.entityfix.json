@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建B_20261014_r2\\_candidates\\大学物理B\\20_康普顿效应与玻尔氢原子\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建B_20261014_r2\\_candidates\\大学物理B\\20_康普顿效应与玻尔氢原子\\candidate-entityfix.pptx",
+  "inputSha256": "3f24112e7e0002f6aae179169d1e6911d5a016411bc49820b8e801a1697965fe",
+  "outputSha256": "3f24112e7e0002f6aae179169d1e6911d5a016411bc49820b8e801a1697965fe",
+  "sourceUnchanged": true
+}

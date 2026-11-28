@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>小孔与衍射成像</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">小孔与衍射成像</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="560" y="270" width="28" height="245" rx="0" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<rect x="560" y="580" width="28" height="330" rx="0" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="205" cy="550" r="14" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="200" y1="550" x2="1430" y2="550" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 8"/>
+<line x1="588" y1="550" x2="1360" y2="280" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M1360,280 L1345.86,294.14 L1340.13,277.76 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="550" x2="1360" y2="370" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M1360,370 L1344.42,382.54 L1340.48,365.64 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="550" x2="1360" y2="460" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M1360,460 L1343.11,470.71 L1341.10,453.47 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="550" x2="1360" y2="550" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M1360,550 L1341.98,558.68 L1341.98,541.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="550" x2="1360" y2="640" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M1360,640 L1341.10,646.53 L1343.11,629.29 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="550" x2="1360" y2="730" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M1360,730 L1340.48,734.36 L1344.42,717.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="588" y1="550" x2="1360" y2="820" stroke="#20c9d8" stroke-width="4" stroke-linecap="round"/>
+<path d="M1360,820 L1340.13,822.24 L1345.86,805.86 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1430" y1="245" x2="1430" y2="925" stroke="#b8c9d9" stroke-width="8" stroke-linecap="round"/>
+<text x="800" y="215" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">孔径减小时衍射扩散增大</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">小孔成像在几何模糊和衍射模糊之间存在折中</tspan></text></svg>

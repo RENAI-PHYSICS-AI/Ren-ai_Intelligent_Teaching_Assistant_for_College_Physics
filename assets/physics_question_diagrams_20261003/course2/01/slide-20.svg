@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>变式：从平衡位置出发</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">变式：从平衡位置出发</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">m=0.50 kg，k=200 N/m</tspan></text>
+<text x="800" y="267" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">t=0：x₀=0，v₀=+0.60 m/s</tspan></text>
+<line x1="190" y1="330" x2="190" y2="850" stroke="#b8c9d9" stroke-width="9" stroke-linecap="round"/>
+<line x1="190" y1="850" x2="1430" y2="850" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<polyline points="190,670 215,670 215,645 243,695 271,645 299,695 327,645 355,695 383,645 411,695 439,645 467,695 495,645 523,695 551,645 579,695 607,645 635,695 663,645 691,695 719,645 747,695 775,645 775,670 800,670" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="800" y="600" width="220" height="250" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<text x="910" y="741" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="910" dy="0">0.50 kg</tspan></text>
+<line x1="450" y1="925" x2="1350" y2="925" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1350,925 L1330.54,934.37 L1330.54,915.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1370" y="915" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1370" dy="0">+x</tspan></text>
+<line x1="910" y1="500" x2="910" y2="590" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 10"/>
+<line x1="910" y1="860" x2="910" y2="890" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 10"/>
+<text x="910" y="480" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="910" dy="0">平衡位置</tspan></text>
+<line x1="1070" y1="620" x2="1380" y2="620" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1380,620 L1360.54,629.37 L1360.54,610.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1210" y="530" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1210" dy="0">v₀=+0.60 m/s</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

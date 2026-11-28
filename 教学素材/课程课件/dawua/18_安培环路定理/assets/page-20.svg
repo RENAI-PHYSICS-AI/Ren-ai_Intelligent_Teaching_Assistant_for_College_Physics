@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜载流圆柱内部</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">长直圆柱均匀载流I=4.0 A，忽略外部回流</tspan></text>
+<circle cx="800" cy="645" r="240" fill="#103454" stroke="#20c9d8" stroke-width="6"/>
+<circle cx="800" cy="645" r="120" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="12 10"/>
+<circle cx="800" cy="645" r="11" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<text x="800" y="710" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">轴线</tspan></text>
+<line x1="800" y1="645" x2="1040" y2="645" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1040" y1="645" x2="1120" y2="755" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="1250" y="795" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1250" dy="0">R=2.0 cm</tspan></text>
+<line x1="800" y1="645" x2="800" y2="525" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="525" x2="1140" y2="470" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<text x="1250" y="475" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1250" dy="0">r=1.0 cm</tspan></text>
+<text x="800" y="955" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">均匀载流圆柱横截面</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

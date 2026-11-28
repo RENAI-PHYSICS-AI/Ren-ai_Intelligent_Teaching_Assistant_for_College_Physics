@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜圆线圈中心磁场</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">拓展例题｜圆线圈中心磁场</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">单匝圆线圈，电流大小2.0 A</tspan></text>
+<circle cx="800" cy="650" r="250" fill="none" stroke="#20c9d8" stroke-width="7"/>
+<circle cx="800" cy="650" r="11" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<text x="821" y="631" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="821" dy="0">O</tspan></text>
+<line x1="800" y1="735" x2="1050" y2="735" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="723" x2="800" y2="747" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1050" y1="723" x2="1050" y2="747" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="925" y="794" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="925" dy="0">R=0.10 m</tspan></text>
+<text x="800" y="965" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">圆心磁场待求</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

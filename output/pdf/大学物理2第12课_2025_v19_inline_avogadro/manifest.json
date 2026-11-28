@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T07:01:56.007Z",
+  "artifactCount": 1,
+  "pairCount": 1,
+  "courses": [
+    {
+      "course": "大学物理2",
+      "lessonCount": 1,
+      "source": "tmp/lesson_data/course2_expanded.json"
+    }
+  ],
+  "format": {
+    "markdownEncoding": "UTF-8",
+    "slidesPerLesson": 24,
+    "teachingHoursPerLesson": 2,
+    "classDurationMinutes": 90,
+    "visualsPerLesson": 12,
+    "visualSlides": [
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      14,
+      15,
+      18,
+      20,
+      21,
+      23
+    ],
+    "pdfPageSizePt": {
+      "width": 960,
+      "height": 540
+    },
+    "aspectRatio": "16:9"
+  },
+  "artifacts": [
+    {
+      "course": "大学物理2",
+      "lessonNo": 12,
+      "week": "第六周",
+      "chapter": "第四章；4.1；4.2",
+      "title": "气体动理论的统计观点、理想气体压强与温度",
+      "teachingHours": 2,
+      "durationMinutes": 90,
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 3
+        },
+        {
+          "slide": 10,
+          "minutes": 4
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 3
+        },
+        {
+          "slide": 14,
+          "minutes": 4
+        },
+        {
+          "slide": 15,
+          "minutes": 5
+        },
+        {
+          "slide": 16,
+          "minutes": 4
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 4
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 4
+        },
+        {
+          "slide": 22,
+          "minutes": 3
+        },
+        {
+          "slide": 23,
+          "minutes": 3
+        },
+        {
+          "slide": 24,
+          "minutes": 2
+        }
+      ],
+      "directory": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度",
+      "markdown": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/lesson.md",
+      "pdf": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/lesson.pdf",
+      "slideCount": 24,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "b32cc477079d1d52f5308aca75f9a0bbf50e6e8fa1abbfd36a0c804fbbe307a2",
+        "pdf": "d532ed045851aa858f2a853468d40de60b7176b1bf906a50f09bc1a3327a039c"
+      },
+      "bytes": {
+        "markdown": 10767,
+        "pdf": 1161177
+      },
+      "formulas": [
+        {
+          "hash": "f8a4deae9856",
+          "status": "svg"
+        },
+        {
+          "hash": "e253629388f1",
+          "status": "svg"
+        },
+        {
+          "hash": "62add64597b3",
+          "status": "svg"
+        },
+        {
+          "hash": "260e2c48bf7c",
+          "status": "svg"
+        },
+        {
+          "hash": "6209173c19ef",
+          "status": "svg"
+        },
+        {
+          "hash": "de45d09ab968",
+          "status": "svg"
+        },
+        {
+          "hash": "de45d09ab968",
+          "status": "svg"
+        },
+        {
+          "hash": "da8f0cba1008",
+          "status": "svg"
+        },
+        {
+          "hash": "f8a4deae9856",
+          "status": "svg"
+        },
+        {
+          "hash": "39298e91be13",
+          "status": "svg"
+        },
+        {
+          "hash": "8e295c656308",
+          "status": "svg"
+        }
+      ],
+      "visuals": [
+        {
+          "slide": 3,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-03.svg",
+          "sha256": "3e209d72f1a611221bc6182fb2fdb03abdf350be1a09dde9474db21290edad15",
+          "bytes": 8544,
+          "width": 1600,
+          "height": 1100,
+          "alt": "气体动理论的统计观点、理想气体压强与温度的整体图景：统一配色的原创物理情景示意图",
+          "caption": "宏观温度和压强来自大量分子的无规则运动。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-分子运动论（1+1.5）.pdf",
+          "sourcePage": 4,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 5,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-05.svg",
+          "sha256": "c48f81d6c9073014be05056db7e8306f46637ec801c139c7ebae5c0fab9d7fe5",
+          "bytes": 12108,
+          "width": 1600,
+          "height": 1100,
+          "alt": "压强的微观本质：统一配色的原创物理情景示意图",
+          "caption": "分子碰撞把法向动量传给器壁，形成压强。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-分子运动论（1+1.5）.pdf",
+          "sourcePage": 28,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        },
+        {
+          "slide": 6,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-06.svg",
+          "sha256": "33d149021ecfc392529b47f0c65d0f8aef38db73b8c80962175faea1cd271837",
+          "bytes": 12108,
+          "width": 1600,
+          "height": 1100,
+          "alt": "压强是碰撞冲量的统计平均：统一配色的原创物理情景示意图",
+          "caption": "弹性反射使分子法向速度反向，器壁获得冲量。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/02_OpenStax_University_Physics_Volume_2.pdf",
+          "sourcePage": 89,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 8,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-08.svg",
+          "sha256": "cbe74d9d12732f475a6a3e9185cf23d9085e10ef8e7835ac981ab07e0126c27f",
+          "bytes": 26438,
+          "width": 1600,
+          "height": 1100,
+          "alt": "压强公式的三步推导：统一配色的原创物理情景示意图",
+          "caption": "碰撞冲量与往返时间共同确定平均作用力。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-分子运动论（1+1.5）.pdf",
+          "sourcePage": 8,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        },
+        {
+          "slide": 10,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-10.svg",
+          "sha256": "5c08a855cbf878d82b0b62bd93d98fda454f59e16a6dfb0695e08280cabbbf74",
+          "bytes": 17334,
+          "width": 1600,
+          "height": 1100,
+          "alt": "温度的微观意义：统一配色的原创物理情景示意图",
+          "caption": "同温度平均平动动能相同，轻分子运动更快。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/02_OpenStax_University_Physics_Volume_2.pdf",
+          "sourcePage": 105,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 12,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-12.svg",
+          "sha256": "9b454bcf11ef4a32aa3e98cbc27bf390ff01185b7976bd5177fce91715a58460",
+          "bytes": 33195,
+          "width": 1600,
+          "height": 1100,
+          "alt": "方均根速率计算：统一配色的原创物理情景示意图",
+          "caption": "方均根速率同时取决于绝对温度和摩尔质量。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-分子运动论（1+1.5）.pdf",
+          "sourcePage": 39,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        },
+        {
+          "slide": 14,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-14.svg",
+          "sha256": "d6375ab4de01dc92af2c1b8bc6a981b9d62d50288d7b7ed39c32f43a6204e78e",
+          "bytes": 36520,
+          "width": 1600,
+          "height": 1100,
+          "alt": "理想气体状态方程连接两种尺度：统一配色的原创物理情景示意图",
+          "caption": "物质的量与分子数两种表达给出同一状态方程。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/20_OpenStax_AP_College_Physics.pdf",
+          "sourcePage": 562,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 15,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-15.svg",
+          "sha256": "f185719adc17370984b3d41dc0980659d5cc10886542a1c950e6dbb60a9ca865",
+          "bytes": 49212,
+          "width": 1600,
+          "height": 1100,
+          "alt": "例题：氮气分子的方均根速率：统一配色的原创物理情景示意图",
+          "caption": "300开尔文氮气分子的方均根速率为517米每秒。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/02_OpenStax_University_Physics_Volume_2.pdf",
+          "sourcePage": 93,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        },
+        {
+          "slide": 18,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-18.svg",
+          "sha256": "f432c6112fdf8c5470f767525ea1981b38a65c070353426610bcc215adb14de9",
+          "bytes": 33026,
+          "width": 1600,
+          "height": 1100,
+          "alt": "氮气方均根速率的量级：统一配色的原创物理情景示意图",
+          "caption": "分子各有不同速率，517米每秒是统计特征值。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/02_OpenStax_University_Physics_Volume_2.pdf",
+          "sourcePage": 90,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 20,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-20.svg",
+          "sha256": "cebb658606db1ec6d0d0ba0ad9c04987f3b191aba44e3709a7af5a98e00ab56f",
+          "bytes": 39071,
+          "width": 1600,
+          "height": 1100,
+          "alt": "变式：温度和分子质量同时改变：统一配色的原创物理情景示意图",
+          "caption": "600开尔文氧气与300开尔文氮气的速率比约1.32。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/20_OpenStax_AP_College_Physics.pdf",
+          "sourcePage": 572,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        },
+        {
+          "slide": 21,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-21.svg",
+          "sha256": "367fad6d47752af70a01c2c0d74a1530b9589578775d028f3a6e0c76926f0edd",
+          "bytes": 8782,
+          "width": 1600,
+          "height": 1100,
+          "alt": "轮胎升温为何压强升高：统一配色的原创物理情景示意图",
+          "caption": "近似定容时轮胎升温，器壁受到的压强升高。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/02_OpenStax_University_Physics_Volume_2.pdf",
+          "sourcePage": 79,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right"
+        },
+        {
+          "slide": 23,
+          "file": "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/assets/slide-23.svg",
+          "sha256": "3e3861f59afda65583c8a99223a2307f452f11d3ca11753047721683b2581d85",
+          "bytes": 8783,
+          "width": 1600,
+          "height": 1100,
+          "alt": "三分钟知识网络：统一配色的原创物理情景示意图",
+          "caption": "碰撞形成压强，平均平动动能决定温度。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/20_OpenStax_AP_College_Physics.pdf",
+          "sourcePage": 568,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left"
+        }
+      ],
+      "qaFiles": [
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p01.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p02.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p03.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p04.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p05.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p06.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p07.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p08.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p09.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p10.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p11.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p12.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p13.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p14.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p15.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p16.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p17.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p18.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p19.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p20.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p21.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p22.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p23.png",
+        "大学物理2/12_气体动理论的统计观点、理想气体压强与温度/p24.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+\documentclass[UTF8,a4paper,zihao=-4]{ctexart}
+\usepackage[left=2.5cm,right=2.5cm,top=2.6cm,bottom=2.6cm,headheight=15pt,headsep=22pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,tabularx,array,multirow}
+\usepackage{graphicx,xcolor,enumitem,fancyhdr,hyperref,needspace,placeins}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{accent}{HTML}{176B87}
+\definecolor{softblue}{HTML}{EAF4F8}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,pdftitle={大学物理智能助教教学资源设计报告},pdfauthor={},pdfsubject={教学资源设计与课堂应用方案},pdfkeywords={大学物理,教学设计,虚拟实验,形成性评价}}
+\urlstyle{same}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.25em}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\setlist{nosep,leftmargin=2em}
+\renewcommand{\arraystretch}{1.24}
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.75}
+\setlength{\textfloatsep}{14pt plus 2pt minus 3pt}
+\setlength{\intextsep}{12pt plus 2pt minus 3pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small 大学物理智能助教}
+\fancyhead[R]{\small 教学资源设计报告}
+\fancyfoot[C]{\thepage}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\versiondate}{2026年9月14日}
+\newcommand{\revisiondate}{2026年9月17日}
+
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}\centering
+\vspace*{1.5cm}
+{\zihao{2}\bfseries 大学物理课程教学资源设计\par}
+\vspace{0.8cm}
+{\zihao{3}教材学习与虚拟实验相结合\par}
+\vspace{1.8cm}
+{\zihao{1}\bfseries 大学物理智能助教\par}
+\vspace{0.4cm}
+{\zihao{2}\bfseries 教学资源设计报告\par}
+\vspace{0.9cm}
+{\zihao{4}面向概念理解、实验探究与学习评价的课程支持\par}
+\vfill
+\begin{tabular}{rl}
+设计对象：& 大学物理理论课程及配套实验教学\\
+参赛方向：& 自选题2 教学资源和虚仿\\
+作品形态：& 完整版网站中的交互仿真与课程教学支持\\
+\multicolumn{2}{c}{日期：\quad 2026年9月}
+\end{tabular}
+\vfill
+\begin{minipage}{0.9\textwidth}\small
+\textbf{相对于专题资源的主要扩展：}将声速、李萨如专题纳入六个领域22项实验主题的统一网站入口，连接教材问答与教师教研支持，并形成预测、调参、定量解释和迁移评价的课程任务。本文以完整版网站为准，不套用旧单文件版的界面和功能说明。\par
+材料修订：\revisiondate{}。操作截图采集：\versiondate{}。教学效果须经课堂实施检验，成员采用匿名编号。
+\end{minipage}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\pagenumbering{Roman}
+\section*{摘要}
+大学物理学习要求学生在概念、公式、图像和实验现象之间建立联系。针对公式适用条件理解不足、静态图形与运动过程脱节、实验操作缺少问题指向以及学习反馈难以落实为后续行动等教学问题，本项目建设大学物理智能助教，将教材与课程资料支持的问答、覆盖六个领域的22项交互实验主题，以及面向教师的教研与命题辅助整合为课程教学资源。资源以祝之光《物理学》第5版及配套习题解答为主要课程依据，支持文字、图片和PDF提问，语音转写后由学生确认，并通过可视化实验支持参数比较和现象观察。
+
+本报告以教学目标与学习活动为主线，设计课前独立预测、课中受控探究、证据解释和课后迁移的使用路径。以45分钟李萨如课堂为例，组织学生辨析静态轨迹与相位关系，利用时间顺序补充几何图形提供不了的信息；以声速测量为例，引导学生比较四种观测方法的条件和误差来源。教师通过任务单、解释题和迁移题收集学习证据，并据此调整教学。报告同时提出教师命题草案的复核要点、分层任务、五维评价量规及小规模试教方案，明确软件功能、模拟结果和教学成效属于不同层次的证据。
+
+项目的教学价值定位于为师生提供可查证的资料、可操控的现象和可讨论的学习过程。智能回答需要核对，虚拟实验与实体实验互补，教学判断由教师承担。截至本报告资料核对日期，已有功能与代码证据可用于说明资源构成，但未取得可据以报告成绩提升、兴趣改善或备课效率增幅的课堂研究数据。
+
+\noindent\textbf{关键词：}大学物理；教学资源；概念理解；虚拟实验；探究学习；形成性评价；智能助教
+\clearpage
+{\small\setlength{\parskip}{0pt}\renewcommand{\baselinestretch}{1.0}\selectfont\tableofcontents}
+\clearpage
+\pagenumbering{arabic}
+\input{chapters/01_design}
+\input{chapters/02_cases}
+\input{chapters/03_evaluation}
+\input{chapters/05_implementation}
+\input{chapters/04_team}
+
+\section{教学特色、推广路径与结论}
+\subsection{由专题实验扩展为课程支持}
+原有声速和李萨如专题资源分别聚焦某一实验的问题链。大学物理智能助教进一步把这些实验主题放回课程知识体系：学生可以在教材问题中提出疑问，在实验中寻找现象依据，再带着证据回到概念与公式。因而推广重点是课程目标和任务之间的关系，而不仅是把实验名称放入同一菜单。不同主题仍有各自的条件、观测方式与评价重点，不能使用一张通用操作表代替所有实验的教学设计。
+
+教学特色主要体现在三个具体做法。其一，要求学生在获得回答或调节参数前保留原始判断，使教师能够看见理解发生变化的位置。其二，把公式、图形和过程放在同一问题中解释，例如要求学生说明为什么两条重合的李萨如轨迹仍可能对应不同运动。其三，将工具使用纳入科学论证，要求学生说明哪些内容来自本人推导、模拟观察或助教建议，并对关键结论进行核对。这些做法构成可实施的教学设计，是否优于其他教学方式仍需实证比较。
+
+\subsection{可分步采用的推广方式}
+初次采用时，可选择一节课中的一个概念难点，先使用教师投屏和纸质任务单。教师重点观察学生能否按预测、观察和解释的顺序完成任务，而不必要求全班同时注册或使用全部功能。学生具备基本操作经验后，再安排小组浏览器探究，最后延伸到课后自主学习与教师教研。这样的实施顺序便于识别内容难度、课堂组织和设备条件各自造成的困难。
+
+迁移到其他课程时，教师应重新核对教材口径、学生先备知识、课时与实体装置条件，保留模型和学习证据要求，调整任务难度、参数组合与评分描述。建议交付资源包含本报告、答辩演示、逐字稿、学生任务单、教师参考要点和评价量规。后续形成经试教修订的版本时，应同时保存修订原因及对应的学习证据，不以功能数量增长代替教学改进记录。
+
+\subsection{结论}
+大学物理智能助教为教材学习、实验探究和教师教研提供了共同的课程入口。本设计把资源的使用落实为可观察的学生行动：提出有条件的问题、作出预测、控制变量、保留证据、解释差异并完成迁移。22项实验主题提供课程选材范围，教师据具体目标选择其中的任务；智能问答提供学习支持，学生和教师共同承担证据核查责任。
+
+下一阶段应以小规模、可追踪的课堂实施为重点，检验任务是否可完成、反馈是否促成修正，以及学生能否在新情境中独立解释。只有取得相应学习证据后，才能进一步讨论教学效果与适用范围。项目预期支持学生形成的学习习惯是：在接受一个物理结论之前，先说明它的条件、依据和检验方法。
+
+\appendix
+\section{学生任务单与教师参考要点}
+\subsection{李萨如课堂任务单（可复制使用）}
+\noindent 学习主题：同一条椭圆是否表示同一种运动。记录可采用纸笔或电子文档，不要求当前模块提供导出功能。
+\begin{enumerate}
+\item \textbf{先写预测。}在$x=A\sin(2\pi ft)$、$y=B\sin(2\pi ft+\varphi)$约定下，固定$A=B=1$、$f=1\,\mathrm{Hz}$，预测$\varphi=0^\circ,90^\circ,180^\circ$的图形。对$60^\circ$与$300^\circ$另写一个关于运动方向的预测。
+\item \textbf{记录对照。}每次只改变相位差，记录波形关系、轨迹形状及运动方向。若使用截图，保留参数和必要刻度，不能只截取一条曲线。
+\item \textbf{解释差异。}用轨迹方程解释$60^\circ$与$300^\circ$为什么可能给出相同静态轨迹，再用$t=0$时的位置和稍后的位置说明运动不同。
+\item \textbf{检验条件。}固定$\varphi=90^\circ$，改变振幅比，说明“相位差为$90^\circ$时一定为圆”的说法缺少什么条件。
+\item \textbf{完成迁移。}比较频率比$2:3$与$4:6$时，分别讨论几何轨迹和时间尺度。最后写出一条本人修正的判断及修正依据。
+\end{enumerate}
+\begin{table}[!htbp]
+\centering\small
+\caption{李萨如观察记录表（学生填写）}
+\begin{tabularx}{\textwidth}{p{1.6cm}Y Y Y}
+\toprule
+相位差 & 原预测 & 观察及参数记录 & 解释或修正\\\midrule
+$0^\circ$ & \rule{0pt}{7mm} & & \\
+$90^\circ$ & \rule{0pt}{7mm} & & \\
+$180^\circ$ & \rule{0pt}{7mm} & & \\
+$60^\circ$ & \rule{0pt}{7mm} & & \\
+$300^\circ$ & \rule{0pt}{7mm} & & \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\noindent\textbf{教师参考：}同频等振幅下，前三者分别为正斜率直线、圆、负斜率直线。$60^\circ$与$300^\circ$的轨迹方程相同，时间顺序相反。在所给方程约定下，$t=0$时$x=0$，两者的$y$分别为$\sqrt3/2$与$-\sqrt3/2$，且$\dot x>0$，可据此判别局部运动方向。评价时接受与学生坐标约定一致的推理，不要求机械背诵方向标签。
+
+\subsection{声速方法比较记录（教师按课时选用）}
+每组选择一种方法，写出已知量、直接观测量、计算关系及其成立条件。统一参考声速只用于建立可比较的模拟基准，不能在反演过程中直接充当观测值。观察完成后，同组成员互换记录，检查是否能够根据记录重建当时的条件。
+\begin{table}[!htbp]
+\centering\small
+\caption{声速探究需要提交的学习证据}
+\begin{tabularx}{\textwidth}{p{3cm}Y}
+\toprule
+记录项目 & 学生填写要求\\\midrule
+模型和路程 & 写明路程为何是往返距离、基线投影距离或空间周期\\
+基准条件 & 记录声速设定、距离、频率及该方法实际使用的其他参数\\
+一次变量改变 & 写明改变哪个参数、保持哪些条件、原预测是什么\\
+读数与复算 & 保留时间差、相位或间距，写出单位与计算过程\\
+信息不足的情形 & 提出一项不能可靠作出结论的条件并解释原因\\
+方法选择 & 给定课堂设备或读数限制，推荐方法并说明权衡\\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+\noindent\textbf{教师参考：}回声法为$v=2d/\Delta t$；双麦克风法在平面波或远场近似、方向与时延符号一致时为$v=d\cos\theta/\Delta t$；相位法需要完整周期数；理想驻波法以波节间距求波长。评价不能仅依据估计值是否接近参考声速。对恢复同一组参数后因固定随机种子而复现的数据，不按独立重复测量评分；对直接使用理论间距的驻波示例，不据其零误差判定方法优劣。
+
+\section{资源范围与材料依据}
+\label{app:resource-basis}
+\subsection{22项实验主题清单}
+以下名称依据\versiondate{}核对的实验注册表。每项主题中的分页面属于同一主题下的探究任务，不按独立实体实验重复计数。教师实施前仍需对拟用参数、现象及问题逐项预演。
+\begin{longtable}{p{2.3cm}p{1.0cm}p{11.3cm}}
+\caption{课程实验资源范围}\label{tab:full-experiments}\\
+\toprule 领域 & 数量 & 实验主题\\\midrule\endfirsthead
+\toprule 领域 & 数量 & 实验主题\\\midrule\endhead
+力学 & 3 & 杨氏模量；转动惯量；粘滞系数测定\\
+热学 & 4 & 固体比热容的测定；温度传感器特性的测定；固体热传导系数测定；气体$\gamma$常数测定\\
+振动波动 & 2 & 声速测量；李萨如图形\\
+电磁 & 4 & 电子荷质比；惠斯通电桥测电阻；霍尔效应测磁场分布；铁磁滞回线测定与观察\\
+光学 & 7 & 牛顿环；双棱镜干涉测波长；薄透镜焦距的测定；三棱镜折射率测定；光栅干涉；光的偏振研究；迈克尔逊干涉仪测波长\\
+近代物理 & 2 & 光电效应；弗兰克--赫兹\\\midrule
+合计 & 22 & 主题数量用于说明资源范围，不表示课堂实施数量或学习效果\\\bottomrule
+\end{longtable}
+
+\subsection{教学资源与操作核对依据}
+本报告以完整版网站为基准，结合\versiondate{}采集的实际操作记录，以及\revisiondate{}核对的配套部署实现资料修订。截图日期与材料修订日期分别记录，不将既有截图表述为本次重新采集。正文保留匿名评阅所需的教学内容、实现说明及外部学术文献，不披露可追溯团队身份的发布地址、组织名称、账号、版本指纹或服务器位置。后续更新功能时，应重新核对相关教学操作，不把旧单文件版或其他视图的导出方式、播放行为和使用条件自动套用到网站。主要核对内容如下。
+\begin{table}[!htbp]
+\centering\small
+\caption{功能事实与教学使用边界}
+\begin{tabularx}{\textwidth}{p{3cm}Y}
+\toprule
+事实范围 & 核对材料与教学使用边界\\\midrule
+课程依据与整体功能 & 教材目录、课程资料及功能说明：教材问答、语音转写与教师备课支持\\
+实验分类与主题 & 实验分类清单与导航界面：六个领域、22项实验主题，不等同于已实施课次\\
+学生输入与问答 & 输入入口及匿名提问记录：文字、图片/PDF与检索后讲解；原答仍须核查\\
+教材检索 & 资料来源与检索过程核对：资料命中不等同于回答正确\\
+教师教研 & 教师任务说明及复核流程：命题蓝图、草案、审核建议与评分材料\\
+李萨如与声速 & 模型关系、参数记录及实际截图：核查图形、反演关系与当前记录条件\\
+\bottomrule
+\end{tabularx}
+\end{table}
+\FloatBarrier
+本报告的12幅操作截图于\versiondate{}通过实际运行平台的独立匿名会话采集，覆盖进入、提问、回答核查、记录导出入口、实验选择、相位对照、振幅比较、回声法和双麦克风观察。图片仅作必要的区域裁切，未重绘界面、替换回答或修改参数读数；问答中的不严谨解释在正文另作核查说明。截图表示采集当日界面的实际状态，不据此认定其他版本或使用视图具有完全相同的功能。聊天记录的导出入口已经观察，但下载触发后的文件保存尚未完成验证；涉及课堂采用的参数、记录或导出方式，仍应在授课设备上实际试用。
+
+截图中的提问与参数均为本次演示设置，不含真实学生历史或未公开试卷，也不证明课堂教学已经实施。教学表格和案例仍按教学设计示例编排。现有构建清单中的资料文件数或文本块数未用作知识点数量或学习成效指标；软件操作能够展示学习活动的条件，但不能直接回答“学生是否学会”这一教学问题。
+
+\begin{thebibliography}{99}
+\raggedright
+\addcontentsline{toc}{section}{参考文献}
+\bibitem{zhu2018} 祝之光. 物理学[M]. 5版. 北京: 高等教育出版社, 2018. ISBN: 978-7-04-049258-3.
+\bibitem{freeman2014} FREEMAN S, EDDY S L, MCDONOUGH M, et al. Active learning increases student performance in science, engineering, and mathematics[J]. Proceedings of the National Academy of Sciences, 2014, 111(23): 8410--8415. \href{https://doi.org/10.1073/pnas.1319030111}{DOI:10.1073/pnas.1319030111}.
+\bibitem{finkelstein2005} FINKELSTEIN N D, ADAMS W K, KELLER C J, et al. When learning about the real world is better done virtually: A study of substituting computer simulations for laboratory equipment[J]. Physical Review Special Topics--Physics Education Research, 2005, 1(1): 010103. \href{https://doi.org/10.1103/PhysRevSTPER.1.010103}{DOI:10.1103/PhysRevSTPER.1.010103}.
+\bibitem{dejong2013} DE JONG T, LINN M C, ZACHARIA Z C. Physical and virtual laboratories in science and engineering education[J]. Science, 2013, 340(6130): 305--308. \href{https://doi.org/10.1126/science.1230579}{DOI:10.1126/science.1230579}.
+\bibitem{black1998} BLACK P, WILIAM D. Assessment and classroom learning[J]. Assessment in Education: Principles, Policy \& Practice, 1998, 5(1): 7--74. \href{https://doi.org/10.1080/0969595980050102}{DOI:10.1080/0969595980050102}.
+\bibitem{hattie2007} HATTIE J, TIMPERLEY H. The power of feedback[J]. Review of Educational Research, 2007, 77(1): 81--112. \href{https://doi.org/10.3102/003465430298487}{DOI:10.3102/003465430298487}.
+\bibitem{biggs1996} BIGGS J. Enhancing teaching through constructive alignment[J]. Higher Education, 1996, 32(3): 347--364. \href{https://doi.org/10.1007/BF00138871}{DOI:10.1007/BF00138871}.
+\bibitem{lazonder2016guidance} LAZONDER A W, HARMSEN R. Meta-analysis of inquiry-based learning: Effects of guidance[J]. Review of Educational Research, 2016, 86(3): 681--718. \href{https://doi.org/10.3102/0034654315627366}{DOI:10.3102/0034654315627366}.
+\bibitem{chi1989selfexplanation} CHI M T H, BASSOK M, LEWIS M W, et al. Self-explanations: How students study and use examples in learning to solve problems[J]. Cognitive Science, 1989, 13(2): 145--182. \href{https://doi.org/10.1207/s15516709cog1302_1}{DOI:10.1207/s15516709cog1302\_1}.
+\bibitem{crouch2001peer} CROUCH C H, MAZUR E. Peer Instruction: Ten years of experience and results[J]. American Journal of Physics, 2001, 69(9): 970--977. \href{https://doi.org/10.1119/1.1374249}{DOI:10.1119/1.1374249}.
+\bibitem{mayermoreno2003load} MAYER R E, MORENO R. Nine ways to reduce cognitive load in multimedia learning[J]. Educational Psychologist, 2003, 38(1): 43--52. \href{https://doi.org/10.1207/S15326985EP3801_6}{DOI:10.1207/S15326985EP3801\_6}.
+\bibitem{unesco2023} MIAO F, HOLMES W. Guidance for generative AI in education and research[M/OL]. Paris: UNESCO, 2023[2026-09-14]. \href{https://unesdoc.unesco.org/ark:/48223/pf0000386693}{UNESCO官方文本}. \href{https://doi.org/10.54675/EWZM9535}{DOI:10.54675/EWZM9535}.
+\bibitem{hake1998} HAKE R R. Interactive-engagement versus traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses[J]. American Journal of Physics, 1998, 66(1): 64--74. \href{https://doi.org/10.1119/1.18809}{DOI:10.1119/1.18809}.
+\bibitem{contest2026topics} 第十二届全国大学生物理实验竞赛（创新）组织委员会. 自选类题目：自选题2 教学资源和虚仿[EB/OL]. 2026[2026-09-17]. \href{https://jwc.ustb.edu.cn/docs/2026-03/dde396b838464186ac10abecff422cfc.pdf}{组委会题目说明}.
+\bibitem{contest2026rubric} 第十二届全国大学生物理实验竞赛（创新）组织委员会. 自选课题类作品评审标准[EB/OL]. 2026[2026-09-17]. \href{https://jwc.ustb.edu.cn/docs/2026-03/863ded99bd1e4ef8b28cad7664932a79.pdf}{组委会评审标准}.
+\bibitem{contest2026integrity} 第十二届全国大学生物理实验竞赛（创新）组织委员会. 违规和学术不端行为处理办法[EB/OL]. (2026-02-01)[2026-09-17]. \href{https://jwc.ustb.edu.cn/docs/2026-03/a293ec3671ea4b2d9218876f2e58bd23.pdf}{组委会学术规范}.
+\bibitem{julialinalg} JULIA CONTRIBUTORS. Linear Algebra[EB/OL]. [2026-09-17]. \href{https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/}{Julia官方线性代数文档}.
+\bibitem{makieobservables} MAKIE CONTRIBUTORS. Observables[EB/OL]. [2026-09-17]. \href{https://docs.makie.org/stable/explanations/observables}{Makie官方响应式更新文档}.
+\bibitem{streamlitapi} STREAMLIT. API Reference[EB/OL]. [2026-09-17]. \href{https://docs.streamlit.io/develop/api-reference}{Streamlit官方接口文档}.
+\bibitem{robertson2009} ROBERTSON S, ZARAGOZA H. The probabilistic relevance framework: BM25 and beyond[J]. Foundations and Trends in Information Retrieval, 2009, 3(4): 333--389. DOI:10.1561/1500000019. \href{https://www.staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf}{作者存档原论文}.
+\end{thebibliography}
+\end{document}

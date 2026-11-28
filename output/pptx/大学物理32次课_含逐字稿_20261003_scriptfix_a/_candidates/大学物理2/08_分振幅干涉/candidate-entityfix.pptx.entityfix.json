@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_a\\_candidates\\大学物理2\\08_分振幅干涉\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_scriptfix_a\\_candidates\\大学物理2\\08_分振幅干涉\\candidate-entityfix.pptx",
+  "inputSha256": "c22693c55b02e84547d55dce2a3da328555c410dc9c0e522cc5c1c7fc629ed0f",
+  "outputSha256": "c22693c55b02e84547d55dce2a3da328555c410dc9c0e522cc5c1c7fc629ed0f",
+  "sourceUnchanged": true
+}

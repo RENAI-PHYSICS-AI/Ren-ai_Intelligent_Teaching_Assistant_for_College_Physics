@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>变式：劈尖中充入液体</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">λ₀=600 nm，θ=1.0×10⁻³ rad</tspan></text>
+<path d="M260 785 L1340 785 L1340 590 Z" fill="#103454" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="260" y1="818" x2="1340" y2="818" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<line x1="1180" y1="625" x2="1180" y2="785" stroke="#f4c95d" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 10"/>
+<text x="1220" y="720" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="43" font-weight="400" text-anchor="start"><tspan x="1220" dy="0">e</tspan></text>
+<path d="M535 785 A275 275 0 0 0 532 736" fill="none" stroke="#f4c95d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="690" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="600" dy="0">θ</tspan></text>
+<line x1="800" y1="355" x2="800" y2="540" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M800,540 L790.63,520.54 L809.37,520.54 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1010" y="450" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1010" dy="0">垂直入射</tspan></text>
+<text x="840" y="920" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="43" font-weight="400" text-anchor="middle"><tspan x="840" dy="0">液体膜n=1.50</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

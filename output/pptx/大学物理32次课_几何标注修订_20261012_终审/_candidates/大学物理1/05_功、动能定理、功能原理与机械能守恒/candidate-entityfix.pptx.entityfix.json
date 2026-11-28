@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\05_功、动能定理、功能原理与机械能守恒\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\05_功、动能定理、功能原理与机械能守恒\\candidate-entityfix.pptx",
+  "inputSha256": "7651a698c2a18c1cd9ac54877503bd342f30588b3708665795dbbd7497fead40",
+  "outputSha256": "7651a698c2a18c1cd9ac54877503bd342f30588b3708665795dbbd7497fead40",
+  "sourceUnchanged": true
+}

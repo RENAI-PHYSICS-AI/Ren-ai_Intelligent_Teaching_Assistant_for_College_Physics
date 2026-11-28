@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>导体表面的薄柱高斯面</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">导体表面的薄柱高斯面</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="150" y="650" width="1300" height="280" rx="0" fill="#103454" stroke="#b8c9d9" stroke-width="4"/>
+<text x="800" y="820" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">导体内部：E = 0</tspan></text>
+<text x="230" y="635" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="230" dy="0">+</tspan></text>
+<line x1="230" y1="590" x2="230" y2="280" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M230,280 L239.37,299.46 L220.63,299.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="365" y="635" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="365" dy="0">+</tspan></text>
+<line x1="365" y1="590" x2="365" y2="280" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M365,280 L374.37,299.46 L355.63,299.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="635" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="500" dy="0">+</tspan></text>
+<line x1="500" y1="590" x2="500" y2="280" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M500,280 L509.37,299.46 L490.63,299.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="635" y="635" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="635" dy="0">+</tspan></text>
+<line x1="635" y1="590" x2="635" y2="280" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M635,280 L644.37,299.46 L625.63,299.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="770" y="635" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="770" dy="0">+</tspan></text>
+<line x1="770" y1="590" x2="770" y2="280" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M770,280 L779.37,299.46 L760.63,299.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="905" y="635" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="905" dy="0">+</tspan></text>
+<line x1="905" y1="590" x2="905" y2="280" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M905,280 L914.37,299.46 L895.63,299.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1040" y="635" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="1040" dy="0">+</tspan></text>
+<line x1="1040" y1="590" x2="1040" y2="280" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1040,280 L1049.37,299.46 L1030.63,299.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1175" y="635" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="1175" dy="0">+</tspan></text>
+<line x1="1175" y1="590" x2="1175" y2="280" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1175,280 L1184.37,299.46 L1165.63,299.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1310" y="635" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="1310" dy="0">+</tspan></text>
+<line x1="1310" y1="590" x2="1310" y2="280" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1310,280 L1319.37,299.46 L1300.63,299.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="600" y="490" width="360" height="265" rx="0" fill="none" stroke="#f4c95d" stroke-width="5"/>
+<text x="1050" y="530" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1050" dy="0">薄柱高斯面</tspan></text>
+<text x="810" y="370" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="810" dy="0">E外 = σ/ε₀</tspan></text>
+<text x="800" y="1000" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">外底面面积 A；包围表面电荷 σA</tspan></text></svg>

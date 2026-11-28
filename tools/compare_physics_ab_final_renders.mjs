@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {createRequire} from 'node:module';
+const require=createRequire('C:/Users/junmo/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/package.json'),sharp=require('sharp');
+const root=path.resolve('tmp/physics_ab_20261014/build'),r=JSON.parse(await fs.readFile(path.join(root,'final_render_audit.json'),'utf8')),stage=JSON.parse(await fs.readFile('output/大学物理AB课件_20261014/manifest.json','utf8'));
+if(!r.complete||r.artifacts.length!==40)throw Error('Incomplete final renders');
+const records=[];
+for(const a of r.artifacts){const m=stage.artifacts.find(m=>m.course===a.course&&m.lessonNo===a.lessonNo);for(const p of a.pngs){const source=path.join(root,'source_layout',m.directory,`source-slide-${String(p.page).padStart(2,'0')}.png`);const x=await sharp(source).removeAlpha().raw().toBuffer({resolveWithObject:true}),y=await sharp(p.path).removeAlpha().raw().toBuffer({resolveWithObject:true});if(x.info.width!==1280||x.info.height!==720||y.info.width!==1280||y.info.height!==720)throw Error('Render geometry mismatch');let sum=0,changed=0;for(let i=0;i<x.data.length;i+=3){let max=0;for(let c=0;c<3;c++){const delta=Math.abs(x.data[i+c]-y.data[i+c]);sum+=delta;max=Math.max(max,delta);}if(max>40)changed++;}records.push({course:a.course,lessonNo:a.lessonNo,page:p.page,meanChannelDifference:sum/x.data.length,changedPixelFraction:changed/(1280*720),source,ppt:p.path});}}
+records.sort((a,b)=>b.changedPixelFraction-a.changedPixelFraction);
+await fs.writeFile(path.join(root,'final_render_comparison.json'),JSON.stringify({pages:records.length,geometryMatched:true,method:'Native final-PPT render compared with individually reviewed source slide; differences rank for visual follow-up, not substitute for source visual review',records},null,2)+'\n');console.log(JSON.stringify({pages:records.length,highestDifferences:records.slice(0,15).map(({course,lessonNo,page,changedPixelFraction})=>({course,lessonNo,page,changedPixelFraction}))}));

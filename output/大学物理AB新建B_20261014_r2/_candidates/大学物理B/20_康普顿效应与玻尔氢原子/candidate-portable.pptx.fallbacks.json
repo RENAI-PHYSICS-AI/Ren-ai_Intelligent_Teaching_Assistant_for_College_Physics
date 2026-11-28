@@ -1,0 +1,210 @@
+{
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建B_20261014_r2\\_candidates\\大学物理B\\20_康普顿效应与玻尔氢原子\\candidate-entityfix.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建B_20261014_r2\\_candidates\\大学物理B\\20_康普顿效应与玻尔氢原子\\candidate-portable.pptx",
+  "inputSha256": "3f24112e7e0002f6aae179169d1e6911d5a016411bc49820b8e801a1697965fe",
+  "outputSha256": "dbfeda13628e6e5d8706d061f60c8a8e7f7306d2fe2302b16678a038b6097bf0",
+  "fallbackCount": 13,
+  "allPngVerified": true,
+  "nonFallbackPartsByteIdentical": true,
+  "sourceUnchanged": true,
+  "pngChecks": [
+    {
+      "pngPart": "ppt/media/image25.png",
+      "svgPart": "ppt/media/image7.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 188,
+      "bytes": 20728,
+      "sha256": "a789b830355e15e400eeb89e9e9494c97df5293ec7daa8e4d14f0b6f713e87c3",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        188
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image30.png",
+      "svgPart": "ppt/media/image8.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 158,
+      "bytes": 17366,
+      "sha256": "f8f4c06d81d909fc6467799ff141867c1b4b4658799cee2a414d2bbd432e2a47",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        158
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image33.png",
+      "svgPart": "ppt/media/image9.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 182,
+      "bytes": 17617,
+      "sha256": "2cf02a15876b1b790f3d0577ab3404dc88d3a965bfac8b894b5a10b43918bdf2",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        182
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image36.png",
+      "svgPart": "ppt/media/image10.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 194,
+      "bytes": 22743,
+      "sha256": "9654542a3d4663a0e95c1923dcc76f4e234dea6c6daca470157a4599c9913f31",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        194
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image39.png",
+      "svgPart": "ppt/media/image11.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 337,
+      "bytes": 26326,
+      "sha256": "904c1fcd0add4a46fc3d11ad36f8972a1a8920ea3bf572c168afbe5eb2fdabee",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        337
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image47.png",
+      "svgPart": "ppt/media/image12.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 149,
+      "bytes": 21919,
+      "sha256": "03a26ec9c9c29ba64d2e054ba2cb9a766bf7baccac84aeef12da103f3d33605b",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        149
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image51.png",
+      "svgPart": "ppt/media/image13.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 185,
+      "bytes": 23259,
+      "sha256": "6b8320d6d92cff1d074a749b9a7f35b4f45f6f013bfce18fc3d8c94aeabf3dd6",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        185
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image4.png",
+      "svgPart": "ppt/media/image.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 269,
+      "bytes": 22284,
+      "sha256": "4db6abe76dd7e6b42dccdb41353179d15f68b1555c7276b3a80e6374b069a28f",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        269
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image11.png",
+      "svgPart": "ppt/media/image2.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 74,
+      "bytes": 16852,
+      "sha256": "eeb2fe7ab251dc54c2399891e0fe1723cab8eded3e3afe7ecb91889c3cb27f00",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        74
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image14.png",
+      "svgPart": "ppt/media/image3.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 129,
+      "bytes": 20963,
+      "sha256": "d55b258767d6c4544a9e91fd4e01ab3059507ff93e6912d38ebff00a74ae3d41",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        129
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image17.png",
+      "svgPart": "ppt/media/image4.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 697,
+      "bytes": 40819,
+      "sha256": "1a730c0e1c4737946e5df4bb9aa2d0807829695b8de075930fee517533931d03",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        697
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image19.png",
+      "svgPart": "ppt/media/image5.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 697,
+      "bytes": 40819,
+      "sha256": "1a730c0e1c4737946e5df4bb9aa2d0807829695b8de075930fee517533931d03",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        697
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image20.png",
+      "svgPart": "ppt/media/image6.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 194,
+      "bytes": 25042,
+      "sha256": "1189a681931a40f80a8243ad9de62ab60eb3c0de4c44fbe6b01ce930a622aff0",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        194
+      ]
+    }
+  ],
+  "rasterizer": "Microsoft Edge / Playwright; individual embedded SVG, transparent canvas",
+  "rendered": 12,
+  "cacheHits": 0
+}

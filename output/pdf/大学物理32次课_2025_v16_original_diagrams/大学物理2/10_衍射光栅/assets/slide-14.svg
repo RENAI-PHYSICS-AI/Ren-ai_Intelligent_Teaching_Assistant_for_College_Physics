@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>相近波长对应不同角度</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">相近波长对应不同角度</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="360" y1="815" x2="1390" y2="815" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M1390,815 L1371.98,823.68 L1371.98,806.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="360" y1="815" x2="1250" y2="365" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1250,365 L1236.86,382.14 L1228.40,365.42 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="360" y1="815" x2="1250" y2="265" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M1250,265 L1238.37,283.20 L1228.52,267.26 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1160" y="350" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1160" dy="0">λ₁</tspan></text>
+<text x="1160" y="245" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1160" dy="0">λ₂&gt;λ₁</tspan></text>
+<text x="850" y="950" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="850" dy="0">同一级：λ₂&gt;λ₁ ⇒ θ₂&gt;θ₁</tspan></text></svg>

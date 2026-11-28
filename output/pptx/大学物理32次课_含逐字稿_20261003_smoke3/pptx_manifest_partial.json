@@ -1,0 +1,22 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 2,
+      "title": "位移、速度、加速度与质点运动描述",
+      "directory": "大学物理1/02_位移、速度、加速度与质点运动描述",
+      "pptx": "大学物理1/02_位移、速度、加速度与质点运动描述/lesson.pptx",
+      "slideCount": 30,
+      "pptxSha256": "8fed6ea3066f18ab04d260211395bd5a02261eafab8dd08ec70b42344b969818",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_smoke3\\_candidates\\大学物理1\\02_位移、速度、加速度与质点运动描述\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_含逐字稿_20261003_smoke3\\_candidates\\大学物理1\\02_位移、速度、加速度与质点运动描述\\candidate-portable.pptx.fallbacks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "064ba35d7bbbb114312c6c7b5463b8b023f0d137a36faa3d1107f2df8c439646",
+      "sourcePdfSha256": "74c81097a14e282c009a25987f7f2ef2fd98d7cb7f0ebcb0137f81135fcee1f7",
+      "notesSourceSha256": "f258e8633105be0fac4246a208a6ff8f210a9e7a82f807c32c8e09bcb70f8b4f",
+      "nativeTextObjects": 261,
+      "figureObjects": 15,
+      "equationObjects": 11
+    }
+  ]
+}

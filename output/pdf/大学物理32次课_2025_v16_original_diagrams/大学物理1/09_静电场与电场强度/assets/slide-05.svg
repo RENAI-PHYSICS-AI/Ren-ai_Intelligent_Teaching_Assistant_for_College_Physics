@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>电场强度与正试探电荷</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">电场强度与正试探电荷</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="560" cy="590" r="62" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="560" y="605" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="560" dy="0">+</tspan></text>
+<text x="560" y="717" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="560" dy="0">+Q</tspan></text>
+<line x1="645" y1="590" x2="855" y2="590" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M855,590 L836.98,598.68 L836.98,581.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="633.61" y1="632.50" x2="815.48" y2="737.50" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M815.48,737.50 L795.53,736.01 L804.21,720.98 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="602.50" y1="663.61" x2="707.50" y2="845.48" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M707.50,845.48 L690.98,834.21 L706.01,825.53 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="560" y1="675" x2="560" y2="885" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M560,885 L551.32,866.98 L568.68,866.98 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="517.50" y1="663.61" x2="412.50" y2="845.48" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M412.50,845.48 L413.99,825.53 L429.02,834.21 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="486.39" y1="632.50" x2="304.52" y2="737.50" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M304.52,737.50 L315.79,720.98 L324.47,736.01 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="475" y1="590" x2="265" y2="590" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M265,590 L283.02,581.32 L283.02,598.68 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="486.39" y1="547.50" x2="304.52" y2="442.50" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M304.52,442.50 L324.47,443.99 L315.79,459.02 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="517.50" y1="516.39" x2="412.50" y2="334.52" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M412.50,334.52 L429.02,345.79 L413.99,354.47 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="560" y1="505" x2="560" y2="295" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M560,295 L568.68,313.02 L551.32,313.02 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="602.50" y1="516.39" x2="707.50" y2="334.52" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M707.50,334.52 L706.01,354.47 L690.98,345.79 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="633.61" y1="547.50" x2="815.48" y2="442.50" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M815.48,442.50 L804.21,459.02 L795.53,443.99 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1150" cy="590" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="1173" y="570" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1173" dy="0">场点 P</tspan></text>
+<circle cx="1150" cy="590" r="37" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="1150" y="605" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1150" dy="0">+</tspan></text>
+<text x="1150" y="692" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1150" dy="0">小试探电荷 q₀</tspan></text>
+<line x1="1200" y1="590" x2="1490" y2="590" stroke="#f4c95d" stroke-width="9" stroke-linecap="round"/>
+<path d="M1490,590 L1460.81,604.06 L1460.81,575.94 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1300" y="510" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1300" dy="0">E →</tspan></text>
+<line x1="1190" y1="720" x2="1410" y2="720" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M1410,720 L1384.05,732.50 L1384.05,707.50 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1290" y="790" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1290" dy="0">F = q₀E</tspan></text>
+<line x1="560" y1="930" x2="1150" y2="930" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="560" y1="917" x2="560" y2="943" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="1150" y1="917" x2="1150" y2="943" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="855" y="908" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="855" dy="0">距离 r</tspan></text></svg>

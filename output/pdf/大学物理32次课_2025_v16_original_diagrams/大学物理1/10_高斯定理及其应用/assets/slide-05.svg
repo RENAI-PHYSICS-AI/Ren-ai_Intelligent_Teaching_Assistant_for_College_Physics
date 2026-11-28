@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>高斯面内外的电荷</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">高斯面内外的电荷</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="630" cy="600" rx="420" ry="310" fill="none" stroke="#f4c95d" stroke-width="5" stroke-dasharray="16 10"/>
+<circle cx="570" cy="600" r="50" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="570" y="615" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="570" dy="0">+</tspan></text>
+<text x="570" y="715" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="570" dy="0">面内 +q</tspan></text>
+<line x1="645" y1="600" x2="930" y2="600" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M930,600 L911.98,608.68 L911.98,591.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="623.03" y1="653.03" x2="824.56" y2="854.56" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M824.56,854.56 L805.68,847.95 L817.95,835.68 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="570" y1="675" x2="570" y2="960" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M570,960 L561.32,941.98 L578.68,941.98 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="516.97" y1="653.03" x2="315.44" y2="854.56" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M315.44,854.56 L322.05,835.68 L334.32,847.95 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="495" y1="600" x2="210" y2="600" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M210,600 L228.02,591.32 L228.02,608.68 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="516.97" y1="546.97" x2="315.44" y2="345.44" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M315.44,345.44 L334.32,352.05 L322.05,364.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="570" y1="525" x2="570" y2="240" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M570,240 L578.68,258.02 L561.32,258.02 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="623.03" y1="546.97" x2="824.56" y2="345.44" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M824.56,345.44 L817.95,364.32 L805.68,352.05 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1360" cy="600" r="50" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1360" y="615" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="1360" dy="0">−</tspan></text>
+<text x="1360" y="715" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1360" dy="0">面外 −Q</tspan></text>
+<line x1="970" y1="350" x2="1290" y2="510" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1290,510 L1268.40,509.68 L1276.78,492.91 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="970" y1="850" x2="1290" y2="690" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1290,690 L1276.78,707.09 L1268.40,690.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="230" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="500" dy="0">闭合高斯面 S</tspan></text>
+<text x="800" y="1015" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">净通量 ΦE = q / ε₀；面外电荷可改变局部场强</tspan></text></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>例题｜圆盘受恒力矩</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">例题｜圆盘受恒力矩</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="790" cy="620" r="250" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="790" y1="620" x2="1040" y2="620" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="790" y1="620" x2="915" y2="836.51" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="790" y1="620" x2="665" y2="836.51" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="790" y1="620" x2="540" y2="620" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="790" y1="620" x2="665" y2="403.49" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="790" y1="620" x2="915" y2="403.49" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="790" cy="620" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<path d="M 1089.437006149611 700.2339039817814 A 310 310 0 0 0 843.8309350767485 314.7095965662155" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="890.93" y1="326.89" x2="843.83" y2="314.71" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M843.83,314.71 L865.02,310.51 L860.33,328.66 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1040" y1="620" x2="1040" y2="345" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1040,345 L1050.93,367.70 L1029.07,367.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1230" y="450" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1230" dy="0">切向力</tspan></text>
+<text x="330" y="305" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="330" dy="0">M = 4.0 kg</tspan></text>
+<text x="325" y="390" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="325" dy="0">R = 0.50 m</tspan></text>
+<text x="1225" y="650" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1225" dy="0">力矩 2.0 N·m</tspan></text>
+<text x="790" y="960" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="790" dy="0">t = 3.0 s；由静止开始</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">I = 0.50 kg·m²；α = 4.0 rad/s²</tspan></text></svg>

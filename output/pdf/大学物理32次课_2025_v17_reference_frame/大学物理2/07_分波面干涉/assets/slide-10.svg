@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>等间距的明暗条纹</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">等间距的明暗条纹</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="220" y="300" width="1160" height="500" rx="0" fill="#0a1f38" stroke="#b8c9d9" stroke-width="3"/>
+<rect x="305" y="312" width="30" height="476" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="425" y="312" width="30" height="476" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="545" y="312" width="30" height="476" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="665" y="312" width="30" height="476" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="785" y="312" width="30" height="476" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="773" y="305" width="54" height="490" rx="0" fill="none" stroke="#f4c95d" stroke-width="5"/>
+<rect x="905" y="312" width="30" height="476" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="1025" y="312" width="30" height="476" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="1145" y="312" width="30" height="476" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="1265" y="312" width="30" height="476" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<text x="800" y="900" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">相邻同类条纹间距 Δx=λD/d</tspan></text></svg>

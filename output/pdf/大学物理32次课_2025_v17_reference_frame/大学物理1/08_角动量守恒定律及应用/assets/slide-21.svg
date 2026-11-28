@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>角动量守恒的应用边界</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">角动量守恒的应用边界</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="70" y="220" width="700" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="420" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">内部转子：重新分配</tspan></text>
+<rect x="835" y="220" width="700" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">外部喷气：产生外力矩</tspan></text>
+<rect x="275" y="440" width="280" height="320" rx="20" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="415" cy="600" r="90" fill="#103454" stroke="#f4c95d" stroke-width="7"/>
+<line x1="415" y1="600" x2="505" y2="600" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="600" x2="460" y2="677.94" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="600" x2="370" y2="677.94" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="600" x2="325" y2="600" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="600" x2="370" y2="522.06" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<line x1="415" y1="600" x2="460" y2="522.06" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="415" cy="600" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<path d="M 532.4615775982386 642.7525179157086 A 125 125 0 0 0 436.7060222083663 476.899030873474" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="455.70" y1="481.81" x2="436.71" y2="476.90" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M436.71,476.90 L457.89,472.70 L453.20,490.85 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 415 370 A 230 230 0 0 1 614.1858428704209 715" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="629.72" y1="682.42" x2="614.19" y2="715" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M614.19,715 L614.11,693.40 L631.02,701.47 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="865" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">卫星 + 转子总 L 不变</tspan></text>
+<rect x="1075" y="440" width="260" height="320" rx="20" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<path d="M 1075 470 L 990 430 L 990 535 Z" fill="#103454" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="970" y1="470" x2="880" y2="440" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<line x1="950" y1="478" x2="860" y2="448" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<line x1="930" y1="486" x2="840" y2="456" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<line x1="910" y1="494" x2="820" y2="464" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M 1255.646094697042 392.3259473478503 A 215 215 0 0 1 1402.0339134689702 673.5343308150187" fill="none" stroke="#ff8e83" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1411.05" y1="641.02" x2="1402.03" y2="673.53" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M1402.03,673.53 L1398.20,652.28 L1416.27,657.29 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1180" y="865" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">喷气外力矩改变 L</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">守恒条件必须针对所选系统及所选轴检查</tspan></text></svg>

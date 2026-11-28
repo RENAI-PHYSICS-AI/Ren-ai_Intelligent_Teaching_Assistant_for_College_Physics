@@ -62,9 +62,9 @@
 
 课程清单为 `agnet/course_videos.json`。MP4与PDF默认放在本发布目录的 `教学素材/视频课程/` 下，按 `dawu1`、`dawu2`、`dawua`、`dawub` 分类；短版、90分钟版和课件分别命名为 `lessonNN.mp4`、`lessonNN-90min.mp4`、`lessonNN.pdf`。只有清单已登记的90分钟版才显示版本切换；对应PDF存在时才显示课件下载按钮。
 
-可在 `config/physics-assistant.env` 中设置 `PHYSICS_COURSE_VIDEO_DIR=../教学素材/视频课程` 和 `PHYSICS_COURSE_VIDEO_CATALOG=course_videos.json`；这两个相对路径以 `agnet/` 为基准。媒体需独立准备和迁移，基础安装不会自动下载全部课程视频。短版72课约3.23 GiB，已上架的90分钟版32课另需约4.93 GiB，部署时还应预留PDF及后续更新空间。视频迁移时按清单核对大小与SHA-256，PDF另行核对。
+可在 `config/physics-assistant.env` 中设置 `PHYSICS_COURSE_VIDEO_DIR=../教学素材/视频课程` 和 `PHYSICS_COURSE_VIDEO_CATALOG=course_videos.json`；这两个相对路径以 `agnet/` 为基准。媒体已通过Git LFS发布，克隆仓库后应运行 `git lfs pull` 取回完整文件；基础安装器不会替代这一步。短版72课约3.23 GiB，已上架的90分钟版32课另需约4.93 GiB，部署时还应预留PDF、LFS缓存及后续更新空间。视频迁移时按清单核对大小与SHA-256，PDF另行核对。
 
-主页面平铺课程选项，左侧课次列表显示短版时长，切换版本后主页面显示当前版本时长。短版实际约15–32分钟，90分钟版为90分钟，不将所有视频标为固定20分钟。播放与下载通过现有HTTPS入口的 `/agent/course-videos/...`，支持进度拖动与缓存校验，无需新增校园网端口。媒体文件保留各自授权条件，不随本次README更新上传到GitHub。
+主页面平铺课程选项，左侧课次列表显示短版时长，切换版本后主页面显示当前版本时长。短版实际约15–32分钟，90分钟版为90分钟，不将所有视频标为固定20分钟。播放与下载通过现有HTTPS入口的 `/agent/course-videos/...`，支持进度拖动与缓存校验，无需新增校园网端口。媒体文件保留各自授权条件。
 
 ## 环境要求
 

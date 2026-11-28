@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>达到40%卡诺效率的可逆极限</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">达到40%卡诺效率的可逆极限</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="410" y="205" width="780" height="140" rx="22" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="800" y="293" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">热源 600 K</tspan></text>
+<rect x="570" y="475" width="460" height="220" rx="34" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="800" y="605" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">热机</tspan></text>
+<rect x="410" y="835" width="780" height="135" rx="22" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="800" y="920" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">冷源 360 K</tspan></text>
+<line x1="800" y1="355" x2="800" y2="465" stroke="#ff8e83" stroke-width="9" stroke-linecap="round"/>
+<path d="M800,465 L785.94,435.81 L814.06,435.81 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="980" y="415" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="980" dy="0">1200 J</tspan></text>
+<line x1="800" y1="705" x2="800" y2="820" stroke="#20c9d8" stroke-width="9" stroke-linecap="round"/>
+<path d="M800,820 L785.94,790.81 L814.06,790.81 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="980" y="780" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="980" dy="0">720 J</tspan></text>
+<line x1="1045" y1="585" x2="1390" y2="585" stroke="#f4c95d" stroke-width="9" stroke-linecap="round"/>
+<path d="M1390,585 L1360.81,599.06 L1360.81,570.94 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1225" y="525" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1225" dy="0">480 J</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">η=480/1200=40%=1−360/600：仅理想可逆极限可达到</tspan></text></svg>

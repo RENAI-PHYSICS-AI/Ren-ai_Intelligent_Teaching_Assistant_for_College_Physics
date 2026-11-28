@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>3.12 kJ的能量账本</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">3.12 kJ的能量账本</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 970 450 L 310 450 L 310 770 L 970 770" fill="none" stroke="#b8c9d9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="315" y="455" width="470.20" height="310" rx="0" fill="#103454" stroke="none" stroke-width="0"/>
+<rect x="773.20" y="433" width="24" height="354" rx="0" fill="#f7fbff" stroke="#f7fbff" stroke-width="3"/>
+<line x1="797.20" y1="610" x2="1145" y2="610" stroke="#f7fbff" stroke-width="14" stroke-linecap="round"/>
+<circle cx="355" cy="508" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="438" cy="569" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="521" cy="630" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="604" cy="691" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="687" cy="542" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="380" cy="603" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="463" cy="664" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="546" cy="515" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="629" cy="576" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="712" cy="637" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="405" cy="698" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="488" cy="549" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="547.60" y="630" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="547.60" dy="0">理想气体</tspan></text>
+<line x1="210" y1="885" x2="640" y2="885" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M640,885 L617.30,895.93 L617.30,874.07 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="950" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">Q &gt; 0 吸热</tspan></text>
+<line x1="850.20" y1="360" x2="1135" y2="360" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1135,360 L1112.30,370.93 L1112.30,349.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1020" y="315" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1020" dy="0">A &gt; 0</tspan></text>
+<text x="800" y="235" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">3.12 kJ = 1.87 kJ + 1.25 kJ</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">同一份吸热在增加内能和对外做功之间分配</tspan></text></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>轮胎升温使压强增加</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">轮胎升温使压强增加</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="650" cy="550" r="290" fill="#103454" stroke="#b8c9d9" stroke-width="45"/>
+<circle cx="650" cy="550" r="165" fill="#0a1f38" stroke="#b8c9d9" stroke-width="15"/>
+<circle cx="850" cy="550" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="483.91" cy="702.14" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="669.89" cy="323.59" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="774.25" cy="712.09" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="475.42" cy="519.09" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="794.50" cy="458.12" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="600.21" cy="735.04" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="548.78" cy="354.99" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="865.72" cy="628.85" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="453.68" cy="630.96" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="727.91" cy="383.66" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="700.81" cy="712.23" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="490.93" cy="457.72" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="857.67" cy="504.45" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="517.79" cy="737.86" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="621.91" cy="332.30" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="796.25" cy="673.41" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="478.98" cy="556.96" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="775.88" cy="424.90" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="640.41" cy="754.27" r="8" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1060" y1="385" x2="1390" y2="385" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1390,385 L1367.30,395.93 L1367.30,374.07 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1220" y="310" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1220" dy="0">T升高</tspan></text>
+<line x1="1060" y1="660" x2="1390" y2="660" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1390,660 L1367.30,670.93 L1367.30,649.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1220" y="800" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1220" dy="0">近似定容：p升高</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">忽略漏气和体积变化时，p/T保持不变</tspan></text></svg>

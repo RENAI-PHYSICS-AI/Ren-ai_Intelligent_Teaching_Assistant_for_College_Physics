@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜弹簧发射</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">k=200 N/m，压缩量0.10 m，水平面光滑</tspan></text>
+<line x1="140" y1="350" x2="140" y2="840" stroke="#b8c9d9" stroke-width="9" stroke-linecap="round"/>
+<line x1="140" y1="840" x2="1450" y2="840" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<polyline points="140,700 165,700 165,675 193,725 221,675 249,725 277,675 305,725 333,675 361,725 389,675 417,725 445,675 473,725 501,675 529,725 557,675 585,725 613,675 641,725 669,675 697,725 725,675 725,700 750,700" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="750" y="645" width="200" height="195" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<text x="850" y="758.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="850" dy="0">0.50 kg</tspan></text>
+<text x="1050" y="720" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1050" dy="0">释放前</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

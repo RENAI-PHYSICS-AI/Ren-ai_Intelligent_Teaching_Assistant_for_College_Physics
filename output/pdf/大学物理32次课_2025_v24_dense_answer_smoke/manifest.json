@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T09:48:37.876Z",
+  "artifactCount": 1,
+  "pairCount": 1,
+  "courses": [
+    {
+      "course": "大学物理1",
+      "lessonCount": 1,
+      "source": "tmp/lesson_data/course1_full_question_answers.json"
+    }
+  ],
+  "format": {
+    "markdownEncoding": "UTF-8",
+    "slidesPerLesson": 30,
+    "baseSlidesPerLesson": 24,
+    "teachingHoursPerLesson": 2,
+    "classDurationMinutes": 90,
+    "visualsPerLesson": 12,
+    "visualSlides": [
+      3,
+      5,
+      6,
+      8,
+      10,
+      12,
+      14,
+      15,
+      18,
+      20,
+      21,
+      23
+    ],
+    "pdfPageSizePt": {
+      "width": 960,
+      "height": 540
+    },
+    "aspectRatio": "16:9"
+  },
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 4,
+      "week": "第十三周",
+      "chapter": "2.2 动量定理和动量守恒定律",
+      "title": "动量定理与动量守恒定律",
+      "teachingHours": 2,
+      "durationMinutes": 90,
+      "questionOnlyPages": [
+        9,
+        13,
+        15,
+        21,
+        24,
+        27
+      ],
+      "questionScenePages": [
+        9,
+        13,
+        15,
+        17,
+        21,
+        24,
+        27
+      ],
+      "pageRoles": [
+        {
+          "page": 1,
+          "sourceSlide": 1,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 2,
+          "sourceSlide": 2,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 3,
+          "sourceSlide": 3,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 4,
+          "sourceSlide": 4,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 5,
+          "sourceSlide": 5,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 6,
+          "sourceSlide": 6,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 7,
+          "sourceSlide": 7,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 8,
+          "sourceSlide": 8,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 9,
+          "sourceSlide": 9,
+          "questionOnly": true,
+          "questionScene": true,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 10,
+          "sourceSlide": 9,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": true,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 11,
+          "sourceSlide": 10,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 12,
+          "sourceSlide": 11,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 13,
+          "sourceSlide": 12,
+          "questionOnly": true,
+          "questionScene": true,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 14,
+          "sourceSlide": 12,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": true,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 15,
+          "sourceSlide": 13,
+          "questionOnly": true,
+          "questionScene": true,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 16,
+          "sourceSlide": 13,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": true,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 17,
+          "sourceSlide": 14,
+          "questionOnly": false,
+          "questionScene": true,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 18,
+          "sourceSlide": 15,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 19,
+          "sourceSlide": 16,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": true,
+          "repeatedQuestion": true
+        },
+        {
+          "page": 20,
+          "sourceSlide": 17,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 21,
+          "sourceSlide": 18,
+          "questionOnly": true,
+          "questionScene": true,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 22,
+          "sourceSlide": 18,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": true,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 23,
+          "sourceSlide": 19,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 24,
+          "sourceSlide": 20,
+          "questionOnly": true,
+          "questionScene": true,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 25,
+          "sourceSlide": 20,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": true,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 26,
+          "sourceSlide": 21,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 27,
+          "sourceSlide": 22,
+          "questionOnly": true,
+          "questionScene": true,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 28,
+          "sourceSlide": 22,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": true,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 29,
+          "sourceSlide": 23,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        },
+        {
+          "page": 30,
+          "sourceSlide": 24,
+          "questionOnly": false,
+          "questionScene": false,
+          "hasAnswer": false,
+          "repeatedQuestion": false
+        }
+      ],
+      "answerOnlyPages": [],
+      "homework": {
+        "course": "大学物理1",
+        "no": 4,
+        "review": "§2-2",
+        "required": [
+          "2-8（动量与重力冲量）",
+          "2-10（斜撞板的平均冲力）",
+          "2-13（人跳上小车）"
+        ],
+        "optional": [
+          "2-11（1）（2）（爆炸的分量守恒）"
+        ],
+        "requiredPages": "第56页",
+        "optionalPages": "第56页",
+        "instructions": "明确研究系统与同一惯性系，画初末动量及冲量方向，说明动量守恒条件。",
+        "references": [
+          {
+            "ids": [
+              "2-8",
+              "2-10",
+              "2-11",
+              "2-13"
+            ],
+            "printPage": 56,
+            "pdfPage": 64
+          }
+        ]
+      },
+      "slideTimings": [
+        {
+          "slide": 1,
+          "minutes": 2
+        },
+        {
+          "slide": 2,
+          "minutes": 4
+        },
+        {
+          "slide": 3,
+          "minutes": 4
+        },
+        {
+          "slide": 4,
+          "minutes": 4
+        },
+        {
+          "slide": 5,
+          "minutes": 4
+        },
+        {
+          "slide": 6,
+          "minutes": 4
+        },
+        {
+          "slide": 7,
+          "minutes": 4
+        },
+        {
+          "slide": 8,
+          "minutes": 5
+        },
+        {
+          "slide": 9,
+          "minutes": 2
+        },
+        {
+          "slide": 10,
+          "minutes": 1
+        },
+        {
+          "slide": 11,
+          "minutes": 4
+        },
+        {
+          "slide": 12,
+          "minutes": 4
+        },
+        {
+          "slide": 13,
+          "minutes": 3
+        },
+        {
+          "slide": 14,
+          "minutes": 1
+        },
+        {
+          "slide": 15,
+          "minutes": 2
+        },
+        {
+          "slide": 16,
+          "minutes": 1
+        },
+        {
+          "slide": 17,
+          "minutes": 4
+        },
+        {
+          "slide": 18,
+          "minutes": 5
+        },
+        {
+          "slide": 19,
+          "minutes": 4
+        },
+        {
+          "slide": 20,
+          "minutes": 4
+        },
+        {
+          "slide": 21,
+          "minutes": 3
+        },
+        {
+          "slide": 22,
+          "minutes": 1
+        },
+        {
+          "slide": 23,
+          "minutes": 4
+        },
+        {
+          "slide": 24,
+          "minutes": 3
+        },
+        {
+          "slide": 25,
+          "minutes": 1
+        },
+        {
+          "slide": 26,
+          "minutes": 4
+        },
+        {
+          "slide": 27,
+          "minutes": 2
+        },
+        {
+          "slide": 28,
+          "minutes": 1
+        },
+        {
+          "slide": 29,
+          "minutes": 3
+        },
+        {
+          "slide": 30,
+          "minutes": 2
+        }
+      ],
+      "directory": "大学物理1/04_动量定理与动量守恒定律",
+      "markdown": "大学物理1/04_动量定理与动量守恒定律/lesson.md",
+      "pdf": "大学物理1/04_动量定理与动量守恒定律/lesson.pdf",
+      "slideCount": 30,
+      "pageSizePt": {
+        "width": 960,
+        "height": 540
+      },
+      "sha256": {
+        "markdown": "cfbcd23b4d90ccbdb5b6c317405e0e07bc02ff479e79ba32301469beab7e1a63",
+        "pdf": "c75deaca182d7b6b97e702648830712c04d9ffa801adc3a5bce6fcb4fbb155cc"
+      },
+      "bytes": {
+        "markdown": 13579,
+        "pdf": 1157635
+      },
+      "formulas": [
+        {
+          "hash": "abe07140eea7",
+          "status": "svg"
+        },
+        {
+          "hash": "5a6695de1348",
+          "status": "svg"
+        },
+        {
+          "hash": "3e18900312e1",
+          "status": "svg"
+        },
+        {
+          "hash": "2964e688e2b0",
+          "status": "svg"
+        },
+        {
+          "hash": "06c004e17b09",
+          "status": "svg"
+        },
+        {
+          "hash": "6c0e49df7f74",
+          "status": "svg"
+        },
+        {
+          "hash": "8d60df720733",
+          "status": "svg"
+        },
+        {
+          "hash": "8bb8e5622cd1",
+          "status": "svg"
+        },
+        {
+          "hash": "b3242806aaff",
+          "status": "svg"
+        },
+        {
+          "hash": "7ce08e9fe951",
+          "status": "svg"
+        },
+        {
+          "hash": "1599b2de06f7",
+          "status": "svg"
+        },
+        {
+          "hash": "4b22c3bbe236",
+          "status": "svg"
+        },
+        {
+          "hash": "20f89d66bc53",
+          "status": "svg"
+        },
+        {
+          "hash": "8cddc9300023",
+          "status": "svg"
+        }
+      ],
+      "visuals": [
+        {
+          "slide": 3,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-03.svg",
+          "sha256": "a18f9ee8295116910f9687152ea9407a21af94edd1fd2d5b1f8df9f9b50476ef",
+          "bytes": 11149,
+          "width": 1600,
+          "height": 1100,
+          "alt": "动量与冲量的原绘物理示意图",
+          "caption": "动量与冲量：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+          "sourcePage": 415,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right",
+          "questionScene": false
+        },
+        {
+          "slide": 5,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-05.svg",
+          "sha256": "ff6ee8d052beaa2a09f6f18dbf214e3c07a77359d225f97712ffa889af329856",
+          "bytes": 3575,
+          "width": 1600,
+          "height": 1100,
+          "alt": "质点与系统的动量定理的原绘物理示意图",
+          "caption": "质点与系统的动量定理：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-动量和角动量(1+1合并).pdf",
+          "sourcePage": 3,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left",
+          "questionScene": false
+        },
+        {
+          "slide": 6,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-06.svg",
+          "sha256": "6bd2dc1c20901523d3890b12d75cbbe31bdd554a1ae28b6de055e62bc68e48db",
+          "bytes": 24638,
+          "width": 1600,
+          "height": 1100,
+          "alt": "动量何时守恒的原绘物理示意图",
+          "caption": "动量何时守恒：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/2质点动力学.pdf",
+          "sourcePage": 33,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right",
+          "questionScene": false
+        },
+        {
+          "slide": 8,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-08.svg",
+          "sha256": "01f6b891846537c885ed9d9602c5deb4b646f8a8d3c5f95dd47e7654ef40789b",
+          "bytes": 4836,
+          "width": 1600,
+          "height": 1100,
+          "alt": "守恒可以只在某个方向成立的原绘物理示意图",
+          "caption": "守恒可以只在某个方向成立：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+          "sourcePage": 467,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left",
+          "questionScene": false
+        },
+        {
+          "slide": 11,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-10.svg",
+          "sha256": "7f0237dce4bc9448ac0590aa8f328483f71d287e67822db015ea874d11a8debd",
+          "bytes": 31093,
+          "width": 1600,
+          "height": 1100,
+          "alt": "碰撞解题方法的原绘物理示意图",
+          "caption": "碰撞解题方法：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+          "sourcePage": 428,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right",
+          "questionScene": false
+        },
+        {
+          "slide": 13,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-12-question.svg",
+          "sha256": "63a0094062d573dc0f16a5f1aadfef42ff21d4d76e493bc2416fc5ed904934a0",
+          "bytes": 3215,
+          "width": 1600,
+          "height": 1100,
+          "alt": "读图微例题｜三角形冲量的无答案物理情景图",
+          "caption": "读图微例题｜三角形冲量：图示装置与已知条件。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/2质点动力学.pdf",
+          "sourcePage": 24,
+          "cropHint": "original-vector-question-scene",
+          "layout": "split-left",
+          "questionScene": true
+        },
+        {
+          "slide": 14,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-12.svg",
+          "sha256": "7454b62fefc453d65507b38880e49f0444c697abb066a45efc4c0191a4f57866",
+          "bytes": 19785,
+          "width": 1600,
+          "height": 1100,
+          "alt": "读图微例题｜三角形冲量的原绘物理示意图",
+          "caption": "读图微例题｜三角形冲量：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/2质点动力学.pdf",
+          "sourcePage": 24,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left",
+          "questionScene": false
+        },
+        {
+          "slide": 17,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-14-question.svg",
+          "sha256": "135d538dc9e161800260fc80718624272e5713cd82900a3fc90b3b574dba5dde",
+          "bytes": 2649,
+          "width": 1600,
+          "height": 1100,
+          "alt": "例题｜小车粘连碰撞的无答案物理情景图",
+          "caption": "例题｜小车粘连碰撞：图示装置与已知条件。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/20_OpenStax_AP_College_Physics.pdf",
+          "sourcePage": 348,
+          "cropHint": "original-vector-question-scene",
+          "layout": "split-right",
+          "questionScene": true
+        },
+        {
+          "slide": 18,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-15.svg",
+          "sha256": "7152129df53909a4e8b363385355ada84c38828a91ec429463b410a7a142811d",
+          "bytes": 4592,
+          "width": 1600,
+          "height": 1100,
+          "alt": "粘连碰撞的建模表的原绘物理示意图",
+          "caption": "粘连碰撞的建模表：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/19_OpenStax_College_Physics.pdf",
+          "sourcePage": 773,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left",
+          "questionScene": false
+        },
+        {
+          "slide": 21,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-18-question.svg",
+          "sha256": "94a1fff29c8927184fe4cbe4309148dd483de1f37401587e01bea11a5f66eb99",
+          "bytes": 2709,
+          "width": 1600,
+          "height": 1100,
+          "alt": "拓展例题｜反冲的无答案物理情景图",
+          "caption": "拓展例题｜反冲：图示装置与已知条件。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/2质点动力学.pdf",
+          "sourcePage": 28,
+          "cropHint": "original-vector-question-scene",
+          "layout": "split-right",
+          "questionScene": true
+        },
+        {
+          "slide": 22,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-18.svg",
+          "sha256": "7426b0e6416a0af167b6258608b94b5b3cf6aec3b1d6a90e7760789397a64c0e",
+          "bytes": 16556,
+          "width": 1600,
+          "height": 1100,
+          "alt": "拓展例题｜反冲的原绘物理示意图",
+          "caption": "拓展例题｜反冲：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/仁爱学院/教学课件ppt/22231大学物理1ppt-袁泉/2质点动力学.pdf",
+          "sourcePage": 28,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right",
+          "questionScene": false
+        },
+        {
+          "slide": 24,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-20-question.svg",
+          "sha256": "fefdad421420b5a6a895b5a2c5cbbfffde24e9a5ad958dd5c821501d80f4550c",
+          "bytes": 2426,
+          "width": 1600,
+          "height": 1100,
+          "alt": "即时练习｜子弹与木块的无答案物理情景图",
+          "caption": "即时练习｜子弹与木块：图示装置与已知条件。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+          "sourcePage": 476,
+          "cropHint": "original-vector-question-scene",
+          "layout": "split-left",
+          "questionScene": true
+        },
+        {
+          "slide": 25,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-20.svg",
+          "sha256": "d08c31e7e5b2a719186fab56959f57d92d7bb0d468535eb878b5ba90539fe147",
+          "bytes": 18975,
+          "width": 1600,
+          "height": 1100,
+          "alt": "即时练习｜子弹与木块的原绘物理示意图",
+          "caption": "即时练习｜子弹与木块：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+          "sourcePage": 476,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left",
+          "questionScene": false
+        },
+        {
+          "slide": 26,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-21.svg",
+          "sha256": "4ba08ddac1fe1a21e5b7eecef0b20cbddf5635f06db8fafda6614a89ed45f2a1",
+          "bytes": 2939,
+          "width": 1600,
+          "height": 1100,
+          "alt": "碰撞安全的物理依据的原绘物理示意图",
+          "caption": "碰撞安全的物理依据：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/经典教材/国际开放经典教材/01_OpenStax_University_Physics_Volume_1.pdf",
+          "sourcePage": 416,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-right",
+          "questionScene": false
+        },
+        {
+          "slide": 29,
+          "file": "大学物理1/04_动量定理与动量守恒定律/assets/slide-23.svg",
+          "sha256": "f71f2ca96aa3a6109f16b3a4f130960903ae21593042c9449cfa6dc824db9ad4",
+          "bytes": 17867,
+          "width": 1600,
+          "height": 1100,
+          "alt": "三分钟知识图谱的原绘物理示意图",
+          "caption": "三分钟知识图谱：方向与条件见图中标注。",
+          "credit": "原创 SVG 物理教学示意图",
+          "sourcePdf": "教学素材/课程PPT/湖南大学/混合教学-合集/混合教学-PPT/大物1-动量和角动量(1+1合并).pdf",
+          "sourcePage": 6,
+          "cropHint": "original-vector-diagram",
+          "layout": "split-left",
+          "questionScene": false
+        }
+      ],
+      "qaFiles": [
+        "大学物理1/04_动量定理与动量守恒定律/p01.png",
+        "大学物理1/04_动量定理与动量守恒定律/p02.png",
+        "大学物理1/04_动量定理与动量守恒定律/p03.png",
+        "大学物理1/04_动量定理与动量守恒定律/p04.png",
+        "大学物理1/04_动量定理与动量守恒定律/p05.png",
+        "大学物理1/04_动量定理与动量守恒定律/p06.png",
+        "大学物理1/04_动量定理与动量守恒定律/p07.png",
+        "大学物理1/04_动量定理与动量守恒定律/p08.png",
+        "大学物理1/04_动量定理与动量守恒定律/p09.png",
+        "大学物理1/04_动量定理与动量守恒定律/p10.png",
+        "大学物理1/04_动量定理与动量守恒定律/p11.png",
+        "大学物理1/04_动量定理与动量守恒定律/p12.png",
+        "大学物理1/04_动量定理与动量守恒定律/p13.png",
+        "大学物理1/04_动量定理与动量守恒定律/p14.png",
+        "大学物理1/04_动量定理与动量守恒定律/p15.png",
+        "大学物理1/04_动量定理与动量守恒定律/p16.png",
+        "大学物理1/04_动量定理与动量守恒定律/p17.png",
+        "大学物理1/04_动量定理与动量守恒定律/p18.png",
+        "大学物理1/04_动量定理与动量守恒定律/p19.png",
+        "大学物理1/04_动量定理与动量守恒定律/p20.png",
+        "大学物理1/04_动量定理与动量守恒定律/p21.png",
+        "大学物理1/04_动量定理与动量守恒定律/p22.png",
+        "大学物理1/04_动量定理与动量守恒定律/p23.png",
+        "大学物理1/04_动量定理与动量守恒定律/p24.png",
+        "大学物理1/04_动量定理与动量守恒定律/p25.png",
+        "大学物理1/04_动量定理与动量守恒定律/p26.png",
+        "大学物理1/04_动量定理与动量守恒定律/p27.png",
+        "大学物理1/04_动量定理与动量守恒定律/p28.png",
+        "大学物理1/04_动量定理与动量守恒定律/p29.png",
+        "大学物理1/04_动量定理与动量守恒定律/p30.png"
+      ]
+    }
+  ]
+}

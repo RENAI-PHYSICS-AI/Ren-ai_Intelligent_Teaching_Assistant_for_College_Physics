@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\10_角动量定理与角动量守恒\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\10_角动量定理与角动量守恒\\candidate-entityfix.pptx",
+  "inputSha256": "ad6a44aa9c84de53be5957a7bf42643ee34585221450a2f253e3ce5c4b760434",
+  "outputSha256": "ad6a44aa9c84de53be5957a7bf42643ee34585221450a2f253e3ce5c4b760434",
+  "sourceUnchanged": true
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>相位差测量距离</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">相位差测量距离</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="160" y1="550" x2="1490" y2="550" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M1490,550 L1471.98,558.68 L1471.98,541.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1500" y="564" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1500" dy="0">x</tspan></text>
+<polyline points="190,550 195.55,557.55 201.09,565.06 206.64,572.52 212.18,579.87 217.73,587.10 223.27,594.16 228.82,601.03 234.36,607.69 239.91,614.10 245.45,620.22 251,626.05 256.55,631.55 262.09,636.70 267.64,641.47 273.18,645.85 278.73,649.81 284.27,653.35 289.82,656.43 295.36,659.06 300.91,661.22 306.45,662.90 312,664.09 317.55,664.79 323.09,665 328.64,664.71 334.18,663.92 339.73,662.64 345.27,660.88 350.82,658.64 356.36,655.93 361.91,652.76 367.45,649.15 373,645.11 378.55,640.67 384.09,635.83 389.64,630.62 395.18,625.06 400.73,619.18 406.27,613 411.82,606.55 417.36,599.85 422.91,592.94 428.45,585.85 434,578.60 439.55,571.23 445.09,563.76 450.64,556.24 456.18,548.69 461.73,541.14 467.27,533.63 472.82,526.20 478.36,518.86 483.91,511.66 489.45,504.63 495,497.79 500.55,491.18 506.09,484.82 511.64,478.74 517.18,472.97 522.73,467.53 528.27,462.45 533.82,457.74 539.36,453.43 544.91,449.54 550.45,446.09 556,443.08 561.55,440.53 567.09,438.45 572.64,436.86 578.18,435.75 583.73,435.14 589.27,435.02 594.82,435.39 600.36,436.27 605.91,437.63 611.45,439.48 617,441.80 622.55,444.59 628.09,447.83 633.64,451.52 639.18,455.63 644.73,460.15 650.27,465.05 655.82,470.32 661.36,475.94 666.91,481.87 672.45,488.10 678,494.60 683.55,501.33 689.09,508.28 694.64,515.40 700.18,522.67 705.73,530.07 711.27,537.54 716.82,545.07 722.36,552.63 727.91,560.17 733.45,567.67 739,575.09 744.55,582.40 750.09,589.57 755.64,596.57 761.18,603.38 766.73,609.95 772.27,616.26 777.82,622.29 783.36,628 788.91,633.38 794.45,638.40 800,643.04 805.55,647.27 811.09,651.09 816.64,654.47 822.18,657.40 827.73,659.87 833.27,661.86 838.82,663.37 844.36,664.39 849.91,664.92 855.45,664.95 861,664.49 866.55,663.53 872.09,662.09 877.64,660.15 883.18,657.75 888.73,654.88 894.27,651.56 899.82,647.80 905.36,643.61 910.91,639.03 916.45,634.06 922,628.72 927.55,623.05 933.09,617.06 938.64,610.79 944.18,604.25 949.73,597.47 955.27,590.50 960.82,583.34 966.36,576.05 971.91,568.64 977.45,561.15 983,553.61 988.55,546.06 994.09,538.52 999.64,531.04 1005.18,523.63 1010.73,516.34 1016.27,509.20 1021.82,502.23 1027.36,495.46 1032.91,488.94 1038.45,482.67 1044,476.70 1049.55,471.04 1055.09,465.72 1060.64,460.77 1066.18,456.20 1071.73,452.03 1077.27,448.29 1082.82,444.99 1088.36,442.14 1093.91,439.75 1099.45,437.84 1105,436.42 1110.55,435.48 1116.09,435.04 1121.64,435.09 1127.18,435.64 1132.73,436.68 1138.27,438.22 1143.82,440.23 1149.36,442.72 1154.91,445.67 1160.45,449.07 1166,452.90 1171.55,457.16 1177.09,461.81 1182.64,466.85 1188.18,472.24 1193.73,477.97 1199.27,484.01 1204.82,490.33 1210.36,496.92 1215.91,503.73 1221.45,510.74 1227,517.92 1232.55,525.23 1238.09,532.66 1243.64,540.16 1249.18,547.70 1254.73,555.25 1260.27,562.78 1265.82,570.26 1271.36,577.64 1276.91,584.91 1282.45,592.03 1288,598.96 1293.55,605.69 1299.09,612.17 1304.64,618.39 1310.18,624.31 1315.73,629.91 1321.27,635.17 1326.82,640.06 1332.36,644.56 1337.91,648.65 1343.45,652.32 1349,655.54 1354.55,658.31 1360.09,660.62 1365.64,662.44 1371.18,663.78 1376.73,664.63 1382.27,664.99 1387.82,664.85 1393.36,664.21 1398.91,663.08 1404.45,661.47 1410,659.37" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190" cy="550" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="251" cy="626.05" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="312" cy="664.09" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="373" cy="645.11" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="434" cy="578.60" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="495" cy="497.79" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="556" cy="443.08" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="617" cy="441.80" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="678" cy="494.60" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="739" cy="575.09" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="800" cy="643.04" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="861" cy="664.49" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="922" cy="628.72" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="983" cy="553.61" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="1044" cy="476.70" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="1105" cy="436.42" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="1166" cy="452.90" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="1227" cy="517.92" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="1288" cy="598.96" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="1349" cy="655.54" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<circle cx="1410" cy="659.37" r="8" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<line x1="550" y1="315" x2="850" y2="315" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M850,315 L827.30,325.93 L827.30,304.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="700" y="285" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="700" dy="0">传播方向 +x</tspan></text>
+<circle cx="220" cy="590.01" r="16" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="1060" cy="461.32" r="16" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="220" y1="850" x2="1060" y2="850" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1060,850 L1041.98,858.68 L1041.98,841.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1060" y1="850" x2="220" y2="850" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M220,850 L238.02,841.32 L238.02,858.68 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="640" y="824" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="640" dy="0">Δx = uΔt</tspan></text>
+<text x="800" y="235" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">相位测距须处理2π多值性</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">相差整波长的测量点可能具有相同相位</tspan></text></svg>

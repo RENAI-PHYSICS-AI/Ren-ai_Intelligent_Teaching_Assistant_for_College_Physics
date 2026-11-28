@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理1\\02_位移、速度、加速度与质点运动描述\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012\\_candidates\\大学物理1\\02_位移、速度、加速度与质点运动描述\\candidate-entityfix.pptx",
+  "inputSha256": "8b0f1f14e46ca59a1becc5c57424b88daec95bf47139bdfc67334ec5bf68409f",
+  "outputSha256": "8b0f1f14e46ca59a1becc5c57424b88daec95bf47139bdfc67334ec5bf68409f",
+  "sourceUnchanged": true
+}

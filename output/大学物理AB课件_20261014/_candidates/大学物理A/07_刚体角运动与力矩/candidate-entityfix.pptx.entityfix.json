@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\07_刚体角运动与力矩\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\_candidates\\大学物理A\\07_刚体角运动与力矩\\candidate-entityfix.pptx",
+  "inputSha256": "9a81475e80aafb66a3b6514698b4ce000bb8fe27ce1f2317dd8f7d501a789283",
+  "outputSha256": "9a81475e80aafb66a3b6514698b4ce000bb8fe27ce1f2317dd8f7d501a789283",
+  "sourceUnchanged": true
+}

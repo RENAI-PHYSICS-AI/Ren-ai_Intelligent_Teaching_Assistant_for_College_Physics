@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>功率关注能量转化速率</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">功率关注能量转化速率</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="70" y="225" width="700" height="710" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="420" y="285" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">同样的力：低速</tspan></text>
+<rect x="830" y="225" width="700" height="710" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1180" y="285" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">同样的力：高速</tspan></text>
+<rect x="260" y="704" width="260" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 298 704 L 325 661 L 455 661 L 485 704" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="302" cy="768" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="478" cy="768" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<rect x="1000" y="704" width="260" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 1038 704 L 1065 661 L 1195 661 L 1225 704" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1042" cy="768" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="1218" cy="768" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<line x1="310" y1="445" x2="530" y2="445" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M530,445 L507.30,455.93 L507.30,434.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="425" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">v</tspan></text>
+<line x1="955" y1="445" x2="1410" y2="445" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1410,445 L1387.30,455.93 L1387.30,434.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1182.50" y="425" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1182.50" dy="0">2v</tspan></text>
+<line x1="525" y1="675" x2="710" y2="675" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M710,675 L687.30,685.93 L687.30,664.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="617.50" y="655" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="617.50" dy="0">F</tspan></text>
+<line x1="1265" y1="675" x2="1450" y2="675" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1450,675 L1427.30,685.93 L1427.30,664.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1357.50" y="655" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1357.50" dy="0">F</tspan></text>
+<text x="420" y="900" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">P = Fv</tspan></text>
+<text x="1180" y="900" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">P′ = 2Fv</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">瞬时功率取决于力与速度的方向及大小</tspan></text></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>即时练习｜线圈转向</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">从正面观察给定电流方向；不显示B与磁矩方向</tspan></text>
+<circle cx="470" cy="645" r="190" fill="none" stroke="#20c9d8" stroke-width="7"/>
+<circle cx="470" cy="645" r="11" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<text x="491" y="626" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="491" dy="0">O</tspan></text>
+<polyline points="656.21,607.25 654.50,599.62 652.48,592.06 650.14,584.60 647.50,577.23 644.56,569.98 641.33,562.86 637.80,555.88 633.99,549.05 629.90,542.38 625.54,535.88 620.92,529.57 616.04,523.46 610.91,517.55 605.54,511.85 599.95,506.39 594.13,501.16 588.11,496.17 581.88,491.43 575.46,486.96 568.87,482.75 562.10,478.82 555.19,475.17 548.12,471.80 540.93,468.73 533.61,465.96 526.19,463.50 518.67,461.34 511.07,459.49 503.39,457.96 495.67,456.74 487.90,455.84 480.09,455.27 472.27,455.01 464.45,455.08" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="480.09" y1="455.27" x2="464.45" y2="455.08" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M464.45,455.08 L482.57,446.62 L482.37,463.97 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="930" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="470" dy="0">给定逆时针电流</tspan></text>
+<circle cx="1150" cy="645" r="190" fill="none" stroke="#20c9d8" stroke-width="7"/>
+<circle cx="1150" cy="645" r="11" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<text x="1171" y="626" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1171" dy="0">O</tspan></text>
+<polyline points="1336.21,607.25 1337.61,614.95 1338.69,622.70 1339.44,630.48 1339.88,638.30 1340,646.12 1339.79,653.94 1339.26,661.74 1338.41,669.52 1337.24,677.25 1335.76,684.94 1333.95,692.55 1331.84,700.08 1329.42,707.52 1326.69,714.85 1323.67,722.07 1320.35,729.15 1316.74,736.09 1312.85,742.88 1308.68,749.50 1304.25,755.94 1299.55,762.20 1294.60,768.25 1289.40,774.10 1283.97,779.73 1278.31,785.13 1272.43,790.29 1266.35,795.21 1260.06,799.87 1253.60,804.27 1246.95,808.40 1240.14,812.25 1233.18,815.82 1226.08,819.10 1218.85,822.09" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1233.18" y1="815.82" x2="1218.85" y2="822.09" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M1218.85,822.09 L1231.89,806.92 L1238.83,822.82 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1150" y="930" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1150" dy="0">电流反转后</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

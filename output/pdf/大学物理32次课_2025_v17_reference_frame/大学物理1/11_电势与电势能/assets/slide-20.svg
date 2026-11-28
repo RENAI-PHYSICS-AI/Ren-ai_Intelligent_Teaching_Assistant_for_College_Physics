@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>V(x)=10−2x²的局部电场</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">V(x)=10−2x²的局部电场</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="250" y1="870" x2="1400" y2="870" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M1400,870 L1381.98,878.68 L1381.98,861.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="250" y1="870" x2="250" y2="290" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M250,290 L258.68,308.02 L241.32,308.02 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1390" y="932" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="1390" dy="0">x / m</tspan></text>
+<text x="225" y="310" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="225" dy="0">V / V</tspan></text>
+<text x="228" y="922" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="228" dy="0">0</tspan></text>
+<polyline points="250,350 263,350.07 276,350.26 289,350.59 302,351.04 315,351.63 328,352.34 341,353.18 354,354.16 367,355.26 380,356.50 393,357.87 406,359.36 419,360.99 432,362.74 445,364.63 458,366.64 471,368.79 484,371.06 497,373.46 510,376 523,378.66 536,381.46 549,384.39 562,387.44 575,390.63 588,393.94 601,397.39 614,400.96 627,404.67 640,408.50 653,412.47 666,416.56 679,420.79 692,425.14 705,429.63 718,434.24 731,438.99 744,443.86 757,448.87 770,454 783,459.27 796,464.66 809,470.19 822,475.84 835,481.63 848,487.54 861,493.58 874,499.76 887,506.06 900,512.50 913,519.06 926,525.76 939,532.58 952,539.54 965,546.62 978,553.84 991,561.18 1004,568.66 1017,576.26 1030,584 1043,591.86 1056,599.86 1069,607.98 1082,616.24 1095,624.62 1108,633.14 1121,641.78 1134,650.56 1147,659.46 1160,668.50 1173,677.66 1186,686.96 1199,696.38 1212,705.94 1225,715.62 1238,725.44 1251,735.38 1264,745.46 1277,755.66 1290,766" fill="none" stroke="#f4c95d" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="770" cy="454" r="11" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="793" y="434" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="793" dy="0">x=1，V=8</tspan></text>
+<line x1="520" y1="354" x2="1020" y2="554" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<line x1="770" y1="870" x2="770" y2="454" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 9"/>
+<text x="770" y="935" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="770" dy="0">1</tspan></text>
+<line x1="770" y1="700" x2="1120" y2="700" stroke="#20c9d8" stroke-width="9" stroke-linecap="round"/>
+<path d="M1120,700 L1090.81,714.06 L1090.81,685.94 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="970" y="785" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="970" dy="0">Ex = +4 V/m</tspan></text>
+<text x="1210" y="300" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1210" dy="0">负斜率</tspan></text></svg>

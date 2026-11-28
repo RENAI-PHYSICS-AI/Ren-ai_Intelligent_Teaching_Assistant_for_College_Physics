@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>拓展例题｜斜面上的物块</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">拓展例题｜斜面上的物块</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 280 895 L 1260 895 L 1260 330 Z" fill="#103454" stroke="#b8c9d9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(880 470) rotate(-30)"><rect x="-90" y="-60" width="180" height="120" rx="8" fill="#103454" stroke="#20c9d8" stroke-width="5"/></g>
+<line x1="880" y1="470" x2="880" y2="750" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M880,750 L869.07,727.30 L890.93,727.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="985" y="655" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="985" dy="0">mg</tspan></text>
+<line x1="880" y1="470" x2="765" y2="272" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M765,272 L785.86,286.14 L766.95,297.12 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="755" y="360" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="755" dy="0">N</tspan></text>
+<line x1="880" y1="470" x2="1062" y2="365" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1062,365 L1047.80,385.82 L1036.87,366.88 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="985" y="365" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="985" dy="0">f</tspan></text>
+<line x1="610" y1="610" x2="385" y2="740" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M385,740 L399.19,719.17 L410.13,738.11 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="625" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="440" dy="0">下滑</tspan></text>
+<path d="M 420 895 A 140 140 0 0 0 400 825" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="855" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="450" dy="0">30°</tspan></text>
+<text x="400" y="265" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="400" dy="0">m = 2.0 kg</tspan></text>
+<text x="1130" y="250" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1130" dy="0">μₖ = 0.20</tspan></text>
+<text x="490" y="445" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="490" dy="0">沿斜面：mg sin30° − f</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">a ≈ 3.20 m/s²，沿斜面向下</tspan></text></svg>

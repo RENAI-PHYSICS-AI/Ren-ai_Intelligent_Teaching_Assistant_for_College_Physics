@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>例题｜水平弯道</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">平弯道仅靠静摩擦；g=9.8 m/s²</tspan></text>
+<circle cx="770" cy="635" r="255" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="14 10"/>
+<circle cx="770" cy="635" r="11" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="4"/>
+<text x="791" y="616" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="791" dy="0">O</tspan></text>
+<rect x="980" y="535" width="90" height="200" rx="22" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<rect x="995" y="570" width="60" height="40" rx="7" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<rect x="968" y="565" width="12" height="30" rx="3" fill="#0a1f38" stroke="#20c9d8" stroke-width="4"/>
+<rect x="968" y="685" width="12" height="30" rx="3" fill="#0a1f38" stroke="#20c9d8" stroke-width="4"/>
+<rect x="1070" y="565" width="12" height="30" rx="3" fill="#0a1f38" stroke="#20c9d8" stroke-width="4"/>
+<rect x="1070" y="685" width="12" height="30" rx="3" fill="#0a1f38" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1110" y1="530" x2="1110" y2="330" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1110,330 L1119.37,349.46 L1100.63,349.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1310" y="440" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1310" dy="0">v=10 m/s</tspan></text>
+<line x1="770" y1="635" x2="980" y2="635" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<text x="850" y="740" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="850" dy="0">R=50 m</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

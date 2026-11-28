@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>开曲面磁通取法向分量</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">开曲面磁通取法向分量</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 450 800 L 1150 800 L 1320 420 L 620 420 Z" fill="#103454" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="610" x2="820" y2="225" stroke="#ff8e83" stroke-width="8" stroke-linecap="round"/>
+<path d="M820,225 L832.50,250.95 L807.50,250.95 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="820" y1="610" x2="1170" y2="260" stroke="#20c9d8" stroke-width="8" stroke-linecap="round"/>
+<path d="M1170,260 L1160.49,287.18 L1142.82,269.51 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="865" y="250" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="start"><tspan x="865" dy="0">n</tspan></text>
+<text x="1210" y="250" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="start"><tspan x="1210" dy="0">B</tspan></text>
+<polyline points="940.21,489.79 937.12,486.79 933.97,483.86 930.73,481.01 927.43,478.25 924.06,475.57 920.62,472.98 917.12,470.47 913.55,468.06 909.93,465.73 906.24,463.50 902.50,461.36 898.71,459.32 894.87,457.38 890.98,455.53 887.05,453.78 883.07,452.13 879.05,450.58 874.99,449.14 870.90,447.80 866.77,446.56 862.62,445.43 858.44,444.40 854.23,443.48 850,442.67 845.75,441.96 841.49,441.36 837.21,440.87 832.92,440.49 828.62,440.22 824.32,440.05" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="832.92" y1="440.49" x2="824.32" y2="440.05" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M824.32,440.05 L842.75,432.30 L841.87,449.64 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="900" y="420" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="start"><tspan x="900" dy="0">θ</tspan></text>
+<line x1="500" y1="620" x2="710" y2="410" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M710,410 L703.39,428.88 L691.12,416.61 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="810" y1="790" x2="1060" y2="540" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M1060,540 L1053.39,558.88 L1041.12,546.61 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1050" y1="780" x2="1270" y2="560" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M1270,560 L1263.39,578.88 L1251.12,566.61 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="955" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">开平面：ΦB = BS cosθ</tspan></text>
+<text x="800" y="1040" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">闭合曲面：∮ B·dS = 0</tspan></text></svg>

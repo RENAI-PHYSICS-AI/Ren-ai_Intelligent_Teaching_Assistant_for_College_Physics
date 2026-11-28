@@ -1,0 +1,17 @@
+{
+  "topic_id": "newton_rings",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r2\\newton_rings\\encode\\newton_rings_r2_00001_.mp4",
+  "video_sha256": "7eef950d8beb55738483f2006baaacfcb029232caf9ed3355f3322785f9e4fb4",
+  "poster_sha256": "5bb00cd08a8a1bf0d04056d628f3976e40a224de211cf13a028b879407b20244",
+  "duration_seconds": 8,
+  "course": "大学物理B",
+  "lessonNo": 9,
+  "page": 29,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_waves_optics.mjs",
+  "source_asset_sha256": "83c7ae3adfaf45bd82390528f5c4b3656641cbd09fa3e25a0abd0a0ab4f15577",
+  "prompt_id": "ce342aa2-3695-4100-9bdb-9d00d829931a",
+  "boundary": "单色、近垂直入射、玻璃—空气—玻璃，近轴薄膜、等振幅两束反射近似，忽略多重反射与吸收。抬升透镜而非弹性压缩透镜。",
+  "disclosure": "公式驱动模型，非实拍"
+}

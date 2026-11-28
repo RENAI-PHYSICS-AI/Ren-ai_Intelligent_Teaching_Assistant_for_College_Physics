@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>微例题｜半径缩短</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">微例题｜半径缩短</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="60" y="220" width="715" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="417.50" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="417.50" dy="0">初态：r₁ = 0.60 m</tspan></text>
+<rect x="835" y="220" width="700" height="725" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">缩短绳长：r₂ = 0.30 m</tspan></text>
+<circle cx="420" cy="600" r="225" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="12 12"/>
+<circle cx="420" cy="600" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="420" y="700" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">孔</tspan></text>
+<line x1="420" y1="600" x2="645" y2="600" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="645" cy="600" r="28" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="645" y1="600" x2="450" y2="600" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M450,600 L472.70,589.07 L472.70,610.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="532.50" y="525" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="532.50" dy="0">T</tspan></text>
+<path d="M 690.8221320783572 647.7532488584059 A 275 275 0 0 0 467.75324885840587 329.1778679216428" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="509.53" y1="339.98" x2="467.75" y2="329.18" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M467.75,329.18 L488.94,324.98 L484.25,343.12 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="860" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">ω₁ = 2.0 rad/s</tspan></text>
+<circle cx="1180" cy="600" r="112.50" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="12 12"/>
+<circle cx="1180" cy="600" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="1180" y="700" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">孔</tspan></text>
+<line x1="1180" y1="600" x2="1292.50" y2="600" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<circle cx="1292.50" cy="600" r="28" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="1292.50" y1="600" x2="1210" y2="600" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1210,600 L1232.70,589.07 L1232.70,610.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1236.25" y="525" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1236.25" dy="0">T</tspan></text>
+<path d="M 1340.031259864484 628.2178288708761 A 162.5 162.5 0 0 0 1208.2178288708762 439.9687401355162" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1232.90" y1="446.35" x2="1208.22" y2="439.97" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1208.22,439.97 L1229.41,435.77 L1224.71,453.91 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1180" y="860" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">ω₂ = 8.0 rad/s</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">绳的拉力通过轴：L = mr²ω 守恒</tspan></text></svg>

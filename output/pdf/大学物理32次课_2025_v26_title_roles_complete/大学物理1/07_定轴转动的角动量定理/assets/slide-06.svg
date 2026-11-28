@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>角冲量与图像</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<line x1="250" y1="656.67" x2="1330" y2="656.67" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1330,656.67 L1310.54,666.04 L1310.54,647.29 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="250" y1="815" x2="250" y2="340" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M250,340 L259.37,359.46 L240.63,359.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1330" y="920" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1330" dy="0">t</tspan></text>
+<text x="255" y="285" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="255" dy="0">M</tspan></text>
+<text x="235" y="706.67" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="235" dy="0">O</tspan></text>
+<line x1="250" y1="656.67" x2="1330" y2="656.67" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<polygon points="250,656.6666666666667 250,419.16666666666663 682,419.16666666666663 682,656.6666666666667" fill="#20c9d8" opacity="0.16"/>
+<polygon points="682,656.6666666666667 682,735.8333333333334 1330,735.8333333333334 1330,656.6666666666667" fill="#ff8e83" opacity="0.16"/>
+<polyline points="250,419.17 682,419.17 682,735.83 1330,735.83" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="415" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="500" dy="0">正面积：L 增加</tspan></text>
+<text x="1000" y="910" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1000" dy="0">负面积：L 减少</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">角冲量由力矩图像的有向面积给出</tspan></text></svg>

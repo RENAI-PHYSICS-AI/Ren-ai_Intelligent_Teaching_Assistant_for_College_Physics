@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>三分钟知识图谱</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">三分钟知识图谱</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="60" y="220" width="470" height="730" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="295" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="295" dy="0">运动学</tspan></text>
+<rect x="565" y="220" width="470" height="730" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="800" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">受力</tspan></text>
+<rect x="1070" y="220" width="470" height="730" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1305" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1305" dy="0">方程与检验</tspan></text>
+<path d="M 170 800 Q 180 500 440 430" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="240" cy="570" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="240" y1="570" x2="270" y2="410" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M270,410 L276.56,434.33 L255.07,430.30 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="255" y="470" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="255" dy="0">v</tspan></text>
+<line x1="240" y1="570" x2="420" y2="600" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M420,600 L395.81,607.05 L399.40,585.48 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="395" y="650" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="395" dy="0">aₙ</tspan></text>
+<rect x="735" y="555" width="140" height="115" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="805" y="627.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="805" dy="0">m</tspan></text>
+<line x1="805" y1="555" x2="805" y2="340" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M805,340 L815.93,362.70 L794.07,362.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="805" y="427.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="805" dy="0">N</tspan></text>
+<line x1="805" y1="670" x2="805" y2="865" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M805,865 L794.07,842.30 L815.93,842.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="805" y="747.50" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="805" dy="0">mg</tspan></text>
+<line x1="875" y1="615" x2="1010" y2="615" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1010,615 L987.30,625.93 L987.30,604.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="930" y="570" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="930" dy="0">F</tspan></text>
+<line x1="1160" y1="810" x2="1450" y2="810" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1450,810 L1430.54,819.37 L1430.54,800.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1160" y1="810" x2="1160" y2="430" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1160,430 L1169.37,449.46 L1150.63,449.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450" y="915" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1450" dy="0">x</tspan></text>
+<text x="1165" y="375" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="1165" dy="0">y</tspan></text>
+<text x="1145" y="860" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="1145" dy="0">O</tspan></text>
+<line x1="1160" y1="810" x2="1400" y2="525" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1400,525 L1393.74,549.41 L1377.01,535.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1310" y="460" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1310" dy="0">F = ma</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">隔离对象、画力、选轴，并用方向与极限核验</tspan></text></svg>

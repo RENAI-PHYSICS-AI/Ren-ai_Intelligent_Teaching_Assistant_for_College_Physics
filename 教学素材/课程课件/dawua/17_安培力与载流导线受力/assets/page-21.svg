@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc" data-question-scene="true">
+  <title id="title">向里匀强磁场中的半圆载流导线</title>
+  <desc id="desc">半圆导线半径R，电流I沿上半圆由左端A流到右端C。整条导线处于垂直纸面向里的均匀外磁场B。虚线表示几何直径而非导线。没有合力箭头、等效长度结论或待求力大小。</desc>
+  <defs><g id="bin" stroke="#7892a8" stroke-width="3"><path d="M-11 -11 L11 11 M-11 11 L11 -11"/></g></defs>
+  <rect width="1600" height="1100" fill="#0a1f38"/>
+  <g>
+    <use href="#bin" x="280" y="260"/><use href="#bin" x="460" y="260"/><use href="#bin" x="640" y="260"/><use href="#bin" x="820" y="260"/><use href="#bin" x="1000" y="260"/><use href="#bin" x="1180" y="260"/><use href="#bin" x="1360" y="260"/>
+    <use href="#bin" x="280" y="440"/><use href="#bin" x="460" y="440"/><use href="#bin" x="640" y="440"/><use href="#bin" x="820" y="440"/><use href="#bin" x="1000" y="440"/><use href="#bin" x="1180" y="440"/><use href="#bin" x="1360" y="440"/>
+    <use href="#bin" x="280" y="620"/><use href="#bin" x="460" y="620"/><use href="#bin" x="640" y="620"/><use href="#bin" x="820" y="620"/><use href="#bin" x="1000" y="620"/><use href="#bin" x="1180" y="620"/><use href="#bin" x="1360" y="620"/>
+    <use href="#bin" x="280" y="800"/><use href="#bin" x="460" y="800"/><use href="#bin" x="640" y="800"/><use href="#bin" x="820" y="800"/><use href="#bin" x="1000" y="800"/><use href="#bin" x="1180" y="800"/><use href="#bin" x="1360" y="800"/>
+  </g>
+  <g fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42">
+    <text x="800" y="135" text-anchor="middle">匀强外磁场 B 垂直纸面向里（×）</text>
+    <text x="340" y="725" fill="#20c9d8">A</text>
+    <text x="1265" y="725" fill="#20c9d8">C</text>
+    <text x="760" y="785">O</text>
+    <text x="1025" y="785" text-anchor="middle" fill="#b8c9d9">R</text>
+    <text x="820" y="210" text-anchor="middle" fill="#ff8e83">I：由 A 沿半圆到 C</text>
+    <text x="800" y="925" text-anchor="middle" font-size="36" fill="#b8c9d9">虚线是几何直径，不是另一段导线</text>
+    <text x="800" y="1020" text-anchor="middle" font-size="36" fill="#b8c9d9">只分析图示半圆段；其余回路未画出</text>
+  </g>
+  <path d="M400 730 H1240" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="14 14"/>
+  <path d="M400 730 A420 420 0 0 1 1240 730" fill="none" stroke="#20c9d8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="400" cy="730" r="12" fill="#20c9d8"/><circle cx="1240" cy="730" r="12" fill="#20c9d8"/><circle cx="820" cy="730" r="9" fill="#b8c9d9"/>
+  <path d="M675 335.84 A420 420 0 0 1 965 335.84" fill="none" stroke="#ff8e83" stroke-width="8"/>
+  <path d="M965 335.84 L924.80 339.95 L936.20 308.95 Z" fill="#ff8e83"/>
+</svg>

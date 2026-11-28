@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>质点与系统的动量定理</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">质点与系统的动量定理</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="830" cy="600" rx="620" ry="260" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="15 12"/>
+<path d="M 490 535 L 1110 535 Q 1215 570 1250 600 Q 1215 630 1110 665 L 490 665 Z" fill="#103454" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 490 535 L 415 490 L 440 565 L 420 635 L 490 665" fill="#103454" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="880" y="550" width="105" height="100" rx="15" fill="#0a1f38" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 440 555 Q 340 515 240 555" fill="none" stroke="#f4c95d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440 579 Q 340 539 240 579" fill="none" stroke="#f4c95d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440 603 Q 340 563 240 603" fill="none" stroke="#f4c95d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440 627 Q 340 587 240 627" fill="none" stroke="#f4c95d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 440 651 Q 340 611 240 651" fill="none" stroke="#f4c95d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1060" y1="430" x2="1390" y2="430" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1390,430 L1367.30,440.93 L1367.30,419.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1225" y="410" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1225" dy="0">火箭 v</tspan></text>
+<line x1="440" y1="785" x2="160" y2="785" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M160,785 L182.70,774.07 L182.70,795.93 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="765" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="300" dy="0">喷气 u</tspan></text>
+<text x="970" y="735" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="970" dy="0">剩余质量 m</tspan></text>
+<text x="285" y="485" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="285" dy="0">排出 dm</tspan></text>
+<text x="800" y="250" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">系统 = 火箭 + 本次喷出的气体</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">喷气内力成对；合外冲量可忽略时系统动量守恒</tspan></text></svg>

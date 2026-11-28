@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>劈尖条纹与牛顿环</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">劈尖条纹与牛顿环</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="180" y="310" width="21" height="520" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="255" y="310" width="21" height="520" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="330" y="310" width="21" height="520" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="405" y="310" width="21" height="520" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="480" y="310" width="21" height="520" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<rect x="555" y="310" width="21" height="520" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="1"/>
+<text x="410" y="920" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="410" dy="0">劈尖：等间距直条纹</tspan></text>
+<circle cx="1120" cy="560" r="240" fill="none" stroke="#20c9d8" stroke-width="13"/>
+<circle cx="1120" cy="560" r="222.20" fill="none" stroke="#b8c9d9" stroke-width="13"/>
+<circle cx="1120" cy="560" r="202.84" fill="none" stroke="#20c9d8" stroke-width="13"/>
+<circle cx="1120" cy="560" r="181.42" fill="none" stroke="#b8c9d9" stroke-width="13"/>
+<circle cx="1120" cy="560" r="157.12" fill="none" stroke="#20c9d8" stroke-width="13"/>
+<circle cx="1120" cy="560" r="128.29" fill="none" stroke="#b8c9d9" stroke-width="13"/>
+<circle cx="1120" cy="560" r="90.71" fill="none" stroke="#20c9d8" stroke-width="13"/>
+<circle cx="1120" cy="560" r="17" fill="#0a1f38" stroke="#f4c95d" stroke-width="3"/>
+<text x="1120" y="920" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1120" dy="0">rₘ² = mλ₀R</tspan></text></svg>

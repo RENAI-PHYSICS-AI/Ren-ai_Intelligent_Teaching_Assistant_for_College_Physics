@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_精调\\_candidates\\大学物理1\\03_质点运动描述进阶与牛顿运动定律\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_精调\\_candidates\\大学物理1\\03_质点运动描述进阶与牛顿运动定律\\candidate-entityfix.pptx",
+  "inputSha256": "e163ce4d19272d6a407b4a4d7d3869fc57eaca1badccc2d60636db965cc8cf98",
+  "outputSha256": "e163ce4d19272d6a407b4a4d7d3869fc57eaca1badccc2d60636db965cc8cf98",
+  "sourceUnchanged": true
+}

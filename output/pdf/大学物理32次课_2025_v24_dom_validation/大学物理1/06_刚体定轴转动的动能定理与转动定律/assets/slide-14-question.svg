@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>例题｜圆盘受恒力矩</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">例题｜圆盘受恒力矩</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">均匀圆盘M=4.0 kg、R=0.50 m</tspan></text>
+<text x="800" y="267" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">初静止，恒力矩2.0 N·m作用3.0 s</tspan></text>
+<circle cx="800" cy="650" r="210" fill="#103454" stroke="#20c9d8" stroke-width="6"/>
+<line x1="800" y1="650" x2="1010" y2="650" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="650" x2="905" y2="831.87" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="650" x2="695" y2="831.87" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="650" x2="590" y2="650" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="650" x2="695" y2="468.13" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="650" x2="905" y2="468.13" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="800" cy="650" r="11" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="821" y="631" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="821" dy="0">O</tspan></text>
+<polyline points="1053.16,728.31 1056.57,716.32 1059.40,704.17 1061.66,691.91 1063.35,679.56 1064.45,667.14 1064.96,654.68 1064.89,642.21 1064.23,629.76 1062.98,617.35 1061.15,605.01 1058.75,592.78 1055.77,580.67 1052.23,568.71 1048.12,556.94 1043.47,545.37 1038.28,534.03 1032.56,522.95 1026.33,512.15 1019.59,501.66 1012.37,491.49 1004.68,481.68 996.53,472.24 987.95,463.19 978.96,454.55 969.56,446.35 959.80,438.60 949.68,431.32 939.22,424.52 928.46,418.22 917.42,412.43 906.11,407.17 894.57,402.45 882.82,398.27 870.89,394.66" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="894.57" y1="402.45" x2="870.89" y2="394.66" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M870.89,394.66 L890.72,392.05 L885.29,408.53 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="990" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">给定外力矩</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

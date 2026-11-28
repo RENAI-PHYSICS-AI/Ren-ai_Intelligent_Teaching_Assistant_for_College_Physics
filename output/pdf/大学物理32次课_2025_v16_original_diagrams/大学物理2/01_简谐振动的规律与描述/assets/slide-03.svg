@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>振动从物理模型开始</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">振动从物理模型开始</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="170" y1="375" x2="170" y2="670" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="146" y1="413" x2="170" y2="390" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="443" x2="170" y2="420" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="473" x2="170" y2="450" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="503" x2="170" y2="480" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="533" x2="170" y2="510" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="563" x2="170" y2="540" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="593" x2="170" y2="570" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="623" x2="170" y2="600" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="653" x2="170" y2="630" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="146" y1="683" x2="170" y2="660" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="170" y1="625" x2="1330" y2="625" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<polyline points="170,520 219.51,520 244.27,547 293.79,493 343.30,547 392.81,493 442.33,547 491.84,493 541.36,547 590.87,493 640.39,547 689.90,493 739.41,547 788.93,493 838.44,520 863.20,520" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="863.20" y="456" width="140" height="164" rx="9" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="933.20" y="542" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="933.20" dy="0">m</tspan></text>
+<line x1="700" y1="652" x2="700" y2="715" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 8"/>
+<text x="700" y="763" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="700" dy="0">0</tspan></text>
+<text x="516.60" y="435" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="516.60" dy="0">k</tspan></text>
+<line x1="170" y1="710" x2="1340" y2="710" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M1340,710 L1321.98,718.68 L1321.98,701.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1360" y="721" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1360" dy="0">x</tspan></text>
+<line x1="933.20" y1="415" x2="723.20" y2="415" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M723.20,415 L745.90,404.07 L745.90,425.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="713.20" y="396" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="713.20" dy="0">F回复</tspan></text>
+<text x="800" y="255" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">稳定平衡 + 线性回复力</tspan></text>
+<text x="800" y="900" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">x(t) 是同一物体往返运动的位移</tspan></text></svg>

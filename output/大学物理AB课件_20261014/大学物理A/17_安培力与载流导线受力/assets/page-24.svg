@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc" data-question-scene="true">
+  <title id="title">固定外磁场中同一载流线圈从磁矩垂直转到平行</title>
+  <desc id="desc">沿垂直纸面的转轴观察线圈侧视。左图线圈侧视为水平线，左端电流出纸面、右端入纸面，磁矩向上，与向右外磁场夹角90度。右图为同一线圈顺时针旋转90度，侧视为竖线，上端电流出纸面、下端入纸面，磁矩向右，与不变的外磁场同向。电流没有反转；没有力矩箭头或力矩答案。</desc>
+  <rect width="1600" height="1100" fill="#0a1f38"/>
+  <g font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" fill="#f7fbff">
+    <text x="800" y="125" text-anchor="middle">沿转轴方向看线圈侧视；面积 S、电流 I、外磁场 B 不变</text>
+    <text x="420" y="215" text-anchor="middle" fill="#f4c95d">初始：θ = 90°</text>
+    <text x="1160" y="215" text-anchor="middle" fill="#f4c95d">转动后：θ = 0°</text>
+    <text x="625" y="295" fill="#20c9d8">B</text>
+    <text x="1360" y="295" fill="#20c9d8">B</text>
+    <text x="455" y="420" fill="#ff8e83">磁矩 m</text>
+    <text x="1320" y="570" text-anchor="middle" fill="#ff8e83">磁矩 m</text>
+    <text x="800" y="440" text-anchor="middle" font-size="34" fill="#b8c9d9">同一线圈</text>
+    <text x="800" y="485" text-anchor="middle" font-size="34" fill="#b8c9d9">旋转 90°</text>
+    <text x="420" y="775" text-anchor="middle" font-size="35" fill="#b8c9d9">侧视：线圈平面水平</text>
+    <text x="1160" y="870" text-anchor="middle" font-size="35" fill="#b8c9d9">侧视：线圈平面竖直</text>
+    <text x="800" y="990" text-anchor="middle" font-size="35" fill="#b8c9d9">⊙：该处电流出纸面；⊗：该处电流入纸面</text>
+    <text x="800" y="1045" text-anchor="middle" font-size="35" fill="#b8c9d9">磁矩始终垂直线圈平面；图中不表示电流反转</text>
+  </g>
+  <path d="M200 310 H645 M940 310 H1385" fill="none" stroke="#20c9d8" stroke-width="7"/>
+  <path d="M670 310 L632 294 L632 326 Z M1410 310 L1372 294 L1372 326 Z" fill="#20c9d8"/>
+  <path d="M230 610 H610 M1160 420 V800" fill="none" stroke="#f4c95d" stroke-width="12" stroke-linecap="round"/>
+  <path d="M420 610 V375 M1160 610 H1380" fill="none" stroke="#ff8e83" stroke-width="8"/>
+  <path d="M420 350 L403 388 L437 388 Z M1405 610 L1367 593 L1367 627 Z" fill="#ff8e83"/>
+  <path d="M420 510 A100 100 0 0 1 520 610" fill="none" stroke="#b8c9d9" stroke-width="4"/>
+  <path d="M727 610 H845" fill="none" stroke="#b8c9d9" stroke-width="5"/>
+  <path d="M870 610 L832 595 L832 625 Z" fill="#b8c9d9"/>
+  <g fill="#0a1f38" stroke="#f4c95d" stroke-width="4">
+    <circle cx="230" cy="610" r="27"/><circle cx="610" cy="610" r="27"/>
+    <circle cx="1160" cy="420" r="27"/><circle cx="1160" cy="800" r="27"/>
+  </g>
+  <g fill="#f4c95d"><circle cx="230" cy="610" r="8"/><circle cx="1160" cy="420" r="8"/></g>
+  <g stroke="#f4c95d" stroke-width="4"><path d="M597 597 L623 623 M597 623 L623 597 M1147 787 L1173 813 M1147 813 L1173 787"/></g>
+</svg>

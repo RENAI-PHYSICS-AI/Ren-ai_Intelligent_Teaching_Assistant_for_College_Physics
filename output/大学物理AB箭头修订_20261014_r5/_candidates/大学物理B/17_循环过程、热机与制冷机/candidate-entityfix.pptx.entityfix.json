@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB箭头修订_20261014_r5\\_candidates\\大学物理B\\17_循环过程、热机与制冷机\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB箭头修订_20261014_r5\\_candidates\\大学物理B\\17_循环过程、热机与制冷机\\candidate-entityfix.pptx",
+  "inputSha256": "829d01ddfdc3b72ce6457339facddf3e3771479bbae106e6993d4d7a9c0717d2",
+  "outputSha256": "829d01ddfdc3b72ce6457339facddf3e3771479bbae106e6993d4d7a9c0717d2",
+  "sourceUnchanged": true
+}

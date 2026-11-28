@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "artifacts": [
+    {
+      "course": "大学物理A",
+      "lessonNo": 1,
+      "sourcePages": 4,
+      "pdfPages": 2,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\physics_ab_pipeline_smoke\\大学物理A\\01_位置与位移\\逐字稿.pdf",
+      "pdfSha256": "f5b6a38d57a7da91ee012c7943f302c34bcd424c1b622f4e77a1e9b660f871f4"
+    }
+  ]
+}

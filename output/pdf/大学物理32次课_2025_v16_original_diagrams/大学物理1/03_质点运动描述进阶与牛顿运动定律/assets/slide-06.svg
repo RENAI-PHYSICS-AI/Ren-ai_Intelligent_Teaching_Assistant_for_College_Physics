@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>规范受力分析</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">规范受力分析</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="90" y="220" width="600" height="730" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="390" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="390" dy="0">物体与接触环境</tspan></text>
+<rect x="820" y="220" width="690" height="730" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1165" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1165" dy="0">隔离物体的受力图</tspan></text>
+<line x1="165" y1="795" x2="620" y2="795" stroke="#b8c9d9" stroke-width="8" stroke-linecap="round"/>
+<rect x="305" y="675" width="160" height="120" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="385" y="750" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="385" dy="0">物块</tspan></text>
+<line x1="465" y1="735" x2="630" y2="735" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M630,735 L607.30,745.93 L607.30,724.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560" y="680" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="560" dy="0">F</tspan></text>
+<rect x="1080" y="525" width="160" height="120" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1160" y="600" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1160" dy="0">m</tspan></text>
+<line x1="1160" y1="525" x2="1160" y2="330" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1160,330 L1170.93,352.70 L1149.07,352.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1245" y="405" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1245" dy="0">N</tspan></text>
+<line x1="1160" y1="645" x2="1160" y2="880" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1160,880 L1149.07,857.30 L1170.93,857.30 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1250" y="790" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1250" dy="0">mg</tspan></text>
+<line x1="1240" y1="585" x2="1450" y2="585" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1450,585 L1427.30,595.93 L1427.30,574.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1370" y="535" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1370" dy="0">F</tspan></text>
+<line x1="1080" y1="585" x2="885" y2="585" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M885,585 L907.70,574.07 L907.70,595.93 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="965" y="530" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="965" dy="0">f</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">只画物体所受外力：重力、支持力、拉力、摩擦力</tspan></text></svg>

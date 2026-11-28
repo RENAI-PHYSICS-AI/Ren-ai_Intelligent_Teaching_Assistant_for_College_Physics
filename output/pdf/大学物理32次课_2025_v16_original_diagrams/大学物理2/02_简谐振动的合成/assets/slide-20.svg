@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>反相后的合振幅为1 cm</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">反相后的合振幅为1 cm</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="350" y1="450" x2="830" y2="450" stroke="#20c9d8" stroke-width="8" stroke-linecap="round"/>
+<path d="M830,450 L804.05,462.50 L804.05,437.50 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590" y="380" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="590" dy="0">3 cm</tspan></text>
+<line x1="990" y1="625" x2="350" y2="625" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M350,625 L375.95,612.50 L375.95,637.50 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="670" y="565" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="670" dy="0">4 cm</tspan></text>
+<line x1="700" y1="810" x2="540" y2="810" stroke="#ff8e83" stroke-width="9" stroke-linecap="round"/>
+<path d="M540,810 L569.19,795.94 L569.19,824.06 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="620" y="905" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="620" dy="0">1 cm，初相位 π</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">相量相减后的方向向左；振幅取正值1 cm</tspan></text></svg>

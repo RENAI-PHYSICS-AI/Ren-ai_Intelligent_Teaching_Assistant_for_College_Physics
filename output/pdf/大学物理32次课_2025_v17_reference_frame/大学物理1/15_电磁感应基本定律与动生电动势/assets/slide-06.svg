@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>楞次定律反抗变化</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">楞次定律反抗变化</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="100" y="210" width="660" height="715" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="430" y="270" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">向内磁通增大</tspan></text>
+<rect x="840" y="210" width="660" height="715" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="1170" y="270" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">感应场向外，抵消增量</tspan></text>
+<circle cx="230" cy="410" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="218" y1="398" x2="242" y2="422" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="218" y1="422" x2="242" y2="398" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="230" cy="545" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="218" y1="533" x2="242" y2="557" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="218" y1="557" x2="242" y2="533" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="230" cy="680" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="218" y1="668" x2="242" y2="692" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="218" y1="692" x2="242" y2="668" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="365" cy="410" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="353" y1="398" x2="377" y2="422" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="353" y1="422" x2="377" y2="398" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="365" cy="545" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="353" y1="533" x2="377" y2="557" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="353" y1="557" x2="377" y2="533" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="365" cy="680" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="353" y1="668" x2="377" y2="692" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="353" y1="692" x2="377" y2="668" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="500" cy="410" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="488" y1="398" x2="512" y2="422" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="488" y1="422" x2="512" y2="398" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="500" cy="545" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="488" y1="533" x2="512" y2="557" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="488" y1="557" x2="512" y2="533" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="500" cy="680" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="488" y1="668" x2="512" y2="692" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="488" y1="692" x2="512" y2="668" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="635" cy="410" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="623" y1="398" x2="647" y2="422" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="623" y1="422" x2="647" y2="398" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="635" cy="545" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="623" y1="533" x2="647" y2="557" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="623" y1="557" x2="647" y2="533" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="635" cy="680" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="623" y1="668" x2="647" y2="692" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="623" y1="692" x2="647" y2="668" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="430" cy="600" r="235" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<polyline points="657.69,541.86 655.30,533.18 652.57,524.59 649.52,516.12 646.14,507.77 642.45,499.55 638.44,491.48 634.13,483.57 629.52,475.84 624.61,468.28 619.42,460.92 613.95,453.76 608.22,446.82 602.21,440.10 595.96,433.62 589.46,427.38 582.73,421.40 575.77,415.67 568.60,410.22 561.23,405.05 553.66,400.17 545.91,395.57 537.99,391.28 529.91,387.30 521.69,383.62 513.33,380.27 504.84,377.24 496.25,374.53 487.56,372.16 478.79,370.12 469.94,368.42" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="487.56" y1="372.16" x2="469.94" y2="368.42" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M469.94,368.42 L490.92,363.29 L487.03,381.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="202.31,658.14 204.70,666.82 207.43,675.41 210.48,683.88 213.86,692.23 217.55,700.45 221.56,708.52 225.87,716.43 230.48,724.16 235.39,731.72 240.58,739.08 246.05,746.24 251.78,753.18 257.79,759.90 264.04,766.38 270.54,772.62 277.27,778.60 284.23,784.33 291.40,789.78 298.77,794.95 306.34,799.83 314.09,804.43 322.01,808.72 330.09,812.70 338.31,816.38 346.67,819.73 355.16,822.76 363.75,825.47 372.44,827.84 381.21,829.88 390.06,831.58" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="372.44" y1="827.84" x2="390.06" y2="831.58" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M390.06,831.58 L369.08,836.71 L372.97,818.37 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1170" cy="600" r="235" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<polyline points="1397.69,541.86 1395.30,533.18 1392.57,524.59 1389.52,516.12 1386.14,507.77 1382.45,499.55 1378.44,491.48 1374.13,483.57 1369.52,475.84 1364.61,468.28 1359.42,460.92 1353.95,453.76 1348.22,446.82 1342.21,440.10 1335.96,433.62 1329.46,427.38 1322.73,421.40 1315.77,415.67 1308.60,410.22 1301.23,405.05 1293.66,400.17 1285.91,395.57 1277.99,391.28 1269.91,387.30 1261.69,383.62 1253.33,380.27 1244.84,377.24 1236.25,374.53 1227.56,372.16 1218.79,370.12 1209.94,368.42" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1227.56" y1="372.16" x2="1209.94" y2="368.42" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1209.94,368.42 L1230.92,363.29 L1227.03,381.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="942.31,658.14 944.70,666.82 947.43,675.41 950.48,683.88 953.86,692.23 957.55,700.45 961.56,708.52 965.87,716.43 970.48,724.16 975.39,731.72 980.58,739.08 986.05,746.24 991.78,753.18 997.79,759.90 1004.04,766.38 1010.54,772.62 1017.27,778.60 1024.23,784.33 1031.40,789.78 1038.77,794.95 1046.34,799.83 1054.09,804.43 1062.01,808.72 1070.09,812.70 1078.31,816.38 1086.67,819.73 1095.16,822.76 1103.75,825.47 1112.44,827.84 1121.21,829.88 1130.06,831.58" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1112.44" y1="827.84" x2="1130.06" y2="831.58" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1130.06,831.58 L1109.08,836.71 L1112.97,818.37 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1170" cy="600" r="70" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="1170" cy="600" r="7" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<text x="430" y="845" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">d|Φ|/dt &gt; 0</tspan></text>
+<text x="1170" y="845" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">逆时针电流</tspan></text></svg>

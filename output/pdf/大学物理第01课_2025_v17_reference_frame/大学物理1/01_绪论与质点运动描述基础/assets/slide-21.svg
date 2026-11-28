@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>运动描述的实际链条</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">运动描述的实际链条</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="240" y1="870" x2="1340" y2="870" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1340,870 L1320.54,879.37 L1320.54,860.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="240" y1="870" x2="240" y2="300" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M240,300 L249.37,319.46 L230.63,319.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1340" y="975" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1340" dy="0">东 / m</tspan></text>
+<text x="245" y="245" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="245" dy="0">北 / m</tspan></text>
+<text x="225" y="920" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="225" dy="0">O</tspan></text>
+<polyline points="360,780 570,680 700,520 1010,480 1250,290" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 12"/>
+<circle cx="360" cy="780" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="382" y="760" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="382" dy="0">t0</tspan></text>
+<line x1="360" y1="780" x2="570" y2="680" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M570,680 L554.20,699.63 L544.80,679.89 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="570" cy="680" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="592" y="660" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="592" dy="0">t1</tspan></text>
+<line x1="570" y1="680" x2="700" y2="520" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M700,520 L694.17,544.52 L677.20,530.73 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="700" cy="520" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="722" y="500" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="722" dy="0">t2</tspan></text>
+<line x1="700" y1="520" x2="1010" y2="480" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1010,480 L988.88,493.75 L986.08,472.06 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1010" cy="480" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1032" y="460" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1032" dy="0">t3</tspan></text>
+<line x1="1010" y1="480" x2="1250" y2="290" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1250,290 L1238.99,312.67 L1225.41,295.52 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1250" cy="290" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1272" y="270" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1272" dy="0">t4</tspan></text>
+<text x="440" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="440" dy="0">定位点与相邻位移</tspan></text>
+<circle cx="1250" cy="290" r="35" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1250" cy="290" r="62" fill="none" stroke="#20c9d8" stroke-width="2" stroke-dasharray="6 10"/>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">固定采样时刻后，由相邻位置差估计速度</tspan></text></svg>

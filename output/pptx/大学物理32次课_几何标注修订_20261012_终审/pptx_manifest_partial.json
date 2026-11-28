@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理1",
+      "lessonNo": 5,
+      "title": "功、动能定理、功能原理与机械能守恒",
+      "directory": "大学物理1/05_功、动能定理、功能原理与机械能守恒",
+      "pptx": "大学物理1/05_功、动能定理、功能原理与机械能守恒/lesson.pptx",
+      "slideCount": 29,
+      "pptxSha256": "e7aa4049bdefd74db4c926070bcc3bed09e32929486aeecb253e59f888b86b3f",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\05_功、动能定理、功能原理与机械能守恒\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\05_功、动能定理、功能原理与机械能守恒\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\05_功、动能定理、功能原理与机械能守恒\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "7430b863d5852879f56142691671b435f6686231d1d6fe76bef1893d8940bda6",
+      "sourcePdfSha256": "359d6213dd3c323b26c4bc63292091fec4639b61d49bf797de5de822bc60ed3f",
+      "notesSourceSha256": "ccea39e54a7681099dce914430cfdaa9399662fb9fff9fe1825050707ec2aedd",
+      "nativeTextObjects": 252,
+      "figureObjects": 17,
+      "equationObjects": 13
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 12,
+      "title": "磁感应强度与磁场的高斯定理",
+      "directory": "大学物理1/12_磁感应强度与磁场的高斯定理",
+      "pptx": "大学物理1/12_磁感应强度与磁场的高斯定理/lesson.pptx",
+      "slideCount": 32,
+      "pptxSha256": "66ea23a355d64d26cd309c27dc37ddb5617f134c1f463b4b7c3c3df9f999a224",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\12_磁感应强度与磁场的高斯定理\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\12_磁感应强度与磁场的高斯定理\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\12_磁感应强度与磁场的高斯定理\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "18474fe3121fb08c5f036b4c29a85239930800200b20f77847b96aa57cfbb6c8",
+      "sourcePdfSha256": "d91b08534debd79e4b9cc8a2475a2e21874e34750fc911dea27231da6071167e",
+      "notesSourceSha256": "28943be097e52c06820c622e2b5dc35ca1b59b38716c22ad63ff1c0b5889940a",
+      "nativeTextObjects": 280,
+      "figureObjects": 24,
+      "equationObjects": 11
+    },
+    {
+      "course": "大学物理1",
+      "lessonNo": 14,
+      "title": "安培环路定理及其应用",
+      "directory": "大学物理1/14_安培环路定理及其应用",
+      "pptx": "大学物理1/14_安培环路定理及其应用/lesson.pptx",
+      "slideCount": 29,
+      "pptxSha256": "2f31e592cbdea9aed4eb4830c929c9fcae60dce78278defb224462da804e90cd",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\14_安培环路定理及其应用\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\14_安培环路定理及其应用\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012_终审\\_candidates\\大学物理1\\14_安培环路定理及其应用\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "763e69e9c353698c9c601f2c5be646055b01dc79ac697cf5e396b62fcfcc303e",
+      "sourcePdfSha256": "0e073013871fce07fbc9f74b6ead49a80b536c5e3716ebd3f1f38dc71cf78be2",
+      "notesSourceSha256": "84c3c1877b9202aa64aa45f5c76676ec117caa52a584e364357c746e35d70d1b",
+      "nativeTextObjects": 257,
+      "figureObjects": 22,
+      "equationObjects": 10
+    }
+  ]
+}

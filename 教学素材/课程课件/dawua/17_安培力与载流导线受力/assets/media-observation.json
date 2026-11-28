@@ -1,0 +1,17 @@
+{
+  "topic_id": "parallel_currents",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\parallel_currents\\encode\\parallel_currents_r1_00001_.mp4",
+  "video_sha256": "b2077b14cd46dac4a286de983abd7d1f680c0c0fd15ddf41b600ec8aecf22d80",
+  "poster_sha256": "fcd540fda290dffa6c9ef29640e4ab906e36d9b5e43cc3d29931c4a74f382225",
+  "duration_seconds": 8,
+  "course": "大学物理A",
+  "lessonNo": 17,
+  "page": 27,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_electromagnetism.mjs",
+  "source_asset_sha256": "48fcd6e457dc977dd0539ff67a1241378e047b21a8ba8cc30eb18aae37eaa94e",
+  "prompt_id": "c35e6a53-68e4-446c-9906-74411b3d32c4",
+  "boundary": "两组独立理想模型，同组导线等线密度、恒电流、横向无约束。归一化距离满足d″=±0.8/d，接触前终止。电源参与能量交换。",
+  "disclosure": "公式驱动模型，非实拍"
+}

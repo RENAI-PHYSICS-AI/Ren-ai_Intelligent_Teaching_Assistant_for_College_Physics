@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc" data-question-scene="true">
+  <title id="title">端点垂足处的半无限载流直导线</title>
+  <desc id="desc">导线由端点Q竖直向上延伸到无穷远，电流I向上。场点P在Q右侧，与Q间的垂直距离为a。图中没有待求磁场或答案。</desc>
+  <rect width="1600" height="1100" fill="#0a1f38"/>
+  <g fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42">
+    <text x="800" y="135" text-anchor="middle">导线从端点 Q 向上延伸至无穷远</text>
+    <text x="690" y="260" fill="#20c9d8">延伸至 ∞</text>
+    <text x="520" y="490" fill="#ff8e83">I</text>
+    <text x="558" y="855">Q</text>
+    <text x="1195" y="805" fill="#f4c95d">P</text>
+    <text x="880" y="930" text-anchor="middle" fill="#b8c9d9">a</text>
+    <text x="800" y="1030" text-anchor="middle" font-size="36" fill="#b8c9d9">垂足恰好是导线端点；另一端延伸到无穷远</text>
+  </g>
+  <path d="M600 800 V280" fill="none" stroke="#20c9d8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M600 280 V180" fill="none" stroke="#20c9d8" stroke-width="8" stroke-dasharray="16 15"/>
+  <path d="M600 150 L584 188 L616 188 Z" fill="#20c9d8"/>
+  <path d="M600 605 V415" fill="none" stroke="#ff8e83" stroke-width="8"/>
+  <path d="M600 390 L583 428 L617 428 Z" fill="#ff8e83"/>
+  <path d="M600 800 H1160" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="14 14"/>
+  <path d="M600 760 H640 V800" fill="none" stroke="#b8c9d9" stroke-width="4"/>
+  <circle cx="600" cy="800" r="11" fill="#20c9d8"/>
+  <circle cx="1160" cy="800" r="13" fill="#f4c95d"/>
+  <path d="M600 895 H1160 M600 878 V912 M1160 878 V912" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+</svg>

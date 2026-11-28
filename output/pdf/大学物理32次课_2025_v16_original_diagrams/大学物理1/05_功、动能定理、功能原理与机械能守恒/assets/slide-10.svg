@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>功能原理解题框架</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">功能原理解题框架</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 280 895 L 1260 895 L 1260 330 Z" fill="#103454" stroke="#b8c9d9" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(880 470) rotate(-30)"><rect x="-90" y="-60" width="180" height="120" rx="8" fill="#103454" stroke="#20c9d8" stroke-width="5"/></g>
+<path d="M 420 895 A 140 140 0 0 0 400 825" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="855" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="450" dy="0">30°</tspan></text>
+<circle cx="1200" cy="350" r="22" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="360" cy="850" r="22" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="1160" y1="450" x2="510" y2="825" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M510,825 L524.20,804.18 L535.13,823.12 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="870" y="600" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="870" dy="0">机械能转化</tspan></text>
+<text x="1160" y="250" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1160" dy="0">初态：K₁ + U₁</tspan></text>
+<text x="470" y="960" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="470" dy="0">末态：K₂ + U₂</tspan></text>
+<line x1="220" y1="900" x2="1440" y2="900" stroke="#f4c95d" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 14"/>
+<text x="1385" y="970" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1385" dy="0">U = 0</tspan></text>
+<line x1="690" y1="680" x2="840" y2="592" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M840,592 L825.95,612.92 L814.88,594.06 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="725" y="505" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="725" dy="0">摩擦</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">选定零势能面后，用非保守功审计机械能变化</tspan></text></svg>

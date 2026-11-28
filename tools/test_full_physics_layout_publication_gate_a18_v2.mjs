@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
+import path from 'node:path';
+import {parseLayoutPublicationArguments,validateA18Lesson,validateNamedA18Wrapper} from './full_physics_layout_publication_gate_a18_v2.mjs';
+const root=path.resolve('tmp/physics_teacher_voice_full_2ab_layout_20261024');
+const lesson={courseId:'dawua',course:'大学物理A',lessonNo:18,scopePages:Array.from({length:30},(_,i)=>i+1),workDirectory:path.join(root,'dawua/lesson18')};
+let count=0;function ok(fn){fn();count++;}function no(fn){assert.throws(fn);count++;}
+ok(()=>assert.equal(validateA18Lesson(lesson),true));
+for(const changes of [{courseId:'dawub'},{course:'大学物理B'},{lessonNo:8},{scopePages:[1,2,3]},{workDirectory:path.join(root,'dawua/lesson19')}])no(()=>validateA18Lesson({...lesson,...changes}));
+ok(()=>assert.equal(validateNamedA18Wrapper(path.resolve('tools/publish_full_physics_course_video.mjs')),true));
+no(()=>validateNamedA18Wrapper(path.resolve('tools/full_physics_layout_publication_gate_a18_v2.mjs')));
+no(()=>validateNamedA18Wrapper(path.resolve('tmp/publish_full_physics_course_video.mjs')));
+const args=['--root='+root,'--course=dawua','--lesson=18'];
+ok(()=>assert.equal(parseLayoutPublicationArguments(args).action,'--dry-run'));
+for(const mode of ['--dry-run','--publish','--accept-layout-visual'])ok(()=>assert.equal(parseLayoutPublicationArguments([...args,mode]).action,mode));
+for(const invalid of [['--course=dawub','--lesson=18'],['--course=dawua','--lesson=8'],['--course=dawua','--lesson=19']])no(()=>parseLayoutPublicationArguments(['--root='+root,...invalid]));
+no(()=>parseLayoutPublicationArguments([...args,'--lesson=18']));
+no(()=>parseLayoutPublicationArguments([...args,'--force']));
+no(()=>parseLayoutPublicationArguments([...args,'--publish','--accept-layout-visual']));
+const old=await fs.readFile('tools/full_physics_layout_publication_gate.mjs');
+ok(()=>assert.equal(crypto.createHash('sha256').update(old).digest('hex'),'a040e1cc866adf9333d9754ef04e4a39f7feb06328f9dbc8fd0ed9ccc599f483'));
+const wrapper=await fs.readFile('tools/publish_full_physics_course_video.mjs');
+ok(()=>assert.equal(crypto.createHash('sha256').update(wrapper).digest('hex'),'3614452d6aad3482779fd8c1946122fb869f9062a48db013893d33da376f1663'));
+console.log(JSON.stringify({passed:count,actualProductionCalls:0,sourceWrites:0,publicationWrites:0,limits:'Pure argument/scope/wrapper guards and frozen predecessor pins only; full new gate needs a separate non-author audit before actual use.'}));

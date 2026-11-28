@@ -1,0 +1,21 @@
+{
+  "topic_id": "self_induction",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\OneDrive\\桌面\\仁爱学院\\2_自己的教学文档\\00_长期教学资源\\大学物理与实验\\01_大学物理\\05_个人维护课件\\new\\大学物理A和B\\大学物理A\\20_感生电场、自感与磁场能量\\assets\\media-observation.mp4",
+  "video_sha256": "022ba8561d474309f9885ac88b306e2483ddff8447a5eda71d4efe0bb7700221",
+  "poster_sha256": "7de6a4419d11ca63de338a726721c32ac6b0bac8c4dfdf0db2001cf9913b5665",
+  "duration_seconds": 8,
+  "course": "大学物理A",
+  "lessonNo": 20,
+  "page": 30,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_electromagnetism.mjs",
+  "source_asset_sha256": "48fcd6e457dc977dd0539ff67a1241378e047b21a8ba8cc30eb18aae37eaa94e",
+  "prompt_id": "b5430a44-d8d8-4ab5-81ce-3b7c430e761e",
+  "boundary": "理想电感、电阻串联，电源置零时等效短路而非开路，存在明确放电回路。忽略寄生电容和开关电弧。",
+  "disclosure": "公式驱动模型，非实拍",
+  "notation_revision": "2026-10-18: 标签采用真实下标，模型状态、几何和时长保持。",
+  "notation_physics_data_unchanged": true,
+  "notation_generation_evidence": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_notation_20261018\\media_labels\\media_repair_report.json",
+  "notation_prompt_id": "1bd68356-5568-491d-a617-11f0f7e4aad6"
+}

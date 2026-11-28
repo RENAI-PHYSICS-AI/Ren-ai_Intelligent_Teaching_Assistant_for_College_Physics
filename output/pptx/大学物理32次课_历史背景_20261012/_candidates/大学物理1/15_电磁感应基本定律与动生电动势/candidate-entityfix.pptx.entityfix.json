@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_历史背景_20261012\\_candidates\\大学物理1\\15_电磁感应基本定律与动生电动势\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_历史背景_20261012\\_candidates\\大学物理1\\15_电磁感应基本定律与动生电动势\\candidate-entityfix.pptx",
+  "inputSha256": "8b9453939dbcd747ad2c048f9222f1d1f32b7b4ed6f30329d2b18d6670461283",
+  "outputSha256": "8b9453939dbcd747ad2c048f9222f1d1f32b7b4ed6f30329d2b18d6670461283",
+  "sourceUnchanged": true
+}

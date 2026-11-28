@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>加速度的含义</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<rect x="80" y="210" width="670" height="730" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="415" y="270" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="415" dy="0">直线变速</tspan></text>
+<rect x="850" y="210" width="670" height="730" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="270" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">匀速圆周：改变方向</tspan></text>
+<rect x="227.50" y="554" width="185" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 265.5 554 L 292.5 511 L 347.5 511 L 377.5 554" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="269.50" cy="618" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="370.50" cy="618" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<line x1="300" y1="440" x2="620" y2="440" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M620,440 L597.30,450.93 L597.30,429.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="420" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="460" dy="0">v</tspan></text>
+<line x1="580" y1="760" x2="330" y2="760" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M330,760 L352.70,749.07 L352.70,770.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="455" y="740" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="455" dy="0">a：减速</tspan></text>
+<circle cx="1180" cy="620" r="190" fill="none" stroke="#b8c9d9" stroke-width="4" stroke-dasharray="10 10"/>
+<circle cx="1370" cy="620" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1370" y1="620" x2="1370" y2="390" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1370,390 L1380.93,412.70 L1359.07,412.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1440" y="480" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1440" dy="0">v</tspan></text>
+<line x1="1370" y1="620" x2="1180" y2="620" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1180,620 L1202.70,609.07 L1202.70,630.93 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1260" y="560" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1260" dy="0">a</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">加速度由速度矢量变化决定</tspan></text></svg>

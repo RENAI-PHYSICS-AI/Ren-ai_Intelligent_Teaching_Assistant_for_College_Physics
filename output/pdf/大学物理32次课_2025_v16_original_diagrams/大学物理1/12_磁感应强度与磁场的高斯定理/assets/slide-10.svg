@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>闭合面的净磁通为零</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">闭合面的净磁通为零</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="800" cy="590" rx="440" ry="300" fill="#103454" stroke="#f4c95d" stroke-width="5" stroke-dasharray="16 10"/>
+<line x1="130" y1="380" x2="1470" y2="380" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1470,380 L1447.30,390.93 L1447.30,369.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="130" y1="490" x2="1470" y2="490" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1470,490 L1447.30,500.93 L1447.30,479.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="130" y1="600" x2="1470" y2="600" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1470,600 L1447.30,610.93 L1447.30,589.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="130" y1="710" x2="1470" y2="710" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1470,710 L1447.30,720.93 L1447.30,699.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="130" y1="820" x2="1470" y2="820" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1470,820 L1447.30,830.93 L1447.30,809.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="365" y1="590" x2="230" y2="590" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M230,590 L252.70,579.07 L252.70,600.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1235" y1="590" x2="1370" y2="590" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1370,590 L1347.30,600.93 L1347.30,579.07 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="285" y="935" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="285" dy="0">Φ入 &lt; 0</tspan></text>
+<text x="1310" y="935" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1310" dy="0">Φ出 &gt; 0</tspan></text>
+<text x="800" y="260" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">任意闭合面 S</tspan></text>
+<text x="800" y="1020" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="50" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">Φ入 + Φ出 = 0</tspan></text></svg>

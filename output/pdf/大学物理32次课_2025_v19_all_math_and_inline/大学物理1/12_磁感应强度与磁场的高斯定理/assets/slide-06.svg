@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>条形磁铁的闭合磁场线</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">条形磁铁的闭合磁场线</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="450" y="520" width="350" height="130" rx="0" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<rect x="800" y="520" width="350" height="130" rx="0" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="625" y="605" fill="#0a1f38" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="64" font-weight="400" text-anchor="middle"><tspan x="625" dy="0">N</tspan></text>
+<text x="975" y="605" fill="#0a1f38" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="64" font-weight="400" text-anchor="middle"><tspan x="975" dy="0">S</tspan></text>
+<path d="M 455 585 C 140 382 1460 382 1145 585" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="750" y1="434.50" x2="850" y2="434.50" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M850,434.50 L831.98,443.18 L831.98,425.82 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 455 585 C 140 788 1460 788 1145 585" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="750" y1="735.50" x2="850" y2="735.50" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M850,735.50 L831.98,744.18 L831.98,726.82 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 455 585 C 140 229.75 1460 229.75 1145 585" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="750" y1="321.63" x2="850" y2="321.63" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M850,321.63 L831.98,330.30 L831.98,312.95 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 455 585 C 140 940.25 1460 940.25 1145 585" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="750" y1="848.38" x2="850" y2="848.38" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M850,848.38 L831.98,857.05 L831.98,839.70 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 455 585 C 140 77.5 1460 77.5 1145 585" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="750" y1="208.75" x2="850" y2="208.75" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M850,208.75 L831.98,217.43 L831.98,200.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 455 585 C 140 1092.5 1460 1092.5 1145 585" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="750" y1="961.25" x2="850" y2="961.25" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M850,961.25 L831.98,969.93 L831.98,952.57 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1080" y1="585" x2="520" y2="585" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<path d="M520,585 L542.70,574.07 L542.70,595.93 Z" fill="#f7fbff" stroke="#f7fbff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="1020" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">外部 N→S；内部 S→N</tspan></text></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>偏振片抑制水面眩光</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">偏振片抑制水面眩光</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="160" y="570" width="1280" height="340" rx="0" fill="#103454" stroke="#20c9d8" stroke-width="3"/>
+<line x1="160" y1="570" x2="1440" y2="570" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="800" y1="200" x2="800" y2="910" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 8"/>
+<line x1="383.97" y1="292.65" x2="800" y2="570" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M800,570 L778.61,567 L789.01,551.41 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="570" x2="1216.03" y2="292.65" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M1216.03,292.65 L1205.03,311.24 L1194.63,295.65 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="570" x2="1077.35" y2="986.03" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1077.35,986.03 L1058.76,975.03 L1074.35,964.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="215" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="350" dy="0">入射光</tspan></text>
+<text x="1140" y="220" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1140" dy="0">反射光</tspan></text>
+<text x="1080" y="855" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1080" dy="0">折射光</tspan></text>
+<text x="210" y="430" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="210" dy="0">空气</tspan></text>
+<text x="210" y="730" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="210" dy="0">水面 / 路面</tspan></text>
+<g data-math-label="iB" data-math-tex="i_{\mathrm B}" data-font-size="44.00000000000001"><svg x="710" y="320.318425" width="43.28084200000001" height="36.943962000000006" viewBox="61.618369171855555 56.0440227882939 9.79980572851806 8.364986301369864" fill="#f4c95d" role="img" aria-label="i_{\mathrm B}">
+<defs>
+<path id="math-0-g2-105" d='M2.82939-6.22665C2.82939-6.425903 2.689913-6.585305 2.460772-6.585305C2.191781-6.585305 1.92279-6.326276 1.92279-6.057285C1.92279-5.867995 2.062267-5.69863 2.30137-5.69863C2.530511-5.69863 2.82939-5.927771 2.82939-6.22665ZM2.072229-2.480697C2.191781-2.769614 2.191781-2.789539 2.291407-3.058531C2.371108-3.257783 2.420922-3.39726 2.420922-3.58655C2.420922-4.034869 2.102117-4.403487 1.603985-4.403487C.667497-4.403487 .288917-2.958904 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.789539 .56787-2.948941C.836862-3.88543 1.235367-4.184309 1.574097-4.184309C1.653798-4.184309 1.823163-4.184309 1.823163-3.865504C1.823163-3.656289 1.753425-3.447073 1.713574-3.347447C1.633873-3.088418 1.185554-1.932752 1.026152-1.504359C.926526-1.24533 .797011-.916563 .797011-.707347C.797011-.239103 1.135741 .109589 1.613948 .109589C2.550436 .109589 2.919054-1.334994 2.919054-1.424658C2.919054-1.524284 2.82939-1.524284 2.799502-1.524284C2.699875-1.524284 2.699875-1.494396 2.650062-1.344956C2.470735-.71731 2.141968-.109589 1.633873-.109589C1.464508-.109589 1.39477-.209215 1.39477-.438356C1.39477-.687422 1.454545-.826899 1.683686-1.43462L2.072229-2.480697Z'/>
+<path id="math-0-g4-88" d='M4.004981-3.845579L5.369863-5.84807C5.589041-6.166874 5.927771-6.485679 6.814446-6.495641V-6.804483C6.425903-6.794521 5.957659-6.774595 5.708593-6.774595C5.310087-6.774595 4.83188-6.774595 4.433375-6.804483V-6.495641C4.83188-6.485679 5.051059-6.266501 5.051059-6.03736C5.051059-5.937733 5.031133-5.917808 4.961395-5.808219L3.825654-4.124533L2.540473-6.047323C2.520548-6.07721 2.470735-6.156912 2.470735-6.196762C2.470735-6.316314 2.689913-6.485679 3.118306-6.495641V-6.804483C2.769614-6.774595 2.042341-6.774595 1.663761-6.774595C1.354919-6.774595 .737235-6.784558 .368618-6.804483V-6.495641H.557908C1.105853-6.495641 1.295143-6.425903 1.484433-6.146949L3.317559-3.377335L1.683686-.966376C1.544209-.767123 1.24533-.308842 .239103-.308842V0C.597758-.009963 1.016189-.029888 1.344956-.029888C1.713574-.029888 2.261519-.029888 2.620174 0V-.308842C2.161893-.318804 1.992528-.587796 1.992528-.767123C1.992528-.856787 2.022416-.896638 2.092154-1.006227L3.506849-3.098381L5.080946-.71731C5.100872-.67746 5.13076-.637609 5.13076-.607721C5.13076-.488169 4.911582-.318804 4.483188-.308842V0C4.83188-.029888 5.559153-.029888 5.937733-.029888C6.356164-.029888 6.814446-.019925 7.232877 0V-.308842H7.043587C6.525529-.308842 6.316314-.358655 6.107098-.667497L4.004981-3.845579Z'/>
+<path id="math-0-g5-66" d='M.418431-4.763138V-4.51208H.585803C1.12279-4.51208 1.136737-4.442341 1.136737-4.198257V-.564882C1.136737-.327771 1.12279-.251059 .585803-.251059H.418431V0H3.375342C4.358655 0 5.076961-.613699 5.076961-1.276214C5.076961-1.882939 4.463263-2.399004 3.612453-2.489664C4.29589-2.615193 4.867746-3.040598 4.867746-3.577584C4.867746-4.20523 4.135492-4.763138 3.166127-4.763138H.418431ZM1.750436-2.57335V-4.2401C1.750436-4.456289 1.75741-4.51208 2.085181-4.51208H3.11731C3.807721-4.51208 4.170361-4.016936 4.170361-3.577584C4.170361-3.082441 3.703113-2.57335 2.901121-2.57335H1.750436ZM2.085181-.251059C1.75741-.251059 1.750436-.306849 1.750436-.523039V-2.378082H3.235866C3.975093-2.378082 4.358655-1.778331 4.358655-1.290162C4.358655-.774097 3.898381-.251059 3.131258-.251059H2.085181Z'/>
+</defs>
+<g id="math-0-page24">
+<use x='61.768369' y='62.764633' href="#math-0-g2-105"/>
+<use x='65.200627' y='64.259013' href="#math-0-g5-66"/>
+
+</g>
+</svg></g>
+<text x="850" y="745" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="850" dy="0">r</tspan></text>
+<circle cx="880" cy="516.67" r="13" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="880" cy="516.67" r="3" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<circle cx="960" cy="463.33" r="13" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="960" cy="463.33" r="3" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<circle cx="1040" cy="410" r="13" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="1040" cy="410" r="3" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<circle cx="1120" cy="356.67" r="13" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="1120" cy="356.67" r="3" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<polyline points="829.12,550.59 848.54,579.71 819.41,599.12" fill="none" stroke="#f7fbff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">水平界面反射光的强水平偏振分量可被竖直透光轴抑制</tspan></text></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>等压降温与压缩</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">等压降温与压缩</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M 970 360 L 310 360 L 310 780 L 970 780" fill="none" stroke="#b8c9d9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="315" y="365" width="470.20" height="410" rx="0" fill="#103454" stroke="none" stroke-width="0"/>
+<rect x="773.20" y="343" width="24" height="454" rx="0" fill="#f7fbff" stroke="#f7fbff" stroke-width="3"/>
+<line x1="797.20" y1="570" x2="1145" y2="570" stroke="#f7fbff" stroke-width="14" stroke-linecap="round"/>
+<circle cx="355" cy="418" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="438" cy="479" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="521" cy="540" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="604" cy="601" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="687" cy="662" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="380" cy="723" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="463" cy="474" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="546" cy="535" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="629" cy="596" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="712" cy="657" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="405" cy="718" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="488" cy="469" r="7" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="547.60" y="590" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="547.60" dy="0">ΔT=−100 K</tspan></text>
+<line x1="640" y1="895" x2="210" y2="895" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M210,895 L232.70,884.07 L232.70,905.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="960" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">Q &lt; 0 放热</tspan></text>
+<line x1="1135" y1="270" x2="850.20" y2="270" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M850.20,270 L872.90,259.07 L872.90,280.93 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1020" y="225" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1020" dy="0">A &lt; 0</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">ΔU=−1.25 kJ；A=−0.831 kJ；Q=−2.08 kJ</tspan></text></svg>

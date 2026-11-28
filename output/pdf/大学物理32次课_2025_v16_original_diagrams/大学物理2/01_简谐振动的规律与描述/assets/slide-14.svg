@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>弹簧振子与小角度单摆</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">弹簧振子与小角度单摆</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="420" x2="120" y2="715" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="96" y1="458" x2="120" y2="435" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="96" y1="488" x2="120" y2="465" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="96" y1="518" x2="120" y2="495" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="96" y1="548" x2="120" y2="525" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="96" y1="578" x2="120" y2="555" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="96" y1="608" x2="120" y2="585" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="96" y1="638" x2="120" y2="615" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="96" y1="668" x2="120" y2="645" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="96" y1="698" x2="120" y2="675" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="96" y1="728" x2="120" y2="705" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="670" x2="740" y2="670" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<polyline points="120,565 139.14,565 148.71,592 167.86,538 187,592 206.14,538 225.29,592 244.43,538 263.57,592 282.71,538 301.86,592 321,538 340.14,592 359.29,538 378.43,565 388,565" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="388" y="501" width="140" height="164" rx="9" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="458" y="587" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="458" dy="0">m</tspan></text>
+<line x1="380" y1="697" x2="380" y2="760" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 8"/>
+<text x="380" y="808" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="380" dy="0">0</tspan></text>
+<text x="254" y="480" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="254" dy="0">k</tspan></text>
+<line x1="120" y1="755" x2="750" y2="755" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M750,755 L731.98,763.68 L731.98,746.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="770" y="766" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="770" dy="0">x</tspan></text>
+<line x1="1070" y1="310" x2="1270" y2="310" stroke="#b8c9d9" stroke-width="8" stroke-linecap="round"/>
+<circle cx="1170" cy="310" r="9" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<line x1="1170" y1="310" x2="1259.07" y2="658.81" stroke="#f7fbff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1259.07" cy="658.81" r="38" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1170" y1="310" x2="1170" y2="715" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 8"/>
+<path d="M 1170 385 A 75 75 0 0 0 1188.5552969440892 382.6684316282983" fill="none" stroke="#f4c95d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1225" y="460" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1225" dy="0">θ</tspan></text>
+<text x="1294.07" y="484.40" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1294.07" dy="0">l</tspan></text>
+<line x1="1259.07" y1="718.81" x2="1259.07" y2="828.81" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M1259.07,828.81 L1249.69,809.35 L1268.44,809.35 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1285.07" y="801.81" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="1285.07" dy="0">mg</tspan></text>
+<text x="470" y="890" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="470" dy="0">ω=√(k/m)</tspan></text>
+<text x="1160" y="890" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="1160" dy="0">ω≈√(g/l)</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">单摆结论仅在小角度近似下成立</tspan></text></svg>

@@ -1,0 +1,21 @@
+{
+  "topic_id": "speed_distribution",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\OneDrive\\桌面\\仁爱学院\\2_自己的教学文档\\00_长期教学资源\\大学物理与实验\\01_大学物理\\05_个人维护课件\\new\\大学物理1和2\\大学物理2\\13_能量均分定理、理想气体内能与麦克斯韦速率分布\\assets\\media-observation.mp4",
+  "video_sha256": "607b7ccf9d3c0029811c4c55617811775513f9461ad9be86ed349d395ff9d4d6",
+  "poster_sha256": "a1f2e1dabcbe092eab8641f715bbe7cd2995f13a7d56c6e9ab7d8f95f3216f77",
+  "duration_seconds": 8,
+  "course": "大学物理2",
+  "lessonNo": 13,
+  "page": 30,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_thermal.mjs",
+  "source_asset_sha256": "5774388b4ea176508feb31115a364f378e28accf6b42f54b6a68ab5941695b6e",
+  "prompt_id": "b81e402f-32a3-4fcf-9bac-f334c043ddd4",
+  "boundary": "每一帧代表一个指定温度的平衡态参数；不是微观碰撞仿真或真实加热轨迹；同一分子质量。",
+  "disclosure": "公式驱动模型，非实拍",
+  "notation_revision": "2026-10-18: 标签采用真实下标，模型状态、几何和时长保持。",
+  "notation_physics_data_unchanged": true,
+  "notation_generation_evidence": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_notation_20261018\\media_labels\\media_repair_report.json",
+  "notation_prompt_id": "b016f1a5-18f4-4c65-8d74-a15bb8d186c1"
+}

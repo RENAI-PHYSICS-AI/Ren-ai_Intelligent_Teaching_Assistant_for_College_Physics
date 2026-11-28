@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>薄膜反射的相消与相长</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">薄膜反射的相消与相长</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="260" y="450" width="1120" height="270" rx="0" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1300" y="410" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1300" dy="0">n₁</tspan></text>
+<text x="1300" y="610" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1300" dy="0">n₂</tspan></text>
+<text x="1300" y="805" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1300" dy="0">n₃</tspan></text>
+<line x1="420" y1="230" x2="660" y2="450" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M660,450 L639.32,443.76 L651.99,429.94 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="660" y1="450" x2="900" y2="230" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M900,230 L891.99,250.06 L879.32,236.24 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="660" y1="450" x2="820" y2="720" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<line x1="820" y1="720" x2="980" y2="450" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<line x1="980" y1="450" x2="1220" y2="230" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1220,230 L1211.99,250.06 L1199.32,236.24 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="660" y1="250" x2="660" y2="650" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8"/>
+<line x1="1400" y1="450" x2="1400" y2="720" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1400,720 L1391.32,701.98 L1408.68,701.98 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1400" y1="720" x2="1400" y2="450" stroke="#f4c95d" stroke-width="3" stroke-linecap="round"/>
+<path d="M1400,450 L1408.68,468.02 L1391.32,468.02 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1400" y="563" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1400" dy="0">e</tspan></text>
+<text x="790" y="210" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="790" dy="0">反射束1</tspan></text>
+<text x="1160" y="210" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1160" dy="0">反射束2</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">两束反射光相消可用于增透；相长可用于增强反射</tspan></text></svg>

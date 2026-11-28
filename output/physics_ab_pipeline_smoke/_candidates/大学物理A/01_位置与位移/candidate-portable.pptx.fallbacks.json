@@ -1,0 +1,45 @@
+{
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\physics_ab_pipeline_smoke\\_candidates\\大学物理A\\01_位置与位移\\candidate-entityfix.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\physics_ab_pipeline_smoke\\_candidates\\大学物理A\\01_位置与位移\\candidate-portable.pptx",
+  "inputSha256": "832688fae8cd11bfd498abf6d7dff41be6e12e04cce402df20ac30fc67bbfdc4",
+  "outputSha256": "ebad4999292bd0cced6da68af90785df28cef4ef3a307d51083199173710cd37",
+  "fallbackCount": 2,
+  "allPngVerified": true,
+  "nonFallbackPartsByteIdentical": true,
+  "sourceUnchanged": true,
+  "pngChecks": [
+    {
+      "pngPart": "ppt/media/image3.png",
+      "svgPart": "ppt/media/image.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 174,
+      "bytes": 20796,
+      "sha256": "9a8c25de578d55d367208db1cc131a0e4aa4d64d02dbd540f9211e94b861acb9",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        174
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image4.png",
+      "svgPart": "ppt/media/image2.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 89201,
+      "sha256": "a34c2bc5d38ccbd2668e897ef18a5600f0dc91ee29bf4542be02b6686101f00d",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    }
+  ],
+  "rasterizer": "Microsoft Edge / Playwright; individual embedded SVG, transparent canvas",
+  "rendered": 2,
+  "cacheHits": 0
+}

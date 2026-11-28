@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>即时练习｜子弹与木块</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">即时练习｜子弹与木块</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="65" y="220" width="700" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="415" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="415" dy="0">子弹飞来</tspan></text>
+<rect x="835" y="220" width="700" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">嵌入木块后</tspan></text>
+<circle cx="210" cy="610" r="22" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<rect x="515" y="490" width="200" height="240" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="615" y="625" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="615" dy="0">M</tspan></text>
+<line x1="230" y1="420" x2="500" y2="420" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M500,420 L477.30,430.93 L477.30,409.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="365" y="400" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="365" dy="0">v</tspan></text>
+<text x="210" y="725" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="210" dy="0">m</tspan></text>
+<rect x="1110" y="490" width="230" height="240" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1225" y="625" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1225" dy="0">M + m</tspan></text>
+<circle cx="1150" cy="610" r="16" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<line x1="1070" y1="415" x2="1420" y2="415" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1420,415 L1397.30,425.93 L1397.30,404.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1245" y="395" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1245" dy="0">共同 v′</tspan></text>
+<text x="1200" y="835" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1200" dy="0">v′ = mv/(M + m)</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">动量守恒；嵌入过程的动能转为形变和内能</tspan></text></svg>

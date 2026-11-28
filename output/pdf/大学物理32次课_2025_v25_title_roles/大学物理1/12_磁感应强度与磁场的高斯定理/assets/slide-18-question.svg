@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>拓展例题｜斜入射电子</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">mₑ=9.11×10⁻³¹ kg，e=1.60×10⁻¹⁹ C</tspan></text>
+<line x1="400" y1="770" x2="1340" y2="770" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1340,770 L1320.54,779.37 L1320.54,760.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1100" y="870" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1100" dy="0">B=0.020 T</tspan></text>
+<circle cx="400" cy="770" r="47" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="400" y="787" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="400" dy="0">−</tspan></text>
+<text x="400" y="882" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="400" dy="0">电子</tspan></text>
+<line x1="455" y1="674.74" x2="670" y2="302.35" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M670,302.35 L668.39,323.89 L652.15,314.51 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="970" y="420" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="970" dy="0">v=5.0×10⁶ m/s</tspan></text>
+<path d="M615 770 A215 215 0 0 0 507.5 583.8" fill="none" stroke="#f4c95d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="620" y="645" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="43" font-weight="400" text-anchor="start"><tspan x="620" dy="0">60°</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

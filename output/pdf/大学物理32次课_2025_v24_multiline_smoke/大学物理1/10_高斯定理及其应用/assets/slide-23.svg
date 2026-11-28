@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>从包围电荷到场的边界检查</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">从包围电荷到场的边界检查</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="520" cy="600" r="170" fill="#103454" stroke="#20c9d8" stroke-width="6"/>
+<circle cx="520" cy="600" r="90" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="13 8"/>
+<circle cx="520" cy="600" r="170" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="13 8"/>
+<circle cx="520" cy="600" r="300" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="13 8"/>
+<circle cx="520" cy="600" r="35" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="520" y="615" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="520" dy="0">+</tspan></text>
+<line x1="520" y1="600" x2="820" y2="600" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M820,600 L800.54,609.37 L800.54,590.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="620" y="690" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="620" dy="0">r</tspan></text>
+<line x1="940" y1="860" x2="1460" y2="860" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M1460,860 L1441.98,868.68 L1441.98,851.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="940" y1="860" x2="940" y2="400" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<path d="M940,400 L948.68,418.02 L931.32,418.02 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1450" y="922" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="1450" dy="0">r</tspan></text>
+<text x="915" y="420" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="915" dy="0">E</tspan></text>
+<text x="918" y="912" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="918" dy="0">0</tspan></text>
+<polyline points="940,860 1110,430" fill="none" stroke="#20c9d8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1110,430 1115.10,454.68 1120.20,477.30 1125.30,498.08 1130.40,517.21 1135.50,534.86 1140.60,551.18 1145.70,566.30 1150.80,580.34 1155.90,593.40 1161,605.56 1166.10,616.91 1171.20,627.52 1176.30,637.44 1181.40,646.75 1186.50,655.48 1191.60,663.69 1196.70,671.41 1201.80,678.69 1206.90,685.55 1212,692.03 1217.10,698.16 1222.20,703.95 1227.30,709.45 1232.40,714.65 1237.50,719.59 1242.60,724.28 1247.70,728.75 1252.80,732.99 1257.90,737.03 1263,740.89 1268.10,744.56 1273.20,748.07 1278.30,751.42 1283.40,754.62 1288.50,757.68 1293.60,760.61 1298.70,763.42 1303.80,766.11 1308.90,768.68 1314,771.16 1319.10,773.53 1324.20,775.81 1329.30,778 1334.40,780.11 1339.50,782.14 1344.60,784.09 1349.70,785.97 1354.80,787.77 1359.90,789.52 1365,791.20 1370.10,792.82 1375.20,794.39 1380.30,795.90 1385.40,797.36 1390.50,798.77 1395.60,800.13 1400.70,801.45 1405.80,802.72 1410.90,803.96 1416,805.15 1421.10,806.31 1426.20,807.43 1431.30,808.52 1436.40,809.57 1441.50,810.59 1446.60,811.58" fill="none" stroke="#f4c95d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1110" y="930" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1110" dy="0">R</tspan></text>
+<text x="800" y="230" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">高斯面 → 分区结果 → 边界与远场检验</tspan></text></svg>

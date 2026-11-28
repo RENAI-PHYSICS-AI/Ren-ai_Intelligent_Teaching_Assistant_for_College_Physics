@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>例题｜汽车制动</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">例题｜汽车制动</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="780" x2="1470" y2="780" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<rect x="215" y="694" width="270" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 253 694 L 280 651 L 420 651 L 450 694" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="257" cy="758" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="443" cy="758" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<rect x="1115" y="694" width="270" height="59" rx="15" fill="#103454" stroke="#f4c95d" stroke-width="4"/>
+<path d="M 1153 694 L 1180 651 L 1320 651 L 1350 694" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1157" cy="758" r="24" fill="#0a1f38" stroke="#f4c95d" stroke-width="5"/>
+<circle cx="1343" cy="758" r="24" fill="#0a1f38" stroke="#f4c95d" stroke-width="5"/>
+<line x1="260" y1="440" x2="650" y2="440" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M650,440 L627.30,450.93 L627.30,429.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="455" y="420" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="455" dy="0">20 m/s</tspan></text>
+<line x1="990" y1="545" x2="735" y2="545" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M735,545 L757.70,534.07 L757.70,555.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="915" y="480" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="915" dy="0">a = −4.0 m/s²</tspan></text>
+<text x="1240" y="440" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="48" font-weight="400" text-anchor="middle"><tspan x="1240" dy="0">v = 0</tspan></text>
+<line x1="350" y1="900" x2="1250" y2="900" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1250,900 L1227.30,910.93 L1227.30,889.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="970" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">制动距离 50 m</tspan></text>
+<text x="820" y="295" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="820" dy="0">5.0 s 内持续向前减速</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">停车后，原来的匀减速运动模型终止</tspan></text></svg>

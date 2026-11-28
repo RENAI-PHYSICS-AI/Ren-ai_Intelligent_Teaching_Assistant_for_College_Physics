@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>3—4—5相量三角形</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">3—4—5相量三角形</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="320" y1="700" x2="1170" y2="700" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M1170,700 L1151.98,708.68 L1151.98,691.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="370" y1="800" x2="370" y2="220" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M370,220 L378.68,238.02 L361.32,238.02 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="370" y1="700" x2="670" y2="700" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M670,700 L647.30,710.93 L647.30,689.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="670" y1="700" x2="670" y2="300" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M670,300 L680.93,322.70 L659.07,322.70 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="370" y1="700" x2="670" y2="300" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M670,300 L665.12,324.72 L647.63,311.60 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="520" y="762" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="520" dy="0">3 cm</tspan></text>
+<text x="735" y="500" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="735" dy="0">4 cm</tspan></text>
+<text x="475" y="468" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="475" dy="0">5 cm</tspan></text>
+<line x1="670" y1="300" x2="670" y2="700" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 8"/>
+<text x="1170" y="430" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">ω=10 rad/s</tspan></text>
+<text x="1170" y="590" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1170" dy="0">φ=53.1°</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">合振动仍同频：x=5cos(10t+53.1°) cm</tspan></text></svg>

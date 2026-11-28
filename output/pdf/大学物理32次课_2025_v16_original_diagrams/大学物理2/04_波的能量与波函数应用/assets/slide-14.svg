@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>球面扩散使强度下降</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">球面扩散使强度下降</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="530" cy="545" r="130" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="530" cy="545" r="265" fill="none" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="530" cy="545" r="395" fill="none" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="530" cy="545" r="23" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<line x1="700" y1="545" x2="885" y2="545" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<path d="M885,545 L866.98,553.68 L866.98,536.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="650.21" y1="665.21" x2="781.02" y2="796.02" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<path d="M781.02,796.02 L762.15,789.42 L774.42,777.15 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="530" y1="715" x2="530" y2="900" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<path d="M530,900 L521.32,881.98 L538.68,881.98 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="409.79" y1="665.21" x2="278.98" y2="796.02" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<path d="M278.98,796.02 L285.58,777.15 L297.85,789.42 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="360" y1="545" x2="175" y2="545" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<path d="M175,545 L193.02,536.32 L193.02,553.68 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="409.79" y1="424.79" x2="278.98" y2="293.98" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<path d="M278.98,293.98 L297.85,300.58 L285.58,312.85 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="530" y1="375" x2="530" y2="190" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<path d="M530,190 L538.68,208.02 L521.32,208.02 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="650.21" y1="424.79" x2="781.02" y2="293.98" stroke="#f4c95d" stroke-width="4" stroke-linecap="round"/>
+<path d="M781.02,293.98 L774.42,312.85 L762.15,300.58 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1110" y="450" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1110" dy="0">同一总功率P</tspan></text>
+<text x="1110" y="620" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="1110" dy="0">I = P / (4πr²)</tspan></text>
+<text x="1110" y="800" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1110" dy="0">r加倍，I变为1/4</tspan></text></svg>

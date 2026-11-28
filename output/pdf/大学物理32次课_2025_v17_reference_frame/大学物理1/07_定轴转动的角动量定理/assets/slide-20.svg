@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>即时练习｜方向反转了吗</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">即时练习｜方向反转了吗</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="260" y1="666.67" x2="1330" y2="666.67" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1330,666.67 L1310.54,676.04 L1310.54,657.29 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="260" y1="840" x2="260" y2="320" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M260,320 L269.37,339.46 L250.63,339.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1330" y="945" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="1330" dy="0">t / s</tspan></text>
+<text x="265" y="265" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="265" dy="0">ω / (rad/s)</tspan></text>
+<text x="245" y="716.67" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="245" dy="0">O</tspan></text>
+<line x1="260" y1="666.67" x2="1330" y2="666.67" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<polyline points="260,320 271.89,325.78 283.78,331.56 295.67,337.33 307.56,343.11 319.44,348.89 331.33,354.67 343.22,360.44 355.11,366.22 367,372 378.89,377.78 390.78,383.56 402.67,389.33 414.56,395.11 426.44,400.89 438.33,406.67 450.22,412.44 462.11,418.22 474,424 485.89,429.78 497.78,435.56 509.67,441.33 521.56,447.11 533.44,452.89 545.33,458.67 557.22,464.44 569.11,470.22 581,476 592.89,481.78 604.78,487.56 616.67,493.33 628.56,499.11 640.44,504.89 652.33,510.67 664.22,516.44 676.11,522.22 688,528 699.89,533.78 711.78,539.56 723.67,545.33 735.56,551.11 747.44,556.89 759.33,562.67 771.22,568.44 783.11,574.22 795,580 806.89,585.78 818.78,591.56 830.67,597.33 842.56,603.11 854.44,608.89 866.33,614.67 878.22,620.44 890.11,626.22 902,632 913.89,637.78 925.78,643.56 937.67,649.33 949.56,655.11 961.44,660.89 973.33,666.67 985.22,672.44 997.11,678.22 1009,684 1020.89,689.78 1032.78,695.56 1044.67,701.33 1056.56,707.11 1068.44,712.89 1080.33,718.67 1092.22,724.44 1104.11,730.22 1116,736 1127.89,741.78 1139.78,747.56 1151.67,753.33 1163.56,759.11 1175.44,764.89 1187.33,770.67 1199.22,776.44 1211.11,782.22 1223,788 1234.89,793.78 1246.78,799.56 1258.67,805.33 1270.56,811.11 1282.44,816.89 1294.33,822.67 1306.22,828.44 1318.11,834.22 1330,840" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="973.33" cy="666.67" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="995.33" y="646.67" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="995.33" dy="0">停止</tspan></text>
+<circle cx="1330" cy="840" r="12" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<text x="1120" y="885" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1120" dy="0">反向 −1 rad/s</tspan></text>
+<line x1="973.33" y1="657.67" x2="973.33" y2="675.67" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="973.33" y="721.67" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="973.33" dy="0">2</tspan></text>
+<line x1="1330" y1="657.67" x2="1330" y2="675.67" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="1330" y="721.67" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="1330" dy="0">3</tspan></text>
+<line x1="251" y1="320" x2="269" y2="320" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="240" y="332" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="240" dy="0">2</tspan></text>
+<text x="900" y="255" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="900" dy="0">恒力矩 −1 N·m；I = 1 kg·m²</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">负角速度表示方向反转，不表示速率为负</tspan></text></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>相量首尾相接</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">相量首尾相接</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="320" y1="700" x2="1170" y2="700" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M1170,700 L1151.98,708.68 L1151.98,691.32 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="370" y1="800" x2="370" y2="220" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round"/>
+<path d="M370,220 L378.68,238.02 L361.32,238.02 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="370" y1="700" x2="760" y2="700" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M760,700 L737.30,710.93 L737.30,689.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="760" y1="700" x2="920" y2="422.87" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M920,422.87 L918.12,448 L899.18,437.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="370" y1="700" x2="920" y2="422.87" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M920,422.87 L904.64,442.85 L894.80,423.32 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="565" y="762" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="565" dy="0">A₁</tspan></text>
+<text x="905" y="561.44" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="905" dy="0">A₂</tspan></text>
+<text x="600" y="529.44" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="600" dy="0">A</tspan></text>
+<line x1="920" y1="422.87" x2="920" y2="700" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 8"/>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">相量只表示振幅和相位；质点仍沿原方向振动</tspan></text></svg>

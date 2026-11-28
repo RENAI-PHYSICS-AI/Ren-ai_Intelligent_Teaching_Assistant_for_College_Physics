@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>牛顿三定律</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">牛顿三定律</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="70" y="220" width="700" height="710" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="420" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">合外力决定本体加速度</tspan></text>
+<rect x="840" y="220" width="690" height="710" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">第三定律：两个不同物体</tspan></text>
+<rect x="275" y="565" width="200" height="140" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="375" y="650" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="375" dy="0">m</tspan></text>
+<line x1="475" y1="635" x2="650" y2="635" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M650,635 L627.30,645.93 L627.30,624.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="575" y="555" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="575" dy="0">F</tspan></text>
+<line x1="300" y1="380" x2="550" y2="380" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M550,380 L527.30,390.93 L527.30,369.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="425" y="360" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="425" dy="0">a</tspan></text>
+<rect x="930" y="600" width="175" height="130" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1017.50" y="680" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1017.50" dy="0">A</tspan></text>
+<rect x="1230" y="600" width="175" height="130" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1317.50" y="680" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1317.50" dy="0">B</tspan></text>
+<line x1="1110" y1="500" x2="1240" y2="500" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1240,500 L1217.30,510.93 L1217.30,489.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1190" y="430" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1190" dy="0">F_A→B</tspan></text>
+<line x1="1225" y1="820" x2="1080" y2="820" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1080,820 L1102.70,809.07 L1102.70,830.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1150" y="900" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1150" dy="0">F_B→A</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">作用力与反作用力不画在同一个物体的受力图中</tspan></text></svg>

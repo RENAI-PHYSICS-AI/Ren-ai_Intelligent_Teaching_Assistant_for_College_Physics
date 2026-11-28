@@ -1,0 +1,17 @@
+{
+  "topic_id": "faraday_ring",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\faraday_ring\\encode\\faraday_ring_r1_00001_.mp4",
+  "video_sha256": "153bd871720f9f2e74221b775b346125229a81c1e44960ce7e5bf7e7b612e022",
+  "poster_sha256": "98de7be82366f34efa459670e9bceb8915b197cddc400b819736150e5bf725e5",
+  "duration_seconds": 8,
+  "course": "大学物理1",
+  "lessonNo": 15,
+  "page": 32,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_electromagnetism.mjs",
+  "source_asset_sha256": "48fcd6e457dc977dd0539ff67a1241378e047b21a8ba8cc30eb18aae37eaa94e",
+  "prompt_id": "3db77520-a384-43ce-adfe-c9a11c960663",
+  "boundary": "线性互感和闭合RL二次回路的理想模型；一次电流由电源规定，二次电流有电感暂态，不等同于感应电动势。",
+  "disclosure": "公式驱动模型，非实拍"
+}

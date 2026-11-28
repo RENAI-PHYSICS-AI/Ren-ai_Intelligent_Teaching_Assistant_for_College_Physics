@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>偏振片抑制水面眩光</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">偏振片抑制水面眩光</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="160" y="570" width="1280" height="340" rx="0" fill="#103454" stroke="#20c9d8" stroke-width="3"/>
+<line x1="160" y1="570" x2="1440" y2="570" stroke="#f7fbff" stroke-width="6" stroke-linecap="round"/>
+<line x1="800" y1="200" x2="800" y2="910" stroke="#b8c9d9" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 8"/>
+<line x1="383.97" y1="292.65" x2="800" y2="570" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M800,570 L778.61,567 L789.01,551.41 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="570" x2="1216.03" y2="292.65" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M1216.03,292.65 L1205.03,311.24 L1194.63,295.65 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="800" y1="570" x2="1077.35" y2="986.03" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M1077.35,986.03 L1058.76,975.03 L1074.35,964.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="215" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="350" dy="0">入射光</tspan></text>
+<text x="1140" y="220" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1140" dy="0">反射光</tspan></text>
+<text x="1080" y="905" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="1080" dy="0">折射光</tspan></text>
+<text x="210" y="430" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="210" dy="0">空气</tspan></text>
+<text x="210" y="730" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="210" dy="0">水面 / 路面</tspan></text>
+<text x="710" y="350" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="710" dy="0">iB</tspan></text>
+<text x="850" y="745" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="850" dy="0">r</tspan></text>
+<circle cx="880" cy="516.67" r="13" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="880" cy="516.67" r="3" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<circle cx="960" cy="463.33" r="13" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="960" cy="463.33" r="3" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<circle cx="1040" cy="410" r="13" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="1040" cy="410" r="3" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<circle cx="1120" cy="356.67" r="13" fill="none" stroke="#ff8e83" stroke-width="3"/>
+<circle cx="1120" cy="356.67" r="3" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<polyline points="829.12,550.59 848.54,579.71 819.41,599.12" fill="none" stroke="#f7fbff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">水平界面反射光的强水平偏振分量可被竖直透光轴抑制</tspan></text></svg>

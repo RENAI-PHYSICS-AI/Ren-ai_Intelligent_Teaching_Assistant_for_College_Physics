@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>从分子碰撞到状态方程</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">从分子碰撞到状态方程</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="200" y="300" width="1150" height="550" rx="14" fill="#103454" stroke="#b8c9d9" stroke-width="5"/>
+<circle cx="363" cy="441" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="363" y1="441" x2="388.80" y2="441" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M388.80,441 L370.78,449.68 L370.78,432.32 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="536" cy="554" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="536" y1="554" x2="499.22" y2="587.69" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M499.22,587.69 L506.65,569.12 L518.37,581.92 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="709" cy="667" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="709" y1="667" x2="712.16" y2="631.02" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M712.16,631.02 L719.23,649.73 L701.94,648.21 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="882" cy="450" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="882" y1="450" x2="918.63" y2="497.77" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M918.63,497.77 L900.78,488.75 L914.55,478.19 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1055" cy="563" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1055" y1="563" x2="1009.27" y2="554.91" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1009.27,554.91 L1028.53,549.50 L1025.50,566.59 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1228" cy="676" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1228" y1="676" x2="1255.57" y2="658.46" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1255.57,658.46 L1245.03,675.45 L1235.71,660.81 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="471" cy="459" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="471" y1="459" x2="456.26" y2="513.81" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M456.26,513.81 L452.56,494.16 L469.32,498.67 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="644" cy="572" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="644" y1="572" x2="624.18" y2="533.84" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M624.18,533.84 L640.19,545.83 L624.79,553.83 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="817" cy="685" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="817" y1="685" x2="844.47" y2="695.03" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M844.47,695.03 L824.56,697 L830.52,680.70 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="990" cy="468" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="990" y1="468" x2="940.71" y2="488.34" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M940.71,488.34 L954.06,473.45 L960.68,489.49 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1163" cy="581" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1163" y1="581" x2="1179.77" y2="545.17" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1179.77,545.17 L1179.99,565.17 L1164.27,557.81 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="406" cy="694" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="406" y1="694" x2="413.72" y2="718.62" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M413.72,718.62 L400.05,704.02 L416.61,698.83 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="579" cy="477" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="579" y1="477" x2="535.84" y2="451.99" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M535.84,451.99 L555.78,453.52 L547.08,468.53 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="752" cy="590" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="752" y1="590" x2="787.28" y2="582.24" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M787.28,582.24 L771.54,594.59 L767.82,577.64 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="925" cy="703" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="925" y1="703" x2="890.38" y2="752.25" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M890.38,752.25 L893.64,732.52 L907.84,742.50 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1098" cy="486" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1098" y1="486" x2="1092.03" y2="439.95" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1092.03,439.95 L1102.95,456.70 L1085.74,458.93 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="341" cy="599" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="341" y1="599" x2="365.99" y2="620.06" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M365.99,620.06 L346.62,615.08 L357.80,601.81 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="514" cy="712" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="514" y1="712" x2="457.29" y2="714.35" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M457.29,714.35 L474.93,704.93 L475.65,722.27 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="687" cy="495" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="687" y1="495" x2="717.48" y2="464.67" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M717.48,464.67 L710.83,483.53 L698.59,471.23 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="860" cy="608" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="860" y1="608" x2="858.65" y2="637.21" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M858.65,637.21 L850.81,618.81 L868.15,619.61 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1033" cy="721" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1033" y1="721" x2="998.84" y2="680.06" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M998.84,680.06 L1017.04,688.34 L1003.72,699.46 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1206" cy="504" r="9" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="1206" y1="504" x2="1245.21" y2="509.28" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<path d="M1245.21,509.28 L1226.19,515.47 L1228.51,498.27 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="775" y="260" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="46" font-weight="400" text-anchor="middle"><tspan x="775" dy="0">N个分子，体积V，温度T</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">碰撞形成p，平均平动动能决定T，状态关系连接p、V、T</tspan></text></svg>

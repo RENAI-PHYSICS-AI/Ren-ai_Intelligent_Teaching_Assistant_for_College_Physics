@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\20_感生电场、自感与磁场能量\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\20_感生电场、自感与磁场能量\\candidate-entityfix.pptx",
+  "inputSha256": "e6d29af4e086098fe6a257c0253fec5b7395dc9993bfd1bf4f11b9f7d382e333",
+  "outputSha256": "e6d29af4e086098fe6a257c0253fec5b7395dc9993bfd1bf4f11b9f7d382e333",
+  "sourceUnchanged": true
+}

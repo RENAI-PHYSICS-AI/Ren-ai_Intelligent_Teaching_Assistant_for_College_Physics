@@ -169,6 +169,7 @@ def _init_db_once() -> None:
                 teacher_approval_status TEXT NOT NULL DEFAULT 'not_required',
                 teacher_approval_reviewed_at TEXT,
                 session_version INTEGER NOT NULL DEFAULT 1,
+                must_change_password INTEGER NOT NULL DEFAULT 0,
                 created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
                 last_login TEXT,
                 is_active INTEGER DEFAULT 1
@@ -225,6 +226,7 @@ def _init_db_once() -> None:
             "teacher_approval_status": "TEXT NOT NULL DEFAULT 'not_required'",
             "teacher_approval_reviewed_at": "TEXT",
             "session_version": "INTEGER NOT NULL DEFAULT 1",
+            "must_change_password": "INTEGER NOT NULL DEFAULT 0",
             "last_login": "TEXT", "is_active": "INTEGER DEFAULT 1",
         }
         for name, definition in additions.items():
@@ -545,11 +547,11 @@ def _record_login_failure(
         )
 
 
-def authenticate(
+def authenticate_session(
     username: str,
     password: str,
     client_key: str = "unknown",
-) -> tuple[int | None, str | None]:
+) -> tuple[int | None, str | None, int | None]:
     login_name = username.strip()
     now = time.time()
     throttle_key = _login_throttle_key(login_name, client_key)
@@ -558,7 +560,7 @@ def authenticate(
     _check_login_throttle(client_throttle_key, now)
     with _connect() as connection:
         rows = connection.execute(
-            """SELECT id, username, password_hash, salt FROM users
+            """SELECT id, username, password_hash, salt, session_version FROM users
                WHERE COALESCE(is_active, 1) = 1
                  AND (
                      username = ?
@@ -587,7 +589,7 @@ def authenticate(
             _record_login_failure(
                 account_throttle_key, now, LOGIN_ACCOUNT_FAILURE_LIMIT
             )
-        return None, None
+        return None, None, None
     if len(rows) != 1:
         # Match the expensive password path so account existence is not exposed
         # through a large timing difference.
@@ -596,7 +598,7 @@ def authenticate(
         _record_login_failure(
             client_throttle_key, now, LOGIN_CLIENT_FAILURE_LIMIT
         )
-        return None, None
+        return None, None, None
     row = rows[0]
     candidate = _password_hash(password, bytes.fromhex(row["salt"]))
     if not hmac.compare_digest(candidate, row["password_hash"]):
@@ -607,17 +609,80 @@ def authenticate(
         _record_login_failure(
             account_throttle_key, now, LOGIN_ACCOUNT_FAILURE_LIMIT
         )
-        return None, None
+        return None, None, None
     with _connect() as connection:
+        updated = connection.execute(
+            """UPDATE users SET last_login=? WHERE id=? AND is_active=1
+               AND password_hash=? AND session_version=?""",
+            (
+                datetime.now().isoformat(timespec="seconds"), row["id"],
+                row["password_hash"], row["session_version"],
+            ),
+        ).rowcount
+        if updated != 1:
+            return None, None, None
         connection.execute(
             "DELETE FROM login_rate_limits WHERE throttle_key IN (?, ?)",
             (throttle_key, account_throttle_key),
         )
-        connection.execute(
-            "UPDATE users SET last_login=? WHERE id=?",
-            (datetime.now().isoformat(timespec="seconds"), row["id"]),
-        )
-    return int(row["id"]), str(row["username"])
+    return int(row["id"]), str(row["username"]), int(row["session_version"])
+
+
+def authenticate(
+    username: str,
+    password: str,
+    client_key: str = "unknown",
+) -> tuple[int | None, str | None]:
+    user_id, canonical_username, _ = authenticate_session(username, password, client_key)
+    return user_id, canonical_username
+
+
+def change_password(
+    user_id: int,
+    current_password: str,
+    new_password: str,
+    client_key: str = "unknown",
+) -> tuple[bool, str]:
+    """Verify current credentials, rotate the hash and revoke all old sessions.
+
+    The compare-and-update prevents concurrent password resets or account
+    deactivation from being overwritten after credential verification.
+    """
+    if len(new_password) < 8:
+        return False, "新密码至少需要 8 位。"
+    if _password_exceeds_byte_limit(new_password):
+        return False, "新密码过长，请使用不超过 256 字节的密码。"
+    if new_password == current_password:
+        return False, "新密码不能与当前密码相同。"
+    with _connect() as connection:
+        row = connection.execute(
+            """SELECT username, password_hash, salt, session_version FROM users
+               WHERE id=? AND COALESCE(is_active, 1)=1""",
+            (user_id,),
+        ).fetchone()
+    if row is None:
+        return False, "账号不可用，请重新登录。"
+    authenticated_id, _ = authenticate(
+        str(row["username"]), current_password, client_key
+    )
+    if authenticated_id != user_id:
+        return False, "当前密码错误。"
+    salt = secrets.token_bytes(16)
+    password_hash = _password_hash(new_password, salt)
+    with _connect() as connection:
+        changed = connection.execute(
+            """UPDATE users SET password_hash=?, salt=?, password_salt=?,
+                      must_change_password=0, session_version=session_version+1
+               WHERE id=? AND COALESCE(is_active, 1)=1 AND password_hash=?
+                 AND salt=? AND session_version=?""",
+            (
+                password_hash, salt.hex(), salt.hex(), user_id,
+                row["password_hash"], row["salt"], row["session_version"],
+            ),
+        ).rowcount
+    if changed != 1:
+        return False, "账号状态已变化，请重新登录后再修改密码。"
+    return True, "密码修改成功，请使用新密码登录。"
 
 
 def _serialize_images(images: list[dict]) -> str:

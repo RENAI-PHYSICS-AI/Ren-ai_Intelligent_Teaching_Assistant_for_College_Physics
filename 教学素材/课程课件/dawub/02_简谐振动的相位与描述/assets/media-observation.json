@@ -1,0 +1,17 @@
+{
+  "topic_id": "spring_phase",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\spring_phase\\encode\\spring_phase_r1_00001_.mp4",
+  "video_sha256": "584d5ec237a55ff337563922d079a5ca65ed240b06d23003e2194f8bc5c725ec",
+  "poster_sha256": "f9ad90161b1918e8c5d39af012e63826a10888b9f7ed850c0ed06f3215e1fe81",
+  "duration_seconds": 8,
+  "course": "大学物理B",
+  "lessonNo": 2,
+  "page": 28,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_mechanics.mjs",
+  "source_asset_sha256": "6401ae925ab084a0c79293171f71302c69d6d62b92dce14e1b4ee7e9ce2b7adc",
+  "prompt_id": "bac0d31b-7f6a-4cb4-8680-8a5ecfbb9d0c",
+  "boundary": "理想无阻尼弹簧振子，两个模型只有初相符号不同；模型时间一个周期2 s以8 s慢放。",
+  "disclosure": "公式驱动模型，非实拍"
+}

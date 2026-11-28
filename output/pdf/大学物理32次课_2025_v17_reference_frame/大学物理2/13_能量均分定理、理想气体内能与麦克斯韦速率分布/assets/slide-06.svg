@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>平动与转动自由度</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">平动与转动自由度</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="430" cy="550" r="45" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<line x1="300" y1="550" x2="560" y2="550" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M560,550 L541.98,558.68 L541.98,541.32 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="430" y1="690" x2="430" y2="400" stroke="#f4c95d" stroke-width="5" stroke-linecap="round"/>
+<path d="M430,400 L438.68,418.02 L421.32,418.02 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="430" y="850" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="430" dy="0">单原子：3个平动自由度</tspan></text>
+<line x1="1000" y1="550" x2="1220" y2="550" stroke="#f7fbff" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1000" cy="550" r="44" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1220" cy="550" r="44" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<ellipse cx="1110" cy="550" rx="230" ry="135" fill="none" stroke="#f4c95d" stroke-width="4" stroke-dasharray="8 8"/>
+<text x="1110" y="850" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1110" dy="0">刚性双原子：3平动+2转动</tspan></text>
+<text x="800" y="1046" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">常温下忽略振动自由度，每个独立二次型自由度平均能量kT/2</tspan></text></svg>

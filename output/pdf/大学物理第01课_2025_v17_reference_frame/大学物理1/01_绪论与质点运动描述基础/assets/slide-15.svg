@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>例题建模清单</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">例题建模清单</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="150" y1="825" x2="1460" y2="825" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M1460,825 L1440.54,834.37 L1440.54,815.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1455" y="890" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1455" dy="0">+x</tspan></text>
+<rect x="295" y="624" width="210" height="59" rx="15" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M 333 624 L 360 581 L 440 581 L 470 624" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="337" cy="688" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<circle cx="463" cy="688" r="24" fill="#0a1f38" stroke="#20c9d8" stroke-width="5"/>
+<rect x="1075" y="624" width="210" height="59" rx="15" fill="#103454" stroke="#f4c95d" stroke-width="4"/>
+<path d="M 1113 624 L 1140 581 L 1220 581 L 1250 624" fill="none" stroke="#f4c95d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1117" cy="688" r="24" fill="#0a1f38" stroke="#f4c95d" stroke-width="5"/>
+<circle cx="1243" cy="688" r="24" fill="#0a1f38" stroke="#f4c95d" stroke-width="5"/>
+<line x1="400" y1="480" x2="1180" y2="480" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1180,480 L1157.30,490.93 L1157.30,469.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="790" y="460" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="790" dy="0">Δx = 50 m</tspan></text>
+<line x1="400" y1="810" x2="400" y2="845" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="400" y="910" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="400" dy="0">−10 m</tspan></text>
+<line x1="556" y1="810" x2="556" y2="845" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="556" y="910" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="556" dy="0">0</tspan></text>
+<line x1="1180" y1="810" x2="1180" y2="845" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<text x="1180" y="910" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">40 m</tspan></text>
+<text x="400" y="360" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="400" dy="0">t = 0</tspan></text>
+<text x="1180" y="360" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">t = 5 s</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">研究对象是汽车；参考系是地面</tspan></text></svg>

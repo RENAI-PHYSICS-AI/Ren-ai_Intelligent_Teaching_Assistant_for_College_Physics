@@ -1,0 +1,22 @@
+[Unit]
+Description=Authenticated MiMo and DeepSeek LAN API bridge
+After=network-online.target mimo-vl-avx2.service model-broker.service
+
+[Service]
+Type=simple
+WorkingDirectory=%h/agent_of_college_physics/agnet
+EnvironmentFile=%h/.config/physics-assistant/model-broker.env
+EnvironmentFile=%h/.config/physics-assistant/mimo-vl-avx2.env
+Environment=LAN_MODEL_GATEWAY_CA_FILE=%h/agent_of_college_physics/config/tls/physics-assistant-ca.crt
+ExecStart=%h/agent_of_college_physics/agnet/.venv/bin/python -m lan_model_gateway
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=yes
+StandardOutput=append:%h/.local/state/lan-model-api-20261003/gateway.log
+StandardError=append:%h/.local/state/lan-model-api-20261003/gateway.log
+
+[Install]
+WantedBy=default.target

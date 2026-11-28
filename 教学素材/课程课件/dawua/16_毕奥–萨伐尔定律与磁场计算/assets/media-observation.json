@@ -1,0 +1,17 @@
+{
+  "topic_id": "circular_current",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r1\\circular_current\\encode\\circular_current_r1_00001_.mp4",
+  "video_sha256": "920bbdfc4e1fb3ac3c3ede43249218015fb98bb9604b3cd1e1ccb25e4fc0e6c3",
+  "poster_sha256": "cf3e88750c72dc2865df084874bf6317de13b50e1010ec18e73eae91a8bc6808",
+  "duration_seconds": 8,
+  "course": "大学物理A",
+  "lessonNo": 16,
+  "page": 23,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_electromagnetism.mjs",
+  "source_asset_sha256": "48fcd6e457dc977dd0539ff67a1241378e047b21a8ba8cc30eb18aae37eaa94e",
+  "prompt_id": "c8cde62d-0758-4e8c-96a5-2d4711e92ee0",
+  "boundary": "准静态细圆线圈，只显示圆心轴向磁场，不代表完整空间磁力线。亮点不是电子的真实轨迹。",
+  "disclosure": "公式驱动模型，非实拍"
+}

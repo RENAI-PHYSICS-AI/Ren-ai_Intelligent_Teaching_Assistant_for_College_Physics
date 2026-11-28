@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>例题：光栅谱线方向</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">例题：光栅谱线方向</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">每毫米500条刻线，λ=600 nm，垂直入射</tspan></text>
+<line x1="730" y1="365" x2="730" y2="386" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="403" x2="730" y2="424" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="441" x2="730" y2="462" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="479" x2="730" y2="500" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="517" x2="730" y2="538" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="555" x2="730" y2="576" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="593" x2="730" y2="614" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="631" x2="730" y2="652" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="669" x2="730" y2="690" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="707" x2="730" y2="728" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="745" x2="730" y2="766" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="783" x2="730" y2="804" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="821" x2="730" y2="842" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="859" x2="730" y2="880" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="730" y1="897" x2="730" y2="918" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<line x1="240" y1="455" x2="660" y2="455" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M660,455 L640.54,464.37 L640.54,445.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="240" y1="625" x2="660" y2="625" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M660,625 L640.54,634.37 L640.54,615.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="240" y1="795" x2="660" y2="795" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M660,795 L640.54,804.37 L640.54,785.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1360" y1="330" x2="1360" y2="925" stroke="#b8c9d9" stroke-width="8" stroke-linecap="round"/>
+<text x="730" y="1030" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="730" dy="0">光栅</tspan></text>
+<text x="1355" y="995" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="end"><tspan x="1355" dy="0">观察屏</tspan></text>
+<text x="1180" y="620" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">谱线角度待求</tspan></text></svg>

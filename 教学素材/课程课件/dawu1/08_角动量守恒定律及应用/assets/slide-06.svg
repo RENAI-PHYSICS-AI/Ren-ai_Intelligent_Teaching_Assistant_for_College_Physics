@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>转动动能为何可变</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<rect x="70" y="220" width="700" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="420" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">伸臂：质量离轴远</tspan></text>
+<rect x="835" y="220" width="700" height="720" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1185" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1185" dy="0">收臂：人体内部做功</tspan></text>
+<ellipse cx="420" cy="690" rx="245" ry="85" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<line x1="420" y1="420" x2="420" y2="805" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 12"/>
+<circle cx="420" cy="458" r="33.60" fill="none" stroke="#f7fbff" stroke-width="6"/>
+<line x1="420" y1="496.40" x2="420" y2="593.60" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="420" y1="593.60" x2="372" y2="686" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="420" y1="593.60" x2="468" y2="686" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="420" y1="527.60" x2="270" y2="530" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="420" y1="527.60" x2="570" y2="530" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<circle cx="270" cy="530" r="22" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="570" cy="530" r="22" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<path d="M 186.1731409782016 555 A 270 270 0 0 1 664.7031024998954 575.893069330011" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="643.84" y1="539.02" x2="664.70" y2="575.89" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M664.70,575.89 L646.96,563.57 L663.28,554.34 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="870" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">转动动能较小</tspan></text>
+<text x="420" y="935" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">慢转</tspan></text>
+<ellipse cx="1180" cy="690" rx="245" ry="85" fill="#103454" stroke="#f4c95d" stroke-width="5"/>
+<line x1="1180" y1="420" x2="1180" y2="805" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 12"/>
+<circle cx="1180" cy="458" r="33.60" fill="none" stroke="#f7fbff" stroke-width="6"/>
+<line x1="1180" y1="496.40" x2="1180" y2="593.60" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1180" y1="593.60" x2="1132" y2="686" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<line x1="1180" y1="593.60" x2="1228" y2="686" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<polyline points="1180,525.20 1128.40,546.80 1146.40,580.40" fill="none" stroke="#f7fbff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1180,525.20 1231.60,546.80 1213.60,580.40" fill="none" stroke="#f7fbff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1129" cy="530" r="22" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<circle cx="1231" cy="530" r="22" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<path d="M 946.1731409782016 555 A 270 270 0 0 1 1424.7031024998955 575.893069330011" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1403.84" y1="539.02" x2="1424.70" y2="575.89" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1424.70,575.89 L1406.96,563.57 L1423.28,554.34 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1180" y="870" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">转动动能较大</tspan></text>
+<text x="1180" y="935" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">快转</tspan></text>
+<line x1="940" y1="440" x2="1110" y2="440" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1110,440 L1087.30,450.93 L1087.30,429.07 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1025" y="390" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1025" dy="0">内力</tspan></text>
+<line x1="1420" y1="440" x2="1250" y2="440" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M1250,440 L1272.70,429.07 L1272.70,450.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1335" y="390" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1335" dy="0">内力</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">角动量守恒时，内部做功仍可改变转动动能</tspan></text></svg>

@@ -1,0 +1,185 @@
+{
+  "title": "旋转矢量的投影与简谐振动",
+  "videoTitle": "旋转矢量的投影与简谐振动",
+  "subtitle": "A=1，T=4 s，ω=π/2 rad/s，φ=0。几何参考矢量逆时针转动，观察x轴投影。",
+  "caption": "公式驱动数学模型，非实验实拍。圆端点为几何辅助点，实际振子只沿下方直线运动。",
+  "boundary": "参考矢量长度恒定A，角速度恒定ω。x=A cos(ωt+φ)，v=−Aω sin(ωt+φ)。圆端点不是实际质点绕圆的轨道。",
+  "observation_tasks": [
+    "跟踪圆端点的竖直投影，判断振子位移与运动方向。",
+    "把同一时刻的相位角、位移曲线和速度曲线对应，解释为什么初始相位必须结合速度确定。"
+  ],
+  "speech": "先看左侧参考圆，青色箭头以恒定角速度逆时针转动，它只是描述相位的几何工具，并不表示弹簧物块真的绕圆。箭头端点的水平坐标，等于振子相对平衡位置的位移。请沿竖直虚线找到下方黄色振子，再看右上方同一时刻的位移曲线。播放八秒，画面覆盖两个完整周期。这里选择初相位为零，振子初始位于正向端点，速度为零，随后向负方向运动。请同步观察右下方速度曲线，依次核对正端点、平衡位置、负端点和再次通过平衡位置的状态。",
+  "cue": "先预测振子从正向端点出发后向哪边运动，播放8秒，再在参考圆、直线振子、两条时间曲线间交叉核对。",
+  "topic_id": "rotating_vector_projection",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "fps": 24,
+  "frame_count": 192,
+  "duration_seconds": 8,
+  "output_dimensions": [
+    1280,
+    720
+  ],
+  "sourceModule": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\rotation_model.mjs",
+  "sourceModuleSha256": "34d7b86ff639244b94c167a7d0ece4db17e41e966a43c0d8d1f04dafe9e55e63",
+  "sharedTextRenderer": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_common.mjs",
+  "uniqueBodyCount": 192,
+  "maxInvariantResiduals": {
+    "circleRadiusResidual": 8.526512829121202e-14,
+    "projectionResidual": 5.684341886080802e-14,
+    "verticalProjectionResidual": 0,
+    "cosineLawResidual": 0,
+    "velocityLawResidual": 1.1102230246251565e-16,
+    "ellipseIdentityResidual": 3.3306690738754696e-16,
+    "oscillatorEquationResidual": 0,
+    "angularFrequencyResidual": 0
+  },
+  "samplingExplanation": "192 endpoint-inclusive model states t=8*i/191 for two full T=4 s cycles. Video PTS=i/24, final presentation frame is held to 8 s total; maximum endpoint interpolation offset is 1/24 s.",
+  "poster_indices": [
+    0,
+    24,
+    48,
+    72,
+    96,
+    119,
+    143,
+    167,
+    191
+  ],
+  "video_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\rotation-projection.mp4",
+  "video_sha256": "58d402c619d164a504928226ff28b6f310ada4e56145088fed152509e5d1178d",
+  "poster_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\rotation-projection.png",
+  "poster_sha256": "e8c9b74f6e8dad16581e2a1fa91e6e40a3c81b17a2e21546e17d15fa1ab36abc",
+  "workflow_api_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\rotation-projection_API.json",
+  "submitted_workflow": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\jobs\\phi0-r2\\rotating_vector_projection\\encode\\workflow_api.json",
+  "qa_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\jobs\\phi0-r2\\rotating_vector_projection\\video_motion_qa.json",
+  "status": "passed",
+  "prompt_id": "b06f6a76-6bba-46c8-bfe6-bf1c44676877",
+  "poster_visual_reviewed": true,
+  "video_visual_reviewed": true,
+  "physics_qa_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\physics_qa.json",
+  "model_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\frames\\rotating_vector_projection\\model.json",
+  "codec": "H.264/avc1 in MP4",
+  "parameters": {
+    "A": 1,
+    "T_seconds": 4,
+    "omega_radians_per_second": 1.5707963267948966,
+    "phi_radians": 0,
+    "model_time_range_seconds": [
+      0,
+      8
+    ],
+    "phase_advance_radians": 12.566370614359172,
+    "cycles": 2
+  },
+  "initialNormalizedX": 1,
+  "initialNormalizedVelocity": 0,
+  "poster_samples": [
+    {
+      "kind": "source_poster",
+      "index": 0,
+      "path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\frames\\rotating_vector_projection\\frame_00001.png",
+      "sha256": "e8c9b74f6e8dad16581e2a1fa91e6e40a3c81b17a2e21546e17d15fa1ab36abc",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    },
+    {
+      "kind": "source_poster",
+      "index": 24,
+      "path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\frames\\rotating_vector_projection\\frame_00025.png",
+      "sha256": "3f2cfaa08ee808a4edb0328d30e645e7796f03b7a9a3c8d8a997d1fa7fdef6ef",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    },
+    {
+      "kind": "source_poster",
+      "index": 48,
+      "path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\frames\\rotating_vector_projection\\frame_00049.png",
+      "sha256": "c4c7f2164be3546ab326f2d58b318ffbe1ac1fc64fbdbc01a57eb8cf9ae2d8c5",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    },
+    {
+      "kind": "source_poster",
+      "index": 72,
+      "path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\frames\\rotating_vector_projection\\frame_00073.png",
+      "sha256": "6f323673fa105788ecade55cfa2a711c433eae00dc61a1cb1b4ff90c60c3ec43",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    },
+    {
+      "kind": "source_poster",
+      "index": 96,
+      "path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\frames\\rotating_vector_projection\\frame_00097.png",
+      "sha256": "c382b980d5b0c949cf3ab4c1379d6acccad042ac5a238a2b7d752f4eece9ccf3",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    },
+    {
+      "kind": "source_poster",
+      "index": 119,
+      "path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\frames\\rotating_vector_projection\\frame_00120.png",
+      "sha256": "c9e39b6f15a7a7b299a7d79bb97edda1829731b02118a79a3f9f703fe182ca7d",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    },
+    {
+      "kind": "source_poster",
+      "index": 143,
+      "path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\frames\\rotating_vector_projection\\frame_00144.png",
+      "sha256": "1d145f60a2a3835fe4c4de750fd512ebd0b3b0f32541785b93aade8398c9d8ae",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    },
+    {
+      "kind": "source_poster",
+      "index": 167,
+      "path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\frames\\rotating_vector_projection\\frame_00168.png",
+      "sha256": "ec875be1cab8e9e30674369926529b04a24d043827aa5282a3764915119b7da4",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    },
+    {
+      "kind": "source_poster",
+      "index": 191,
+      "path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\frames\\rotating_vector_projection\\frame_00192.png",
+      "sha256": "41b7c0edf66bfb2bd2c2311862c0a60be09933147a675d4ee331ec92b1e521c1",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    }
+  ],
+  "actual_decoded_visual_samples": [
+    {
+      "kind": "actual_decoded_video_frame",
+      "index": 0,
+      "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\jobs\\phi0-r2\\rotating_vector_projection\\decode\\frame_00001_.png",
+      "sha256": "4563d3d0e68075ca2aedf64ddb22261b6e442063301dc73bfdf22f282cbb826f",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    },
+    {
+      "kind": "actual_decoded_video_frame",
+      "index": 96,
+      "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\jobs\\phi0-r2\\rotating_vector_projection\\decode\\frame_00097_.png",
+      "sha256": "aec461249e4ee670947429fa7ac706ad54109884df054c889cb5e4ce1f8c7f6f",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    },
+    {
+      "kind": "actual_decoded_video_frame",
+      "index": 191,
+      "path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_rotation_20261019\\media\\jobs\\phi0-r2\\rotating_vector_projection\\decode\\frame_00192_.png",
+      "sha256": "28992726f1202f41795575e9f9ee2a5388f3873b4d6b34a11fd750733c32f003",
+      "opened_individually": true,
+      "no_overlap_or_crop": true
+    }
+  ],
+  "scientific_label_min_size_at_1600px": 28,
+  "caption_footer_size_at_1600px": 25,
+  "additiveOnly": true,
+  "publicFilesModified": false,
+  "existingVideosRemovedOrReplaced": false,
+  "revision": "r4_phi0",
+  "phi": 0,
+  "initialPositiveEndpointAtRestThenNegativeVelocity": true,
+  "avoidsFollowingQuestionAnswerLeak": true
+}

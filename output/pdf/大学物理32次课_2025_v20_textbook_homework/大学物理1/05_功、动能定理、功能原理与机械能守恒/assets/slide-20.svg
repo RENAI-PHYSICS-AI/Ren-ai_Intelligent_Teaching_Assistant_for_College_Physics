@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>即时练习｜摩擦后的弹簧</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">即时练习｜摩擦后的弹簧</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="170" y1="800" x2="1460" y2="800" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<line x1="200" y1="420" x2="200" y2="800" stroke="#b8c9d9" stroke-width="8" stroke-linecap="round"/>
+<polyline points="200,660 222,660 222,635 235.05,685 248.10,635 261.15,685 274.20,635 287.25,685 300.30,635 313.35,685 326.40,635 339.45,685 352.50,635 365.55,685 378.60,635 391.65,685 404.70,635 417.75,685 430.80,635 443.85,685 456.90,635 469.95,685 483,635 483,660 505,660" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="505" y="585" width="190" height="145" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="600" y="672.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="600" dy="0">0.50 kg</tspan></text>
+<rect x="1170" y="585" width="190" height="145" rx="10" fill="#103454" stroke="#f4c95d" stroke-width="5"/>
+<text x="1265" y="672.50" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1265" dy="0">m</tspan></text>
+<line x1="800" y1="480" x2="1390" y2="480" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1390,480 L1367.30,490.93 L1367.30,469.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1095" y="460" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1095" dy="0">离开弹簧 v ≈ 1.79 m/s</tspan></text>
+<line x1="960" y1="705" x2="730" y2="705" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M730,705 L752.70,694.07 L752.70,715.93 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="845" y="650" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="845" dy="0">摩擦</tspan></text>
+<line x1="710" y1="810" x2="1170" y2="810" stroke="#ff8e83" stroke-width="10" stroke-linecap="round" stroke-dasharray="16 16"/>
+<text x="465" y="345" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="465" dy="0">初弹性势能 1.0 J</tspan></text>
+<text x="1040" y="905" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1040" dy="0">耗散 0.20 J；末动能 0.80 J</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">摩擦功降低末动能，但总能量仍可审计</tspan></text></svg>

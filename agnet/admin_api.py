@@ -268,7 +268,7 @@ def _analytics_payload(recent_error_limit: int = 15) -> dict:
         "feedback_recent": db.get_recent_feedback(),
         "users": db.get_user_stats(),
         "learning": db.get_learning_analytics(),
-        "roster": db.get_identity_roster_stats(),
+        "roster": db.get_identity_roster_stats(limit=0),
         "teacher_approvals": db.get_pending_teacher_approvals(),
         "errors": {
             "by_type": db.get_error_stats(),
@@ -322,6 +322,18 @@ def _analytics_login_page(auto_load: bool = False, public_prefix: str = "") -> s
     .roster-actions button { padding: 4px 9px; font-size: 12px; }
     .roster-actions button.danger { background: #a43d4a; }
     .roster-actions button.danger:hover { background: #c4515d; }
+    .roster-card { min-width: 0; align-self: start; }
+    .roster-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+    .roster-controls label { display: grid; gap: 5px; font-size: 13px; color: #9fb0c4; }
+    .roster-controls .roster-search { flex: 1 1 100%; }
+    .roster-controls input { min-width: 0; width: 100%; box-sizing: border-box; }
+    .roster-controls select { padding: 8px; border: 1px solid #40546d; border-radius: 6px; background: #0b1118; color: #fff; }
+    .roster-results { max-height: 420px; overflow: auto; margin-top: 12px; overflow-wrap: anywhere; }
+    .roster-results ul { padding-left: 22px; margin: 0; }
+    .roster-results li { padding: 8px 0; border-bottom: 1px solid #26384f; }
+    .roster-pagination { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+    .roster-pagination button { padding: 7px 11px; }
+    .roster-pagination button:disabled { opacity: .45; cursor: not-allowed; }
     .excel-upload { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center; margin-top: 14px; padding-top: 14px; border-top: 1px solid #26384f; }
     .excel-upload input[type="file"] { min-width: 0; width: 100%; box-sizing: border-box; }
     textarea { width: 100%; min-height: 130px; box-sizing: border-box; resize: vertical; padding: 11px 12px; border-radius: 6px; border: 1px solid #40546d; background: #0b1118; color: #fff; font: 14px/1.6 Consolas, monospace; }
@@ -384,6 +396,121 @@ def _analytics_login_page(auto_load: bool = False, public_prefix: str = "") -> s
       form.style.display = "none";
       document.body.appendChild(form);
       form.submit();
+    }
+
+    const rosterState = {q: "", identity_type: "all", binding: "all", page: 1, page_size: 10};
+    let rosterController = null;
+    let rosterRequestId = 0;
+    let rosterSearchTimer = null;
+
+    function renderRosterRows(rows) {
+      const container = document.getElementById("roster-results");
+      container.replaceChildren();
+      if (!rows.length) {
+        container.textContent = "没有符合条件的名册记录。";
+        return;
+      }
+      const list = document.createElement("ul");
+      rows.forEach(row => {
+        const typeName = row.identity_type === "student" ? "学生" : "教师";
+        const idName = row.identity_type === "student" ? "学号" : "工号";
+        const bound = row.bound_user_id != null;
+        const item = document.createElement("li");
+        const name = document.createElement("b");
+        name.textContent = row.real_name;
+        const status = document.createElement("span");
+        status.className = "muted";
+        // 校内学号/工号是稳定标识；用户名也可用于搜索，但不替换该标识。
+        status.textContent = bound ? `已绑定 @${row.institutional_id}` : "未绑定";
+        item.append(name, ` · ${typeName} · ${idName} ${row.institutional_id}`, document.createElement("br"), status);
+        if (!bound) {
+          const actions = document.createElement("span");
+          actions.className = "roster-actions";
+          const edit = document.createElement("button");
+          edit.type = "button";
+          edit.textContent = "修改";
+          edit.addEventListener("click", () => editRoster(row.id, row.identity_type, row.institutional_id, row.real_name));
+          const remove = document.createElement("button");
+          remove.type = "button";
+          remove.className = "danger";
+          remove.textContent = "删除";
+          remove.addEventListener("click", () => deleteRoster(row.id, `${row.real_name} · ${typeName} · ${row.institutional_id}`));
+          actions.append(edit, remove);
+          item.append(actions);
+        }
+        list.append(item);
+      });
+      container.append(list);
+      container.scrollTop = 0;
+    }
+
+    async function loadRosterPage(page = 1) {
+      clearTimeout(rosterSearchTimer);
+      if (rosterController) rosterController.abort();
+      rosterController = new AbortController();
+      const requestId = ++rosterRequestId;
+      const results = document.getElementById("roster-results");
+      if (!results) return;
+      rosterState.q = document.getElementById("roster-search").value.trim();
+      rosterState.identity_type = document.getElementById("roster-type").value;
+      rosterState.binding = document.getElementById("roster-binding").value;
+      rosterState.page_size = Number(document.getElementById("roster-page-size").value);
+      rosterState.page = page;
+      const previous = document.getElementById("roster-previous");
+      const next = document.getElementById("roster-next");
+      const summary = document.getElementById("roster-summary");
+      previous.disabled = next.disabled = true;
+      results.setAttribute("aria-busy", "true");
+      results.textContent = "正在加载名册…";
+      summary.textContent = "";
+      try {
+        const token = tokenInput.value.trim();
+        const response = await fetch(apiUrl("/identity-roster?") + new URLSearchParams(rosterState), {
+          headers: token ? {"X-Admin-Token": token} : {},
+          credentials: "same-origin",
+          signal: rosterController.signal
+        });
+        if (!response.ok) throw new Error(response.status === 401 ? "登录已失效，请重新登录。" : "名册加载失败，请点击查询重试。");
+        const data = await response.json();
+        if (requestId !== rosterRequestId) return;
+        rosterState.page = data.page;
+        renderRosterRows(data.list || []);
+        const start = data.total ? (data.page - 1) * data.page_size + 1 : 0;
+        const end = Math.min(data.page * data.page_size, data.total);
+        summary.textContent = `显示 ${start}–${end} / ${data.total} 条（全部 ${data.total_all} 条），第 ${data.page} / ${data.total_pages} 页`;
+        previous.disabled = data.page <= 1;
+        next.disabled = data.page >= data.total_pages;
+      } catch (error) {
+        if (requestId !== rosterRequestId || error.name === "AbortError") return;
+        results.textContent = error.message || "名册加载失败，请重试。";
+      } finally {
+        if (requestId === rosterRequestId) results.setAttribute("aria-busy", "false");
+      }
+    }
+
+    function initializeRoster() {
+      document.getElementById("roster-search").value = rosterState.q;
+      document.getElementById("roster-type").value = rosterState.identity_type;
+      document.getElementById("roster-binding").value = rosterState.binding;
+      document.getElementById("roster-page-size").value = String(rosterState.page_size);
+      document.getElementById("roster-filters").addEventListener("submit", event => {
+        event.preventDefault();
+        loadRosterPage(1);
+      });
+      document.getElementById("roster-search").addEventListener("input", () => {
+        clearTimeout(rosterSearchTimer);
+        if (rosterController) rosterController.abort();
+        ++rosterRequestId;
+        document.getElementById("roster-previous").disabled = true;
+        document.getElementById("roster-next").disabled = true;
+        rosterSearchTimer = setTimeout(() => loadRosterPage(1), 250);
+      });
+      ["roster-type", "roster-binding", "roster-page-size"].forEach(id => {
+        document.getElementById(id).addEventListener("change", () => loadRosterPage(1));
+      });
+      document.getElementById("roster-previous").addEventListener("click", () => loadRosterPage(rosterState.page - 1));
+      document.getElementById("roster-next").addEventListener("click", () => loadRosterPage(rosterState.page + 1));
+      loadRosterPage(rosterState.page);
     }
 
     async function importRoster() {
@@ -514,6 +641,9 @@ def _analytics_login_page(auto_load: bool = False, public_prefix: str = "") -> s
     }
 
     async function loadAnalytics() {
+      clearTimeout(rosterSearchTimer);
+      if (rosterController) rosterController.abort();
+      ++rosterRequestId;
       const token = tokenInput.value.trim();
       const errorEl = document.getElementById("error");
       const dashboard = document.getElementById("dashboard");
@@ -580,16 +710,6 @@ def _analytics_login_page(auto_load: bool = False, public_prefix: str = "") -> s
           <td>${formatDuration(timings["端到端耗时"] ?? row.response_time_ms)}</td>
         </tr>`;
       }).join("") : `<tr><td colspan="10" class="muted">暂无分阶段耗时记录，新问答完成后会自动记录。</td></tr>`;
-      const rosterList = itemList(roster.list, row => {
-        const typeName = row.identity_type === "student" ? "学生" : "教师";
-        const idName = row.identity_type === "student" ? "学号" : "工号";
-        // 名册中的 @ 标识使用校内学号/工号；登录用户名可能是昵称，
-        // 不适合作为管理员核对身份时的稳定标识。
-        const state = row.username ? `已绑定 @${escapeHtml(row.institutional_id)}` : "未绑定";
-        const label = `${row.real_name} · ${typeName} · ${row.institutional_id}`;
-        const actions = row.username ? "" : `<span class="roster-actions"><button type="button" onclick='editRoster(${Number(row.id)}, ${JSON.stringify(row.identity_type)}, ${JSON.stringify(row.institutional_id)}, ${JSON.stringify(row.real_name)})'>修改</button><button type="button" class="danger" onclick='deleteRoster(${Number(row.id)}, ${JSON.stringify(label)})'>删除</button></span>`;
-        return `<li><b>${escapeHtml(row.real_name)}</b> · ${typeName} · ${idName} ${escapeHtml(row.institutional_id)}<br><span class="muted">${state}</span>${actions}</li>`;
-      });
       const teacherApprovalList = itemList(teacherApprovals, row => `
         <li><b>${escapeHtml(row.real_name || row.display_name || row.username)}</b>
           <span class="muted">@${escapeHtml(row.username)} · 工号 ${escapeHtml(row.institutional_id)}</span>
@@ -641,9 +761,29 @@ def _analytics_login_page(auto_load: bool = False, public_prefix: str = "") -> s
             </div>
             <div id="roster-result" class="success"></div>
           </div>
-          <div class="card">
+          <div class="card roster-card">
             <h2>名册与绑定状态</h2>
-            ${rosterList}
+            <form id="roster-filters" class="roster-controls">
+              <label class="roster-search" for="roster-search">搜索完整名册
+                <input id="roster-search" type="search" maxlength="100" placeholder="姓名 / 学号 / 工号 / 用户名" />
+              </label>
+              <label for="roster-type">身份
+                <select id="roster-type"><option value="all">全部身份</option><option value="student">学生</option><option value="teacher">教师</option></select>
+              </label>
+              <label for="roster-binding">绑定状态
+                <select id="roster-binding"><option value="all">全部状态</option><option value="bound">已绑定</option><option value="unbound">未绑定</option></select>
+              </label>
+              <label for="roster-page-size">每页
+                <select id="roster-page-size"><option value="10">10 条</option><option value="20">20 条</option><option value="50">50 条</option></select>
+              </label>
+              <button type="submit">查询</button>
+            </form>
+            <div id="roster-results" class="roster-results" tabindex="0" role="region" aria-label="名册查询结果"></div>
+            <div class="roster-pagination">
+              <button id="roster-previous" type="button" disabled>上一页</button>
+              <button id="roster-next" type="button" disabled>下一页</button>
+              <span id="roster-summary" class="muted" role="status" aria-live="polite"></span>
+            </div>
           </div>
         </div>
         <div class="card" style="margin-top:14px;">
@@ -729,6 +869,7 @@ def _analytics_login_page(auto_load: bool = False, public_prefix: str = "") -> s
           </div>
         </div>
       `;
+      initializeRoster();
     }
     __AUTO_LOAD__
   </script>
@@ -821,6 +962,14 @@ def user_login_session(
     account = db.get_user_by_username(username)
     if not account or not account.get("is_active"):
         raise HTTPException(status_code=403, detail="User account is not active.")
+    try:
+        ticket_version_matches = (
+            int(payload["session_version"]) == int(account.get("session_version", 1))
+        )
+    except (KeyError, TypeError, ValueError):
+        ticket_version_matches = False
+    if not ticket_version_matches:
+        raise HTTPException(status_code=401, detail="User login ticket has been revoked.")
     if nonce in _USED_USER_LOGIN_NONCES:
         existing_account = user_session.resolve_session(
             secret,
@@ -979,6 +1128,27 @@ def admin_logout(
             samesite="strict",
         )
     return response
+
+
+@app.get("/identity-roster")
+def list_identity_roster(
+    request: Request,
+    q: str = Query(default="", max_length=100),
+    identity_type: str = Query(default="all", pattern="^(all|student|teacher)$"),
+    binding: str = Query(default="all", pattern="^(all|bound|unbound)$"),
+    page: int = Query(default=1, ge=1),
+    page_size: int = Query(default=10, ge=1, le=50),
+    x_admin_token: str | None = Header(default=None),
+    authorization: str | None = Header(default=None),
+    admin_session: str | None = Cookie(default=None, alias=_ADMIN_SESSION_COOKIE),
+):
+    client_ip = request.client.host if request.client else "unknown"
+    _require_admin_token(x_admin_token, authorization, client_ip, admin_session)
+    return JSONResponse(
+        db.get_identity_roster_page(q=q, identity_type=identity_type, binding=binding,
+                                    page=page, page_size=page_size),
+        headers=_NO_STORE_HEADERS,
+    )
 
 
 @app.post("/identity-roster")

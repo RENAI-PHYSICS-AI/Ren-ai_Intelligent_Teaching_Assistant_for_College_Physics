@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "physics-pptx-single-html-entity.v1",
+  "changedSlides": 0,
+  "changedOccurrences": 0,
+  "noOp": true,
+  "nativeBodyTextOnly": true,
+  "changedSlideOtherBytesIdentical": true,
+  "otherPackagePartsByteIdentical": true,
+  "notesAndSvgBytesIdentical": true,
+  "changedParts": [],
+  "changes": [],
+  "errors": [],
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\16_毕奥–萨伐尔定律与磁场计算\\candidate-linebreaks.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB新建A_20261014_r2\\_candidates\\大学物理A\\16_毕奥–萨伐尔定律与磁场计算\\candidate-entityfix.pptx",
+  "inputSha256": "68364effe1b34006a97a85a9bfa7fa92a07fdb4bc2e7106cee4f472a804f3909",
+  "outputSha256": "68364effe1b34006a97a85a9bfa7fa92a07fdb4bc2e7106cee4f472a804f3909",
+  "sourceUnchanged": true
+}

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>动生与感生的两种机制</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">动生与感生的两种机制</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="70" y="220" width="710" height="725" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="425" y="280" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="425" dy="0">动生：导体运动</tspan></text>
+<rect x="820" y="220" width="710" height="725" rx="24" fill="#103454" stroke="#103454" stroke-width="4"/>
+<text x="1175" y="280" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1175" dy="0">感生：磁场变化</tspan></text>
+<circle cx="190" cy="410" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="178" y1="398" x2="202" y2="422" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="178" y1="422" x2="202" y2="398" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="190" cy="545" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="178" y1="533" x2="202" y2="557" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="178" y1="557" x2="202" y2="533" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="190" cy="680" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="178" y1="668" x2="202" y2="692" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="178" y1="692" x2="202" y2="668" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="325" cy="410" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="313" y1="398" x2="337" y2="422" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="313" y1="422" x2="337" y2="398" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="325" cy="545" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="313" y1="533" x2="337" y2="557" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="313" y1="557" x2="337" y2="533" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="325" cy="680" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="313" y1="668" x2="337" y2="692" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="313" y1="692" x2="337" y2="668" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="460" cy="410" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="448" y1="398" x2="472" y2="422" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="448" y1="422" x2="472" y2="398" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="460" cy="545" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="448" y1="533" x2="472" y2="557" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="448" y1="557" x2="472" y2="533" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="460" cy="680" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="448" y1="668" x2="472" y2="692" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="448" y1="692" x2="472" y2="668" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="595" cy="410" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="583" y1="398" x2="607" y2="422" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="583" y1="422" x2="607" y2="398" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="595" cy="545" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="583" y1="533" x2="607" y2="557" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="583" y1="557" x2="607" y2="533" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="425" y1="430" x2="425" y2="800" stroke="#f4c95d" stroke-width="15" stroke-linecap="round"/>
+<line x1="480" y1="600" x2="710" y2="600" stroke="#f4c95d" stroke-width="8" stroke-linecap="round"/>
+<path d="M710,600 L684.05,612.50 L684.05,587.50 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="425" cy="430" r="28" fill="#103454" stroke="#ff8e83" stroke-width="5"/>
+<text x="425" y="445" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="425" dy="0">+</tspan></text>
+<circle cx="425" cy="800" r="28" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="425" y="815" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="56" font-weight="400" text-anchor="middle"><tspan x="425" dy="0">−</tspan></text>
+<text x="570" y="715" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="570" dy="0">v →</tspan></text>
+<text x="425" y="895" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="425" dy="0">qv×B 向上</tspan></text>
+<circle cx="995" cy="500" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="983" y1="488" x2="1007" y2="512" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="983" y1="512" x2="1007" y2="488" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="995" cy="640" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="983" y1="628" x2="1007" y2="652" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="983" y1="652" x2="1007" y2="628" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1135" cy="500" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="1123" y1="488" x2="1147" y2="512" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1123" y1="512" x2="1147" y2="488" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1135" cy="640" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="1123" y1="628" x2="1147" y2="652" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1123" y1="652" x2="1147" y2="628" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1275" cy="500" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="1263" y1="488" x2="1287" y2="512" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1263" y1="512" x2="1287" y2="488" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1275" cy="640" r="20" fill="none" stroke="#b8c9d9" stroke-width="3"/>
+<line x1="1263" y1="628" x2="1287" y2="652" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="1263" y1="652" x2="1287" y2="628" stroke="#b8c9d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1175" cy="610" r="235" fill="none" stroke="#f4c95d" stroke-width="6"/>
+<polyline points="1402.69,551.86 1400.30,543.18 1397.57,534.59 1394.52,526.12 1391.14,517.77 1387.45,509.55 1383.44,501.48 1379.13,493.57 1374.52,485.84 1369.61,478.28 1364.42,470.92 1358.95,463.76 1353.22,456.82 1347.21,450.10 1340.96,443.62 1334.46,437.38 1327.73,431.40 1320.77,425.67 1313.60,420.22 1306.23,415.05 1298.66,410.17 1290.91,405.57 1282.99,401.28 1274.91,397.30 1266.69,393.62 1258.33,390.27 1249.84,387.24 1241.25,384.53 1232.56,382.16 1223.79,380.12 1214.94,378.42" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1232.56" y1="382.16" x2="1214.94" y2="378.42" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1214.94,378.42 L1235.92,373.29 L1232.03,391.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="947.31,668.14 949.70,676.82 952.43,685.41 955.48,693.88 958.86,702.23 962.55,710.45 966.56,718.52 970.87,726.43 975.48,734.16 980.39,741.72 985.58,749.08 991.05,756.24 996.78,763.18 1002.79,769.90 1009.04,776.38 1015.54,782.62 1022.27,788.60 1029.23,794.33 1036.40,799.78 1043.77,804.95 1051.34,809.83 1059.09,814.43 1067.01,818.72 1075.09,822.70 1083.31,826.38 1091.67,829.73 1100.16,832.76 1108.75,835.47 1117.44,837.84 1126.21,839.88 1135.06,841.58" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1117.44" y1="837.84" x2="1135.06" y2="841.58" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M1135.06,841.58 L1114.08,846.71 L1117.97,828.37 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1175" y="380" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1175" dy="0">B向内增大</tspan></text>
+<text x="1175" y="895" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1175" dy="0">Ei驱动电荷</tspan></text></svg>

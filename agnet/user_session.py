@@ -22,8 +22,17 @@ def configured_session_seconds(raw_value: str | int | None) -> int:
     return max(MIN_USER_SESSION_SECONDS, min(seconds, MAX_USER_SESSION_SECONDS))
 
 
-def issue_login_ticket(secret: str, username: str, ttl_seconds: int = 60) -> str:
-    return admin_auth.issue_token(secret, username, "user-login", ttl_seconds)
+def issue_login_ticket(
+    secret: str,
+    username: str,
+    ttl_seconds: int = 60,
+    *,
+    session_version: int = 1,
+) -> str:
+    return admin_auth.issue_token(
+        secret, username, "user-login", ttl_seconds,
+        {"session_version": max(1, int(session_version))},
+    )
 
 
 def issue_logout_ticket(secret: str, username: str, ttl_seconds: int = 60) -> str:

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>即时练习｜电流加倍</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">即时练习｜电流加倍</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">线性电感L不变，电流由I加倍为2I</tspan></text>
+<polyline points="450,480 475,480 475,455 507.50,505 540,455 572.50,505 605,455 637.50,505 670,455 702.50,505 735,455 767.50,505 800,455 832.50,505 865,455 897.50,505 930,455 962.50,505 995,455 1027.50,505 1060,455 1092.50,505 1125,455 1125,480 1150,480" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="200" y1="480" x2="370" y2="480" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M370,480 L350.54,489.37 L350.54,470.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="425" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="270" dy="0">原电流I</tspan></text>
+<polyline points="450,790 475,790 475,765 507.50,815 540,765 572.50,815 605,765 637.50,815 670,765 702.50,815 735,765 767.50,815 800,765 832.50,815 865,765 897.50,815 930,765 962.50,815 995,765 1027.50,815 1060,765 1092.50,815 1125,765 1125,790 1150,790" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="200" y1="790" x2="370" y2="790" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M370,790 L350.54,799.37 L350.54,780.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="735" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="270" dy="0">电流2I</tspan></text>
+<text x="800" y="965" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">同一线性电感，比较两种状态</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

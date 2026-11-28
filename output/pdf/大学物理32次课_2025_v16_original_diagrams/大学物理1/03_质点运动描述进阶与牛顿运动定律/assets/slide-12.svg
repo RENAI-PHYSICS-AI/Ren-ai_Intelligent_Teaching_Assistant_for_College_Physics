@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>约束微例题｜轻绳相连两物块</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">约束微例题｜轻绳相连两物块</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="795" x2="1480" y2="795" stroke="#b8c9d9" stroke-width="7" stroke-linecap="round"/>
+<rect x="300" y="635" width="210" height="150" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="405" y="725" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="405" dy="0">m₁</tspan></text>
+<rect x="940" y="635" width="235" height="150" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1057.50" y="725" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1057.50" dy="0">m₂</tspan></text>
+<line x1="510" y1="710" x2="940" y2="710" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<line x1="510" y1="710" x2="720" y2="710" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M720,710 L697.30,720.93 L697.30,699.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="620" y="645" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="620" dy="0">T</tspan></text>
+<line x1="940" y1="710" x2="755" y2="710" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M755,710 L777.70,699.07 L777.70,720.93 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="850" y="645" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="850" dy="0">T</tspan></text>
+<line x1="1175" y1="710" x2="1440" y2="710" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M1440,710 L1417.30,720.93 L1417.30,699.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1310" y="645" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1310" dy="0">F</tspan></text>
+<line x1="400" y1="430" x2="650" y2="430" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<path d="M650,430 L627.30,440.93 L627.30,419.07 Z" fill="#f7fbff" stroke="#f7fbff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="525" y="410" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="525" dy="0">a</tspan></text>
+<line x1="1050" y1="430" x2="1300" y2="430" stroke="#f7fbff" stroke-width="7" stroke-linecap="round"/>
+<path d="M1300,430 L1277.30,440.93 L1277.30,419.07 Z" fill="#f7fbff" stroke="#f7fbff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1175" y="410" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1175" dy="0">a</tspan></text>
+<text x="820" y="275" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="820" dy="0">光滑平面；轻绳不可伸长</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">a = F/(m₁ + m₂)；后方物块的 T = m₁a</tspan></text></svg>

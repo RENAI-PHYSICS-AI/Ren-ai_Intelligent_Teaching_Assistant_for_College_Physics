@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "artifacts": [
+    {
+      "course": "大学物理B",
+      "lessonNo": 14,
+      "sourcePages": 23,
+      "pdfPages": 10,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\14_能量均分与理想气体内能\\逐字稿.pdf",
+      "pdfSha256": "463ac665951e7d7ca84b557cf7d8c721c3f686c98e5ce4b9326e430e7a86b20f"
+    },
+    {
+      "course": "大学物理B",
+      "lessonNo": 15,
+      "sourcePages": 26,
+      "pdfPages": 13,
+      "durationMinutes": 90,
+      "pdf": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\大学物理AB课件_20261014\\大学物理B\\15_麦克斯韦速率分布\\逐字稿.pdf",
+      "pdfSha256": "d02dd4006a32a09fd5c41b2f50c1590c5bd28c96e9bb9c80e52395e458eadbff"
+    }
+  ]
+}

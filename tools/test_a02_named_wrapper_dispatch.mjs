@@ -1,0 +1,23 @@
+// Read-only checks: the additive dispatch is the only change to the saved wrapper.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import {parsePublicationArguments} from './publish_full_physics_course_video.mjs';
+import {parseA02PublicationArguments,validateNamedWrapperPath} from './full_physics_a02p13_publication_gate.mjs';
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const original=await fs.readFile('tmp/physics_courseware_layout_revision_20261024/amendments/A02_p013_20261025/wrapper_snapshot_92d_001/publish_full_physics_course_video.original.mjs');
+assert.equal(hash(original),'92d1d8beb6bc0d384c12fa36fa6031a2b7722cfa3ef48bdf296664cd3943e34a');
+const anchor=" const layoutRoot=path.resolve('tmp/physics_teacher_voice_full_2ab_layout_20261024'),roots=args.filter(a=>a.startsWith('--root='));\n";
+const addition=" // The additive A02 branch has its own exact frozen source/audio/ASR/visual gate.\n const a02Root=path.resolve('tmp/physics_teacher_voice_full_2ab_layout_a02p13_20261025');\n if(roots.length===1&&path.resolve(roots[0].slice(7))===a02Root)return (await import('./full_physics_a02p13_publication_gate.mjs')).main(args);\n";
+assert.equal(original.toString().split(anchor).length,2);
+assert.equal(await fs.readFile('tools/publish_full_physics_course_video.mjs','utf8'),original.toString().replace(anchor,anchor+addition));
+const root=path.resolve('tmp/physics_teacher_voice_full_2ab_layout_a02p13_20261025'),base=['--root='+root,'--course=dawua','--lesson=2'];
+assert.equal(parseA02PublicationArguments(base).action,'--dry-run');
+for(const mode of ['--dry-run','--publish','--accept-layout-visual'])assert.equal(parseA02PublicationArguments([...base,mode]).action,mode);
+for(const args of [[...base,'--course=dawua'],[...base,'--lesson=3'],[...base,'--publish','--dry-run'],[...base,'--force'],['--root='+path.dirname(root),'--course=dawua','--lesson=2'],['--root=tmp/physics_teacher_voice_full_2ab_layout_a02p13_20261025','--course=dawua','--lesson=2']])assert.throws(()=>parseA02PublicationArguments(args));
+assert.equal(parsePublicationArguments(['--root='+root,'--course=dawua','--lesson=2']).publish,false);
+assert.throws(()=>parsePublicationArguments([...base,'--accept-layout-visual']));
+assert.equal(validateNamedWrapperPath(path.resolve('tools/publish_full_physics_course_video.mjs')),true);
+assert.throws(()=>validateNamedWrapperPath(path.resolve('tools/full_physics_a02p13_publication_gate.mjs')));
+console.log(JSON.stringify({passed:true,checks:17,productionFactoriesInvoked:false,writes:0}));

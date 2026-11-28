@@ -1,0 +1,435 @@
+{
+  "input": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012\\_candidates\\大学物理1\\05_功、动能定理、功能原理与机械能守恒\\candidate-entityfix.pptx",
+  "output": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_几何标注修订_20261012\\_candidates\\大学物理1\\05_功、动能定理、功能原理与机械能守恒\\candidate-portable.pptx",
+  "inputSha256": "266f56d5c2fc65c4bcfa85aa11756ddeb54fb57322b1e8fe4ec6a5917aeee228",
+  "outputSha256": "7806051e6ae67eefbb36793983905d199714c23f183aff27caba57605e3f36c4",
+  "fallbackCount": 28,
+  "allPngVerified": true,
+  "nonFallbackPartsByteIdentical": true,
+  "sourceUnchanged": true,
+  "pngChecks": [
+    {
+      "pngPart": "ppt/media/image24.png",
+      "svgPart": "ppt/media/image11.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 55,
+      "bytes": 15265,
+      "sha256": "7c1a44dd9f77a964cc30d69a1c4db755722fa341449f53d6331eb39ac7568cdb",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        55
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image25.png",
+      "svgPart": "ppt/media/image12.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 89031,
+      "sha256": "987fe346955aa609369ce3cc1b463134fc146b2c27bc76d475e2cf56dc00001e",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image27.png",
+      "svgPart": "ppt/media/image13.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 195,
+      "bytes": 20520,
+      "sha256": "b84fe6a018941642a1583cad5e75eb318c2d39a9ac0884c9a1f686ae00c32b37",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        195
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image29.png",
+      "svgPart": "ppt/media/image14.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 483,
+      "bytes": 28591,
+      "sha256": "a4fd151a7d4ac7a90019356a6a3c7b65ac141e15230af0c3fcb380c31136a256",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        483
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image30.png",
+      "svgPart": "ppt/media/image15.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 71729,
+      "sha256": "3be9d34f0714d1272dc7192f650655b2b5fe3f277d90d3a0416223c7e01df15a",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image34.png",
+      "svgPart": "ppt/media/image16.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 95960,
+      "sha256": "fda6fd82ee4950d2fd3296ac7155b94acf66d9e880fe0b67964836d2e6161d86",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image36.png",
+      "svgPart": "ppt/media/image17.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 270,
+      "bytes": 24124,
+      "sha256": "f4c8d52b63321b094d3079bccf1be1adc1c29268849f1ac983e215cb4da91007",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        270
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image37.png",
+      "svgPart": "ppt/media/image18.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 81730,
+      "sha256": "56528fdbdb27edc505d59c93e5dddda7f830b45286ffe684b1203e00d6ba824f",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image39.png",
+      "svgPart": "ppt/media/image19.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 95960,
+      "sha256": "fda6fd82ee4950d2fd3296ac7155b94acf66d9e880fe0b67964836d2e6161d86",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image40.png",
+      "svgPart": "ppt/media/image20.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 139,
+      "bytes": 22429,
+      "sha256": "41032815cf19bb448f5f7926eba430b83f11a48a4cde5afbecc723fdb9aab3fb",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        139
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image43.png",
+      "svgPart": "ppt/media/image21.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 60414,
+      "sha256": "dfc926ca7e00b71603d96dc39d8ffb1ee34fa870434192bc182a10124aec87fc",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image45.png",
+      "svgPart": "ppt/media/image22.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 96519,
+      "sha256": "b7bad3feae9300c9c1f1f99b1305d53786e50ed25bf43936eb29aadc3dd16e4d",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image47.png",
+      "svgPart": "ppt/media/image23.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 157,
+      "bytes": 23281,
+      "sha256": "3eab6759025ea75ab81b5f93365555c9ec40456c869fd58aa121263708727b69",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        157
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image49.png",
+      "svgPart": "ppt/media/image24.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 65124,
+      "sha256": "ebd48f640a246c9db799164d1f319d536364f5207a2aa03098559cf4f7a6e57d",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image51.png",
+      "svgPart": "ppt/media/image25.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 79275,
+      "sha256": "0c525212ed12e0da9c4deb38319703252595c228e8b579f4698391a133abe560",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image53.png",
+      "svgPart": "ppt/media/image26.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 441,
+      "bytes": 29330,
+      "sha256": "1c2cf3a0a9d9e506c60244532f51f27933f5c2639ae6afe1a6ef4a99bfd96236",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        441
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image54.png",
+      "svgPart": "ppt/media/image27.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 70554,
+      "sha256": "6cc8138a217aea03aab39c92e789af9f997529135d11225d07d0f6c05de138f9",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image58.png",
+      "svgPart": "ppt/media/image28.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 87423,
+      "sha256": "ccde55d994aad7e5620280e73d58d6039008913439c2823866554bf5a791b607",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image4.png",
+      "svgPart": "ppt/media/image.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 160,
+      "bytes": 19699,
+      "sha256": "8dfc331681ec2322a248b67dd71023c7a07e4a4713be4b6ac0c8b8c2c9cf6d86",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        160
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image5.png",
+      "svgPart": "ppt/media/image2.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 48995,
+      "sha256": "0053c4a760395d7e4d8d458a264bc723a74eff62b97a173c4638ba96bc139a1a",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image7.png",
+      "svgPart": "ppt/media/image3.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 135,
+      "bytes": 22743,
+      "sha256": "ae66b51cd5b8c4e845d51e256705743f63ab0a86bc6832a9b83bf0390959ee7e",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        135
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image9.png",
+      "svgPart": "ppt/media/image4.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 144,
+      "bytes": 21644,
+      "sha256": "1e7664ff02b74c8ff21d82323ee88f2cf89445e4ad21ce5f89b1fc36f1d8e417",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        144
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image10.png",
+      "svgPart": "ppt/media/image5.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 46777,
+      "sha256": "b2171d1416d6e0596714416e3e35173d8471fc10e4dcf52fa44f1523a250f3d8",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image12.png",
+      "svgPart": "ppt/media/image6.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 79,
+      "bytes": 13204,
+      "sha256": "24b860fb85d9043e8871b5774cddd71f8038d3746da7e316a9849db1192df4f9",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        79
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image13.png",
+      "svgPart": "ppt/media/image7.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 69230,
+      "sha256": "300245bf3b7bcdd42a9e3e051b100b9dc12f0f545e1bf28b6cebadd0b55f8626",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image15.png",
+      "svgPart": "ppt/media/image8.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 321,
+      "bytes": 31249,
+      "sha256": "5ebc368cfb7e3454d31a8db0435ed2bf7cbaf97d8480de25b6f1ba2bef4d8a48",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        321
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image17.png",
+      "svgPart": "ppt/media/image9.svg",
+      "kind": "formula",
+      "width": 1024,
+      "height": 219,
+      "bytes": 16130,
+      "sha256": "c2b9284bbc5c6ea92eb502e23d91e4826c7e7f0b5779fb46028f4ba616e5761b",
+      "alphaBBox": [
+        0,
+        0,
+        1024,
+        219
+      ]
+    },
+    {
+      "pngPart": "ppt/media/image18.png",
+      "svgPart": "ppt/media/image10.svg",
+      "kind": "diagram",
+      "width": 1600,
+      "height": 1100,
+      "bytes": 54984,
+      "sha256": "d33ad7dfb2636e6ff7ea5aa88ee3fc0c2bb8408cf477b2be1bb5821231acbecc",
+      "alphaBBox": [
+        0,
+        0,
+        1600,
+        1100
+      ]
+    }
+  ],
+  "rasterizer": "Microsoft Edge / Playwright; individual embedded SVG, transparent canvas",
+  "rendered": 27,
+  "cacheHits": 0
+}

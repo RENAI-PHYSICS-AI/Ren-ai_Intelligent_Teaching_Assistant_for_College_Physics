@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>三分钟知识图谱</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<rect x="90" y="220" width="440" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="310" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="310" dy="0">模型</tspan></text>
+<rect x="580" y="220" width="440" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="800" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">坐标与位置</tspan></text>
+<rect x="1070" y="220" width="440" height="715" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1290" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1290" dy="0">位移</tspan></text>
+<circle cx="300" cy="540" r="130" fill="none" stroke="#b8c9d9" stroke-width="4"/>
+<circle cx="300" cy="540" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="322" y="520" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="322" dy="0">m</tspan></text>
+<text x="310" y="785" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="middle"><tspan x="310" dy="0">保留质量和位置</tspan></text>
+<line x1="655" y1="785" x2="955" y2="785" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M955,785 L935.54,794.37 L935.54,775.63 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="655" y1="785" x2="655" y2="385" stroke="#b8c9d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M655,385 L664.37,404.46 L645.63,404.46 Z" fill="#b8c9d9" stroke="#b8c9d9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="955" y="890" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="end"><tspan x="955" dy="0">x</tspan></text>
+<text x="660" y="330" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="start"><tspan x="660" dy="0">y</tspan></text>
+<text x="640" y="835" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="38" font-weight="400" text-anchor="end"><tspan x="640" dy="0">O</tspan></text>
+<line x1="655" y1="785" x2="900" y2="460" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M900,460 L895.06,484.71 L877.60,471.55 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="805" y="570" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle" transform="translate(-55 0)"><tspan x="805" dy="0">r</tspan></text>
+<circle cx="900" cy="460" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="1150" cy="760" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1172" y="740" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start" transform="translate(45 30) translate(-50 -70)"><tspan x="1172" dy="0">A</tspan></text>
+<circle cx="1430" cy="440" r="12" fill="#20c9d8" stroke="#20c9d8" stroke-width="4"/>
+<text x="1452" y="420" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1452" dy="0">B</tspan></text>
+<path d="M 1150 760 Q 1460 790 1430 440" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1150" y1="760" x2="1430" y2="440" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1430,440 L1423.28,464.29 L1406.82,449.89 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<g data-math-label="Δr" data-math-tex="\Delta\vec r" data-font-size="44.00000000000001" transform="translate(65 0)"><svg x="1280.467519" y="552.901989" width="59.064962000000016" height="32.76048600000001" viewBox="61.61836528891657 55.49688455666252 13.373703611457039 7.417748443337485" fill="#f4c95d" role="img" aria-label="\Delta\vec r">
+<defs>
+<path id="math-0-g1-114" d="M.876712-.587796C.846824-.438356 .787049-.209215 .787049-.159402C.787049 .019925 .926526 .109589 1.075965 .109589C1.195517 .109589 1.374844 .029888 1.444583-.169365C1.464508-.209215 1.803238-1.564134 1.843088-1.743462C1.92279-2.072229 2.102117-2.769614 2.161893-3.038605C2.201743-3.16812 2.480697-3.636364 2.719801-3.855542C2.799502-3.92528 3.088418-4.184309 3.516812-4.184309C3.775841-4.184309 3.92528-4.064757 3.935243-4.064757C3.636364-4.014944 3.417186-3.775841 3.417186-3.516812C3.417186-3.35741 3.526775-3.16812 3.795766-3.16812S4.343711-3.39726 4.343711-3.755915C4.343711-4.104608 4.024907-4.403487 3.516812-4.403487C2.86924-4.403487 2.430884-3.915318 2.241594-3.636364C2.161893-4.084682 1.803238-4.403487 1.334994-4.403487C.876712-4.403487 .687422-4.014944 .597758-3.835616C.418431-3.496887 .288917-2.899128 .288917-2.86924C.288917-2.769614 .388543-2.769614 .408468-2.769614C.508095-2.769614 .518057-2.779577 .577833-2.998755C.747198-3.706102 .946451-4.184309 1.305106-4.184309C1.474471-4.184309 1.613948-4.104608 1.613948-3.726027C1.613948-3.516812 1.58406-3.407223 1.454545-2.889166L.876712-.587796Z"/>
+<path id="math-0-g1-126" d="M5.349938-5.927771C5.210461-5.798257 4.881694-5.519303 4.881694-5.339975C4.881694-5.240349 4.98132-5.140722 5.080946-5.140722C5.17061-5.140722 5.220423-5.210461 5.270237-5.270237C5.389788-5.419676 5.618929-5.69863 6.057285-5.917808C6.127024-5.957659 6.22665-6.007472 6.22665-6.127024C6.22665-6.22665 6.156912-6.276463 6.087173-6.326276C5.867995-6.475716 5.758406-6.655044 5.678705-6.894147C5.65878-6.983811 5.618929-7.113325 5.479452-7.113325S5.280199-6.983811 5.280199-6.90411C5.280199-6.854296 5.3599-6.535492 5.519303-6.326276H2.161893C1.992528-6.326276 1.8132-6.326276 1.8132-6.127024S1.992528-5.927771 2.161893-5.927771H5.349938Z"/>
+<path id="math-0-g3-1" d="M4.403487-6.953923C4.333748-7.083437 4.313823-7.13325 4.144458-7.13325S3.955168-7.083437 3.88543-6.953923L.518057-.199253C.468244-.109589 .468244-.089664 .468244-.079701C.468244 0 .52802 0 .687422 0H7.601494C7.760897 0 7.820672 0 7.820672-.079701C7.820672-.089664 7.820672-.109589 7.770859-.199253L4.403487-6.953923ZM3.825654-6.136986L6.505604-.757161H1.135741L3.825654-6.136986Z"/>
+<path id="math-0-g3-88" d="M4.004981-3.845579L5.369863-5.84807C5.589041-6.166874 5.927771-6.485679 6.814446-6.495641V-6.804483C6.425903-6.794521 5.957659-6.774595 5.708593-6.774595C5.310087-6.774595 4.83188-6.774595 4.433375-6.804483V-6.495641C4.83188-6.485679 5.051059-6.266501 5.051059-6.03736C5.051059-5.937733 5.031133-5.917808 4.961395-5.808219L3.825654-4.124533L2.540473-6.047323C2.520548-6.07721 2.470735-6.156912 2.470735-6.196762C2.470735-6.316314 2.689913-6.485679 3.118306-6.495641V-6.804483C2.769614-6.774595 2.042341-6.774595 1.663761-6.774595C1.354919-6.774595 .737235-6.784558 .368618-6.804483V-6.495641H.557908C1.105853-6.495641 1.295143-6.425903 1.484433-6.146949L3.317559-3.377335L1.683686-.966376C1.544209-.767123 1.24533-.308842 .239103-.308842V0C.597758-.009963 1.016189-.029888 1.344956-.029888C1.713574-.029888 2.261519-.029888 2.620174 0V-.308842C2.161893-.318804 1.992528-.587796 1.992528-.767123C1.992528-.856787 2.022416-.896638 2.092154-1.006227L3.506849-3.098381L5.080946-.71731C5.100872-.67746 5.13076-.637609 5.13076-.607721C5.13076-.488169 4.911582-.318804 4.483188-.308842V0C4.83188-.029888 5.559153-.029888 5.937733-.029888C6.356164-.029888 6.814446-.019925 7.232877 0V-.308842H7.043587C6.525529-.308842 6.316314-.358655 6.107098-.667497L4.004981-3.845579Z"/>
+</defs>
+<g id="math-0-page3">
+<use x="61.768369" y="62.764633" href="#math-0-g3-1"/>
+<use x="69.752953" y="62.764633" href="#math-0-g1-126"/>
+<use x="70.070594" y="62.764633" href="#math-0-g1-114"/>
+
+</g>
+</svg></g>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">研究目的 → 参考系与坐标 → 初末位置变化</tspan></text></svg>

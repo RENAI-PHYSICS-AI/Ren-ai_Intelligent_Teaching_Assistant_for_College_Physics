@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>例题｜飞轮制动</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start" data-label-width="1456"><tspan x="72" dy="0">例题｜飞轮制动</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">I=2.0 kg·m²，ω₀=6.0 rad/s</tspan></text>
+<text x="800" y="267" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">制动力矩大小3.0 N·m，作用2.0 s</tspan></text>
+<circle cx="800" cy="660" r="210" fill="#103454" stroke="#20c9d8" stroke-width="6"/>
+<line x1="800" y1="660" x2="1010" y2="660" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="660" x2="905" y2="841.87" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="660" x2="695" y2="841.87" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="660" x2="590" y2="660" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="660" x2="695" y2="478.13" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="800" y1="660" x2="905" y2="478.13" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="800" cy="660" r="11" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<text x="821" y="641" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="start"><tspan x="821" dy="0">O</tspan></text>
+<polyline points="1058.70,634.04 1057.41,623.42 1055.69,612.85 1053.53,602.37 1050.94,591.98 1047.93,581.70 1044.50,571.57 1040.65,561.58 1036.39,551.75 1031.74,542.11 1026.69,532.67 1021.26,523.45 1015.45,514.46 1009.27,505.71 1002.74,497.23 995.87,489.02 988.67,481.10 981.14,473.49 973.31,466.19 965.19,459.22 956.78,452.59 948.11,446.31 939.19,440.39 930.03,434.85 920.65,429.69 911.07,424.92 901.30,420.55 891.36,416.58 881.26,413.02 871.02,409.89 860.67,407.18 850.21,404.89 839.66,403.04 829.05,401.63 818.39,400.65" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="839.66" y1="403.04" x2="818.39" y2="400.65" stroke="#20c9d8" stroke-width="5" stroke-linecap="round"/>
+<path d="M818.39,400.65 L837.27,394.04 L835.33,411.29 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="995" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">初始转动方向</tspan></text>
+<polyline points="662.67,359.93 670.66,356.40 678.74,353.09 686.91,349.98 695.15,347.10 703.47,344.43 711.86,341.99 720.31,339.77 728.81,337.77 737.36,336 745.96,334.45 754.60,333.14 763.26,332.05 771.96,331.19 780.67,330.57 789.39,330.17 798.13,330.01 806.86,330.07 815.59,330.37 824.31,330.90 833.01,331.66 841.69,332.64 850.34,333.86 858.96,335.31 867.53,336.98 876.06,338.88 884.53,341.01 892.94,343.36 901.29,345.93 909.57,348.72 917.77,351.73 925.88,354.95 933.91,358.39 941.85,362.04 949.69,365.90" fill="none" stroke="#ff8e83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="933.91" y1="358.39" x2="949.69" y2="365.90" stroke="#ff8e83" stroke-width="5" stroke-linecap="round"/>
+<path d="M949.69,365.90 L929.69,365.99 L937.15,350.32 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="800" y="1065" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">制动力矩方向</tspan></text></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>刚体与角运动学量</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">刚体与角运动学量</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="625" r="270" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="760" y1="625" x2="1030" y2="625" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="760" y1="625" x2="895" y2="858.83" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="760" y1="625" x2="625" y2="858.83" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="760" y1="625" x2="490" y2="625" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="760" y1="625" x2="625" y2="391.17" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="760" y1="625" x2="895" y2="391.17" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="625" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<circle cx="1030" cy="625" r="12" fill="#f4c95d" stroke="#f4c95d" stroke-width="4"/>
+<text x="1052" y="605" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1052" dy="0">A</tspan></text>
+<circle cx="895" cy="625" r="12" fill="#ff8e83" stroke="#ff8e83" stroke-width="4"/>
+<text x="917" y="605" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="917" dy="0">B</tspan></text>
+<path d="M 1068.820356408441 597.9817197482259 A 310 310 0 0 0 866.0262444309574 333.69528755636844" fill="none" stroke="#20c9d8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="910.29" y1="353.87" x2="866.03" y2="333.70" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M866.03,333.70 L887.62,333.24 L879.85,350.29 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1090" y="325" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="start"><tspan x="1090" dy="0">共同角位移 θ</tspan></text>
+<line x1="1030" y1="625" x2="1030" y2="350" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1030,350 L1040.93,372.70 L1019.07,372.70 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1140" y="460" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1140" dy="0">v_A</tspan></text>
+<line x1="895" y1="625" x2="895" y2="490" stroke="#ff8e83" stroke-width="7" stroke-linecap="round"/>
+<path d="M895,490 L905.93,512.70 L884.07,512.70 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="950" y="535" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="950" dy="0">v_B</tspan></text>
+<text x="760" y="960" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="760" dy="0">同一 ω；线速度 v = ωr</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">刚体各点的角运动相同，线量随离轴距离改变</tspan></text></svg>

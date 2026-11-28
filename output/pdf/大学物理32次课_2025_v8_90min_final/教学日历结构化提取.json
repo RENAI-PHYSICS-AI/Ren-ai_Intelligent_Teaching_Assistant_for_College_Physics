@@ -1,0 +1,71 @@
+{
+  "courses": [
+    {
+      "course_name": "大学物理1",
+      "course_code": "5020019",
+      "academic_term": "2025—2026学年第一学期",
+      "teaching_unit": "物理教学部",
+      "delivery_mode": "常规",
+      "credits": 2,
+      "calendar_weeks": 8,
+      "lecture_hours": 32,
+      "practice_hours": 0,
+      "experiment_hours": 0,
+      "computer_hours": 0,
+      "total_hours": 32,
+      "assessment_arrangements": null,
+      "assessment_note": "源教学日历未列示考核安排",
+      "schedule": [
+        {"week": 12, "hours": 4, "topics": ["绪论", "第一章 质点运动 时间 空间", "1.1 质点运动的描述之一"]},
+        {"week": 13, "hours": 4, "topics": ["1.2 质点运动的描述之二", "第二章 力 动量 能量", "2.1 牛顿运动定律", "2.2 动量定理和动量守恒定律"]},
+        {"week": 14, "hours": 4, "topics": ["2.3 功 动能定理", "2.4 功能原理 机械能守恒定律", "第三章 刚体的定轴转动", "3.1 刚体定轴的动能定理和转动定律"]},
+        {"week": 15, "hours": 4, "topics": ["3.2 定轴转动的角动量定理和角动量守恒定律"]},
+        {"week": 16, "hours": 4, "topics": ["第六章 静电场", "6.1 电场强度", "6.2 高斯定理"]},
+        {"week": 17, "hours": 4, "topics": ["6.3 电势", "第七章 恒定磁场", "7.1 磁感应强度 磁场的高斯定理"]},
+        {"week": 18, "hours": 4, "topics": ["7.2 安培定律", "7.3 毕奥-萨伐尔定律", "7.4 安培环路定理"]},
+        {"week": 19, "hours": 4, "topics": ["第八章 电磁感应 电磁场", "8.1 电磁感应的基本定律", "8.2 动生电动势 感生电动势", "8.3 自感 磁场的能量"]}
+      ]
+    },
+    {
+      "course_name": "大学物理2",
+      "course_code": "5020020",
+      "academic_term": "2024—2025学年第二学期",
+      "teaching_unit": "物理教学部",
+      "delivery_mode": "常规",
+      "credits": 2,
+      "calendar_weeks": 8,
+      "lecture_hours": 32,
+      "practice_hours": 0,
+      "experiment_hours": 0,
+      "computer_hours": 0,
+      "total_hours": 32,
+      "assessment_arrangements": null,
+      "assessment_note": "源教学日历未列示考核安排",
+      "schedule": [
+        {"week": 1, "hours": 4, "topics": ["第九章 振动学基础", "9.1 简谐振动的规律", "9.2 简谐振动的描述", "9.3 简谐振动的合成"]},
+        {"week": 2, "hours": 4, "topics": ["第十章 波动学基础", "10.1 波动的基本概念", "10.2 平面简谐波波函数", "10.3 波的能量"]},
+        {"week": 3, "hours": 4, "topics": ["10.4 波的叠加", "第十一章 波动光学", "11.1 光的相干性 光程"]},
+        {"week": 4, "hours": 4, "topics": ["11.2 分波面干涉", "11.3 分振幅干涉"]},
+        {"week": 5, "hours": 4, "topics": ["11.4 光的衍射", "11.5 衍射光栅"]},
+        {"week": 6, "hours": 4, "topics": ["11.6 光的偏振", "第四章 气体动理论", "4.1 宏观与微观 统计规律", "4.2 理想气体的压强与温度"]},
+        {"week": 7, "hours": 4, "topics": ["4.3 能量均分定理 理想气体的内能", "4.4 麦克斯韦速率分布律", "第五章 热力学基础", "5.1 热力学第一定律及应用（1）"]},
+        {"week": 8, "hours": 4, "topics": ["5.1 热力学第一定律及应用（2）", "5.2 循环过程 卡诺循环"]}
+      ]
+    }
+  ],
+  "combined_totals": {
+    "calendar_weeks": 16,
+    "lecture_hours": 64,
+    "practice_hours": 0,
+    "experiment_hours": 0,
+    "computer_hours": 0,
+    "total_hours": 64
+  },
+  "ambiguities": [
+    "两门课各32学时，合计64学时；用户所说一共32课时可能指按每次2学时拆分后的32次课。",
+    "教学日历只给每周4学时，没有给各知识点的周内具体学时分配。",
+    "大学物理1从第三章跳到第六章是源文档原有安排。",
+    "大学物理2标题为2024—2025学年第二学期，而文件名含2025；大学物理1标题为2025—2026学年第一学期。",
+    "两份日历均未列示考核安排。"
+  ]
+}

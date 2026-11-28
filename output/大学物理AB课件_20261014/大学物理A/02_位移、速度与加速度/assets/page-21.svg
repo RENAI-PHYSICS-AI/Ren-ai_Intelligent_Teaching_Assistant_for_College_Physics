@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" data-question-scene="true"><title>例题｜汽车制动</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="800" y="205" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">初速度20 m/s，制动加速度−4.0 m/s²</tspan></text>
+<line x1="200" y1="820" x2="1430" y2="820" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<rect x="325" y="710" width="250" height="70" rx="16" fill="#103454" stroke="#20c9d8" stroke-width="4"/>
+<path d="M360,710 L390,665 L515,665 L548,710" fill="none" stroke="#20c9d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="375" cy="788" r="25" fill="#0a1f38" stroke="#20c9d8" stroke-width="4"/>
+<circle cx="525" cy="788" r="25" fill="#0a1f38" stroke="#20c9d8" stroke-width="4"/>
+<line x1="390" y1="490" x2="680" y2="490" stroke="#20c9d8" stroke-width="6" stroke-linecap="round"/>
+<path d="M680,490 L660.54,499.37 L660.54,480.63 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="535" y="460" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="535" dy="0">v₀=20 m/s</tspan></text>
+<line x1="720" y1="665" x2="470" y2="665" stroke="#ff8e83" stroke-width="6" stroke-linecap="round"/>
+<path d="M470,665 L489.46,655.63 L489.46,674.37 Z" fill="#ff8e83" stroke="#ff8e83" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="595" y="635" fill="#ff8e83" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="595" dy="0">a=−4.0 m/s²</tspan></text>
+<rect x="1130" y="660" width="230" height="115" rx="10" fill="none" stroke="#b8c9d9" stroke-width="4"/>
+<text x="1245" y="880" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="1245" dy="0">停车位置待求</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="39" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">图中仅示装置和已知条件，所求物理量留待分析</tspan></text></svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>动能定理</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">动能定理</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<rect x="80" y="220" width="680" height="710" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="420" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">初态</tspan></text>
+<rect x="840" y="220" width="680" height="710" rx="20" fill="#103454" stroke="#b8c9d9" stroke-width="2"/>
+<text x="1180" y="280" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1180" dy="0">末态</tspan></text>
+<line x1="130" y1="790" x2="710" y2="790" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<line x1="890" y1="790" x2="1470" y2="790" stroke="#b8c9d9" stroke-width="5" stroke-linecap="round"/>
+<rect x="260" y="650" width="190" height="125" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="355" y="727.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="355" dy="0">m</tspan></text>
+<rect x="1060" y="650" width="190" height="125" rx="10" fill="#103454" stroke="#20c9d8" stroke-width="5"/>
+<text x="1155" y="727.50" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1155" dy="0">m</tspan></text>
+<line x1="240" y1="420" x2="475" y2="420" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M475,420 L452.30,430.93 L452.30,409.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="357.50" y="400" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="357.50" dy="0">v₁</tspan></text>
+<line x1="960" y1="420" x2="1390" y2="420" stroke="#f4c95d" stroke-width="7" stroke-linecap="round"/>
+<path d="M1390,420 L1367.30,430.93 L1367.30,409.07 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1175" y="400" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1175" dy="0">v₂</tspan></text>
+<line x1="470" y1="590" x2="655" y2="590" stroke="#20c9d8" stroke-width="7" stroke-linecap="round"/>
+<path d="M655,590 L632.30,600.93 L632.30,579.07 Z" fill="#20c9d8" stroke="#20c9d8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="562.50" y="570" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="562.50" dy="0">合外力</tspan></text>
+<text x="800" y="545" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">总功</tspan></text>
+<line x1="710" y1="660" x2="895" y2="660" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M895,660 L875.54,669.37 L875.54,650.63 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="910" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="420" dy="0">K₁ = ½mv₁²</tspan></text>
+<text x="1175" y="910" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="42" font-weight="400" text-anchor="middle"><tspan x="1175" dy="0">K₂ = ½mv₂²</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">合外力总功 W = K₂ − K₁</tspan></text></svg>

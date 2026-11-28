@@ -1,0 +1,17 @@
+{
+  "topic_id": "polarization_third",
+  "video_kind": "analytic_physics_parameter_or_process_model",
+  "video_path": "D:\\gittemp\\仁爱大学物理智能助教\\tmp\\physics_motion_revision_20261018\\jobs\\r2\\polarization_third\\encode\\polarization_third_r2_00001_.mp4",
+  "video_sha256": "26def8a39e78e74b6370b3e9d05c3de50fbcaf4b1a3c22db7463fca42468488d",
+  "poster_sha256": "550cb6625477abcf89db2dc49911a169cdbdca8404573df427099a27e30e42e8",
+  "duration_seconds": 8,
+  "course": "大学物理B",
+  "lessonNo": 12,
+  "page": 30,
+  "status": "embedded_after_pptx_merge",
+  "source_asset_path": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\tools\\physics_motion_waves_optics.mjs",
+  "source_asset_sha256": "83c7ae3adfaf45bd82390528f5c4b3656641cbd09fa3e25a0abd0a0ab4f15577",
+  "prompt_id": "54297c7a-c4c3-4156-b85f-481eb4807951",
+  "boundary": "理想线偏振片、自然光入射、各片只保留轴向电场。三圆为透光轴正视图，传播方向垂直片面。忽略反射、有限消光比等非理想效应。",
+  "disclosure": "公式驱动模型，非实拍"
+}

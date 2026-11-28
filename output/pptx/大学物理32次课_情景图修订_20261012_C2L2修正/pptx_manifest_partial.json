@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    {
+      "course": "大学物理2",
+      "lessonNo": 2,
+      "title": "简谐振动的合成",
+      "directory": "大学物理2/02_简谐振动的合成",
+      "pptx": "大学物理2/02_简谐振动的合成/lesson.pptx",
+      "slideCount": 29,
+      "pptxSha256": "d40e62e9c1ff2d61a583998290d54bc0188bf520c9bbab1f44199a612aca2cb6",
+      "validationReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012_C2L2修正\\_candidates\\大学物理2\\02_简谐振动的合成\\validation.json",
+      "fallbackReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012_C2L2修正\\_candidates\\大学物理2\\02_简谐振动的合成\\candidate-portable.pptx.fallbacks.json",
+      "lineBreakReport": "D:\\OneDrive\\文档\\我的文件\\git\\TJRAC\\仁爱大学物理智能助教\\output\\pptx\\大学物理32次课_情景图修订_20261012_C2L2修正\\_candidates\\大学物理2\\02_简谐振动的合成\\candidate-linebreaks.pptx.linebreaks.json",
+      "sourceFont": "Microsoft YaHei",
+      "sourceMarkdownSha256": "2ce4e2a121461628130045df5bca89f68aeb92711de136cf3934e14b52a37c10",
+      "sourcePdfSha256": "e7297b048fb168de7585560fb967a3897f8e6f0d43d037a1d55cb3f8e28e4007",
+      "notesSourceSha256": "e8f5171a9e27abc9da393a716cad925436a8f3c153f8177d24c8cf3c74498ae2",
+      "nativeTextObjects": 251,
+      "figureObjects": 24,
+      "equationObjects": 11
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img"><title>飞轮为什么能储能</title><rect x="0" y="0" width="1600" height="1100" rx="0" fill="#0a1f38" stroke="none" stroke-width="0"/>
+<text x="72" y="87" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="49" font-weight="700" text-anchor="start"><tspan x="72" dy="0">飞轮为什么能储能</tspan></text>
+<line x1="72" y1="126" x2="1528" y2="126" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="670" cy="605" r="265" fill="#103454" stroke="#20c9d8" stroke-width="7"/>
+<line x1="670" y1="605" x2="935" y2="605" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="670" y1="605" x2="802.50" y2="834.50" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="670" y1="605" x2="537.50" y2="834.50" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="670" y1="605" x2="405" y2="605" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="670" y1="605" x2="537.50" y2="375.50" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<line x1="670" y1="605" x2="802.50" y2="375.50" stroke="#20c9d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="670" cy="605" r="12" fill="#f7fbff" stroke="#f7fbff" stroke-width="4"/>
+<circle cx="670" cy="605" r="220" fill="none" stroke="#20c9d8" stroke-width="20"/>
+<path d="M 974.2666352810566 686.527999207294 A 315 315 0 0 0 588.4720007927059 300.7333647189435" fill="none" stroke="#f4c95d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="637.07" y1="291.73" x2="588.47" y2="300.73" stroke="#f4c95d" stroke-width="6" stroke-linecap="round"/>
+<path d="M588.47,300.73 L605.90,287.97 L609.31,306.40 Z" fill="#f4c95d" stroke="#f4c95d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1250" y="380" fill="#20c9d8" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1250" dy="0">储能随 I 增大</tspan></text>
+<text x="1250" y="495" fill="#f4c95d" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="44" font-weight="400" text-anchor="middle"><tspan x="1250" dy="0">储能随 ω² 增大</tspan></text>
+<line x1="400" y1="920" x2="950" y2="920" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="550" y1="920" x2="550" y2="885" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<line x1="790" y1="920" x2="790" y2="885" stroke="#b8c9d9" stroke-width="10" stroke-linecap="round"/>
+<text x="1240" y="730" fill="#f7fbff" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="54" font-weight="400" text-anchor="middle"><tspan x="1240" dy="0">K = ½Iω²</tspan></text>
+<text x="800" y="1035" fill="#b8c9d9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" font-weight="400" text-anchor="middle"><tspan x="800" dy="0">飞轮把机械能储存在高速转动中</tspan></text></svg>
